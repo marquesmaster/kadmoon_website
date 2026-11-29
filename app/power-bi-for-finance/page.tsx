@@ -16,7 +16,7 @@ import { powerBiForFinance as f } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Power BI for Finance Teams: Close, Budget vs. Actual, Cash | Kadmoon',
+  title: 'Power BI for Finance: Budget vs Actual & Close | Kadmoon',
   description:
     'Power BI for finance and operations teams: month-end close, budget vs actual, gross margin, cash and AR aging, on one governed model in your own Microsoft tenant. Fixed scope, fixed price.',
   alternates: { canonical: `${siteConfig.url}/power-bi-for-finance` },

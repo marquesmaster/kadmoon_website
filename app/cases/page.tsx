@@ -9,7 +9,7 @@ import { caseStudies } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Cases: Power BI and Microsoft Fabric for finance and operations | Kadmoon',
+  title: 'Power BI & Fabric Cases for Finance | Kadmoon',
   description:
     'How we build Power BI and Microsoft Fabric for finance and operations teams: the board pack, budget vs actual, cash and working capital, the month-end close, and the data platform underneath.',
   alternates: { canonical: `${siteConfig.url}/cases` },
