@@ -22,7 +22,7 @@ faqs:
     a: "The three that come up most are the monthly board pack (revenue, margin, EBITDA, and cash in one governed view, by company and dimension), budget versus actual by dimension and department tied back to the Business Central general ledger, and cash with AR aging and the working-capital cycle. These are the reports that are slow to assemble from the standard views and Excel, and they are where a governed Power BI model pays for itself first."
 ---
 
-Dynamics 365 Business Central ships with Power BI reports built in, and they are a fair start. But when the CFO asks for the consolidated board pack, by company and dimension, against budget and last year, the built-in content runs out and the work goes back to exports and Excel. Business Central being a Microsoft product makes the connection to Power BI clean. What takes the time, and what delivers the value, is the model you build on top.
+Dynamics 365 Business Central ships with Power BI reports built in, and they are a fair start. But when the CFO asks for the consolidated board pack, by company and dimension, against budget and last year, the built-in content runs out and the work goes back to exports and Excel. Business Central being a Microsoft product makes the connection to Power BI clean. What takes the time, and what delivers the value, is the model you build on top. This is one of our [Power BI for your ERP](/blog/power-bi-for-your-erp) guides.
 
 ## Where the built-in content runs out
 

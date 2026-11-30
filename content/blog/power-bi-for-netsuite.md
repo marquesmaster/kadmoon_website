@@ -22,7 +22,7 @@ faqs:
     a: "The three that come up most are the monthly board pack (revenue, margin, EBITDA, and cash in one governed view, by subsidiary), budget versus actual by department tied back to the NetSuite general ledger, and cash with AR aging and the working-capital cycle. These are the reports that are painful to assemble from NetSuite saved searches and Excel every month, and they are where a governed Power BI model pays for itself first."
 ---
 
-NetSuite runs the business, but when the CFO asks for the board pack, the answer usually comes from saved searches exported into Excel and stitched together by hand. The data is all in NetSuite. Getting it into a view finance trusts, by subsidiary, against budget and last year, is the part that takes a week every month. Power BI is how you close that gap, and this is what connecting the two actually involves.
+NetSuite runs the business, but when the CFO asks for the board pack, the answer usually comes from saved searches exported into Excel and stitched together by hand. The data is all in NetSuite. Getting it into a view finance trusts, by subsidiary, against budget and last year, is the part that takes a week every month. Power BI is how you close that gap, and this is what connecting the two actually involves. It is one of our [Power BI for your ERP](/blog/power-bi-for-your-erp) guides.
 
 ## Where NetSuite's own reporting runs out
 

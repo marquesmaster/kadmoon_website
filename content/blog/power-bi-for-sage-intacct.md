@@ -22,7 +22,7 @@ faqs:
     a: "The three that come up most are the monthly board pack (revenue, margin, EBITDA, and cash in one governed view, by entity and dimension), budget versus actual by dimension tied back to the Sage Intacct general ledger, and cash with AR aging and the working-capital cycle. These are the reports that are slow to assemble from Intacct exports and Excel, and they are where a governed Power BI model pays for itself first."
 ---
 
-Sage Intacct is built for multi-entity, dimensional accounting, and it does that well. But when the CFO asks for the board pack, consolidated across entities, by dimension, against budget and last year, the answer still comes from exports stitched together in Excel. The data is all in Intacct. Getting it into a view finance trusts, every month, without the manual assembly, is what Power BI is for, and this is what connecting the two actually involves.
+Sage Intacct is built for multi-entity, dimensional accounting, and it does that well. But when the CFO asks for the board pack, consolidated across entities, by dimension, against budget and last year, the answer still comes from exports stitched together in Excel. The data is all in Intacct. Getting it into a view finance trusts, every month, without the manual assembly, is what Power BI is for, and this is what connecting the two actually involves. It is one of our [Power BI for your ERP](/blog/power-bi-for-your-erp) guides.
 
 ## Where Sage Intacct's own reporting runs out
 
