@@ -139,14 +139,24 @@ export default function PowerBiForFinancePage() {
           </h2>
           <p className="mt-3 max-w-xl text-[14px] text-ink-3">{f.systems.note}</p>
           <div className="mt-8 flex flex-wrap gap-2">
-            {f.systems.items.map((sys) => (
-              <span
-                key={sys}
-                className="rounded-full border border-line bg-paper px-4 py-2 text-sm font-medium text-ink-2"
-              >
-                {sys}
-              </span>
-            ))}
+            {f.systems.items.map((sys) =>
+              sys.href ? (
+                <a
+                  key={sys.label}
+                  href={sys.href}
+                  className="rounded-full border border-line bg-paper px-4 py-2 text-sm font-medium text-ink-2 transition-colors hover:border-accent/40 hover:text-ink"
+                >
+                  {sys.label}
+                </a>
+              ) : (
+                <span
+                  key={sys.label}
+                  className="rounded-full border border-line bg-paper px-4 py-2 text-sm font-medium text-ink-2"
+                >
+                  {sys.label}
+                </span>
+              )
+            )}
           </div>
         </section>
 
