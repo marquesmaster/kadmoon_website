@@ -50,3 +50,5 @@ How the pack reaches the board is a separate choice. Some organizations share a 
 ## From scramble to standing report
 
 The shift is from producing the board pack to maintaining it. Once it is built on the model, the pack stands from month to month: the numbers refresh, the commentary gets updated, and the hours that went into copying and reconciling go into analysis instead. For a finance team, that is a meaningful reclaiming of time, and for the board, it is a pack they can trust and question without the answer being that someone typed it in from somewhere else.
+
+The board pack is one of the core reports we build in [Power BI for finance](/power-bi-for-finance), on one governed model.

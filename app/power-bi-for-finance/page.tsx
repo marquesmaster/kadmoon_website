@@ -163,6 +163,27 @@ export default function PowerBiForFinancePage() {
           </div>
         </section>
 
+        {/* Guides (links down to the finance content cluster) */}
+        <section className="mx-auto max-w-shell px-6 py-16 md:py-20">
+          <Eyebrow>{f.guides.eyebrow}</Eyebrow>
+          <h2 className="mt-4 font-display text-display-sm text-ink">{f.guides.title}</h2>
+          <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+            {f.guides.items.map((g) => (
+              <li key={g.href}>
+                <a
+                  href={g.href}
+                  className="group flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-3 text-[15px] font-medium text-ink transition hover:border-accent/40"
+                >
+                  {g.label}
+                  <span aria-hidden className="ml-auto text-ink-3 transition-transform group-hover:translate-x-0.5">
+                    →
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         {/* CTA */}
         <section className="mx-auto max-w-shell px-6 py-16 text-center md:py-20">
           <h2 className="font-display text-display-sm text-ink">{f.cta.title}</h2>

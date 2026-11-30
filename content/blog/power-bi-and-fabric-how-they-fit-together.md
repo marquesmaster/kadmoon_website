@@ -56,3 +56,5 @@ It also makes the build sequence sane. You do not have to commit to the full sta
 ## The short version
 
 Power BI is what people open. Fabric is what feeds it. The semantic model is the governed layer in between, where your measures and security live, and it is the piece that lets the two grow independently. Decide how much data engineering you need, build the model to last, and let the reporting layer stay stable on top while the data layer underneath grows to match your data.
+
+If you want this built, it is our [Microsoft Fabric consulting](/services/microsoft-fabric) and [Power BI for finance](/power-bi-for-finance) work.
