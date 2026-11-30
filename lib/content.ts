@@ -666,14 +666,14 @@ export const services: ServicePage[] = [
     slug: 'power-bi',
     title: 'Power BI',
     seoTitle: 'Power BI Consulting for Finance & Operations | Kadmoon',
-    tagline: 'The dashboards and reports your team opens every day.',
+    tagline: 'Power BI consulting for finance and operations: the dashboards and reports your team opens every day.',
     intro:
       'Power BI is only as good as the model under it. We build the governed semantic model, connect it to the systems you already run, and design reports people actually use, with one definition per measure and security that holds as the audience grows.',
     includes: [
       'Governed semantic model with one definition per measure',
       'Dashboards and reports designed for the people who use them',
       'Row-level security, workspaces, and lineage',
-      'Migration from legacy BI, Excel, and tool sprawl',
+      'Migration to Power BI from legacy BI, Excel, and spreadsheets',
       'Embedded Power BI inside your own apps and portals',
       'Scheduled refresh and performance tuning',
     ],
@@ -688,7 +688,7 @@ export const services: ServicePage[] = [
     slug: 'microsoft-fabric',
     title: 'Microsoft Fabric',
     seoTitle: 'Microsoft Fabric Consulting & Data Engineering | Kadmoon',
-    tagline: 'The governed model your reporting sits on, built on Fabric and Azure.',
+    tagline: 'Microsoft Fabric consulting and data engineering: the governed model your reporting sits on, built on Fabric and Azure.',
     intro:
       'Reliable reporting needs reliable data underneath. We build the lakehouse, pipelines, and modeling layer on Microsoft Fabric and Azure, so your Power BI refreshes are fast, your sources stay in sync, and the model is documented and owned by you.',
     includes: [
@@ -1307,7 +1307,7 @@ export const powerBiForFinance = {
   reports: {
     eyebrow: 'What we build',
     title: 'Reports finance teams open every morning',
-    note: 'We build these on your own data, with one definition per measure.',
+    note: 'We build these financial reporting dashboards on your own data, with one definition per measure.',
     items: [
       { name: 'Revenue and gross margin by product line', note: 'One governed model, so every report agrees.' },
       { name: 'Budget vs actual by department', note: 'Variance to the cost center, tied to the ledger.' },
