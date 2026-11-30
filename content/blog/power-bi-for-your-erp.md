@@ -32,6 +32,7 @@ Here is how each of the ERPs we see most connects, with a guide for each:
 
 - **[Power BI for NetSuite](/blog/power-bi-for-netsuite).** SuiteAnalytics Connect over ODBC, the REST API with SuiteQL, or a Microsoft Fabric pipeline into a lakehouse for history and scale.
 - **[Power BI for Business Central](/blog/power-bi-for-business-central).** Native Microsoft paths: API and OData web services, and the link to Microsoft Fabric. Easiest consolidation across companies.
+- **[Power BI for Dynamics 365 Finance](/blog/power-bi-for-dynamics-365-finance).** The enterprise Finance & Operations ERP: the link from Dataverse to Fabric or Synapse, OData entities, or BYOD, with consolidation across legal entities.
 - **[Power BI for Sage Intacct](/blog/power-bi-for-sage-intacct).** The Web Services API for direct reads, or the Data Delivery Service that replicates your data into a cloud warehouse Power BI reads from.
 - **[Power BI for QuickBooks](/blog/power-bi-for-quickbooks).** The QuickBooks API or a connector, for growing teams whose reporting has outgrown what QuickBooks shows.
 
