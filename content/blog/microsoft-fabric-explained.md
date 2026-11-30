@@ -43,7 +43,7 @@ You do not have to master these to make a decision. The point is that Fabric giv
 
 This is where leaders often get confused, so it is worth being direct. Power BI is the reporting and modeling layer. It is also now part of Fabric, which means the same platform that holds your data also builds your dashboards. Our [Power BI work](/services/power-bi) sits on top of whatever data foundation you have, and Fabric is one strong option for that foundation.
 
-Azure is the broader cloud. Before Fabric, a typical Microsoft data platform meant assembling Azure services by hand: a storage account, a data factory for pipelines, a database or warehouse, and Power BI on top. Fabric packages that shape into a single product so you spend less time wiring services together and running them, and more time on the data itself. Our [data engineering practice](/services/data-engineering) builds this layer, whether that is Fabric or Azure services arranged to fit what you already run.
+Azure is the broader cloud. Before Fabric, a typical Microsoft data platform meant assembling Azure services by hand: a storage account, a data factory for pipelines, a database or warehouse, and Power BI on top. Fabric packages that shape into a single product so you spend less time wiring services together and running them, and more time on the data itself. Our [Microsoft Fabric consulting](/services/microsoft-fabric) builds this layer, whether that is Fabric or Azure services arranged to fit what you already run.
 
 ## When you actually need Fabric
 

@@ -54,6 +54,16 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'fp&a software', slug: 'fpa-dashboards-in-power-bi' },
   { phrase: 'fp&a dashboard', slug: 'fpa-dashboards-in-power-bi' },
   { phrase: 'fp&a', slug: 'fpa-dashboards-in-power-bi' },
+  // Finance cluster (pillar: /power-bi-for-finance). Common finance phrases
+  // link to the deep-dive post for each.
+  { phrase: 'budget versus actual', slug: 'budget-vs-actual-reporting-in-power-bi' },
+  { phrase: 'budget vs actual', slug: 'budget-vs-actual-reporting-in-power-bi' },
+  { phrase: 'board pack', slug: 'the-board-pack-in-power-bi' },
+  { phrase: 'month-end reporting', slug: 'automating-month-end-reporting-with-power-bi' },
+  { phrase: 'month-end close', slug: 'automating-month-end-reporting-with-power-bi' },
+  { phrase: 'ar aging', slug: 'cash-flow-and-ar-aging-in-power-bi' },
+  { phrase: 'executive dashboard', slug: 'the-executive-dashboard-leadership-actually-needs' },
+  { phrase: 'operations dashboard', slug: 'the-operations-dashboard-a-coo-opens-daily' },
   { phrase: 'on-premises data gateway', slug: 'power-bi-on-premises-data-gateway-explained' },
   { phrase: 'import vs directquery', slug: 'import-vs-directquery-how-power-bi-connects-to-your-data' },
   { phrase: 'row-level security', slug: 'power-bi-row-level-security-explained' },

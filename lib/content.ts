@@ -1335,6 +1335,18 @@ export const powerBiForFinance = {
     title: 'Start with a Power BI assessment',
     body: 'Most finance teams start with a short, fixed-price assessment. In about two weeks we map the decisions your team makes, connect a slice of your data in your own tenant, and ship the first dashboards. You leave with working reports, a delivery plan, and a fixed quote for the full build.',
   },
+  guides: {
+    eyebrow: 'Go deeper',
+    title: 'Guides for finance teams',
+    items: [
+      { label: 'The board pack in Power BI', href: '/blog/the-board-pack-in-power-bi' },
+      { label: 'Budget vs actual reporting in Power BI', href: '/blog/budget-vs-actual-reporting-in-power-bi' },
+      { label: 'Cash flow and AR aging in Power BI', href: '/blog/cash-flow-and-ar-aging-in-power-bi' },
+      { label: 'Automating month-end reporting', href: '/blog/automating-month-end-reporting-with-power-bi' },
+      { label: 'FP&A dashboards in Power BI', href: '/blog/fpa-dashboards-in-power-bi' },
+      { label: 'Power BI for your ERP', href: '/blog/power-bi-for-your-erp' },
+    ],
+  },
   cta: {
     title: 'Book a 30-minute call',
     body: 'We will look at how your team reports today and tell you what the first two weeks would deliver.',
