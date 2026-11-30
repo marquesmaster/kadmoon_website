@@ -40,6 +40,20 @@ marked.setOptions({ gfm: true, breaks: false });
  * links), never pointing a post at itself, and only when the target exists.
  */
 const PILLAR_LINKS: { phrase: string; slug: string }[] = [
+  // ERP + FP&A cluster (anchor: power-bi-for-your-erp). Longer phrases win
+  // first; the generic ERP names catch mentions in the wider finance posts.
+  { phrase: 'power bi for your erp', slug: 'power-bi-for-your-erp' },
+  { phrase: 'power bi for netsuite', slug: 'power-bi-for-netsuite' },
+  { phrase: 'power bi for business central', slug: 'power-bi-for-business-central' },
+  { phrase: 'power bi for sage intacct', slug: 'power-bi-for-sage-intacct' },
+  { phrase: 'power bi for quickbooks', slug: 'power-bi-for-quickbooks' },
+  { phrase: 'business central', slug: 'power-bi-for-business-central' },
+  { phrase: 'sage intacct', slug: 'power-bi-for-sage-intacct' },
+  { phrase: 'netsuite', slug: 'power-bi-for-netsuite' },
+  { phrase: 'quickbooks', slug: 'power-bi-for-quickbooks' },
+  { phrase: 'fp&a software', slug: 'fpa-dashboards-in-power-bi' },
+  { phrase: 'fp&a dashboard', slug: 'fpa-dashboards-in-power-bi' },
+  { phrase: 'fp&a', slug: 'fpa-dashboards-in-power-bi' },
   { phrase: 'on-premises data gateway', slug: 'power-bi-on-premises-data-gateway-explained' },
   { phrase: 'import vs directquery', slug: 'import-vs-directquery-how-power-bi-connects-to-your-data' },
   { phrase: 'row-level security', slug: 'power-bi-row-level-security-explained' },
