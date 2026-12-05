@@ -51,6 +51,18 @@ export default function ServiceDetail({ params }: { params: { slug: string } }) 
     url: `${siteConfig.url}/services/${s.slug}`,
   };
 
+  const faqJsonLd = s.faqs?.length
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: s.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      }
+    : null;
+
   return (
     <>
       <Nav />
@@ -59,6 +71,12 @@ export default function ServiceDetail({ params }: { params: { slug: string } }) 
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        {faqJsonLd && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+          />
+        )}
 
         <PageHero
           eyebrow="Capability"
@@ -117,6 +135,23 @@ export default function ServiceDetail({ params }: { params: { slug: string } }) 
             </div>
           </div>
         </section>
+
+        {s.faqs && s.faqs.length > 0 && (
+          <section className="mx-auto max-w-shell px-6 py-16 md:py-20">
+            <Eyebrow>FAQ</Eyebrow>
+            <h2 className="mt-4 max-w-2xl font-display text-display-sm text-ink">
+              Common questions
+            </h2>
+            <div className="mt-10 grid gap-4 md:grid-cols-2">
+              {s.faqs.map((f) => (
+                <div key={f.q} className="rounded-2xl border border-line bg-paper p-6 shadow-card">
+                  <h3 className="font-display text-lg font-semibold text-ink">{f.q}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-ink-2">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Analytics tie-in: analytics-first, software as what grows from it */}
         {tie && tieCases.length > 0 && (

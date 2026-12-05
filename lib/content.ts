@@ -658,6 +658,7 @@ export type ServicePage = {
   intro: string;
   includes: string[];
   outcomes: string[];
+  faqs?: { q: string; a: string }[];
   blogCategory: string;
 };
 
@@ -682,6 +683,28 @@ export const services: ServicePage[] = [
       'One version of each number across every team',
       'Reporting that stays governed as it scales',
     ],
+    faqs: [
+      {
+        q: 'What does a Power BI consultant do?',
+        a: 'A Power BI consultant connects your source systems, builds the governed semantic model where each measure is defined once, and designs the dashboards and reports your team uses, with row-level security, workspaces, and lineage set up so the reporting stays trustworthy as the audience grows. The work is less about building charts and more about the model underneath them, which is what makes the numbers agree across every report.',
+      },
+      {
+        q: 'How much does Power BI consulting cost?',
+        a: 'We publish fixed prices rather than quoting by the hour. A Power BI assessment is $5,000 over two weeks, a dashboard build starts at $20,000 over four to six weeks, and the Managed Power BI subscription starts at $3,500 a month. The assessment is the usual starting point, because it produces working dashboards on your own data and a fixed quote for the full build before you commit. See the pricing page for what each tier includes.',
+      },
+      {
+        q: 'How long does a Power BI project take?',
+        a: 'A Power BI assessment runs about two weeks and ends with a first governed model and a working set of dashboards on your data. A full dashboard build is typically four to six weeks, depending on how many sources and report areas are in scope. The assessment is deliberately short and fixed so you see real results quickly and can size the larger project from evidence rather than a guess.',
+      },
+      {
+        q: 'Do we own the Power BI reports and model?',
+        a: 'Yes. Everything is built in your own Microsoft tenant, on data you already own, and the semantic model and reports are yours, documented so your team can maintain them. You are not renting access to a model that lives with us; the governed model and the dashboards stay in your environment whether or not you keep working with us.',
+      },
+      {
+        q: 'Can you take over or fix an existing Power BI setup?',
+        a: 'Yes. A common starting point is a Power BI estate that grew without governance: duplicate measures, reports that disagree, no row-level security, slow refreshes. The assessment reviews what you have, and the build consolidates it onto one governed model so the numbers agree and the setup is maintainable, rather than starting over from nothing.',
+      },
+    ],
     blogCategory: 'Power BI',
   },
   {
@@ -703,6 +726,24 @@ export const services: ServicePage[] = [
       'Refreshes that are fast and reliable',
       'Sources in sync instead of exported by hand',
       'A data foundation you own and can maintain',
+    ],
+    faqs: [
+      {
+        q: 'What does Microsoft Fabric consulting involve?',
+        a: 'Microsoft Fabric consulting is building the data layer your reporting sits on: the lakehouse and warehouse, the pipelines that keep your sources in sync, and the governed semantic model, all on Fabric and Azure in your own tenant. The goal is reliable, fast-refreshing data under Power BI, owned and documented by you, rather than exports stitched together by hand.',
+      },
+      {
+        q: 'How much does Microsoft Fabric cost to run?',
+        a: 'There are two costs to separate: the Fabric platform itself, which Microsoft bills by capacity rather than per user, and the build. Fabric capacity is sized to your workload, and getting that size right is part of what we do, because the licensing threshold at F64 often matters more to the bill than the capacity rate. Our Fabric data platform builds start at $45,000. The guide on Microsoft Fabric pricing explains the capacity model in detail.',
+      },
+      {
+        q: 'Do we actually need Microsoft Fabric, or just Power BI?',
+        a: 'Often you can start with Power BI alone. Fabric earns its place when the data under the reports is the problem: many sources to combine, large volumes, history to keep, or refreshes that are slow and fragile. If your data is already clean and in one place, a governed Power BI model may be all you need. The guide on when you need Microsoft Fabric walks through the signs, and the assessment settles it on your real data.',
+      },
+      {
+        q: 'Do we own the Fabric setup?',
+        a: 'Yes. The lakehouse, pipelines, and semantic model are built in your own Microsoft tenant and documented so your team can run and extend them. You own the data foundation; it does not live with us. That ownership is the point of building on your tenant rather than on a platform you would be locked into.',
+      },
     ],
     blogCategory: 'Data engineering',
   },
