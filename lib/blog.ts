@@ -123,6 +123,14 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'liquidity ratios', slug: 'liquidity-ratios-current-and-quick-in-power-bi' },
   { phrase: 'current ratio', slug: 'liquidity-ratios-current-and-quick-in-power-bi' },
   { phrase: 'quick ratio', slug: 'liquidity-ratios-current-and-quick-in-power-bi' },
+  // Finance concept library (Wave 2 batch 3 additions).
+  { phrase: 'return on equity', slug: 'return-on-equity-and-assets-in-power-bi' },
+  { phrase: 'return on assets', slug: 'return-on-equity-and-assets-in-power-bi' },
+  { phrase: 'deferred revenue', slug: 'deferred-revenue-in-power-bi' },
+  { phrase: 'break-even analysis', slug: 'break-even-analysis-in-power-bi' },
+  { phrase: 'break even analysis', slug: 'break-even-analysis-in-power-bi' },
+  { phrase: 'burn rate', slug: 'burn-rate-and-runway-in-power-bi' },
+  { phrase: 'runway', slug: 'burn-rate-and-runway-in-power-bi' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
