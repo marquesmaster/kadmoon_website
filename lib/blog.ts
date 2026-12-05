@@ -103,6 +103,17 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'microsoft fabric licensing', slug: 'microsoft-fabric-licensing-explained' },
   { phrase: 'microsoft fabric license', slug: 'microsoft-fabric-licensing-explained' },
   { phrase: 'microsoft fabric capacity', slug: 'microsoft-fabric-capacity-explained' },
+  // Finance concept library (Wave 2 additions): each links to its explainer.
+  { phrase: 'statement of cash flows', slug: 'statement-of-cash-flows-in-power-bi' },
+  { phrase: 'cash flow statement', slug: 'statement-of-cash-flows-in-power-bi' },
+  { phrase: 'cost of goods sold', slug: 'cost-of-goods-sold-cogs-in-power-bi' },
+  { phrase: 'capital expenditure', slug: 'capex-vs-opex-in-power-bi' },
+  { phrase: 'capex vs opex', slug: 'capex-vs-opex-in-power-bi' },
+  { phrase: 'working capital', slug: 'working-capital-in-power-bi' },
+  { phrase: 'net income', slug: 'net-income-in-power-bi' },
+  { phrase: 'ebitda', slug: 'ebitda-explained-and-in-power-bi' },
+  { phrase: 'cogs', slug: 'cost-of-goods-sold-cogs-in-power-bi' },
+  { phrase: 'capex', slug: 'capex-vs-opex-in-power-bi' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
