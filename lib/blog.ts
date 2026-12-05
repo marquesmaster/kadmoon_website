@@ -55,7 +55,7 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'power bi governance', slug: 'power-bi-governance-rls-workspaces' },
   { phrase: 'netsuite', slug: 'power-bi-for-netsuite' },
   { phrase: 'quickbooks', slug: 'power-bi-for-quickbooks' },
-  { phrase: 'fp&a software', slug: 'fpa-dashboards-in-power-bi' },
+  { phrase: 'fp&a software', slug: 'fpa-and-consolidation-software-vs-power-bi' },
   { phrase: 'fp&a dashboard', slug: 'fpa-dashboards-in-power-bi' },
   { phrase: 'fp&a', slug: 'fpa-dashboards-in-power-bi' },
   // Finance cluster (pillar: /power-bi-for-finance). Common finance phrases
@@ -88,6 +88,21 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'star schema', slug: 'star-schema-why-your-data-model-shape-matters' },
   { phrase: 'directquery', slug: 'import-vs-directquery-how-power-bi-connects-to-your-data' },
   { phrase: 'date table', slug: 'power-bi-why-you-need-a-date-table' },
+  // Finance metric deep-dives (Wave 1 additions).
+  { phrase: 'variance analysis', slug: 'variance-analysis-in-power-bi' },
+  { phrase: 'days sales outstanding', slug: 'dso-days-sales-outstanding-in-power-bi' },
+  { phrase: 'dso', slug: 'dso-days-sales-outstanding-in-power-bi' },
+  { phrase: 'financial consolidation software', slug: 'fpa-and-consolidation-software-vs-power-bi' },
+  { phrase: 'consolidation software', slug: 'fpa-and-consolidation-software-vs-power-bi' },
+  // Microsoft Fabric pricing, licensing, capacity, and platform comparisons (Wave 1 additions).
+  { phrase: 'microsoft fabric vs databricks', slug: 'microsoft-fabric-vs-databricks' },
+  { phrase: 'fabric vs databricks', slug: 'microsoft-fabric-vs-databricks' },
+  { phrase: 'microsoft fabric vs snowflake', slug: 'microsoft-fabric-vs-snowflake' },
+  { phrase: 'fabric vs snowflake', slug: 'microsoft-fabric-vs-snowflake' },
+  { phrase: 'microsoft fabric pricing', slug: 'microsoft-fabric-pricing-explained' },
+  { phrase: 'microsoft fabric licensing', slug: 'microsoft-fabric-licensing-explained' },
+  { phrase: 'microsoft fabric license', slug: 'microsoft-fabric-licensing-explained' },
+  { phrase: 'microsoft fabric capacity', slug: 'microsoft-fabric-capacity-explained' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
