@@ -114,6 +114,15 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'ebitda', slug: 'ebitda-explained-and-in-power-bi' },
   { phrase: 'cogs', slug: 'cost-of-goods-sold-cogs-in-power-bi' },
   { phrase: 'capex', slug: 'capex-vs-opex-in-power-bi' },
+  // Finance concept library (Wave 2 batch 2 additions).
+  { phrase: 'contribution margin', slug: 'contribution-margin-in-power-bi' },
+  { phrase: 'operating margin', slug: 'operating-margin-in-power-bi' },
+  { phrase: 'revenue vs profit', slug: 'revenue-vs-profit-in-power-bi' },
+  { phrase: 'inventory turnover', slug: 'inventory-turnover-in-power-bi' },
+  { phrase: 'customer acquisition cost', slug: 'customer-acquisition-cost-cac-in-power-bi' },
+  { phrase: 'liquidity ratios', slug: 'liquidity-ratios-current-and-quick-in-power-bi' },
+  { phrase: 'current ratio', slug: 'liquidity-ratios-current-and-quick-in-power-bi' },
+  { phrase: 'quick ratio', slug: 'liquidity-ratios-current-and-quick-in-power-bi' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
