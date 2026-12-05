@@ -402,13 +402,13 @@ const nextConfig = {
       { source: '/services/supply-chain-logistics', destination: '/services', permanent: true },
       { source: '/services/trade-crm', destination: '/services', permanent: true },
       { source: '/services/custom-development', destination: '/services', permanent: true },
-      { source: '/services/trade-integrations', destination: '/services/data-engineering', permanent: true },
+      { source: '/services/trade-integrations', destination: '/services/microsoft-fabric', permanent: true },
 
       // Power BI / Fabric migration landing pages -> the live service pages.
       { source: '/tableau-to-power-bi-migration', destination: '/services/power-bi', permanent: true },
       { source: '/qlik-to-power-bi-migration', destination: '/services/power-bi', permanent: true },
       { source: '/cognos-to-power-bi-migration', destination: '/services/power-bi', permanent: true },
-      { source: '/synapse-to-fabric-migration', destination: '/services/data-engineering', permanent: true },
+      { source: '/synapse-to-fabric-migration', destination: '/services/microsoft-fabric', permanent: true },
 
       // Retired subscription and dashboards pages.
       { source: '/packages', destination: '/services', permanent: true },
@@ -446,14 +446,14 @@ const nextConfig = {
       { source: '/hire-ai-engineers', destination: '/services', permanent: true },
       { source: '/solutions', destination: '/services', permanent: true },
       // Trade-relevant legacy /solutions/* page still drawing impressions.
-      { source: '/solutions/customs-broker-software', destination: '/industries/customs-brokers', permanent: true },
+      { source: '/solutions/customs-broker-software', destination: '/services', permanent: true },
       { source: '/solutions/:slug*', destination: '/services', permanent: true },
 
       // Legacy URLs still indexed per Search Console (incl. old Portuguese
       // case slugs) that no longer exist. Redirect so the rebrand deploy does
       // not create fresh 404s on pages Google still knows.
-      { source: '/cases/migracao-qlik-powerbi', destination: '/platform', permanent: true },
-      { source: '/cases/plataforma-dados-fabric-varejo', destination: '/platform', permanent: true },
+      { source: '/cases/migracao-qlik-powerbi', destination: '/services/power-bi', permanent: true },
+      { source: '/cases/plataforma-dados-fabric-varejo', destination: '/services/microsoft-fabric', permanent: true },
       { source: '/blog/saas-metrics-and-analytics', destination: '/blog', permanent: true },
 
       // Retired programmatic solution x city pages.
@@ -473,18 +473,18 @@ const nextConfig = {
       // the earlier generic pages) -> home.
       { source: '/power-bi', destination: '/', permanent: true },
       { source: '/power-bi/:city*', destination: '/', permanent: true },
-      { source: '/microsoft-fabric', destination: '/platform', permanent: true },
-      { source: '/microsoft-fabric/:city*', destination: '/platform', permanent: true },
-      { source: '/power-platform', destination: '/platform', permanent: true },
-      { source: '/power-platform/:city*', destination: '/platform', permanent: true },
+      { source: '/microsoft-fabric', destination: '/services/microsoft-fabric', permanent: true },
+      { source: '/microsoft-fabric/:city*', destination: '/services/microsoft-fabric', permanent: true },
+      { source: '/power-platform', destination: '/services/power-bi', permanent: true },
+      { source: '/power-platform/:city*', destination: '/services/power-bi', permanent: true },
       { source: '/power-apps-development', destination: '/services', permanent: true },
       { source: '/power-apps-development/:city*', destination: '/services', permanent: true },
-      { source: '/azure-data-engineering', destination: '/platform', permanent: true },
-      { source: '/azure-data-engineering/:city*', destination: '/platform', permanent: true },
+      { source: '/azure-data-engineering', destination: '/services/microsoft-fabric', permanent: true },
+      { source: '/azure-data-engineering/:city*', destination: '/services/microsoft-fabric', permanent: true },
       { source: '/copilot-consulting', destination: '/services', permanent: true },
       { source: '/copilot-consulting/:city*', destination: '/services', permanent: true },
-      { source: '/data-governance', destination: '/services/customs-compliance', permanent: true },
-      { source: '/data-governance/:city*', destination: '/services/customs-compliance', permanent: true },
+      { source: '/data-governance', destination: '/services/power-bi', permanent: true },
+      { source: '/data-governance/:city*', destination: '/services/power-bi', permanent: true },
       { source: '/power-bi-migration', destination: '/', permanent: true },
       { source: '/power-bi-migration/:city*', destination: '/', permanent: true },
 
