@@ -1388,6 +1388,32 @@ export const powerBiForFinance = {
       { label: 'Power BI for your ERP', href: '/blog/power-bi-for-your-erp' },
     ],
   },
+  faqs: {
+    eyebrow: 'FAQ',
+    title: 'Common questions',
+    items: [
+      {
+        q: 'What does Power BI for finance actually include?',
+        a: 'A governed Power BI model connected to the systems you already run, with the reports finance assembles by hand today built on top: the board pack, budget versus actual, cash and working capital, and the month-end close. Each number is defined once in the model, so every report agrees, and everything runs in your own Microsoft tenant. The work is less about individual charts and more about the model underneath, which is what makes the reporting reliable as it grows.',
+      },
+      {
+        q: 'Which systems do you connect to?',
+        a: 'The systems finance already runs on. Most commonly the ERP or accounting system, QuickBooks, NetSuite, Dynamics 365 Business Central, Sage Intacct, or SQL Server, plus Salesforce, Excel, SharePoint, and APIs where the numbers live. Power BI reads from these; it does not replace them. The connection method differs by system, but the destination is the same governed model, which is why the reporting is not locked to any one source and moves with you if you change ERP.',
+      },
+      {
+        q: 'How much does it cost and how long does it take?',
+        a: 'We publish fixed prices. A Power BI assessment is $5,000 over about two weeks and ends with a first governed model and working dashboards on your own data, plus a fixed quote for the full build. A dashboard build starts at $20,000 over four to six weeks. The Managed Power BI subscription starts at $3,500 a month. The assessment is the usual starting point, because it lets you see results on your data before committing to the larger project.',
+      },
+      {
+        q: 'Do we own the reports and the data?',
+        a: 'Yes. Everything is built in your own Microsoft tenant, on data you already own, and the semantic model and reports are yours, documented so your team can maintain them. You are not renting access to something that lives with us; the model and dashboards stay in your environment regardless of whether you keep working with us.',
+      },
+      {
+        q: 'Can you work with our existing finance team and ERP without replacing them?',
+        a: 'Yes, and that is the normal case. We read from the ERP and systems you already run, rather than replacing them, and we build the reporting layer your team uses on top. The accounting system stays the system of record; Power BI becomes the place the numbers are modeled once and reported consistently. Your finance team keeps working the way they do, with reporting that no longer depends on exports stitched together by hand.',
+      },
+    ],
+  },
   cta: {
     title: 'Book a 30-minute call',
     body: 'We will look at how your team reports today and tell you what the first two weeks would deliver.',

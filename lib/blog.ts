@@ -131,6 +131,14 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'break even analysis', slug: 'break-even-analysis-in-power-bi' },
   { phrase: 'burn rate', slug: 'burn-rate-and-runway-in-power-bi' },
   { phrase: 'runway', slug: 'burn-rate-and-runway-in-power-bi' },
+  // Cash conversion cycle trio and cost behavior (final finance batch).
+  { phrase: 'cash conversion cycle', slug: 'cash-conversion-cycle-in-power-bi' },
+  { phrase: 'days payable outstanding', slug: 'days-payable-outstanding-in-power-bi' },
+  { phrase: 'days inventory outstanding', slug: 'days-inventory-outstanding-in-power-bi' },
+  { phrase: 'fixed vs variable costs', slug: 'fixed-vs-variable-costs-in-power-bi' },
+  { phrase: 'fixed and variable costs', slug: 'fixed-vs-variable-costs-in-power-bi' },
+  { phrase: 'dpo', slug: 'days-payable-outstanding-in-power-bi' },
+  { phrase: 'dio', slug: 'days-inventory-outstanding-in-power-bi' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
