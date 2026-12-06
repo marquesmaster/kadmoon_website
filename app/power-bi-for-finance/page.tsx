@@ -41,6 +41,16 @@ export default function PowerBiForFinancePage() {
     url: `${siteConfig.url}/power-bi-for-finance`,
   };
 
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: f.faqs.items.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  };
+
   return (
     <>
       <Nav />
@@ -48,6 +58,10 @@ export default function PowerBiForFinancePage() {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
         />
 
         <PageHero
@@ -192,6 +206,24 @@ export default function PowerBiForFinancePage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        {/* FAQ */}
+        <section className="bg-mist py-16 md:py-20">
+          <div className="mx-auto max-w-shell px-6">
+            <Eyebrow>{f.faqs.eyebrow}</Eyebrow>
+            <h2 className="mt-4 max-w-2xl font-display text-display-sm text-ink">
+              {f.faqs.title}
+            </h2>
+            <div className="mt-10 grid gap-4 md:grid-cols-2">
+              {f.faqs.items.map((item) => (
+                <div key={item.q} className="rounded-2xl border border-line bg-paper p-6 shadow-card">
+                  <h3 className="font-display text-lg font-semibold text-ink">{item.q}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-ink-2">{item.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
         </section>
 
         {/* CTA */}
