@@ -166,6 +166,13 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'realization rate', slug: 'utilization-rate-in-power-bi' },
   { phrase: 'supply chain kpis', slug: 'supply-chain-kpis-in-power-bi' },
   { phrase: 'procurement kpis', slug: 'supply-chain-kpis-in-power-bi' },
+  // Financial statements cluster (Track A, F1).
+  { phrase: 'three financial statements', slug: 'the-three-financial-statements-in-power-bi' },
+  { phrase: 'financial statement analysis', slug: 'financial-statement-analysis-in-power-bi' },
+  { phrase: 'pro forma financial statements', slug: 'pro-forma-financial-statements-in-power-bi' },
+  { phrase: 'financial modeling', slug: 'financial-modeling-in-power-bi' },
+  { phrase: 'income statement', slug: 'income-statement-in-power-bi' },
+  { phrase: 'balance sheet', slug: 'balance-sheet-in-power-bi' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
