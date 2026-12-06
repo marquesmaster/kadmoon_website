@@ -160,6 +160,12 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'retail kpis', slug: 'retail-kpis-dashboard-in-power-bi' },
   { phrase: 'same-store sales', slug: 'retail-kpis-dashboard-in-power-bi' },
   { phrase: 'same store sales', slug: 'retail-kpis-dashboard-in-power-bi' },
+  // Inventory/distribution, professional services, supply chain (verticals).
+  { phrase: 'fill rate', slug: 'fill-rate-in-power-bi' },
+  { phrase: 'utilization rate', slug: 'utilization-rate-in-power-bi' },
+  { phrase: 'realization rate', slug: 'utilization-rate-in-power-bi' },
+  { phrase: 'supply chain kpis', slug: 'supply-chain-kpis-in-power-bi' },
+  { phrase: 'procurement kpis', slug: 'supply-chain-kpis-in-power-bi' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
