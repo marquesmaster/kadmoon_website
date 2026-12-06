@@ -173,6 +173,15 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'financial modeling', slug: 'financial-modeling-in-power-bi' },
   { phrase: 'income statement', slug: 'income-statement-in-power-bi' },
   { phrase: 'balance sheet', slug: 'balance-sheet-in-power-bi' },
+  // Finance gaps and data concepts (Track A, F2).
+  { phrase: 'zero-based budgeting', slug: 'zero-based-budgeting-in-power-bi' },
+  { phrase: 'zero based budgeting', slug: 'zero-based-budgeting-in-power-bi' },
+  { phrase: 'capital budgeting', slug: 'capital-budgeting-in-power-bi' },
+  { phrase: 'revenue recognition', slug: 'revenue-recognition-in-power-bi' },
+  { phrase: 'treasury management', slug: 'treasury-management-in-power-bi' },
+  { phrase: 'data lake vs data warehouse', slug: 'data-lake-vs-data-warehouse' },
+  { phrase: 'data lake', slug: 'what-is-a-data-lake' },
+  { phrase: 'power bi for mac', slug: 'power-bi-for-mac' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
