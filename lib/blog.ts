@@ -148,6 +148,11 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'saas metrics', slug: 'saas-metrics-dashboard-in-power-bi' },
   { phrase: 'arr', slug: 'arr-annual-recurring-revenue-in-power-bi' },
   { phrase: 'mrr', slug: 'mrr-monthly-recurring-revenue-in-power-bi' },
+  // Manufacturing metric cluster (vertical: operations).
+  { phrase: 'overall equipment effectiveness', slug: 'oee-overall-equipment-effectiveness-in-power-bi' },
+  { phrase: 'cost of goods manufactured', slug: 'cost-of-goods-manufactured-in-power-bi' },
+  { phrase: 'manufacturing kpis', slug: 'manufacturing-kpis-dashboard-in-power-bi' },
+  { phrase: 'oee', slug: 'oee-overall-equipment-effectiveness-in-power-bi' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
