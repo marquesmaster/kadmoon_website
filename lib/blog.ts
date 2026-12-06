@@ -153,6 +153,13 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'cost of goods manufactured', slug: 'cost-of-goods-manufactured-in-power-bi' },
   { phrase: 'manufacturing kpis', slug: 'manufacturing-kpis-dashboard-in-power-bi' },
   { phrase: 'oee', slug: 'oee-overall-equipment-effectiveness-in-power-bi' },
+  // Retail metric cluster (vertical: retail & ecommerce).
+  { phrase: 'sell-through rate', slug: 'sell-through-rate-in-power-bi' },
+  { phrase: 'sell through rate', slug: 'sell-through-rate-in-power-bi' },
+  { phrase: 'gmroi', slug: 'gmroi-in-power-bi' },
+  { phrase: 'retail kpis', slug: 'retail-kpis-dashboard-in-power-bi' },
+  { phrase: 'same-store sales', slug: 'retail-kpis-dashboard-in-power-bi' },
+  { phrase: 'same store sales', slug: 'retail-kpis-dashboard-in-power-bi' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
