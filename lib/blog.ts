@@ -139,6 +139,15 @@ const PILLAR_LINKS: { phrase: string; slug: string }[] = [
   { phrase: 'fixed and variable costs', slug: 'fixed-vs-variable-costs-in-power-bi' },
   { phrase: 'dpo', slug: 'days-payable-outstanding-in-power-bi' },
   { phrase: 'dio', slug: 'days-inventory-outstanding-in-power-bi' },
+  // SaaS metric cluster (vertical: subscription finance).
+  { phrase: 'annual recurring revenue', slug: 'arr-annual-recurring-revenue-in-power-bi' },
+  { phrase: 'monthly recurring revenue', slug: 'mrr-monthly-recurring-revenue-in-power-bi' },
+  { phrase: 'net revenue retention', slug: 'net-revenue-retention-in-power-bi' },
+  { phrase: 'rule of 40', slug: 'rule-of-40-in-power-bi' },
+  { phrase: 'saas magic number', slug: 'saas-magic-number-in-power-bi' },
+  { phrase: 'saas metrics', slug: 'saas-metrics-dashboard-in-power-bi' },
+  { phrase: 'arr', slug: 'arr-annual-recurring-revenue-in-power-bi' },
+  { phrase: 'mrr', slug: 'mrr-monthly-recurring-revenue-in-power-bi' },
 ];
 
 const PILLARS = [...PILLAR_LINKS]
