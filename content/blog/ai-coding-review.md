@@ -17,6 +17,8 @@ faqs:
     a: "A separate review pass, with fresh context and a specific instruction to look for faults, finds problems that the writing pass missed. It is still a complement to human approval and not a substitute for it."
   - q: "How can a client verify that AI-written code was reviewed?"
     a: "Ask to see the review history in the repository: who approved each change, what comments were made, and what automated checks ran. A supplier with a real review process can show this without preparation."
+  - q: "Is AI actually good at coding?"
+    a: "AI models are good at producing code for well-specified, common tasks, such as standard functions, tests and repetitive structures. They are less reliable in large codebases with unwritten conventions, with unusual requirements and in security-sensitive logic, where they can produce code that looks correct and is wrong. For that reason AI-written code needs the same review and testing as code written by a person."
 ---
 
 AI coding review refers to two practices that are often confused: using AI tools to review code, and reviewing code that AI tools wrote. Both matter now that a large part of new code begins as machine output, and AI coding review done carelessly in either sense lets defects through with an appearance of control. This article covers each practice, the faults to look for, and how a team organizes review when the volume of code rises.

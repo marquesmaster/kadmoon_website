@@ -17,6 +17,12 @@ faqs:
     a: "It depends on the product and the customers. Food, medical, chemical and aerospace supply chains usually expect it. Where regulatory requirements apply, they should be confirmed with the company's quality or compliance advisers."
   - q: "Can inventory software be separate from accounting?"
     a: "Yes. Many manufacturers keep a standard accounting package for the ledger and run inventory and production in a separate system, with an integration that posts inventory value and cost of goods."
+  - q: "How much is inventory software?"
+    a: "The price depends on the number of users and locations, the functions needed, such as bills of materials, lot tracking and scanning, the integrations with accounting and sales channels, and the delivery model. Subscription products charge recurring fees per user or by tier. A custom system has a one-time build cost plus hosting and maintenance."
+  - q: "What is FIFO, LIFO, and JIT?"
+    a: "FIFO, first in first out, and LIFO, last in first out, are methods for deciding which purchase cost is assigned to the units consumed or sold, and FIFO also describes picking the oldest stock first. JIT, just in time, is a production approach that brings in materials only as they are needed. Which costing method a company may use should be confirmed with its accountant."
+  - q: "What is ERP in inventory management?"
+    a: "In inventory management, ERP refers to the inventory module of an enterprise resource planning system. It records items, locations, quantities and movements in the same database as purchasing, production, sales and finance, so a receipt or a shipment updates stock and the accounting value in one transaction."
 ---
 
 Inventory software for manufacturing has to follow material as it changes form, from purchased components to work in process to finished product. That requirement separates it from the stock tools used by retailers and distributors. This article explains the records and transactions that inventory software for manufacturing must handle, the decisions that affect accuracy, how the available product types compare, and when a manufacturer should have the system built for its own process.

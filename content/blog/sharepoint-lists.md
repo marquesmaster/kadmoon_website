@@ -17,6 +17,12 @@ faqs:
     a: "A list can store a very large number of items, but views that return too many items at once hit the list view threshold. The exact numbers are in the current Microsoft documentation. In practice, large lists need indexed columns and filtered views from the start."
   - q: "Are Microsoft Lists and SharePoint lists the same thing?"
     a: "Yes, in terms of storage. Microsoft Lists is the app and the experience for creating and using lists. The data lives in a SharePoint site, or in the personal storage of the user who created the list."
+  - q: "Where can I find lists in SharePoint?"
+    a: "Open the site and select Site contents from the settings menu or the site navigation. That page shows every list and library in the site. Lists can also be reached through the Microsoft Lists app in the Microsoft 365 app launcher, which shows recent and favorite lists across the sites you can access."
+  - q: "What happens if a SharePoint list has more than 5,000 items?"
+    a: "The list keeps working and continues to accept new items. What changes is that a view or query that has to scan more items than the list view threshold can fail or return partial results. Views that filter on indexed columns keep working, which is why indexes should be added before the list grows."
+  - q: "How do Microsoft Lists work in Teams?"
+    a: "A list is added to a Teams channel as a tab. Team members can then view and edit the items without leaving Teams. The data is not stored in Teams itself. It is stored in the SharePoint site that belongs to the team, so the same list can also be opened from that site with the same permissions."
 ---
 
 SharePoint lists are the structured-data side of Microsoft SharePoint: tables of records that a team can view, filter, edit and automate inside a site. Most companies with Microsoft 365 already have them and use only a small part of what they do. This article explains how a list is built, what the main features are for, which limits need planning, and when a process has outgrown the list it started in.

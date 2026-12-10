@@ -17,6 +17,10 @@ faqs:
     a: "By reconciliation. Record counts per table, financial totals per period, and a sample of individual records are compared between the old and the new system. Differences are explained or fixed before the old system is retired."
   - q: "Is a disk cloning utility a data migration tool?"
     a: "It carries the same name but it is a different job. A cloning utility copies a whole drive to another drive. Business data migration moves structured records between two applications that store them differently."
+  - q: "What are the four types of data migration?"
+    a: "Data migration is commonly divided into four types: storage migration, which moves data between storage systems; database migration, which moves it between database engines or versions; application migration, which moves it to a new application with a different data model; and cloud migration, which moves data and workloads to a cloud provider."
+  - q: "What are the 7 migration strategies?"
+    a: "The seven strategies, often called the 7 Rs, describe options for moving a system to the cloud: rehost, relocate, replatform, refactor, repurchase, retire and retain. They range from moving a system unchanged to rewriting it, replacing it with a product, shutting it down, or leaving it where it is."
 ---
 
 Data migration tools move records from one system to another, and the term covers several kinds of software that are not interchangeable. A company replacing a CRM, consolidating two ERPs or retiring a legacy database will usually need more than one of them, plus work that no product performs. This article describes the categories of data migration tools, what each one is suited for, how to choose, and what remains a human responsibility in every migration.

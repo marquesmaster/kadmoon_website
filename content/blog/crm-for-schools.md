@@ -17,6 +17,8 @@ faqs:
     a: "Schools that recruit and select students: private and independent schools, charter schools with lotteries, preschools, training schools, colleges and continuing education programs. A district school with assigned enrollment has less need for an admissions funnel."
   - q: "Can a school use a general CRM?"
     a: "Yes, with configuration for households, students, academic years and application steps. The effort is reasonable for a small school and grows quickly when forms, checklists and a parent portal are needed."
+  - q: "Which software is used in schools?"
+    a: "Schools typically use a student information system for enrollment records, grades and attendance, a learning management system for course content and assignments, and accounting software for tuition and finance. Many also use a CRM for admissions and family communication, along with general tools for email, documents and video meetings."
 ---
 
 A CRM for schools manages the relationship with families before a student enrolls and, in many institutions, long after. Interest in a CRM for schools usually starts in the admissions office, when inquiries are tracked in spreadsheets, tours are booked by email and nobody can say how many applicants are still missing documents. This article describes the admissions process the system has to support, the data it needs, its boundary with the student information system, privacy considerations and the choice between packaged and custom software.

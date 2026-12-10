@@ -17,6 +17,10 @@ faqs:
     a: "It depends on the approach and the size of the system. Moving a system to new infrastructure can be short. A rebuild is scoped by module. Kadmoon rebuilds a defined scope in up to two months, and a large system is split into several such scopes."
   - q: "What do legacy modernization services include?"
     a: "They normally include an assessment of the current system, documentation of its business rules and data, a recommended approach, the technical work itself, data migration, parallel running and cutover, and support after go-live."
+  - q: "What does legacy data mean?"
+    a: "Legacy data is information stored in an old system or format that is hard to access with current tools, such as records in an obsolete database, files in a proprietary format or data on a retired application. In a modernization project it has to be extracted, cleaned, mapped to the new structure and verified."
+  - q: "What are the disadvantages of using legacy systems?"
+    a: "Legacy systems cost more to maintain each year, depend on skills that are hard to hire, and may run on platforms that no longer receive security updates. They integrate poorly with newer software, and changes are slow and risky because documentation is often missing and few people know how the system works."
 ---
 
 Legacy modernization is the work of updating or replacing software that a business still depends on and can no longer maintain comfortably. The term is used for very different projects, from moving an application to a new server to rebuilding it from the first line. This article describes the approaches that fall under legacy modernization, the problem each one solves, and a way to choose between them.

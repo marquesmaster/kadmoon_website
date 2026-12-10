@@ -90,6 +90,14 @@ deployed via Docker on a Hostinger VPS.
 - `lib/services.ts`: the six service lines (CRM, ERP, internal tools, project
   platforms, websites and web apps, Microsoft solutions), rendered by
   `app/services/[slug]`.
+- `lib/solutions.ts`: twelve more service pages rendered by the same template
+  (`group: 'solution'`: AI development, software modernization, SaaS and MVP,
+  workflow automation, system integration, client portals; `group: 'system'`:
+  field service, inventory, transportation, order, work order, estimating and
+  quoting). `allServices` in `lib/services.ts` joins both lists. Titles, meta
+  descriptions and `faqs` come from DataForSEO keyword and People Also Ask
+  data. Service-page FAQs never state a price; cost questions point to
+  `/pricing`.
 - `components/ui.tsx`: primitives (Container, Section, Heading, Button, Card,
   Panel). `components/sections.tsx`: shared sections (PageHero, StatsBand,
   MethodSteps, ServiceGrid, WorkedWith, Faq, CtaBand).

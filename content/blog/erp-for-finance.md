@@ -17,6 +17,12 @@ faqs:
     a: "The usual signs are several legal entities that need consolidation, a close that depends on many spreadsheets, approval rules the package cannot enforce, and operational volume that produces more transactions than can be entered or imported by hand."
   - q: "Should a finance team build a custom general ledger?"
     a: "In most cases, no. The general ledger, tax and statutory reporting are standard work that packaged products do well. Custom software is better used for the billing, approval and operational processes that are specific to the company and that post results to the packaged ledger."
+  - q: "What are the modules of an ERP system?"
+    a: "Typical modules are finance, with the general ledger, payables, receivables, cash and fixed assets; purchasing; sales and order management; inventory; production; projects; and human resources and payroll. Vendors name and group them differently. A company implements the modules that match its operations, and the finance module receives the accounting entries from all the others."
+  - q: "What does an ERP consultant do?"
+    a: "An ERP consultant helps a company select, configure and implement an ERP system. The work includes documenting current processes, mapping them to the product, setting up the chart of accounts and other master data, planning data migration, testing, and training users. Functional consultants focus on areas such as finance, and technical consultants on integrations and customization."
+  - q: "What is ERP in banks?"
+    a: "A bank runs its customer accounts, loans and transactions on a core banking system, which is a separate category from ERP. The bank uses an ERP for its own internal administration: the general ledger, procurement, fixed assets, expense management and human resources. The two systems are integrated so that balances from core banking reach the ledger."
 ---
 
 An ERP for finance is the part of the system that turns operational activity into accounting records and financial statements. Finance teams evaluate an ERP differently from operations teams: they care about the ledger structure, the close, controls and the reliability of the numbers. This article covers what the finance function needs, how to test a system against those needs, the product categories on the market, and where custom software is and is not appropriate.

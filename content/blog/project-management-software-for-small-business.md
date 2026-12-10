@@ -17,6 +17,10 @@ faqs:
     a: "Often it is, at the start. Free tiers usually limit users, automation or reporting. The decision to pay should follow a specific limit that the team has reached, not a feature list."
   - q: "When does custom project software make sense for a small business?"
     a: "When the company delivers the same kind of job repeatedly, with its own stages, documents and billing points, and staff are copying data between the project tool, the quoting tool and the accounting system for every job."
+  - q: "Is PMO a software?"
+    a: "No. PMO stands for project management office, a team or function inside a company that sets project standards, tracks the portfolio and reports status to management. A PMO uses project management software, and some products are marketed with that label, but the term refers to the organizational function."
+  - q: "Is project management still relevant in 2026?"
+    a: "Yes. Any business that delivers work with a deadline, a budget and several people still needs someone to define tasks, assign owners and follow progress. Software and AI assistants reduce the administrative effort of updating plans and writing status reports. Deciding priorities and resolving conflicts remains the work of a person."
 ---
 
 Project management software for small business has one job: making it clear who is doing what, by when, across everything the company has promised. The market offers hundreds of products, and most of the difficulty in choosing project management software for small business comes from comparing features the company will never use. This article describes what a small company actually needs, the types of tool that exist, a method for choosing, the mistakes to avoid, and the situation in which a built system is the better investment.

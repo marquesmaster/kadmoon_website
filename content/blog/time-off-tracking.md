@@ -17,6 +17,10 @@ faqs:
     a: "It helps when leave and worked hours feed the same payroll or the same capacity plan. If they are in separate tools, there should be an integration, so that an approved day off does not have to be typed again in the timesheet."
   - q: "Does Kadmoon build leave management systems?"
     a: "We build it as part of a larger operational system, such as a scheduling or project platform, where approved leave has to change who is available. For leave tracking alone, a packaged HR product is usually the better choice."
+  - q: "How to track employee days off?"
+    a: "Define the leave types and the rules for earning each one, then record every request with dates, type and approval. Keep one balance per employee and leave type that is updated when leave is accrued and when it is taken. A shared calendar shows who is absent, and approved leave is passed to payroll."
+  - q: "How does time tracking work?"
+    a: "Time tracking records the hours an employee works, usually by clocking in and out or by entering hours against projects on a timesheet. A manager approves the entries, and the totals go to payroll or client billing. Time off tracking is related but separate: it records planned and taken absences and the balances behind them."
 ---
 
 Time off tracking is the record of the leave each employee has earned, requested and taken, and of who is out on which days. Done well, time off tracking answers three questions without anyone opening a spreadsheet: what a person's balance is, whether a request can be approved, and who is available next week. This article covers what the system has to hold, the rules that make it harder than it looks, the tools available, and the cases where it belongs inside a system built for the company.

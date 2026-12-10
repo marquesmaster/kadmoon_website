@@ -17,6 +17,10 @@ faqs:
     a: "As long as needed to make each requirement verifiable, and no longer. A focused internal tool may be covered in a short document. A system with many roles and integrations needs more. Length is not a measure of quality."
   - q: "Is an SRS still used in agile projects?"
     a: "Agile teams often replace a single document with a backlog of user stories and acceptance criteria. The content is similar and the form is different. For a fixed-price project, a consolidated specification is still the usual basis for the commitment."
+  - q: "What should be included in a requirements document?"
+    a: "A requirements document should include the purpose and context of the system, the users and their roles, the functional requirements grouped by process, the business rules, the data to be stored, the interfaces with other systems, and the non-functional requirements such as performance, security and availability. It should also list constraints, assumptions and the open questions with an owner for each."
+  - q: "What are types of software requirements?"
+    a: "The main division is between functional requirements, which describe what the system does, and non-functional requirements, which describe qualities such as performance, security, availability and usability. Specifications also commonly separate business rules, data requirements, external interface requirements and constraints. By level of detail, requirements are grouped into business, user and system requirements."
 ---
 
 A software requirements specification document, usually shortened to SRS, describes what a system must do before anyone builds it. It is the reference that designers, developers, testers and the client share, and in a contract it often defines what was sold. This article explains the purpose of a software requirements specification document, sets out a practical structure, shows how to word individual requirements with a worked example, and lists the points to check in review.

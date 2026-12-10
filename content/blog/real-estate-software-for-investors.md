@@ -17,6 +17,8 @@ faqs:
     a: "Separate books or classes per property and per ownership entity, tracking of capital improvements apart from repairs, loan balances and escrows, and reports by property. The specific accounting and tax treatment should be set with a CPA."
   - q: "When does an investor need an investor portal?"
     a: "When the investor manages capital from other people and has recurring obligations to them: subscription documents, capital calls, distributions, periodic reports and tax documents. A portal gives each investor one place to see their position and files."
+  - q: "How do real estate investors get paid?"
+    a: "Investors earn in three main ways: rental income after expenses and debt payments, appreciation realized when a property is sold or refinanced, and, for those who manage deals for others, fees and a share of profits. Software for investors exists largely to track these flows by property and by investor. Tax treatment should be confirmed with an accountant."
 ---
 
 Real estate software for investors covers a wider range of tasks than software for agents or property managers, because an investor is involved in every stage of a property's life: finding it, pricing it, buying it, improving it, operating it, reporting on it and eventually selling it. No single packaged product does all of that well. This article organizes real estate software for investors by stage, explains what to look for at each one, describes the stacks that fit different investor profiles, and identifies the point at which a built system becomes the sensible choice.

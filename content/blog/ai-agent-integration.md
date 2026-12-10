@@ -17,6 +17,8 @@ faqs:
     a: "It is a product that provides ready connectors between agents and common business applications, along with authentication and monitoring. It suits standard applications. Systems with custom rules or no public API usually need integration code written for them."
   - q: "How do we keep an agent from making a harmful change?"
     a: "Limit the write actions it has, validate every request in the receiving system, require human approval for actions above a defined risk, and keep a log that allows each change to be traced and reversed."
+  - q: "What is the environment of an AI agent?"
+    a: "The environment is everything the agent can observe and act on. For a software agent in a company, it consists of the tools and interfaces it has been given, the data those tools return, the permissions attached to its credentials, and the people who approve or correct its actions. Defining that environment narrowly is the main safety control."
 ---
 
 AI agent integration is the work of connecting an AI agent to the systems where a company's records live, so the agent can read data and take defined actions. A language model on its own produces text. AI agent integration is what turns that text into a looked-up order, an updated ticket or a drafted invoice. This article explains how the connection is built, the controls it needs, and the points where these projects usually go wrong.

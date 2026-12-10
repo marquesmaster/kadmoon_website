@@ -17,6 +17,8 @@ faqs:
     a: "It is convenient, because approved hours become invoice lines without retyping. It is not required. A tracker that exports clean data to the accounting or invoicing tool already in use works as well."
   - q: "When should a growing freelance business consider custom software?"
     a: "When it has employees or regular subcontractors, several clients with different billing rules, and a delivery process that general tools no longer fit. Before that point a packaged tracker is the sensible choice."
+  - q: "Is there a free time tracking app?"
+    a: "Yes. Several time tracking products have a free plan that covers one user with a timer, projects and basic reports, which is enough for many freelancers. Functions such as invoicing, billable rates or detailed exports are often reserved for paid plans, so check that the free plan covers what you need to bill clients."
 ---
 
 Time tracking software for freelancers records the hours spent on each client and project and turns them into invoices and useful history. An individual choosing time tracking software for freelancers has different needs from a company: there is no manager approving timesheets, and the person recording the time is also the person billing it. This article covers what the record is used for, the functions that matter, how billing models change the requirements, and the point at which a growing practice needs something else.

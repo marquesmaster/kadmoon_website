@@ -17,6 +17,10 @@ faqs:
     a: "Capacity is the time a person or team has available for work in a period. Utilization is the share of that capacity spent on assigned or billable work. A plan uses capacity as the limit and utilization as a measure of how the limit was used."
   - q: "Can resource planning be done in a spreadsheet?"
     a: "Yes, for a small team with few projects. It becomes hard to keep current when projects shift weekly, people work on several at once, and leave and pipeline data live in other systems that have to be copied in by hand."
+  - q: "What is the best definition of a resource?"
+    a: "In planning, a resource is anything with limited availability that is needed to complete work. People and their skills are the most common case, followed by equipment, facilities, materials and budget. A resource is planned by comparing its capacity in a period with the demand that projects and operations place on it."
+  - q: "What are the four types of planning?"
+    a: "Management texts commonly list four: strategic planning, which sets long-term direction; tactical planning, which translates it into plans for departments over months; operational planning, which covers day-to-day work; and contingency planning, which prepares for events that would disrupt the others. Resource planning mostly operates at the tactical and operational levels."
 ---
 
 Resource planning is the work of matching the people, skills and equipment a company has with the work it has committed to and expects to win. When resource planning is done well, a manager can answer two questions with confidence: whether the company can take on a new project starting next month, and who will be overloaded or idle in the coming weeks. This article explains the concepts, the planning process, the difference from enterprise resource planning, the tools used, and when the planning function should be built into the company's own platform.

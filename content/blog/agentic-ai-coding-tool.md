@@ -17,6 +17,12 @@ faqs:
     a: "There is no general answer that stays true for long, because models and products change often. The reliable method is to test the candidates on the same real tasks in your own codebase and compare the changes they produce."
   - q: "Do agentic tools remove the need for code review?"
     a: "No. They increase the amount of code that arrives for review, which makes review and automated testing more important."
+  - q: "Is there any agentic AI tool?"
+    a: "Yes. Several agentic coding tools are available today, in two main forms: agent modes inside code editors, such as those in Cursor and GitHub Copilot, and command-line agents such as Claude Code. Each can read a project, plan a change, edit files, run commands and check the result, with a developer reviewing the outcome."
+  - q: "Can coding be done with AI?"
+    a: "Yes. AI tools can write functions, tests and whole features from a written description, and agentic tools can also run the code and correct their own errors. A developer still has to define what is needed, review the changes and take responsibility for security, architecture and correctness before the code goes to production."
+  - q: "Does ChatGPT have agentic coding?"
+    a: "Yes. OpenAI offers a coding agent called Codex, which is available to ChatGPT users on eligible plans and can also be run from the command line. It works on a code repository, makes changes and runs tests, in a similar way to the other agentic coding tools described in this article. Plan availability should be checked with OpenAI."
 ---
 
 An agentic AI coding tool is a development tool that pursues a goal across many steps on its own: it reads the codebase, edits files, runs commands, checks the results and continues. This is a different way of working from accepting suggestions line by line, and it calls for different controls. This article explains what makes a tool agentic, the categories available, the criteria for evaluating one, and the failure modes a team should expect.

@@ -17,6 +17,12 @@ faqs:
     a: "Both. The client knows the business and must supply the facts and make the decisions. The supplier knows how to ask, structure and test the statements. Requirements written by only one side are usually incomplete."
   - q: "What is the hardware side of requirements?"
     a: "The phrase is also used for the minimum computer specification needed to run a program. That meaning is separate from the subject of this article, which is the definition of what a system to be built must do."
+  - q: "What is needed to create a software?"
+    a: "A clear statement of what the software must do and for whom comes first. After that, the work needs a design of screens and data, developers to write the code, testing against the requirements, an environment to host the system, and a plan for data migration, training and maintenance after launch. Skipping the requirements step is the most common cause of rework."
+  - q: "What's the difference between BRD and SRS?"
+    a: "A business requirements document (BRD) states what the business needs and why: goals, scope, stakeholders and the processes affected, in business language. A software requirements specification (SRS) states what the software will do to meet those needs: functions, rules, data, interfaces and quality attributes, in enough detail to build and test. The BRD comes first, and the SRS is derived from it."
+  - q: "What are system requirements in software engineering?"
+    a: "In requirements work, system requirements state what the software itself does, in enough detail to build and test, and each one should serve a user requirement. The same phrase is also used for the technical environment a program needs to run, such as operating system, memory and browser versions. The context usually shows which meaning is intended."
 ---
 
 Software requirements are the statements that define what a system must do for the people who will use it. Weak software requirements lead to projects that run late or deliver something nobody wanted, because every later activity, including the estimate, depends on them. This article covers the levels and types of requirements, techniques for gathering them, how to prioritize, and how to handle change once work has started.

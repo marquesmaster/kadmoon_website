@@ -17,6 +17,8 @@ faqs:
     a: "Enough closed outcomes, both won and lost, with consistent fields, for patterns to be distinguishable from chance. A company with a small number of large deals per year will get more from structured deal reviews than from a statistical model."
   - q: "Do we need a data warehouse for CRM analytics?"
     a: "Not for analysis within CRM data alone, which the CRM's own reports often handle. A warehouse or a combined data model becomes necessary when CRM data has to be joined with orders, invoices, product usage or support records."
+  - q: "What are some CRM KPIs?"
+    a: "Common CRM KPIs are lead conversion rate, win rate, average deal size, sales cycle length, pipeline value by stage, customer acquisition cost, retention or churn rate, and customer lifetime value. Service teams add first response time and resolution time. Each one needs a written definition so that everyone calculates it the same way."
 ---
 
 Analytics for CRM is the practice of using the data in the CRM to explain results and inform decisions about sales, marketing and customers. A dashboard shows the current position. Analytics for CRM data goes further and asks what caused a change and what is likely to follow. This article describes the analyses that produce useful answers, the data each one needs, where the work can be done, and the errors that lead to wrong conclusions.

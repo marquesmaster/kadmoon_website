@@ -17,6 +17,12 @@ faqs:
     a: "InfoPath is a legacy product that Microsoft has been retiring. New forms should not be built on it, and existing InfoPath forms should be planned for replacement. Check the current Microsoft documentation for the retirement dates that apply to your environment."
   - q: "Do Power Apps forms on SharePoint lists need an extra license?"
     a: "Customizing a list form with Power Apps using SharePoint as the data source is generally covered by Microsoft 365 plans that include Power Apps. Connecting to premium data sources changes the licensing. Verify against the current Microsoft licensing documentation for your plan."
+  - q: "Can you put Microsoft Forms on SharePoint?"
+    a: "Yes. A modern SharePoint page has a Microsoft Forms web part that can embed a form to collect responses or display its results. The responses are stored in Microsoft Forms, not in a SharePoint list. To have each response create a list item, a Power Automate flow is added between the form and the list."
+  - q: "Is SharePoint still relevant in 2026?"
+    a: "Yes. SharePoint remains part of Microsoft 365, and it stores the files of Microsoft Teams channels, so organizations on Microsoft 365 use it whether or not staff visit SharePoint sites directly. Lists, document libraries and intranet pages are still current features, and list forms can still be customized as described in this article."
+  - q: "What are the disadvantages of using SharePoint?"
+    a: "SharePoint needs design and ownership. Sites, lists, columns and permissions have to be planned, and without governance content spreads across many sites and becomes hard to find. Lists also have practical limits on very large data volumes and complex relationships between records, so a process with heavy logic or many related tables can outgrow them."
 ---
 
 SharePoint forms are the screens people use to add and edit items in a list or to submit a request that ends up in one. There are several ways to build SharePoint forms, and they differ in effort, flexibility and maintenance. This article describes the four options, what each does well, where each stops, and how to choose for a given process.

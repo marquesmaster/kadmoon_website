@@ -15,6 +15,10 @@ faqs:
     a: "You depend on one vendor for every change, their pricing, and their continuity. If they raise prices, slow down, or stop operating, you have limited options, because the system cannot easily move. Ownership removes that dependency."
   - q: "What exactly do we get at handover?"
     a: "The full source code, the system running in your own environment, and the documentation needed to run and extend it. That is what lets another developer, or your own team, take it forward without rebuilding it."
+  - q: "What do you mean by vendor lock-in?"
+    a: "Vendor lock-in is the situation in which a company cannot move away from a supplier without high cost or disruption. With software, it happens when the supplier controls something the company depends on, such as the source code, the hosting accounts, the data format or the knowledge of how the system works."
+  - q: "What is a SaaS vendor?"
+    a: "A SaaS vendor is a company that provides software as a service. The vendor hosts and maintains the application, and customers use it over the internet for a recurring fee. The customer owns its data but not the software, so the practical questions are how the data can be exported and what happens if prices or terms change."
 ---
 
 When you pay for custom software, it is reasonable to assume you own it. That is often not the case. Ownership depends on how the work is set up and what the contract says, and a lot of arrangements leave you paying for a system you cannot fully control. The result is vendor lock in: the difference matters most later, when you want to change something or change who maintains it.

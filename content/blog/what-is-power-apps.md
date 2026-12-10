@@ -17,6 +17,12 @@ faqs:
     a: "Power Apps builds the screens people use to view and enter data. Power Automate runs workflows in the background, such as approvals, notifications and data transfers. Most solutions use both."
   - q: "Can Power Apps work on a phone?"
     a: "Yes. Apps run in a browser and in the Power Apps mobile app. Canvas apps can be designed for phone or tablet layouts, and model-driven apps adapt to the screen automatically."
+  - q: "Are Power Apps free?"
+    a: "Not entirely. Many Microsoft 365 plans include rights to build and run apps that use standard connectors, so there is no extra charge in that case. Apps that use premium connectors or Dataverse generally need a paid Power Apps license. Microsoft also offers a free developer plan for building and testing, and current terms should be confirmed with Microsoft."
+  - q: "Will AI replace Power Apps?"
+    a: "There is no sign of that today. Microsoft has added Copilot features to Power Apps so that makers can describe an app or a formula in plain language, which makes AI part of the product. An app still needs a data source, permissions, licensing and someone responsible for maintaining it, whatever tool generates the screens."
+  - q: "Are Power Apps difficult to learn?"
+    a: "A simple canvas app over a SharePoint list can be learned in days by someone comfortable with Excel formulas, because the Power Fx language resembles them. Apps with many screens, related tables, delegation limits, security roles and integrations take considerably longer and benefit from a person with development experience."
 ---
 
 The short answer to what is Power Apps is that it is Microsoft's low-code tool for building business applications without writing a full codebase. An app built with it shows screens, forms and lists to users and reads and writes data in sources the company already has, such as SharePoint lists, Excel tables, Dataverse or a SQL database. This article explains the app types, how data and connectors work, how licensing is structured in general terms, and where the tool fits and does not fit.

@@ -17,6 +17,8 @@ faqs:
     a: "The main ones are licensing that grows with users or usage, dependence on the vendor's runtime, limits on interface and logic, difficulty with testing and version control, and uncontrolled growth of apps when there is no governance."
   - q: "Can an application be moved off a low code platform later?"
     a: "The data can usually be exported. The application itself generally cannot, because screens and logic are stored in the platform's own format. Leaving a platform normally means rebuilding the application."
+  - q: "Can ChatGPT build me an app?"
+    a: "ChatGPT and similar AI assistants can generate working code for parts of an application, and for simple complete apps, from a written description. They do not by themselves host, secure, test or maintain the application. Someone still has to run the code, check it, connect it to data and keep it working, so for a business application the output needs review by an engineer."
 ---
 
 A low code platform is a product that lets people build business applications mostly through visual tools, with handwritten code reserved for the parts those tools cannot express. The vendor supplies the designer, the hosting, the security framework and the connectors, and the customer assembles applications on top. This article explains what a low code platform contains, the categories on the market, how to evaluate one, the limits that appear after the first applications are live, and how the option compares with packaged software and custom development.

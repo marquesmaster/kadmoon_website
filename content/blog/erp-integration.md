@@ -17,6 +17,10 @@ faqs:
     a: "It depends on the number of flows and the quality of each system's API. A single well-documented flow is short work. Several two-way flows with matching rules take longer. We scope each flow and include it in a fixed price before starting."
   - q: "Can a legacy system without an API be integrated?"
     a: "Usually, yes. Options include scheduled file exports and imports, reading from the database where that is permitted, or a small service placed in front of the legacy system. The method is chosen after looking at what the system allows."
+  - q: "Is ERP still a thing?"
+    a: "Yes. Companies still rely on an ERP as the system of record for finance, inventory, purchasing and orders. What has changed is that the ERP is now rarely the only system: it works alongside CRM, e-commerce, warehouse and other applications, which is why integration between them has become a standard part of ERP projects."
+  - q: "What are the five ERP modules?"
+    a: "There is no fixed list, but the modules most often cited are finance and accounting, human resources, supply chain and inventory, manufacturing, and customer relationship management. For integration, the modules matter because each one owns certain data, such as customers, items, prices or stock, that other systems must read or update."
 ---
 
 ERP integration is the work of making the ERP exchange data with the other systems a company runs. Without it, the same order is typed into the CRM, the ERP and the shipping tool by different people, and the three versions drift apart. With it, a record is created once and appears where it is needed. This article explains what is usually connected, the methods available, where these projects fail, and how an integration is scoped.

@@ -17,6 +17,12 @@ faqs:
     a: "Most tools can preserve version history, authors and created and modified dates when the settings are chosen for it and the users exist in the destination. Confirm this in a pilot, because the result depends on the source, the tool settings and user mapping."
   - q: "What happens to old SharePoint workflows and InfoPath forms?"
     a: "They do not carry over as working features in modern SharePoint. Workflows are usually rebuilt in Power Automate and forms in Power Apps or the list form editor. This is redesign work and should be planned separately from the content move."
+  - q: "How do I migrate a SharePoint site?"
+    a: "Start by inventorying the site: libraries, lists, permissions, workflows and customizations. Choose a tool that supports the source and destination, run a test migration of a sample, correct the errors it reports, then migrate in scheduled batches and verify the content and permissions with the site owners before retiring the old site."
+  - q: "How long does Microsoft migration take?"
+    a: "It depends on the volume of data, the number and size of files, network speed, and the throttling Microsoft 365 applies to migration traffic. The transfer itself is usually the shorter part. Inventory, cleanup, permission mapping, test runs and user communication take most of the project time, so planning should start with a scan of the source."
+  - q: "Is the SharePoint Migration Tool free?"
+    a: "Yes. Microsoft provides the SharePoint Migration Tool as a free download for organizations with a Microsoft 365 subscription, and Migration Manager is available in the SharePoint admin center at no additional license cost. The project cost comes from the planning, cleanup, testing and staff time, and from third-party tools where the Microsoft ones do not cover the scenario."
 ---
 
 A SharePoint migration tool copies files, lists and their metadata from a source system into SharePoint in Microsoft 365, and reports what failed along the way. Choosing a SharePoint migration tool is mostly a matter of knowing your source, your volume and how much of the old structure you want to keep. This article describes the tools Microsoft provides, what third-party products add, what no tool moves cleanly, and how to plan the work.

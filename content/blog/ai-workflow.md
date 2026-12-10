@@ -17,6 +17,12 @@ faqs:
     a: "No. Workflow platforms make simple flows quick to assemble. The same structure can be written as code inside a company's own system, which gives more control over validation, testing and data."
   - q: "How do you test a workflow that includes a model?"
     a: "With a fixed set of real past cases and their correct results. The set is run whenever a prompt, a model or a step changes, and the results are compared with the expected ones."
+  - q: "How do you use AI in your workflow?"
+    a: "Start with one repetitive step that involves reading or writing text, such as classifying incoming requests, extracting fields from documents or drafting replies. Give the model a defined input, a defined output format and rules to check the result, and keep a person reviewing cases where the model is uncertain."
+  - q: "Is ChatGPT an example of agentic AI?"
+    a: "Not in its basic use. A chat assistant that answers one prompt at a time is conversational AI. A system is called agentic when the model plans several steps, calls tools or other systems and decides what to do next on its own. Chat products can include features of that kind, but answering questions alone is not agentic."
+  - q: "What are examples of workflow automation?"
+    a: "Common examples are routing an invoice for approval, creating a support ticket from an email, sending a welcome sequence to a new customer, onboarding an employee across several systems, and copying an order from a web store into the ERP. Adding a model lets the workflow also read unstructured input such as documents and free text."
 ---
 
 An AI workflow is a defined sequence of steps, from a trigger to a result, in which some steps are carried out by an AI model and the others by conventional code. Designing an AI workflow well is mainly a matter of deciding which steps need a model, what each one receives and returns, and where a person checks the work. This article lists the building blocks, works through one example in full, and gives design rules that apply to any process.

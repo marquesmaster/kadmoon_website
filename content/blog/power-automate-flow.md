@@ -17,6 +17,10 @@ faqs:
     a: "The common causes are an expired or broken connection, an owner account that was disabled, a trigger that was turned off after repeated failures, or a change to the list or field the flow depends on. The run history and the flow's status page show which one applies."
   - q: "Do I need a paid license to build a flow?"
     a: "Many Microsoft 365 plans include Power Automate rights for flows that use standard connectors. Premium connectors, custom connectors and some other features need additional licensing. Check the current Microsoft licensing documentation for your plan."
+  - q: "Is Power Automate being phased out?"
+    a: "No. Microsoft continues to develop Power Automate and has not announced a retirement. Specific connectors, actions and older features are deprecated from time to time, which can stop individual flows from running, so owners should follow Microsoft's deprecation notices and update affected flows."
+  - q: "Is Power Automate difficult to learn?"
+    a: "Simple flows are easy to learn: a trigger, a few actions and a template are enough to automate a notification or an approval. Flows with expressions, loops, conditions, error handling and JSON data take longer, and require the same care with data structures and testing that programming does."
 ---
 
 A Power Automate flow is an automated sequence that starts when something happens and then carries out a series of steps without a person doing them by hand. Building a Power Automate flow takes minutes for a simple notification and considerably more care for a process the business depends on. This article explains the parts of a flow, how to build and test one, the limits to plan for, and the mistakes that cause failures later.

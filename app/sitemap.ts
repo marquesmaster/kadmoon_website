@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { getAllPostMeta, getCategories } from '@/lib/blog';
-import { services } from '@/lib/services';
+import { allServices } from '@/lib/services';
 import { siteConfig } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     '',
     '/services',
-    ...services.map((s) => `/services/${s.slug}`),
+    ...allServices.map((s) => `/services/${s.slug}`),
     '/method',
     '/pricing',
     '/blog',

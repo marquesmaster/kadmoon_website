@@ -17,6 +17,10 @@ faqs:
     a: "No. An inventory system records what is in stock and where. A warehouse management system also directs the work: where to put goods away, which bin to pick from, in what sequence and by whom."
   - q: "Can inventory software be hosted in our own cloud account?"
     a: "Yes, when the software is built for you or licensed for self-hosting. A Kadmoon build is delivered in the client's environment and the client owns the code."
+  - q: "What is cloud-based inventory management?"
+    a: "It is the tracking of stock in software that runs on remote servers and is used through a browser or mobile app, instead of software installed on the company's own machines. Quantities, locations, receipts, shipments and adjustments are recorded in one shared database, so every user and connected system sees the same figures. The provider or the company's cloud account handles servers, backups and updates."
+  - q: "What is FIFO, LIFO, and JIT?"
+    a: "FIFO (first in, first out) means the oldest stock is used or sold first, and LIFO (last in, first out) means the newest stock is used first. Both terms also name inventory costing methods, and which costing methods are permitted should be confirmed with the company's accountant. JIT (just in time) is a replenishment approach in which goods arrive close to the moment they are needed, so that little stock is held."
 ---
 
 A cloud based inventory management system keeps the stock records of a company on hosted infrastructure, so that the warehouse, the store, the office and the online channels all read and write the same quantities through a browser or a mobile app. The practical reason to adopt a cloud based inventory management system is that stock usually sits in more than one place and is sold through more than one channel, and a file on one computer cannot keep up with that. This article covers what such a system records, what cloud delivery changes, the points that fail in daily use and how to choose.

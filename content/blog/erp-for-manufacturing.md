@@ -17,6 +17,8 @@ faqs:
     a: "Yes, through a manufacturing execution layer or direct integrations that collect counts, run times and downtime. Many plants start with operators reporting on tablets or scanners and add machine data later."
   - q: "Can Kadmoon build an ERP for a manufacturer?"
     a: "Yes. We build the operational system around the plant's production mode, with a fixed scope and price, and integrate it with the accounting package the company keeps."
+  - q: "What is ERP used for in manufacturing?"
+    a: "A manufacturer uses an ERP to plan and record production alongside the rest of the business. It holds bills of materials and routings, calculates what to buy and make, tracks inventory and work in process, schedules production orders, collects cost, and posts the results to finance, so that planning, the shop floor and accounting use the same data."
 ---
 
 An ERP for manufacturing is an ERP that manages production in addition to finance, sales and purchasing. What separates an ERP for manufacturing from a general business system is a set of records that only a plant needs: what each product is made of, how it is made, what is being made now and what it cost. This article describes those records, how the requirements change with the production mode, how to evaluate a product and when a manufacturer is better served by a system built for its own plant.

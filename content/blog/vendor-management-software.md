@@ -17,6 +17,8 @@ faqs:
     a: "Often it does not. A company with a few dozen vendors can manage with the vendor records in its accounting system and a shared folder for contracts. A dedicated system becomes useful when renewals are missed, documents expire unnoticed or nobody can say how much is spent with a vendor."
   - q: "Can vendor management be built as custom software?"
     a: "Yes. It is a well understood type of internal tool: a vendor record, related documents and contracts, workflows and integrations with accounting. It makes sense when packaged products do not match how the company classifies and works with its vendors."
+  - q: "Does Microsoft have a vendor management system?"
+    a: "Microsoft does not sell a standalone product called a vendor management system. Its Dynamics 365 ERP products include vendor records, purchasing and vendor payment functions, and some companies keep vendor lists and approval flows in SharePoint. Onboarding, document expiry tracking and performance scoring usually need configuration, an added product or custom development."
 ---
 
 Vendor management software gives a company one place to record who its vendors are, what was agreed with each, and how each is performing. Without it, that information is spread across the accounting system, a contracts folder, email threads and the memory of whoever handles purchasing. This article describes the records and processes the software has to support, the different products sold under the name, how to evaluate them, and when a system built for the company is the better fit.

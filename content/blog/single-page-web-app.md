@@ -17,6 +17,10 @@ faqs:
     a: "After the first load, interactions are usually faster, because only data is exchanged. The first load can be slower, since the browser has to download and run the application code before anything useful appears."
   - q: "When should I not use a single page app?"
     a: "When the product is mostly content, such as articles or marketing pages, when users arrive from search and view one or two pages, or when the team is small and the added complexity brings no benefit to users."
+  - q: "What is the difference between PWA and SPA?"
+    a: "They describe different things. A single page application is an architecture in which the browser loads the application once and updates the screen with JavaScript instead of requesting new pages. A progressive web app is a web application that adds a manifest and a service worker so it can be installed and can work offline. An application can be both, either, or neither."
+  - q: "Are PWA still a thing?"
+    a: "Yes. Progressive web apps are still supported by the main browsers, and a web application can still be installed to a home screen or desktop and work offline through a service worker. Support for individual features, such as push notifications and installation prompts, varies by browser and operating system, so the target devices should be checked before relying on a specific capability."
 ---
 
 A single page web app is an application that the browser loads once and then updates in place as the user works. Compared with a traditional site, where each click requests a new page from the server, a single page web app exchanges only data after the first load and redraws the relevant part of the screen. This article explains how the approach works, what it costs in complexity, how it compares with multi-page and hybrid designs, and how to decide which one a project needs.

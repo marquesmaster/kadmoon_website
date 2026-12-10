@@ -10,6 +10,11 @@ test.describe('pages load', () => {
     ['/services/project-platforms', 'What it can include'],
     ['/services/web-apps', 'What it can include'],
     ['/services/microsoft-solutions', 'Power Automate'],
+    ['/services/ai-development', 'What it can include'],
+    ['/services/software-modernization', 'What it can include'],
+    ['/services/field-service-management', 'Questions people ask'],
+    ['/services/estimating-and-quoting', 'Questions people ask'],
+    ['/blog/low-code-workflow-automation-tools', 'Key takeaways'],
     ['/method', 'Gate'],
     ['/pricing', '$45,000'],
     ['/about', 'US custom-software company'],
@@ -44,6 +49,7 @@ test.describe('retired URLs redirect', () => {
     ['/process', '/method'],
     ['/cases', '/services'],
     ['/services/websites', '/services/web-apps'],
+    ['/blog/low-code-workflow-automation-tool', '/blog/low-code-workflow-automation-tools'],
   ] as const;
 
   for (const [from, to] of redirects) {

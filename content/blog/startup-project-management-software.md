@@ -17,6 +17,10 @@ faqs:
     a: "When a specific limit is felt repeatedly, such as no way to see work across teams or no support for client access. Changing because a new tool looks better costs migration time and rarely fixes a process problem."
   - q: "Should a startup build its own project management tool?"
     a: "No, not for internal task tracking. Packaged tools cover it well. A build is justified only when delivering projects to customers is the company's business and that operation needs its own platform."
+  - q: "What tool is used for agile project management?"
+    a: "Agile teams use tools built around a backlog and a board. The backlog holds the prioritized work items, and the board shows each item moving through stages such as to do, in progress and done. Products such as Jira, Trello and Azure DevOps follow this model, and most general project management tools offer a board view as well."
+  - q: "Is PMO a software?"
+    a: "No. PMO stands for project management office. It is a team or department that defines how projects are run in a company, tracks their status and reports to management. A PMO uses software, usually project or portfolio management tools, but the term refers to the function and the people, not to a product."
 ---
 
 Startup project management software has a narrower job than the systems used by large companies. A young company has few people, changing priorities and little time for administration, and the tool has to help without creating work. This article explains what startup project management software needs to do at each stage, which features can wait, how to choose and when (rarely) a startup should build something of its own.

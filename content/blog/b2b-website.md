@@ -17,6 +17,10 @@ faqs:
     a: "Showing at least the pricing structure or a range helps buyers decide whether to continue and tends to produce better qualified inquiries. Whether to publish exact prices depends on how much each deal varies."
   - q: "How should a B2B website connect to a CRM?"
     a: "Every form submission should create or update a record in the CRM with the person's details, the page they came from, and what they asked about, and should notify the responsible salesperson. Manual copying from email notifications leads to slow and lost follow-up."
+  - q: "What is the rule of 7 in B2B?"
+    a: "The rule of 7 is a marketing rule of thumb that says a prospect needs to encounter a company's message about seven times before acting on it. It is not a measured law. For a B2B website it is a reminder that buyers return several times and need consistent content on each visit."
+  - q: "Is it BTB or B2B?"
+    a: "The standard abbreviation is B2B, which stands for business to business. BtoB and BTB are variants that appear in some countries and older texts, and they mean the same thing. In English business writing B2B is the form readers expect, as with B2C for business to consumer."
 ---
 
 A B2B website serves buyers who are spending their employer's money and will have to justify the decision to colleagues. That changes what the site has to do. A B2B website is read by several people in different roles, across multiple visits, often well before anyone contacts the seller. This article covers who those readers are, what content each needs, how the site should be structured, what it should connect to, and the mistakes that most often reduce its usefulness.

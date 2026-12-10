@@ -1,4 +1,6 @@
 /** The service lines. Each one renders a page at /services/<slug>. */
+import { solutions } from './solutions';
+
 export type Service = {
   slug: string;
   name: string;
@@ -14,6 +16,10 @@ export type Service = {
   /** Extra blocks, used by the Microsoft line. */
   blocks?: { name: string; body: string }[];
   notes?: string[];
+  /** core: the six service lines. solution: a kind of engagement. system: a kind of system. */
+  group?: 'core' | 'solution' | 'system';
+  /** Questions people search for, answered. Rendered with FAQ structured data. */
+  faqs?: { q: string; a: string }[];
 };
 
 export const services: Service[] = [
@@ -36,9 +42,23 @@ export const services: Service[] = [
     ],
     integrations:
       'Email and calendar, your website and lead forms, billing and invoicing, and the tools your team already runs.',
-    metaTitle: 'Custom CRM Development',
+    faqs: [
+      {
+        q: 'Can I build a CRM in Excel?',
+        a: 'You can track contacts and deals in a spreadsheet, and many small teams start that way. It stops working when several people edit at once, when you need reminders and history, or when the pipeline has to feed reports and quotes. At that point a CRM, bought or custom, replaces the file.',
+      },
+      {
+        q: 'Can ChatGPT build me a CRM?',
+        a: 'An AI assistant can generate parts of the code and help design the data model. A CRM your company depends on also needs sign-in, permissions, backups, integrations, and someone accountable for how it behaves in production. We use AI for the heavy lifting, and a senior engineer reviews every step.',
+      },
+      {
+        q: 'How much does it cost to create a CRM?',
+        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+      },
+    ],
+    metaTitle: 'Custom CRM Systems and CRM Development Services',
     metaDescription:
-      'A custom CRM built around how you sell: pipelines, accounts, automation, and reporting, from a proven base. Fixed scope, you own the code.',
+      'Custom CRM development: a CRM system built around how you sell, with pipelines, accounts, automation, and reporting. Fixed scope, you own the code.',
   },
   {
     slug: 'erp',
@@ -59,9 +79,23 @@ export const services: Service[] = [
     ],
     integrations:
       'Accounting and payments, logistics and shipping, your CRM, and the systems you already depend on.',
-    metaTitle: 'Custom ERP Development',
+    faqs: [
+      {
+        q: 'What is a custom ERP system?',
+        a: 'A custom ERP is a system built for one company that holds finance, inventory, purchasing, and operations in the same database. It follows your processes and terms, and the company owns the code. A packaged ERP offers standard processes that the company configures and adapts to.',
+      },
+      {
+        q: 'Can you build your own ERP?',
+        a: 'Yes. Companies build their own ERP when packaged products do not fit how they operate or when licences per user become a constraint. The practical path is to start with the modules that hurt most, such as orders, stock, and invoicing, and add others later on the same base.',
+      },
+      {
+        q: 'How much does a custom ERP cost?',
+        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+      },
+    ],
+    metaTitle: 'Custom ERP Software and ERP Development',
     metaDescription:
-      'A custom ERP that runs finance, inventory, and operations in one governed system, with roles and an audit trail. Fixed scope, you own the code.',
+      'Custom ERP development: an ERP system that runs finance, inventory, and operations in one place, with roles and an audit trail. Fixed scope, you own the code.',
   },
   {
     slug: 'internal-tools',
@@ -82,9 +116,23 @@ export const services: Service[] = [
     ],
     integrations:
       'Your CRM and ERP, finance and HR tools, data warehouses, and the services your team works in day to day.',
-    metaTitle: 'Custom Internal Tools and Admin Panels',
+    faqs: [
+      {
+        q: 'What are examples of internal tools?',
+        a: 'Admin panels, approval and request systems, dashboards for operations, back-office tools for support and finance, scheduling boards, and data entry apps that replace shared spreadsheets. They are used by employees, not by customers.',
+      },
+      {
+        q: 'What is internal software?',
+        a: 'Internal software is software a company builds or adapts for its own staff, to run processes that are specific to the business. It is not sold as a product. Its value comes from fitting the process exactly and connecting to the company\'s other systems.',
+      },
+      {
+        q: 'What is business process automation?',
+        a: 'Business process automation is the use of software to carry out the repeated steps of a process: routing a request, asking for an approval, creating a document, updating a record. People still decide the cases that need judgment, and the software handles the routine around them.',
+      },
+    ],
+    metaTitle: 'Internal Tools and Business Process Automation',
     metaDescription:
-      'Custom internal tools, dashboards, and admin panels that replace spreadsheets and manual work, from a proven base. Fixed scope, you own the code.',
+      'Custom internal tools, dashboards, and admin panels that automate business processes and replace spreadsheets and manual work. Fixed scope, you own the code.',
   },
   {
     slug: 'project-platforms',
@@ -105,9 +153,19 @@ export const services: Service[] = [
     ],
     integrations:
       'Your CRM, finance and billing, calendars and email, and the tools your delivery team already uses.',
-    metaTitle: 'Custom Project and Delivery Platforms',
+    faqs: [
+      {
+        q: 'What is the purpose of project management software?',
+        a: 'It gives a team one place for tasks, owners, dates, and status, so everyone sees the same plan and the same progress. For companies that deliver work to clients, it also records hours and costs and shows the client what has been done.',
+      },
+      {
+        q: 'When does custom project management software make sense?',
+        a: 'When your delivery has stages, approvals, or billing rules that generic tools cannot represent, or when the project data has to connect to your CRM, finance, and client portal. If a standard tool already matches how you work, it is usually the better choice.',
+      },
+    ],
+    metaTitle: 'Custom Project Management Software Development',
     metaDescription:
-      'A custom project and delivery platform built around your workflow: tasks, timelines, gates, client portals, and reporting. Fixed scope, you own the code.',
+      'Custom project management software built around your workflow: tasks, timelines, approval gates, client portals, and reporting. Fixed scope, you own the code.',
   },
   {
     slug: 'web-apps',
@@ -128,9 +186,23 @@ export const services: Service[] = [
     ],
     integrations:
       'Your CRM and marketing tools, analytics, payment and booking services, and your internal systems.',
-    metaTitle: 'Custom Websites and Web Apps',
+    faqs: [
+      {
+        q: 'What does a web application developer do?',
+        a: 'A web application developer builds software that runs in the browser: the screens users see, the server logic behind them, the database, and the integrations. In a business system that includes sign-in, permissions, performance, and security.',
+      },
+      {
+        q: 'What is the difference between a website and a web app?',
+        a: 'A website mainly presents content to visitors. A web app lets users sign in and do work: place orders, manage records, approve requests. Many companies need both, a marketing website and an application behind a login.',
+      },
+      {
+        q: 'How much does it cost to develop a web app?',
+        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+      },
+    ],
+    metaTitle: 'Web Application Development Services and Websites',
     metaDescription:
-      'High-end custom websites and web apps, fast by default and built to convert, on a proven base. Fixed scope, you own the code.',
+      'Web application development services: custom web apps, portals, and marketing websites, fast by default and built to convert. Fixed scope, you own the code.',
   },
   {
     slug: 'microsoft-solutions',
@@ -173,12 +245,33 @@ export const services: Service[] = [
       'Everything is built in your Microsoft 365 tenant. Your company owns the apps, the flows, and the data.',
       'Microsoft licensing is separate and depends on your plan. During scoping we tell you which licenses the build needs.',
     ],
-    metaTitle: 'SharePoint, Power Apps and Power Automate Development',
+    faqs: [
+      {
+        q: 'What does a SharePoint consultant do?',
+        a: 'A SharePoint consultant plans the structure of sites, libraries, lists, and permissions, builds forms and automations with Power Apps and Power Automate, and migrates content from file servers or older versions. The work usually ends with documentation and training for site owners.',
+      },
+      {
+        q: 'Is SharePoint going end of life?',
+        a: 'SharePoint in Microsoft 365 is an actively developed product. Older on-premises versions of SharePoint Server do have end-of-support dates, so companies on those versions should check the Microsoft lifecycle pages and plan a migration.',
+      },
+      {
+        q: 'Does Microsoft 365 have a CRM?',
+        a: 'Microsoft 365 does not include a CRM. Microsoft sells Dynamics 365 Sales as a separate product. Some companies build a light CRM on SharePoint lists and Power Apps, which works for simple pipelines and reaches its limit with complex data and reporting.',
+      },
+      {
+        q: 'What does a Power Apps developer do?',
+        a: 'A Power Apps developer builds forms and apps on the Power Platform, connects them to data in SharePoint, Dataverse, or SQL, and automates the steps around them with Power Automate. For larger apps the work includes data modeling, security roles, and deployment between environments.',
+      },
+    ],
+    metaTitle: 'SharePoint, Power Apps and Microsoft 365 Consulting',
     metaDescription:
-      'Business software built on Microsoft 365: SharePoint, Power Apps, and Power Automate, in your own tenant. Fixed scope, with custom code where needed.',
+      'SharePoint consulting and development, Power Apps, and Power Automate: business software built in your own Microsoft 365 tenant, with custom code where needed.',
   },
 ];
 
+/** Core lines plus the solution and system pages from lib/solutions.ts. */
+export const allServices: Service[] = [...services, ...solutions];
+
 export function getService(slug: string) {
-  return services.find((s) => s.slug === slug);
+  return allServices.find((s) => s.slug === slug);
 }

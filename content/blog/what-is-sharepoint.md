@@ -17,6 +17,12 @@ faqs:
     a: "Not in the usual sense. SharePoint lists store rows and columns and can relate to each other through lookup columns, which is enough for many tracking needs. They are not a replacement for a relational database when the data model is large or the rules are complex."
   - q: "Do you need a developer to use SharePoint?"
     a: "No. Creating sites, libraries, lists and pages is done in the browser by site owners. A developer or consultant becomes useful when the company wants a planned structure, custom forms, automation or integration with other systems."
+  - q: "Does Microsoft have SharePoint?"
+    a: "Yes. SharePoint is a Microsoft product. The cloud version is part of Microsoft 365 and is the one most companies use today, and Microsoft also publishes a server edition that a company installs and runs on its own infrastructure. Both are built around sites, document libraries, lists and pages."
+  - q: "What is the SharePoint app?"
+    a: "SharePoint is used mainly in a web browser, where it appears as one of the apps in the Microsoft 365 app launcher. Microsoft also publishes a SharePoint mobile app for phones, which gives access to sites, news and files. In both cases the content is the same, because it is stored in the company's SharePoint sites."
+  - q: "Is SharePoint the same as Excel?"
+    a: "No. Excel is a spreadsheet program that produces workbook files. SharePoint is a platform that stores files, including Excel workbooks, and also holds lists and pages. A SharePoint list looks similar to a spreadsheet because it has rows and columns, but each column has a defined type and the data is stored in the site, not in a file."
 ---
 
 People who ask what is SharePoint usually already have it, because it is included in most Microsoft 365 business plans and runs behind Teams whether or not anyone opens it directly. In short, Microsoft SharePoint is a web platform where a company stores documents, tracks structured information and publishes internal pages, with permissions controlling who sees each part. This article explains the building blocks, how SharePoint relates to Teams and OneDrive, what it is commonly used for, and where it stops being the right tool.

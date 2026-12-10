@@ -17,6 +17,12 @@ faqs:
     a: "The message appears when a signed-in user opens a site, library or file they have not been granted. Depending on the site settings, they can send an access request to the owners, who approve or decline it."
   - q: "Can a SharePoint site be used as a public website?"
     a: "SharePoint Online is designed for internal sites and controlled external sharing, not for public websites open to anonymous visitors. A public site is normally built on a web platform intended for that purpose."
+  - q: "What is the difference between a SharePoint page and a site?"
+    a: "A site is the container: it has its own address, permissions, document libraries, lists and navigation. A page is one piece of content inside a site, built from web parts such as text, images and document views. A site normally holds many pages, and each page inherits the permissions of its site unless they are changed."
+  - q: "Can I create my own personal SharePoint site?"
+    a: "It depends on the organization's settings. If the administrator allows self-service site creation, any licensed user can create a team or communication site and becomes its owner. If it is disabled, sites are requested through IT. For personal files, each user already has a OneDrive, which is the individual storage space in Microsoft 365."
+  - q: "What are the two types of SharePoint sites you can create?"
+    a: "The two main types are team sites and communication sites. A team site is for a group that works together on documents and lists, and is usually connected to a Microsoft 365 group. A communication site is for publishing news and information to a wide audience where few people edit and many read."
 ---
 
 This guide explains how to create a SharePoint site in SharePoint Online, from the choice of site type to the settings worth configuring before anyone is invited. Knowing how to create a SharePoint site takes a few minutes. Creating one that stays organized takes a little planning, and most of this article is about that part. Microsoft renames buttons and rearranges screens fairly often, so the steps describe what you do and where, without relying on exact labels.

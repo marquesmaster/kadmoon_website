@@ -17,6 +17,12 @@ faqs:
     a: "The difference between the stock the records say should exist and what is physically there. It comes from theft, damage, receiving errors, mislabeled items and unrecorded transfers or samples."
   - q: "Can one system manage stores and an online shop together?"
     a: "Yes. The system holds one stock record per location and publishes the available quantity to the online shop, with rules for which location fulfills each online order."
+  - q: "What is the best way to manage inventory for a small business?"
+    a: "Keep one record of stock that every sale, receipt, return and transfer updates, and avoid separate lists. Use barcodes, set a reorder point for each item, and count stock on a regular schedule to correct differences. A spreadsheet can work for a few items, but a system linked to the point of sale is more reliable."
+  - q: "What is FIFO, LIFO, and JIT?"
+    a: "FIFO means first in, first out: the oldest stock is sold or costed first. LIFO means last in, first out: the newest stock is costed first. JIT means just in time, a replenishment approach where goods arrive close to when they are needed. The costing method a company may use must be confirmed with its accountants."
+  - q: "What are the tools used for inventory management?"
+    a: "The usual tools are inventory management software or an ERP module, a point of sale system that records each sale, barcode or RFID labels and scanners, and mobile devices for receiving and counting. Small operations often start with spreadsheets. Reports on stock levels, sales rate and reorder points support purchasing decisions."
 ---
 
 A retail inventory management system records what a retailer buys, where it sits, what sells, what comes back and what goes missing, across stores, stockrooms and online channels. A retail inventory management system has requirements that a warehouse-oriented system does not, because retail stock is sold one unit at a time at a register, in many sizes and colors, on a sales floor open to the public. This article describes those requirements, the daily routines the system must support, how to compare options and when a retailer should consider a system built for its business.

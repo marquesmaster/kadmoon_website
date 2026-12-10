@@ -17,6 +17,8 @@ faqs:
     a: "Run one completed job through the candidate, from budget to final billing, using real change orders and real invoices. Check that the cost report matches what accounting recorded and that a superintendent can complete a daily log on a phone in a few minutes."
   - q: "Can a contractor build its own management system?"
     a: "Yes, when the scope is defined around the company's process. Kadmoon builds these systems at a fixed price from $15,000 to $100,000, delivered in up to two months, and the contractor owns the code."
+  - q: "What are some construction software products?"
+    a: "Construction software is usually grouped by function: estimating and takeoff, project management, scheduling, construction accounting and job costing, field reporting, document control and safety. Some products cover one function and others combine several in a suite. Procore and Autodesk Construction Cloud are examples of project management platforms, and Sage and QuickBooks are common on the accounting side."
 ---
 
 Management software for construction is the system a contractor uses to run jobs from award to closeout: the contract, the budget, the schedule, the field records and the paperwork exchanged with the owner, the architect and the subcontractors. Choosing management software for construction is harder than choosing a general project tool, because a construction job produces records that have contractual and financial weight. This article describes what the system has to cover, how the products on the market are organized, how to evaluate them, and when a contractor is better served by a system built for its own operation.

@@ -17,6 +17,12 @@ faqs:
     a: "Generally yes, because it involves a database, user accounts, permissions, business rules and testing of many more cases. The difference depends on scope. A simple internal tool can be smaller work than a large content site."
   - q: "Can a website be turned into a web app later?"
     a: "Features can be added, such as a customer login or a booking form. If the site was built on a content platform, the application part is often built separately and linked from the site, since content platforms are not designed for complex business logic."
+  - q: "Is Facebook a website or webapp?"
+    a: "Facebook is a web app. Users sign in, create and change data, and each person sees content specific to their account, which are the characteristics that separate an application from a content site. It is reached through a web address like a website, and it is also offered as native mobile apps."
+  - q: "Is Google a website or web application?"
+    a: "Google Search behaves as a web app in a simple form: the user enters a query and the page returns results generated for that request. Other Google products, such as Gmail, Docs and Maps, are clearly web apps, since users sign in and work with their own data. Google's corporate information pages are ordinary websites."
+  - q: "Is YouTube a website or web app?"
+    a: "YouTube is a web app. It streams video on demand, lets users sign in, upload, comment and subscribe, and builds a different home page for each account. A visitor who only watches a video without signing in uses it much like a website, which shows that the two categories overlap."
 ---
 
 The question of web app versus website comes up whenever a company plans something new for the browser and has to describe it to a designer, an agency or a software builder. The two terms are often used loosely, yet they describe different products with different build processes. This article explains the web app versus website distinction with practical tests, shows where real projects fall between the two, and sets out what the difference means for budget, team and upkeep.

@@ -17,6 +17,10 @@ faqs:
     a: "Low-code suits simple screens over existing data with few users and modest rules. Custom code suits tools that are central to operations, have complex logic or permissions, or need to be owned and extended over years."
   - q: "Who maintains internal tools after they are built?"
     a: "Someone must be named, whether an internal developer, an operations owner working with a vendor, or the builder under a support agreement. Tools without an owner stop matching the process and are abandoned."
+  - q: "What does tooling mean in software?"
+    a: "Tooling means the software that supports the people doing the work, as opposed to the product sold to customers. For developers it covers editors, build systems, testing and deployment tools. For a business team it covers the admin panels, dashboards and back-office applications used to run operations."
+  - q: "What is internal software?"
+    a: "Internal software is any application used only by a company's own staff, such as an admin panel, an approval system, an operations dashboard or a back-office database. It is not sold or shown to customers. It can be a purchased product, an app on a low-code platform or a custom system."
 ---
 
 Internal tools are the applications a company's own staff use to do their work: the screens behind the product or service that customers never see. Every company of a certain size has them, even if they take the form of a shared spreadsheet and a set of saved database queries. This article defines internal tools, gives examples by department, compares the ways to build them, and offers a method for deciding which ones deserve investment.
@@ -53,7 +57,7 @@ The right-hand column explains why these tools matter. The work exists either wa
 
 **A configured SaaS product.** For processes that are common across companies, such as help desk, applicant tracking or expense management, a product already exists. Configuring it is faster and safer than building. The limit is fit: the product decides the data model and the workflow.
 
-**Low-code and no-code builders.** These platforms let a technical user assemble screens, forms and simple logic on top of existing data sources. They are well suited to admin panels and simple queues that need to exist quickly. Their constraints are per-user licensing, limits on complex logic and permissions, dependence on the platform, and the tendency for many small apps to accumulate without ownership. A fuller comparison is in [low-code workflow automation tool](/blog/low-code-workflow-automation-tool).
+**Low-code and no-code builders.** These platforms let a technical user assemble screens, forms and simple logic on top of existing data sources. They are well suited to admin panels and simple queues that need to exist quickly. Their constraints are per-user licensing, limits on complex logic and permissions, dependence on the platform, and the tendency for many small apps to accumulate without ownership. A fuller comparison is in [low-code workflow automation tool](/blog/low-code-workflow-automation-tools).
 
 **Custom software.** An application written for the company, with its own database or direct access to existing ones. It can model any process and permission structure, integrate with any system that has an interface, and it belongs to the company. It requires a defined scope and someone to build and maintain it.
 

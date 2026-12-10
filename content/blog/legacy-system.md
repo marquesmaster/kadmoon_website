@@ -17,6 +17,8 @@ faqs:
     a: "Because they work, they contain years of business rules, and replacing them carries risk and cost. Many are kept simply because nobody is sure what would break if they were changed."
   - q: "How do I know when to replace a legacy system?"
     a: "The signals are concrete: a key component loses vendor support, the last person who understands it is leaving, changes the business needs cannot be made, or the staff time spent on workarounds exceeds what a replacement would require."
+  - q: "What are the disadvantages of using legacy systems?"
+    a: "The main disadvantages are rising maintenance cost, security exposure when the vendor no longer issues updates, difficulty finding people who know the technology, and poor integration with newer systems. Changes take longer and carry more risk, and knowledge of how the system works is often held by a few people."
 ---
 
 A legacy system is software that a business still depends on and that has become hard to change, support or connect to anything else. Most companies with more than a few years of history run at least one legacy system, often at the center of operations. This article explains how to recognize one, why such systems stay in use, the risks they carry, how to assess the one you have, and the signals that it is time to act.

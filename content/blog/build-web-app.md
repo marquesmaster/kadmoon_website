@@ -17,6 +17,12 @@ faqs:
     a: "Yes, for simple cases. No-code tools suit forms, basic databases and simple workflows. They become limiting when the app needs complex rules, heavy integrations, fine-grained permissions or performance at volume."
   - q: "Do I need a mobile app as well as a web app?"
     a: "Often not at first. A responsive web app works in the browser on phones, tablets and computers. A native mobile app is justified when the app needs device features or offline use beyond what a browser provides."
+  - q: "Are PWA still a thing?"
+    a: "Yes. Progressive web apps are still supported by the main browsers and remain a valid way to give a web app an installable icon, offline behavior and notifications without publishing to an app store. Support for individual features varies by browser and operating system, so the required features should be tested on the target devices."
+  - q: "Can ChatGPT create a web app?"
+    a: "It can generate working code for parts of a web app, and for a simple one it can produce most of it. Someone still has to define the requirements, review the code, set up hosting, the database, authentication and security, and test the result. For a business system, the generated code is a starting point."
+  - q: "Can I build a web app for free?"
+    a: "You can start for free. Open source frameworks and databases cost nothing to use, and many hosting providers and no-code tools have free tiers that are enough for a prototype. A web app used by a business has real costs: the time to build it, hosting at production capacity, and maintenance."
 ---
 
 A company that decides to build web app software for its customers or its own staff faces a set of decisions long before anyone writes code. A web app is software that runs in the browser and lets users sign in, enter data and complete tasks, in contrast to a site that only presents information. This article covers how to define what to build, the parts every such application contains, the routes for getting it built, the stages of the work and the mistakes that most often cause delay.

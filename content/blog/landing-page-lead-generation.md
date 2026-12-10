@@ -17,6 +17,12 @@ faqs:
     a: "The visitor should see a confirmation that states the next step. The lead should be created in the CRM with its source, assigned to an owner, and that person should be notified at once. Where possible, the visitor should be able to book a time immediately."
   - q: "How do you measure a lead generation landing page?"
     a: "Track the conversion rate from visit to submission, then follow the leads through the CRM to see what share are qualified, become opportunities and close. Cost per qualified lead by source is more informative than cost per submission."
+  - q: "Is a sales page a landing page?"
+    a: "A sales page is one type of landing page. A landing page is any page built to receive visitors from a specific campaign and lead them to one action. On a sales page that action is a purchase made on the page. On a lead generation landing page the action is submitting contact details, with the sale handled afterward by a person or a follow-up sequence."
+  - q: "What is lead generation all about?"
+    a: "Lead generation is the work of identifying people or companies that may buy and obtaining a way to contact them, usually with their consent, in exchange for something useful such as a quote, a demonstration or a guide. The contacts are then qualified and passed to sales. A landing page is one of the main places where the exchange happens."
+  - q: "What is a landing page vs. homepage?"
+    a: "A homepage is the front door of a whole website. It serves many kinds of visitors and links to every main section. A landing page is built for one campaign and one audience, has a single call to action, and usually removes the main navigation so that visitors either complete the action or leave. Paid campaigns normally point to a landing page for that reason."
 ---
 
 Landing page lead generation is the practice of sending visitors from a campaign to a dedicated page that asks for their contact details in return for something they want. The page gets most of the attention, but landing page lead generation is a chain with several links: the traffic source, the offer, the form, the handoff to sales and the follow-up. This article treats it as a system and covers each link, with emphasis on what happens after the form is submitted, which is where many companies lose the leads they paid to obtain.

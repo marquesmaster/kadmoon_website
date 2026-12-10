@@ -17,6 +17,10 @@ faqs:
     a: "It depends on the provider's terms, where the data is processed and what the data contains. The company should review the terms, limit what is sent and confirm regulatory requirements with its compliance or legal advisers."
   - q: "What is a good first AI project in an ERP?"
     a: "A task with high volume, clear rules and easy verification, such as capturing supplier invoices and matching them to purchase orders. Results can be checked against the documents, and errors are caught in review."
+  - q: "What are the 5 components of ERP?"
+    a: "There is no fixed official list. The five areas most often named are finance and accounting, human resources, manufacturing or operations, supply chain and inventory, and customer relationship management. Each ERP product divides its modules differently, and a company normally implements only the ones it needs."
+  - q: "What is AI and automation in accounting?"
+    a: "Automation in accounting applies fixed rules to repetitive work, such as posting recurring entries or matching payments to invoices by reference number. AI handles cases where the input varies, for example reading data from supplier invoices in different layouts, suggesting account codes or flagging unusual transactions. In both cases an accountant reviews exceptions and remains responsible for the books."
 ---
 
 AI for ERP refers to the use of machine learning and language models inside or beside an ERP to read documents, predict quantities, detect unusual transactions and answer questions about the company's data. Interest in AI for ERP has grown faster than clear guidance on what works, and vendors now attach the term to many different features. This article separates the uses that are dependable today from those that need caution, states the conditions each requires and describes the controls a company should keep in place.

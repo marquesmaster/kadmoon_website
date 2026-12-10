@@ -17,6 +17,8 @@ faqs:
     a: "In a big bang, all data moves at one cutover and the old system stops. In a phased migration, data moves by module, business unit or location over a period, and the two systems run side by side for a time. The first is simpler to reason about. The second limits the impact of a problem."
   - q: "Who should be responsible for data cleaning?"
     a: "The people who use the data. A technical team can detect duplicates and invalid values, but deciding which of two customer records is correct, or whether an old product should be kept, is a business decision."
+  - q: "What are the four types of data migration?"
+    a: "A common classification lists storage migration, which moves data to different storage hardware or media; database migration, which moves it to another database engine or version; application migration, which moves it to a new business application with a different data model; and cloud migration, which moves data and systems to a cloud provider. A single project often combines more than one type."
 ---
 
 Data migration is the transfer of records from one system to another, most often because a company is replacing software. It is the part of a system change that users notice first: if their customers, balances and open orders are wrong on the first day, confidence in the new system falls quickly. This article presents a data migration plan in seven steps, the choice between cutover strategies, and the errors that cause the most trouble.

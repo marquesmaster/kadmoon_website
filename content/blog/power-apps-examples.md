@@ -17,6 +17,10 @@ faqs:
     a: "It depends on the number of screens, the data model and the automation. A single form over one list is short work. An app with several roles, related tables and approval flows takes proper design and testing before it is dependable."
   - q: "Can customers or suppliers use a Power Apps app?"
     a: "Canvas and model-driven apps are meant for users inside the organization. External audiences are normally served with Power Pages or a custom web application."
+  - q: "What are Power Apps similar to?"
+    a: "Power Apps is a low-code application platform, so it is comparable to products such as OutSystems, Mendix and Google AppSheet, which also let teams build business applications with visual tools and limited code. The main difference is that Power Apps is built around Microsoft 365, Dataverse and the other Power Platform services."
+  - q: "Are Power Apps difficult to learn?"
+    a: "A simple app on a SharePoint list can be learned in days by someone comfortable with Excel formulas. Apps with many screens, relational data, delegation limits, role-based permissions and performance requirements are harder, and need someone who understands data modeling and testing. The examples in this article cover both ends."
 ---
 
 Power Apps examples are the fastest way to understand what the product is for, because the list of features says little about which business problems it solves well. The Power Apps examples below are ten common internal apps, each described by its data, its screens and its automation. The article ends with the patterns they share and the cases where the platform is not the right tool. For the product basics, see [what is Power Apps](/blog/what-is-power-apps).

@@ -17,6 +17,8 @@ faqs:
     a: "Yes. Apps that use only standard connectors, such as SharePoint, are generally covered by Microsoft 365 plans that include Power Apps. Apps that use premium connectors or Dataverse need Power Apps licensing. Confirm against the current Microsoft licensing documentation."
   - q: "Is a canvas app related to the Canvas learning platform?"
     a: "No. The Canvas learning management system used by schools is a different product from a different company. In the Microsoft context, a canvas app is a type of application built with Power Apps."
+  - q: "Is Canva the same as the Canvas app?"
+    a: "No. Canva is an online graphic design tool. Canvas is a learning management system used by schools and universities. A canvas app is a type of application built in Microsoft Power Apps, where the maker places controls on a blank screen. The three products are unrelated and only share a similar name."
 ---
 
 People searching for what is canvas app usually want the Microsoft meaning: a canvas app is one of the two main types of application that can be built with Power Apps. The name comes from the way it is designed, on a blank canvas where the maker places each element. This article explains what a canvas app consists of, how it gets its data, what it is good for, where its limits are, and how it compares with the other app type. (The Canvas learning platform used by schools and the design tools with similar names are unrelated products.)

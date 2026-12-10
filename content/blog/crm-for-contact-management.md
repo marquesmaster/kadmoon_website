@@ -17,6 +17,12 @@ faqs:
     a: "Name, organization, role, email, phone, owner, source, and the date of last contact. Add further fields only when someone will use them to filter, report or decide. Unused fields lower the quality of the whole record."
   - q: "Can contacts be synchronized with email and phones?"
     a: "Yes. Most CRM systems can connect to email and calendar accounts to log messages and meetings, and can sync contacts to mobile devices. The rules for what syncs, and in which direction, should be set deliberately to avoid personal contacts entering the shared database."
+  - q: "What are CRM management tools?"
+    a: "CRM management tools are software that stores a company's contacts and accounts and records the interactions with them. The usual functions are a contact database, activity history, tasks and reminders, deal tracking, email and calendar integration, and reports. Some products add marketing automation or customer service functions on the same data."
+  - q: "Is CRM difficult to learn?"
+    a: "Daily use of a CRM, such as adding contacts, logging calls and updating records, is usually learned in a few hours. Setting it up takes more knowledge: fields, duplicate rules, permissions, automation and integrations. Most difficulty in practice comes from unclear rules about who records what, not from the software."
+  - q: "Is CRM a BPO?"
+    a: "No. CRM means customer relationship management and refers to the software and practices a company uses to manage its contacts and customers. BPO means business process outsourcing, where a company contracts another company to run a process such as customer support. A BPO provider may use a CRM in its work, but the two terms are different things."
 ---
 
 Using a CRM for contact management means keeping one shared, reliable record of every person and organization the company deals with, together with the history of that relationship. It sounds simple, and it is the part of a CRM that most often degrades over time. This article covers how contact records should be structured, how to keep them clean, how history and access work, when a lighter tool is sufficient, and when a system built for the company is justified.

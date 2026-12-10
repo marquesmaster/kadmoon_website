@@ -17,6 +17,12 @@ faqs:
     a: "Detailed enough that an item can be checked as delivered or not delivered. A line such as reporting module is too vague. A line that names each report, its filters and its export formats can be verified."
   - q: "What happens when the scope needs to change?"
     a: "The change is written down, its effect on price and schedule is estimated, and both parties approve it before work begins. The procedure for this should be part of the original document."
+  - q: "What is another term for scope of work?"
+    a: "The closest term is statement of work, and both are abbreviated SOW. In many companies the statement of work is the full contractual document and the scope of work is one section inside it, while other companies use the two terms for the same thing. Project scope and scope statement are also used."
+  - q: "Can you provide an example of a scope of work?"
+    a: "A scope of work for a customer portal could state that the supplier will deliver login, order history, invoice download and a support request form, integrated with the existing ERP, within eight weeks. It would also list exclusions such as a mobile app, the acceptance criteria for each item, and what the client must provide."
+  - q: "What are some examples of scope?"
+    a: "In a software project, scope items include the features to be built, the integrations with other systems, the data to be migrated, the user roles, and the documentation and training to be delivered. Items stated as out of scope, such as additional languages or a mobile app, are part of the definition as well."
 ---
 
 A scope of work is the written definition of what a supplier will deliver to a client. It appears in construction, consulting, marketing and software contracts, and in each case it answers the same questions: what will be produced, when, by whom, and how both sides will know it is finished. This article explains the sections the document should have, shows how they apply to a software project, and lists the errors that most often lead to disputes.

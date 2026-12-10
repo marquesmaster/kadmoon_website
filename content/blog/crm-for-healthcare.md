@@ -17,6 +17,10 @@ faqs:
     a: "Physician liaisons and outreach staff, patient access and call center teams, marketing, practice managers and, in companies that sell to providers, the sales and account teams."
   - q: "Should a healthcare CRM integrate with the EHR?"
     a: "Usually, in a limited way. Common flows are receiving appointment and referral data and sending new patient demographics. The integration should carry only the data the CRM use requires, and the EHR vendor's available interfaces define what is possible."
+  - q: "What CRM is used in healthcare?"
+    a: "Healthcare organizations use two kinds: CRM products built specifically for providers, and general CRM platforms with a healthcare edition, such as Salesforce Health Cloud or Microsoft Dynamics 365 configured for healthcare. Some organizations build a custom CRM around their referral and outreach process. The choice usually depends on EHR integration and the vendor's willingness to sign the required agreements."
+  - q: "Which CRM is HIPAA compliant?"
+    a: "No CRM is compliant by itself. Compliance depends on the vendor signing a business associate agreement where one is required, on which edition and features are covered by it, and on how your organization configures access, logging and data handling. Confirm the requirements and each vendor's commitments with your compliance or legal advisers."
 ---
 
 A CRM for healthcare manages the relationships and communication that surround clinical care: referring providers, prospective patients, current patients who need follow-up, and partner organizations. It works beside the electronic health record and does a different job. This article explains what healthcare organizations use a CRM for, the records and workflows involved, the data protection questions to settle, the product options, and when a custom system is the right choice.

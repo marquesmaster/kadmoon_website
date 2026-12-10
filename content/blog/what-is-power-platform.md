@@ -17,6 +17,10 @@ faqs:
     a: "Dataverse is the data service of the platform. It stores business data in tables with relationships, security roles and business rules, and it is the required data source for model-driven apps."
   - q: "Who should own Power Platform in a company?"
     a: "IT normally owns the administration: environments, data policies and licensing. Business units own the individual apps and flows. Larger organizations often create a small central team to set standards and support makers."
+  - q: "Is Power Platform a CRM?"
+    a: "No. Power Platform is a set of low-code tools for building applications, automations and reports. Microsoft's CRM products are the Dynamics 365 customer engagement applications, which store their data in Dataverse, the same data service Power Platform uses. A company can build a simple CRM of its own with Power Apps, but the platform itself is not one."
+  - q: "Are SharePoint and Power Platform the same?"
+    a: "No. SharePoint is a service for sites, document libraries and lists. Power Platform is a set of tools for building applications and automations. They are often used together: a SharePoint list can be the data source for a Power Apps application, and Power Automate flows can run when list items or documents change."
 ---
 
 A simple answer to what is Power Platform is that it is Microsoft's family of low-code products for building business applications and automating work, managed under one administration model. The question of what is Power Platform matters to a company mostly because the products share data, connectors and governance, so a decision made for one affects the others. This article describes the products, the shared services underneath, how environments and policies work, and what to put in place before the platform spreads across the business.

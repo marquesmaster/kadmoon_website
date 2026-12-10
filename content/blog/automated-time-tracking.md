@@ -17,6 +17,8 @@ faqs:
     a: "No, although the technology overlaps. Tracking for timesheets records activity so the worker can allocate time. Monitoring gives the employer visibility into what the worker did. The design, the access rules and what employees are told determine which one it is."
   - q: "Can time be tracked from our existing systems?"
     a: "Often, yes. If a ticketing, work order or production system records when someone started and finished a piece of work, those timestamps can produce time entries. This requires the system to expose the data and the statuses to be used consistently."
+  - q: "Is Jira a time tracking tool?"
+    a: "Jira is an issue and project tracking tool from Atlassian, not a dedicated time tracker. It includes a time tracking feature that lets users log work against an issue and compare it with the original estimate. Teams that need timesheets, approvals or billing usually add a time tracking app or connect Jira to a separate system."
 ---
 
 Automated time tracking records work time from signals captured in the background, so people do not have to start timers or reconstruct their week from memory. Interest in automated time tracking comes from a known weakness of manual timesheets: entries made days later are incomplete and approximate. This article explains where the signals come from, what automation can and cannot determine, the privacy questions to settle first, how to evaluate products, and the case for deriving time from the company's own systems.

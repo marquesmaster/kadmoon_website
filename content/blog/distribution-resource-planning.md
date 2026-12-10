@@ -17,6 +17,12 @@ faqs:
     a: "Distribution requirements planning covers the stock calculation. Distribution resource planning extends it to the resources needed to execute the plan, such as warehouse space, labor, vehicles and the money tied up in inventory."
   - q: "Does a company with two warehouses need DRP?"
     a: "The logic helps as soon as one location supplies another and lead times are longer than a few days. With two locations it can be run simply. The need grows with the number of locations and items."
+  - q: "What does distribution planning mean?"
+    a: "Distribution planning is the work of deciding how much of each product should be held at each location in a distribution network, and when stock should be shipped to it. It starts from the demand expected at each location and works back to replenishment orders from central warehouses, plants or suppliers."
+  - q: "What is an example of MRP?"
+    a: "A bicycle manufacturer plans to assemble 100 bicycles in a given week. Material requirements planning reads the bill of materials and calculates the need for 100 frames and 200 wheels, subtracts the stock already on hand and on order, and proposes purchase or production orders timed by the lead time of each component."
+  - q: "What is an example of resource planning?"
+    a: "A distributor calculates the shipments needed to restock its regional warehouses next month, then checks whether the plan can be executed. Resource planning compares those shipments with the available warehouse space, labor hours and truck capacity, and with the money that the planned inventory will tie up, and adjusts the plan where a resource is short."
 ---
 
 Distribution resource planning (DRP) is a method for deciding how much stock each location in a distribution network should receive, and when, so that customer demand is met without holding more inventory than necessary. Distribution resource planning applies the time-phased logic of manufacturing planning to finished goods moving between plants, central warehouses and branches. This article explains the logic, works through an example, lists the data required and describes how the method appears in software.

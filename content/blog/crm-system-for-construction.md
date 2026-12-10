@@ -17,6 +17,8 @@ faqs:
     a: "If the existing platform has a preconstruction or business development module that covers your process, use it. A separate CRM is justified when that module is missing or too limited, and it must integrate with estimating and accounting."
   - q: "What is the difference between a CRM for a general contractor and for a subcontractor?"
     a: "A general contractor pursues owners and manages bids from subcontractors. A subcontractor often bids the same project to several general contractors and needs to track each of those bids separately under one project."
+  - q: "What is the average cost of a CRM system?"
+    a: "There is no useful single average, because the cost depends on the pricing model and the size of the company. Subscription products charge per user per month, with higher tiers for automation and reporting, and the total also includes setup, data migration, integrations and training. A custom CRM is priced by scope, usually as a one-time build cost plus hosting and maintenance."
 ---
 
 A CRM system for construction has to follow the way contractors win work, which is through invitations to bid, negotiated contracts and relationships that last many years. A pipeline designed for selling subscriptions does not describe that process. This article explains what the system needs to record, how the needs of general contractors and subcontractors differ, where the CRM should stop, and how to decide between a packaged product and one built for the company.

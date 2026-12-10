@@ -17,6 +17,12 @@ faqs:
     a: "A linear barcode holds a short string, usually an item number. A two-dimensional code such as a QR or Data Matrix code holds more data in less space, for example item, lot and expiration date together, and can be read from any angle."
   - q: "Does barcode scanning work without a network connection?"
     a: "It can, if the scanning application is designed to store transactions on the device and send them when the connection returns. This should be confirmed before purchase for sites with weak wireless coverage."
+  - q: "How to make barcodes for your inventory?"
+    a: "Assign each item a unique identifier, choose a barcode type such as Code 128 for internal use, generate the codes in your inventory system or label design software, and print them on a thermal label printer. Items sold through retailers need identifiers licensed from GS1. Shelf and bin locations should get their own labels as well."
+  - q: "What is the main purpose of a barcode scanner?"
+    a: "A barcode scanner reads the identifier printed in a barcode and sends it to the software as if it had been typed. Its purpose is to identify an item, lot or location quickly and without keying errors, so that each receipt, move, pick and count is recorded against the correct record."
+  - q: "What is the best way to count inventory?"
+    a: "For most operations, cycle counting is the better method: a small set of locations or items is counted every day, with high-value and fast-moving items counted more often, and differences are investigated when found. A full physical count once or twice a year stops operations and finds errors long after they occurred."
 ---
 
 A barcode scanning inventory management system replaces typed or handwritten stock transactions with scans. A worker scans an item, a location and sometimes a document, and the software records the movement. This article explains the components, the transactions worth scanning, how to design labels and data, the usual mistakes, and when the scanning software should be packaged or built.

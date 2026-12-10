@@ -17,6 +17,10 @@ faqs:
     a: "A firm with a few consultants and simple time and materials contracts can work with accounting software and a time tracker. The need appears when contract types multiply, staffing conflicts become frequent or partners cannot see margin per project."
   - q: "Is this the same as ERP implementation consulting?"
     a: "No. ERP implementation consulting is a service that helps companies select and implement an ERP. This article is about the system a consulting firm uses to run its own business."
+  - q: "What is the role of a consultant in ERP implementation?"
+    a: "An ERP implementation consultant analyzes the client's processes, configures the system to match them, plans data migration, supports testing and trains users. That is a service sold to companies adopting an ERP. It is a different subject from an ERP used by a consulting firm to run its own engagements, staffing and billing."
+  - q: "What are the five ERP modules?"
+    a: "There is no fixed list, but the modules most often cited are finance and accounting, human resources, supply chain and inventory, manufacturing, and customer relationship management. A consulting firm uses a different mix: project management, resource scheduling, time and expenses, billing and finance matter more than inventory or manufacturing."
 ---
 
 An ERP for consulting is organized around something a product company's ERP barely has: the engagement. A consulting firm holds no inventory and runs no production line. Its resource is the time of its people, and its unit of work is the project, so an ERP for consulting has to connect who is staffed where, what they recorded, what can be billed under the contract and what margin the project produces. This article covers the records such a system needs, the billing rules that cause most trouble, the options on the market and the cases where a firm should have its system built.

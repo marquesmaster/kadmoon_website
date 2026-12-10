@@ -17,6 +17,8 @@ faqs:
     a: "It depends on the product and the plan. Before adopting one, a company should read how the vendor handles the code sent to it, whether it is retained, and whether it is used for training, and should confirm that against its own confidentiality obligations."
   - q: "Does a business owner need to care which assistant a supplier uses?"
     a: "The specific product matters less than the supplier's process. The useful questions are who reviews the generated code, what tests exist, and who owns the result."
+  - q: "Can coding be done with AI?"
+    a: "Yes, within limits. An AI coding assistant can write functions, tests, queries and whole files from a description, and can explain or change existing code. It still makes mistakes, so a developer has to review the output, run the tests and decide on architecture, security and what the system should actually do."
 ---
 
 An AI coding assistant is software that helps a developer write, read and change code by generating suggestions from a large language model. The AI coding assistant has become a common part of professional development in a short time, and it is often described in terms that are either too enthusiastic or too dismissive. This article explains what these tools do, where they are reliable, where they are not, and how a team should use one.

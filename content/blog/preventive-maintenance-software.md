@@ -17,6 +17,10 @@ faqs:
     a: "Start from the manufacturer's recommendations and any regulatory or insurance requirements, then adjust using the equipment's own failure history and operating conditions. Interval decisions belong to the maintenance and engineering staff responsible for the equipment."
   - q: "Can a spreadsheet handle preventive maintenance scheduling?"
     a: "For a small number of assets with calendar-based tasks, a spreadsheet and a calendar can work. They stop working when tasks depend on meter readings, when several technicians share the workload, or when the company must prove to an auditor that each task was done on time."
+  - q: "What is CMMS and SAP?"
+    a: "CMMS stands for computerized maintenance management system, the category of software that holds equipment records, preventive maintenance schedules, work orders and spare parts. SAP is an ERP vendor whose system includes a plant maintenance module covering similar functions. Companies that run SAP either use that module or connect a separate CMMS to it."
+  - q: "How much does preventive maintenance cost?"
+    a: "The cost of a preventive maintenance program is made up of technician labor, spare parts and consumables, planned downtime for the work, and the software and training to manage it. The amount depends on the number and criticality of the assets and the task intervals. It is normally compared with the cost of unplanned failures and lost production."
 ---
 
 Preventive maintenance software generates and tracks the scheduled work that keeps equipment from failing: inspections, lubrication, filter changes, calibrations and part replacements. Companies turn to preventive maintenance software when the maintenance team spends most of its week reacting to breakdowns and the scheduled tasks are the first thing dropped. This article explains how a PM program is structured, the types of triggers, how scheduling works in practice, the measures that show whether the program is effective, and how to decide between a packaged product and a system built for the operation.

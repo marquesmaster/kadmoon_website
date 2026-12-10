@@ -17,6 +17,10 @@ faqs:
     a: "Generally no. Those records have their own regulatory requirements and belong in the maintenance system. The CRM can show a summary or a link. The exact requirements should be confirmed with your compliance staff."
   - q: "How much does a custom CRM for an aviation company cost?"
     a: "Kadmoon builds at a fixed price between $15,000 and $100,000, depending on scope, with delivery in up to two months. The price is agreed before the build begins."
+  - q: "What does CRM stand for in aviation?"
+    a: "In flight operations, CRM usually stands for crew resource management, the training and practices that cover communication, teamwork and decision making among flight crews. On the commercial side of an aviation business, CRM stands for customer relationship management, the software that tracks customers, quotes and sales activity. This article deals with the second meaning."
+  - q: "What are the four types of CRM?"
+    a: "For customer relationship management software, four types are commonly described. Operational CRM runs daily sales, marketing and service work, analytical CRM reports on customer data, collaborative CRM shares customer information across departments and channels, and strategic CRM treats long-term customer relationships as a company policy. Most products combine the first three."
 ---
 
 The term CRM for aviation covers several different needs, because aviation is a group of businesses that sell different things. A charter operator sells trips, a maintenance shop sells labor and parts on an aircraft, a fixed-base operator sells fuel and ground services, and a broker sells the aircraft itself. This article explains what a CRM for aviation has to record in each case, where it should connect to other systems, and how to choose between a packaged product and a system built for the company.

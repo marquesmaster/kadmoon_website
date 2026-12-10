@@ -17,6 +17,10 @@ faqs:
     a: "When staff start keeping a spreadsheet next to the tool to track things it cannot hold, such as job requirements, travel time, equipment or customer contract terms. That side spreadsheet is the sign that the schedule depends on rules the product does not model."
   - q: "How much does a custom scheduling system cost?"
     a: "Kadmoon builds systems at a fixed price between $15,000 and $100,000, defined before work starts, delivered in up to two months. The amount depends on the rules, the integrations and the number of user roles."
+  - q: "Does Google have a free scheduling tool?"
+    a: "Yes, with limits. Google Calendar has an appointment schedule feature that creates a booking page where customers pick an open slot. Personal Google accounts get a basic version, and the fuller features, such as multiple booking pages and payment collection, require a paid Google plan. Check the current Google documentation for what each plan includes."
+  - q: "Does Office 365 have a scheduling tool?"
+    a: "Yes. Microsoft Bookings is an appointment scheduling app included in many Microsoft 365 business plans. It publishes a booking page, checks staff calendars in Outlook and sends confirmations and reminders. For staff shifts, Microsoft Teams has a separate app called Shifts, and the Microsoft documentation shows which plans include each."
 ---
 
 Scheduling software for small business is a category that groups products solving three different problems. An owner who searches for scheduling software for small business may need customers to book appointments, employees to be assigned to shifts, or jobs to be assigned to crews, and a product that is excellent at one is often poor at the others. This article separates the three, lists what to check in each, and explains when a packaged product is enough and when a system built for the business is the better option.

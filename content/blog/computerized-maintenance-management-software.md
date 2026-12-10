@@ -17,6 +17,8 @@ faqs:
     a: "It depends chiefly on the state of the asset and parts data. A facility with a clean equipment list can begin using work orders quickly. A plant that must first survey and tag its equipment and rebuild its parts catalog will spend most of the project on that preparation."
   - q: "Who should use the CMMS besides maintenance technicians?"
     a: "Operators and other staff who report problems, supervisors who plan and approve work, storeroom staff who issue parts, purchasing staff who order them, and managers who read the reports. A system used only by the maintenance planner captures a fraction of the information."
+  - q: "Is CMMS the same as SAP?"
+    a: "No. A CMMS is a category of software for managing maintenance work orders, assets, spare parts and preventive schedules. SAP is a software company whose ERP products include a maintenance module that covers similar functions inside a larger system. Some companies that run SAP use that module, and others connect a separate CMMS to the ERP."
 ---
 
 Computerized maintenance management software, usually shortened to CMMS, is the system of record for a maintenance department: what equipment exists, what work has been done on it, what it cost and what is scheduled next. Buyers of computerized maintenance management software are often replacing a mix of paper work orders, a whiteboard and one person's memory of the plant. This guide describes the core records and modules, the preparation work that determines success, a practical way to evaluate products, the usual reasons implementations disappoint and the circumstances in which a tailored system is worth building.

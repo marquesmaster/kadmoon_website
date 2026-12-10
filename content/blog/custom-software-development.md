@@ -17,6 +17,12 @@ faqs:
     a: "It depends on scope and method. Projects written entirely from zero often run for many months. Kadmoon delivers in up to two months because each build starts from a proven base that is roughly half already built."
   - q: "Who maintains the system after delivery?"
     a: "Whoever the owner chooses. If the client owns the code and it is documented, maintenance can be done by the original supplier, by another firm or by an internal developer."
+  - q: "Can you create your own software?"
+    a: "Yes. A company can build software with its own developers, with a low-code platform for simpler applications, or by hiring a custom software company. The choice depends on the complexity of the system, the skills available in house, and who will maintain the system after it goes live."
+  - q: "What is SQA in software development?"
+    a: "SQA stands for software quality assurance. It is the set of activities that check the development process and the product against defined standards, including requirement reviews, code reviews, test planning, testing and audits. It is broader than testing, which is one part of it."
+  - q: "What is the 40/20/40 rule in software engineering?"
+    a: "It is a rule of thumb for distributing project effort: about 40 percent on analysis and design, 20 percent on coding, and 40 percent on testing. The point is that writing code is the smaller part of the work. It is a guideline for planning and not a measured law."
 ---
 
 Custom software development is the practice of building a system for the needs of a single organization. It contrasts with buying a packaged product that thousands of companies use in the same form. This article explains what custom software development involves, the situations where it is the better decision, what determines the cost, the risks to manage, and how Kadmoon approaches it.

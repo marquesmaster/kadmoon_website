@@ -17,6 +17,10 @@ faqs:
     a: "Not always, but scanning removes most typing errors and speeds up receiving, picking and counting. A phone camera or a basic handheld scanner is usually enough to begin."
   - q: "What does inventory software need to connect to?"
     a: "At minimum the accounting system, so stock value and cost of goods agree with the books, and each sales channel, so that sales reduce stock automatically."
+  - q: "How much is inventory software?"
+    a: "The price depends on the number of users, locations and products, on the functions included, and on the integrations needed with accounting, sales channels and shipping. Most packaged products charge a monthly subscription that rises by tier. Add the cost of scanners, label printers, data loading and training when comparing options."
+  - q: "What is the best way to manage inventory for a small business?"
+    a: "Keep one record of stock that every sale, purchase and adjustment updates. Give each product a unique code, record receipts and shipments when they happen, set reorder points for the items that matter most, and count a portion of the stock on a regular schedule to correct differences. Software helps once these habits are in place."
 ---
 
 Software for inventory control for small business has one job: keeping the recorded quantity of each item equal to what is physically in the building, so the owner can sell, buy and report with confidence. This article explains what that requires, which features matter at small scale, the types of product available, how to set one up, and the less common cases where a small business should have its inventory system built.

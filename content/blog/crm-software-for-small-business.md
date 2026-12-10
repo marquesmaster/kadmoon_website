@@ -17,6 +17,10 @@ faqs:
     a: "Most are licensed per user per month, with features grouped into tiers. The cost rises with headcount and with each tier upgrade, so the comparison should use the expected team size over several years."
   - q: "When does a custom CRM make sense for a small company?"
     a: "When the way the company sells or serves customers does not fit a standard pipeline, when the CRM has to hold operational records such as jobs, policies or projects, or when license costs across the team exceed what a build would cost over a few years."
+  - q: "Is Google CRM free?"
+    a: "Google does not sell a product called Google CRM. Google Workspace includes Contacts, Gmail, Calendar and Sheets, which some small businesses combine to track customers, and many third-party CRM products integrate with those tools. A company that wants pipeline stages, reminders and reporting needs an actual CRM product or a custom system."
+  - q: "Is CRM suitable for all small businesses?"
+    a: "No. A business with few customers, one salesperson and short sales cycles can manage with a spreadsheet and an inbox. A CRM becomes worthwhile when several people talk to the same customers, when follow-ups are being missed, or when the owner cannot see the pipeline without asking each person for an update."
 ---
 
 CRM software for small business has one job: keep every customer, deal and conversation in a place the whole team can see, so that nothing depends on one person's memory or inbox. This article explains what a CRM system for small business has to do, how the products on the market are structured and licensed, how to evaluate them with your own data, and the point at which a system built for the company is the better option.

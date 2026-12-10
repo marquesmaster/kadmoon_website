@@ -17,6 +17,8 @@ faqs:
     a: "A company where everyone sits together can manage with shared folders and chat. Once there are several teams, locations or remote staff, a single place for policies, announcements and forms saves repeated questions and reduces the use of outdated documents."
   - q: "When does a custom intranet make sense?"
     a: "When the intranet is mainly a place to do work: requests, approvals, dashboards from business systems and tools specific to the company. In that case packaged products cover the news and pages but not the part that matters, and a portal built for the company fits better."
+  - q: "What are 10 disadvantages of using an intranet?"
+    a: "The main disadvantages are the cost of setup and licenses, the ongoing work of keeping content current, low adoption when staff do not find what they need, weak search, unclear ownership of pages, and duplicated or outdated documents. An intranet also needs permission management, security maintenance, training, and attention to mobile access for staff without a desk."
 ---
 
 Intranet software is the private site where a company publishes information for its employees and gives them a starting point for their work. Selecting intranet software is less about comparing feature lists and more about deciding what employees should be able to do there. This article covers what an intranet has to do, the types of product available, how to evaluate them, why many intranets go unused, and when building one is the better option.

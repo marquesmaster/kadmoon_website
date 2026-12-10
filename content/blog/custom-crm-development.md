@@ -15,6 +15,10 @@ faqs:
     a: "Yes. Integrations with email and calendar, your website and lead forms, billing, and your other systems are part of the build. A custom CRM is meant to sit in the middle of how you work."
   - q: "How long does a custom CRM take to build?"
     a: "A focused CRM typically ships in three to five weeks, and a full CRM across sales, clients, and reporting in five to seven. We start from a proven base and tailor it, so you are not paying for a system to be built from scratch."
+  - q: "Can ChatGPT build me a CRM?"
+    a: "It can produce a prototype. AI tools can generate screens, a data model and working code for a simple contact and deal tracker. A CRM that a company depends on also needs user permissions, secure hosting, backups, integrations with email and billing, and someone to maintain it, and that work still requires engineers who review what the AI writes."
+  - q: "Can I build a CRM in Excel?"
+    a: "Yes, for a small start. A spreadsheet with contacts, deals, stages and next actions works for one or two people. It stops working when several people edit at once, when follow-up reminders are needed, when history per customer grows, or when the data must connect to email, billing or the website."
 ---
 
 Every growing company reaches the same point with its CRM. The tool that worked at ten people starts to get in the way at forty. Usually nobody decides to replace it. The workarounds accumulate until the CRM slows the team down and the data in it is no longer trusted. This article covers the signs that point to a custom CRM, what one changes, and when to stay with a packaged product.

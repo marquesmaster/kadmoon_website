@@ -17,6 +17,8 @@ faqs:
     a: "A lease abstract is a structured summary of a lease's business terms: parties, premises, term, rent schedule, recoveries, options, critical dates and key clauses. It is the data the software uses to bill the tenant and to alert the team before a deadline."
   - q: "Does a commercial brokerage need a specialized CRM?"
     a: "It benefits from one built around properties as well as people. A broker tracks buildings, spaces, owners, tenants, lease expirations and comparable transactions, and the relationships between them. A general CRM can be adapted, with real configuration work."
+  - q: "What is Yardi?"
+    a: "Yardi is a software company that makes property management and accounting products for the real estate industry, used by owners and managers of commercial and residential portfolios. Its products cover functions such as lease administration, rent billing and property accounting. The current products and plans are described on the vendor's website."
 ---
 
 Software for commercial real estate is a broad category that makes sense only when it is divided by role. A leasing broker, a property manager, an asset manager and an investor all work with the same buildings and need different records about them. Vendors tend to describe their products as covering the whole industry, which makes comparison difficult. This article maps software for commercial real estate by role, explains why the lease is the central record, lists the questions to ask when evaluating products, and describes where firms most often turn to a system built for them.

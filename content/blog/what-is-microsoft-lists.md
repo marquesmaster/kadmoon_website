@@ -17,6 +17,10 @@ faqs:
     a: "Excel is a calculation tool with free-form cells. A list is a set of records with typed columns, a form for each record, views, permissions, version history and automation. Lists are better for records that many people update, and Excel is better for analysis."
   - q: "Can Microsoft Lists be used in Teams?"
     a: "Yes. A list can be added as a tab in a Teams channel, where the team can view and edit it without leaving Teams. The list itself is stored in the SharePoint site connected to that team."
+  - q: "What would you use Microsoft Lists for?"
+    a: "Microsoft Lists is used to track items that have the same set of fields, such as issues, assets, requests, project tasks, event schedules, onboarding steps or contacts. Each row is an item, each column has a type, and views, rules and forms control how the team sees and updates the information."
+  - q: "Why use Microsoft Lists instead of Excel?"
+    a: "Use Lists when several people add and update records at the same time and each record needs its own history, permissions, attachments or automation. Lists has typed columns, version history per item and views for different users. Excel remains the better tool for calculations, analysis and free-form models."
 ---
 
 The plain answer to what is Microsoft Lists is that it is an app in Microsoft 365 for tracking information in rows and columns, with a form for each row and several ways to view the same data. It sits between a spreadsheet and a database. This article explains how the app relates to SharePoint, what it can do, how teams use it, how to start a list, and where a list stops being the right tool.

@@ -17,6 +17,10 @@ faqs:
     a: "Yes, while the number of items, orders and machines is small enough for one planner to keep in view. The limit is reached when a change in one order requires updating several sheets by hand, or when the plan depends on one person."
   - q: "What data is needed before planning software can work?"
     a: "Accurate bills of materials, routings with setup and run times, supplier and production lead times, current stock, and all open sales, purchase and production orders."
+  - q: "Can AI do production scheduling?"
+    a: "Partly. Optimization algorithms have sequenced jobs against machine and labor constraints for a long time, and newer machine learning methods are used for demand forecasting and for estimating run times. The result depends on accurate routings, capacities and inventory records, and a planner still reviews the schedule and handles exceptions such as breakdowns and rush orders."
+  - q: "What is production planning software?"
+    a: "Production planning software decides what to make, in what quantity and when, and what materials and capacity that requires. It takes demand and the master schedule, calculates material requirements from bills of materials and stock, checks capacity, and produces production and purchase orders. Detailed sequencing on each machine is handled by the scheduling level."
 ---
 
 Planning software for manufacturing answers three questions every plant faces each day: what to make, what to buy, and in what order to run the work. Different products answer different parts of that, which makes the category confusing. This article breaks planning into its levels, explains what planning software for manufacturing does at each one, lists the data it depends on, and describes how to choose between the planning module of an ERP, a specialized scheduler and planning logic built for the plant.

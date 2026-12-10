@@ -17,6 +17,10 @@ faqs:
     a: "Some conversions are allowed, such as text to choice, and others are blocked. When a conversion is not available, the usual method is to create a new column of the right type, copy the values across and delete the old one."
   - q: "Where should the list be created, in a site or in my own lists?"
     a: "Create it in the SharePoint site of the team that owns the process. A list saved in personal storage depends on one user account and is harder to share, automate and hand over."
+  - q: "What is the difference between a Microsoft list and a SharePoint list?"
+    a: "They are the same kind of list. Microsoft Lists is the app used to create and work with lists, and SharePoint is where the data is stored. A list created in a site belongs to that site and follows its permissions. A list created under My lists is stored in the personal storage of the user who created it."
+  - q: "How many items can be on a SharePoint list?"
+    a: "Microsoft documents a limit of 30 million items per list. The practical limit appears much earlier: a view that has to scan more than 5,000 items reaches the list view threshold and can fail unless it filters on an indexed column. Check the current Microsoft documentation, since limits can change."
 ---
 
 Knowing how to create a SharePoint list is simple at the level of clicks, and most guides stop there. The decisions that determine whether the list is still usable a year later are made in the same ten minutes: where it lives, which columns it has and how it is secured. This article goes through the steps in order and explains the choice behind each one. Microsoft renames buttons and moves menus from time to time, so the steps describe what you do and where, without relying on exact labels.
