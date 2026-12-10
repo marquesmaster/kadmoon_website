@@ -16,15 +16,12 @@ location, cost structure, "low cost", or any affiliate or group** (no Brazil, no
 Fynx). Advanced AI is part of how the team works every day, said plainly as a
 capability that makes speed meet quality.
 
-> This site is being repositioned from the old "Power BI + Microsoft Fabric for
-> finance" identity to the custom-software company above. The home, nav, footer,
-> contact and site metadata are already migrated. Several deeper pages still
-> carry Power BI / Fabric / finance copy (`/services`, `/services/[slug]`,
-> `/power-bi-for-finance`, `/platform`, `/pricing` + `/pricing/[tier]`, `/cases`
-> + `/cases/[slug]`, `/process`, `/about`, `/docs`, `/custom-software-development`
-> + city pages, parts of `/blog`). When you touch one, move it to the
-> custom-software positioning (or retire it). The old BI exports still live in
-> `lib/content.ts`; treat them as legacy to replace, not to extend.
+> The repositioning from the old "Power BI + Microsoft Fabric for finance"
+> identity to the custom-software company above is complete. Every served page is
+> custom-software. The legacy BI pages, section components and `lib/content.ts`
+> data have been deleted, and `app/`, `components/` and `lib/` carry no Power BI,
+> Fabric or Fynx references. Keep it that way: do not reintroduce BI framing or
+> the old exports. Old BI URLs still resolve through redirects in `next.config.js`.
 
 Stack: Next.js 14 (App Router) + TypeScript + Tailwind, statically generated,
 deployed via Docker on a Hostinger VPS.
@@ -78,21 +75,51 @@ deployed via Docker on a Hostinger VPS.
 
 ## Where content lives (data-driven)
 
-- `lib/content.ts` — nav menu (`navMenu`/`nav`), `footer`, `contact`, and the
-  legacy page data (`services`, `pricing`, `pricingDetail`, `powerBiForFinance`,
-  `process`, `faq`, etc.). The home no longer reads the old `hero`/`stats`
-  exports; they are legacy. `groupCompanies` is intentionally empty (no group on
-  the site).
+- `lib/content.ts` — nav menu (`navMenu`/`nav`), `footer`, `contact`,
+  `groupCompanies` (intentionally empty), and the `testimonials`/`clientLogos`
+  data (render only when populated; the owner-approved "worked with" logos live
+  here). The old BI page data has been removed, not just unused.
+- `lib/products.ts` — the what-we-build product pages (CRM, ERP, management
+  tools, project platforms, websites), rendered by `app/services/[slug]`.
 - `components/sections/Hero.tsx` and `components/sections/home.tsx` — the custom
   software home (hero, proof stats, what we build, delivery method, the edge, the
   CTA). Copy is hardcoded here, not in `lib/content.ts`.
 - `lib/site.ts` — `siteConfig` (title, description, keywords, `bookingUrl`,
   contact email). Already set to the custom-software positioning.
-- `lib/cases/studies.ts` — case studies. `lib/docs.ts` — docs hub content.
+- `content/blog/*.md` — blog articles (frontmatter + markdown), rendered by
+  `app/blog/[slug]`; `lib/blog.ts` parses them and `lib/hubs.ts` maps each
+  category to its "Related resources" links. `/cases` is a self-contained page of
+  representative builds (not based on specific clients); there is no `lib/cases`
+  or docs hub any more.
 - `internal/scopes/*.md` — internal delivery playbooks; **never served or linked
   from the site.**
 - Global search index: `app/search-index.json/route.ts` (static), overlay in
   `components/SearchOverlay.tsx`. Update it as pages change.
+
+## Blog content & SEO (DataForSEO)
+
+Articles live in `content/blog/*.md`. Each needs frontmatter: `title`,
+`description`, `category`, `primaryKeyword`, `tags`, `takeaways` (list), `faqs`
+(list of `{q, a}`), then the markdown body. Categories map to internal-link hubs
+in `lib/hubs.ts` (`CRM`, `ERP`, `Internal Tools`, `Websites`, `Project
+Platforms`, `AI in Development`, `Custom Software`). Link each article to the
+relevant `/services/<slug>`, `/pricing`, `/process` and `/contact` pages. After
+adding articles, add them to `app/search-index.json/route.ts` (the sitemap picks
+them up automatically) and keep the `e2e/smoke.spec.ts` assertions in sync.
+
+**Keyword research is mandatory and uses the DataForSEO API.** Before writing an
+article, research its keywords with DataForSEO and choose the primary keyword
+from real data (search volume and difficulty), never by guesswork. The
+credential is a Network secret on the environment for host `api.dataforseo.com`;
+a fresh session picks it up (a long-running session may not). Call it with `curl
+-u dummy:dummy ...` (the proxy replaces the Authorization header). US market:
+`location_code 2840`, `language_code "en"`. Endpoints:
+`POST /v3/keywords_data/google_ads/search_volume/live` (search volume and
+competition for a list of keywords); the DataForSEO Labs endpoints
+`/v3/dataforseo_labs/google/keyword_ideas/live`, `/keyword_suggestions/live` and
+`/bulk_keyword_difficulty/live` for related keywords and difficulty. Record the
+chosen primary keyword in the frontmatter. The ~10 existing articles were written
+before this rule; revisit their keywords with DataForSEO when convenient.
 
 ## Design
 
