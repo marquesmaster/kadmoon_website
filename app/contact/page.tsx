@@ -8,21 +8,21 @@ import { siteConfig } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'Contact | Book a 30-minute call',
   description:
-    'Tell us where your data lives and what your team needs to see. Within one business day you get a response with a scoped plan and a quote for your Power BI and Microsoft data work.',
+    'Tell us what you need built. Within one business day you get a response with a scoped plan and a fixed quote for your custom software project.',
   alternates: { canonical: `${siteConfig.url}/contact` },
   openGraph: { url: `${siteConfig.url}/contact`, type: 'website', images: ['/opengraph-image'] },
 };
 
 const firstCall = [
-  'A senior read on your data, your systems, and the reporting you need',
-  'Where Power BI delivers first and what we build around it',
-  'A clear next step and a quote, not a sales pitch',
+  'A senior read on the system you need and how your team works',
+  'A clear scope and the first build we would ship',
+  'A clear next step and a fixed quote, not a sales pitch',
 ];
 
 const heroChips = [
-  'First dashboards in ~2 weeks',
-  'Built in your own Microsoft tenant',
-  'Response within one business day',
+  'Fixed quote within one business day',
+  'Shipped in up to two months',
+  'You own the code',
 ];
 
 export default function ContactPage() {
@@ -31,11 +31,11 @@ export default function ContactPage() {
       <Nav />
       <main>
         {/* Hero */}
-        <PageHero eyebrow="Book a 30-minute call" title="Tell us where your data lives. Get a quote.">
+        <PageHero eyebrow="Book a 30-minute call" title="Tell us what you need built. Get a quote.">
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-2">
-            Tell us where your data lives, the systems your team runs, and the reporting you need.
-            You get a senior point of view and a quote, starting with a short call, at no cost and no
-            obligation.
+            Tell us the system you need and how your team works today. You get a
+            senior point of view and a fixed quote, starting with a short call, at
+            no cost and no obligation.
           </p>
           <div className="mt-7 flex flex-wrap gap-2">
             {heroChips.map((chip) => (
@@ -60,9 +60,9 @@ export default function ContactPage() {
                   Tell us about your project
                 </h2>
                 <p className="mt-2 text-[15px] leading-relaxed text-ink-2">
-                  Tell us where your data lives, the systems you run (ERP, CRM, line-of-business),
-                  and what your team needs to see. A few details are enough to prepare a useful first
-                  conversation.
+                  Tell us the system you need, the tools you run today, and how
+                  your team works. A few details are enough to prepare a useful
+                  first conversation.
                 </p>
                 <div className="mt-7">
                   <ContactForm theme="light" idPrefix="contact" />
