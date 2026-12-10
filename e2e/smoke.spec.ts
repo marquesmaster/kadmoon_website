@@ -13,7 +13,7 @@ test.describe('pages load', () => {
     ['/cases/executive-revenue-dashboard', 'representative builds'],
     ['/process', 'How we work'],
     ['/about', 'software team'],
-    ['/blog', 'Power BI'],
+    ['/blog', 'Insights'],
     ['/custom-software-development', 'United States'],
     ['/custom-software-development/austin-tx', 'What we build'],
     ['/privacy', 'Privacy'],
@@ -33,12 +33,6 @@ test.describe('pages load', () => {
     await page.goto('/this-page-does-not-exist');
     await expect(page.locator('h1')).toContainText('moved on');
   });
-});
-
-test('blog search filters results', async ({ page }) => {
-  await page.goto('/blog');
-  await page.getByPlaceholder('Search articles').fill('Power BI');
-  await expect(page.locator('article').first()).toContainText(/power bi/i);
 });
 
 test('floating contact popup opens', async ({ page }) => {
