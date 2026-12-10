@@ -12,7 +12,7 @@ test.describe('pages load', () => {
     ['/cases', 'finance and operations'],
     ['/cases/executive-revenue-dashboard', 'Power BI'],
     ['/process', 'How we work'],
-    ['/about', 'Power BI'],
+    ['/about', 'software team'],
     ['/blog', 'Power BI'],
     ['/custom-software-development', 'United States'],
     ['/custom-software-development/austin-tx', 'Power BI'],
