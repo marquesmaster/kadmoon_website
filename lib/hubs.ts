@@ -12,6 +12,7 @@ const CRM: HubLink = { label: 'Custom CRM', href: '/services/crm' };
 const ERP: HubLink = { label: 'Custom ERP', href: '/services/erp' };
 const TOOLS: HubLink = { label: 'Management & internal tools', href: '/services/management-tools' };
 const WEB: HubLink = { label: 'Websites & web apps', href: '/services/websites' };
+const PROJECTS: HubLink = { label: 'Project & delivery platforms', href: '/services/project-platforms' };
 
 // Categories not listed here fall back to the general what-we-build hub below.
 const byCategory: Record<string, HubLink[]> = {
@@ -19,6 +20,7 @@ const byCategory: Record<string, HubLink[]> = {
   'ERP': [ERP, WHAT_WE_BUILD, PRICING],
   'Internal Tools': [TOOLS, WHAT_WE_BUILD, PRICING],
   'Websites': [WEB, WHAT_WE_BUILD, PRICING],
+  'Project Platforms': [PROJECTS, WHAT_WE_BUILD, PRICING],
   'AI in Development': [WHAT_WE_BUILD, PROCESS, PRICING],
   'Custom Software': [WHAT_WE_BUILD, PRICING, PROCESS],
 };

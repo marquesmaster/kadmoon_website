@@ -23,6 +23,11 @@ const pages: IndexItem[] = [
   { type: 'Insights', title: 'Custom ERP vs off-the-shelf', href: '/blog/custom-erp-vs-off-the-shelf', text: 'custom erp vs off the shelf operations finance inventory build your own', desc: 'When it is worth building your own' },
   { type: 'Insights', title: 'Advanced AI in software delivery', href: '/blog/ai-in-custom-software-delivery', text: 'ai software development advanced ai speeds up delivery quality senior review', desc: 'Speed without lowering quality' },
   { type: 'Insights', title: 'Fixed scope, fixed price software', href: '/blog/fixed-scope-fixed-price-software', text: 'fixed scope fixed price software development hourly billing risk scope', desc: 'How the model works' },
+  { type: 'Insights', title: 'Replace a spreadsheet with an internal tool', href: '/blog/replace-spreadsheets-with-internal-tools', text: 'internal tools development replace spreadsheet admin panel workflow automation', desc: 'When a spreadsheet becomes a liability' },
+  { type: 'Insights', title: 'What makes a business website convert', href: '/blog/what-makes-a-business-website-convert', text: 'custom website development conversion load speed template vs custom', desc: 'What converts and what slows it down' },
+  { type: 'Insights', title: 'Delivery platform vs project tool', href: '/blog/delivery-platform-vs-project-tool', text: 'project delivery platform custom project tool client portal time cost margin', desc: 'When to build your own' },
+  { type: 'Insights', title: 'Migrating off a legacy system', href: '/blog/migrating-off-a-legacy-system', text: 'legacy system migration data migration cutover staged replace old system', desc: 'Without stopping the business' },
+  { type: 'Insights', title: 'Who owns the code, and why it matters', href: '/blog/who-owns-the-code-and-why-it-matters', text: 'software code ownership vendor lock-in intellectual property handover source code', desc: 'Ownership and lock-in' },
   { type: 'Pages', title: 'Contact', href: '/contact', text: 'contact book a 30-minute call quote project', desc: 'Book a 30-minute call' },
 ];
 
