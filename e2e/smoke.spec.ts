@@ -132,6 +132,11 @@ test('service page links to related articles', async ({ page }) => {
   await expect(page.getByTestId('service-articles').locator('a')).toHaveCount(3);
 });
 
+test('pricing page lists the price drivers', async ({ page }) => {
+  await page.goto('/pricing');
+  await expect(page.getByTestId('price-drivers').locator('h3')).toHaveCount(4);
+});
+
 test('overview PDF is served', async ({ request }) => {
   const res = await request.get('/kadmoon-overview.pdf');
   expect(res.status()).toBe(200);
