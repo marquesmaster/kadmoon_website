@@ -1,34 +1,265 @@
-import { Nav } from '@/components/Nav';
-import { Hero } from '@/components/sections/Hero';
-import {
-  ProofStats,
-  WhatWeBuild,
-  DeliveryMethod,
-  SeniorEdge,
-  HomeFaq,
-  HomeCta,
-} from '@/components/sections/home';
-import { Contact } from '@/components/sections/Contact';
-import { Footer } from '@/components/sections/Footer';
+import Link from 'next/link';
+import { cta, faqs } from '@/lib/content';
+import { Ld } from '@/components/JsonLd';
+import { Button, Card, Container, Eyebrow, Heading, Lead, Panel, Section } from '@/components/ui';
+import { CtaBand, Faq, MethodSteps, ServiceGrid, StatsBand, WorkedWith } from '@/components/sections';
 
-// Kadmoon home: a premium US custom-software company (software on demand).
-// Dark confident hero, proof, the systems we build, our delivery method, the
-// senior-team edge, and a booking CTA.
+const pillars = [
+  {
+    figure: '$15k to $100k',
+    label: 'Fixed scope, fixed price',
+    body: 'A clear build and a clear number, agreed in writing before any work starts. A change outside the scope is priced separately and decided by you.',
+  },
+  {
+    figure: '2 months',
+    label: 'Maximum delivery time',
+    body: 'Every build starts from a proven base, roughly half already built, and is tailored to how your business works. That is how a complete system ships in weeks.',
+  },
+  {
+    figure: '100%',
+    label: 'Of the code is yours',
+    body: 'The system is launched in your own environment, documented, and handed over. No lock-in and no required subscription.',
+  },
+];
+
+const microsoft = ['SharePoint', 'Power Apps', 'Power Automate', 'Microsoft 365', 'Microsoft Teams'];
+
 export default function HomePage() {
   return (
     <>
-      <Nav onDark />
-      <main>
-        <Hero />
-        <ProofStats />
-        <WhatWeBuild />
-        <DeliveryMethod />
-        <SeniorEdge />
-        <HomeFaq />
-        <HomeCta />
-        <Contact />
-      </main>
-      <Footer />
+      <Ld
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: faqs.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        }}
+      />
+
+      {/* Hero */}
+      <section className="relative overflow-hidden border-b border-line">
+        <div className="pointer-events-none absolute inset-0 bg-dots opacity-60" aria-hidden />
+        <div className="pointer-events-none absolute inset-0 glow-hero" aria-hidden />
+        <Container className="relative pb-20 pt-20 md:pb-28 md:pt-32">
+          <div className="flex flex-wrap gap-3">
+            <span className="inline-flex items-center gap-3 rounded-full border border-white/20 py-1.5 pl-1.5 pr-4 text-[14px] text-white/85">
+              <span className="rounded-full bg-accent px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-white">
+                Fixed price
+              </span>
+              From $15,000 to $100,000, agreed before we start
+            </span>
+            <Link
+              href="/services/microsoft-solutions"
+              className="inline-flex items-center gap-2 rounded-full border border-white/20 px-4 py-1.5 text-[14px] text-white/85 transition-colors hover:border-white/50"
+            >
+              SharePoint, Power Apps and Power Automate builds
+              <span aria-hidden>→</span>
+            </Link>
+          </div>
+
+          <Heading as="h1" size="xl" className="mt-8 max-w-5xl">
+            Custom software, built to run your business,
+          </Heading>
+          <p className="mt-4 max-w-3xl text-[clamp(1.6rem,3vw,2.6rem)] font-light leading-[1.1] tracking-[-0.03em] text-accent-soft">
+            delivered in up to two months at a fixed price.
+          </p>
+          <Lead className="mt-8 max-w-2xl">
+            A senior team ships complete CRM, ERP, internal tools and web systems. Advanced AI does
+            the heavy lifting and a senior engineer reviews every step. You own the code.
+          </Lead>
+
+          <div className="mt-10 flex flex-wrap gap-4">
+            <Button href={cta.href}>{cta.label}</Button>
+            <Button href="/services" variant="ghost">
+              See what we build
+            </Button>
+          </div>
+
+          <ul className="mt-10 flex flex-wrap gap-2.5">
+            {['20,000+ hours of software delivered', '$100M+ in projects shipped', '70+ clients'].map((t) => (
+              <li key={t} className="rounded-md border border-white/15 px-3 py-1.5 text-[14px] font-light text-white/70">
+                {t}
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
+      <WorkedWith />
+
+      {/* The offer */}
+      <Section>
+        <Eyebrow>Why Kadmoon</Eyebrow>
+        <Heading size="lg" emphasis="Here is what you get in writing." className="mt-5 max-w-4xl">
+          Most custom software is slow and open-ended.
+        </Heading>
+
+        <Panel className="mt-14 px-7 py-12 md:px-14 md:py-16">
+          <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+            <div>
+              <span className="rounded-md bg-accent/25 px-2.5 py-1 text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">
+                The offer
+              </span>
+              <Heading size="md" emphasis="not a prototype." className="mt-6">
+                A complete, production-grade system,
+              </Heading>
+              <p className="mt-6 max-w-xl text-[18px] font-light leading-relaxed text-muted">
+                We agree the scope and the price first. Then a senior team builds the system on a
+                proven base, shows you working software every week, and launches it in your
+                environment.
+              </p>
+              <dl className="mt-9 grid gap-6 border-t border-line pt-7 sm:grid-cols-3">
+                {[
+                  ['Scope', 'agreed and fixed before the build'],
+                  ['Price', 'one number, no hourly billing'],
+                  ['Ownership', 'code and documentation handed over'],
+                ].map(([k, v]) => (
+                  <div key={k}>
+                    <dt className="text-[17px] text-white">{k}</dt>
+                    <dd className="mt-1 text-[15px] font-light leading-snug text-muted">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+
+            {/* How a build is composed: proven base plus tailoring. */}
+            <div className="rounded-3xl border border-line bg-base/70 p-7">
+              <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-dim">
+                How a build is composed
+              </p>
+              <div className="mt-6 flex h-14 overflow-hidden rounded-xl text-[14px]">
+                <div className="flex w-1/2 items-center bg-white/10 px-4 text-white">Proven base</div>
+                <div className="flex w-1/2 items-center bg-accent px-4 text-white">Tailored to you</div>
+              </div>
+              <ul className="mt-6 space-y-4 text-[16px] font-light leading-snug text-muted">
+                <li>
+                  <span className="text-white">Proven base, roughly half of the build.</span> The
+                  foundations a business system needs, already built.
+                </li>
+                <li>
+                  <span className="text-white">Tailored work.</span> Your processes, screens,
+                  integrations, data migration, and design.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </Panel>
+
+        <div className="mt-6 grid gap-4 md:grid-cols-3">
+          {pillars.map((p) => (
+            <Card key={p.label} className="border-t-2 border-t-accent">
+              <p className="text-5xl font-extralight tracking-[-0.04em] text-accent-soft">{p.figure}</p>
+              <h3 className="mt-5 text-xl font-normal text-white">{p.label}</h3>
+              <p className="mt-3 text-[16px] font-light leading-relaxed text-muted">{p.body}</p>
+            </Card>
+          ))}
+        </div>
+      </Section>
+
+      {/* Numbers */}
+      <Section tone="surface">
+        <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
+          <div>
+            <Eyebrow>Track record</Eyebrow>
+            <Heading size="lg" emphasis="who have delivered at scale." className="mt-5">
+              Numbers from specialists
+            </Heading>
+          </div>
+          <Lead>
+            A dedicated team of senior specialists, each with 10+ years in IT. The people who scope
+            your build are the people who ship it.
+          </Lead>
+        </div>
+        <div className="mt-14">
+          <StatsBand />
+        </div>
+      </Section>
+
+      {/* Method */}
+      <Section id="method">
+        <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
+          <div>
+            <Eyebrow>Delivery method</Eyebrow>
+            <Heading size="lg" emphasis="with a gate at each one." className="mt-5">
+              Four phases, from first call to launch,
+            </Heading>
+          </div>
+          <Lead>
+            AI does the heavy lifting. Senior engineers review every step. You decide what moves
+            forward at each gate.
+          </Lead>
+        </div>
+        <div className="mt-16">
+          <MethodSteps />
+        </div>
+        <Link href="/method" className="mt-12 inline-block text-[17px] text-accent-soft underline underline-offset-4">
+          See the full method and the gates →
+        </Link>
+      </Section>
+
+      {/* Services */}
+      <Section tone="surface">
+        <Eyebrow>What we build</Eyebrow>
+        <Heading size="lg" emphasis="your business runs on." className="mt-5 max-w-3xl">
+          The systems
+        </Heading>
+        <div className="mt-14">
+          <ServiceGrid />
+        </div>
+      </Section>
+
+      {/* Microsoft */}
+      <Section>
+        <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
+          <div>
+            <Eyebrow>Microsoft solutions</Eyebrow>
+            <Heading size="lg" emphasis="you already run." className="mt-5">
+              Software on the Microsoft stack
+            </Heading>
+            <Lead className="mt-7">
+              When your company already works in Microsoft 365, we build the process inside it:
+              SharePoint for documents and data, Power Apps for forms and apps, Power Automate for
+              approvals and integrations. Where those tools reach their limit, we write custom code.
+            </Lead>
+            <div className="mt-9">
+              <Button href="/services/microsoft-solutions" variant="ghost">
+                See Microsoft solutions
+              </Button>
+            </div>
+          </div>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {microsoft.map((m, i) => (
+              <li
+                key={m}
+                className={`flex items-center gap-4 rounded-full border border-line bg-surface py-3 pl-3 pr-6 ${i === 0 ? 'sm:col-span-2' : ''}`}
+              >
+                <span className="grid h-11 w-11 place-items-center rounded-full bg-raised text-[12px] font-medium text-accent-soft">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <span className="text-xl font-light text-white">{m}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Section>
+
+      {/* FAQ */}
+      <Section tone="surface">
+        <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+          <div>
+            <Eyebrow>Questions</Eyebrow>
+            <Heading size="md" emphasis="before you call." className="mt-5">
+              Direct answers
+            </Heading>
+          </div>
+          <Faq />
+        </div>
+      </Section>
+
+      <CtaBand />
     </>
   );
 }

@@ -1,0 +1,178 @@
+import Link from 'next/link';
+import type { ReactNode } from 'react';
+import { cta, faqs as defaultFaqs, method, stats, workedWith } from '@/lib/content';
+import { services } from '@/lib/services';
+import { Button, Container, Eyebrow, Heading, Lead, Panel, Section } from './ui';
+
+/** Top of every inner page. */
+export function PageHero({
+  eyebrow,
+  title,
+  emphasis,
+  lead,
+  children,
+}: {
+  eyebrow: string;
+  title: ReactNode;
+  emphasis?: ReactNode;
+  lead: ReactNode;
+  children?: ReactNode;
+}) {
+  return (
+    <section className="relative overflow-hidden border-b border-line">
+      <div className="pointer-events-none absolute inset-0 bg-dots opacity-60" aria-hidden />
+      <div className="pointer-events-none absolute inset-0 glow-hero" aria-hidden />
+      <Container className="relative py-20 md:py-28">
+        <Eyebrow>{eyebrow}</Eyebrow>
+        <Heading as="h1" size="lg" emphasis={emphasis} className="mt-5 max-w-4xl">
+          {title}
+        </Heading>
+        <Lead className="mt-7 max-w-2xl">{lead}</Lead>
+        {children ? <div className="mt-9 flex flex-wrap gap-4">{children}</div> : null}
+      </Container>
+    </section>
+  );
+}
+
+export function StatsBand() {
+  return (
+    <div className="grid overflow-hidden rounded-3xl border border-line sm:grid-cols-2 lg:grid-cols-4">
+      {stats.map((s, i) => (
+        <div
+          key={s.label}
+          className="border-line p-7 max-lg:border-b sm:max-lg:odd:border-r lg:border-r lg:last:border-r-0 md:p-8"
+        >
+          <p className={`text-6xl font-extralight tracking-[-0.05em] ${i === 2 ? 'text-accent-soft' : 'text-white'}`}>
+            {s.value}
+          </p>
+          <p className="mt-4 text-[18px] text-white">{s.label}</p>
+          <p className="mt-1.5 text-[15px] font-light leading-snug text-muted">{s.note}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/** The four delivery phases as a numbered line. */
+export function MethodSteps({ showGate = false }: { showGate?: boolean }) {
+  return (
+    <ol className="grid gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-0">
+      {method.map((m, i) => (
+        <li key={m.n} className="relative lg:pr-8">
+          <div className="flex items-center">
+            <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full border border-white/70 text-[17px] text-white">
+              {m.n}
+            </span>
+            {i < method.length - 1 ? (
+              <span className="ml-0 hidden h-px flex-1 bg-gradient-to-r from-accent to-accent/20 lg:block" aria-hidden />
+            ) : null}
+          </div>
+          <h3 className="mt-6 text-2xl font-normal tracking-tight text-white">{m.name}</h3>
+          <p className="mt-3 text-[16px] font-light leading-relaxed text-muted">{m.body}</p>
+          {showGate ? (
+            <p className="mt-4 border-l-2 border-accent pl-3 text-[15px] text-white">
+              <span className="text-accent-soft">Gate: </span>
+              {m.gate}
+            </p>
+          ) : null}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+export function ServiceGrid() {
+  return (
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {services.map((s, i) => (
+        <Link
+          key={s.slug}
+          href={`/services/${s.slug}`}
+          className="group flex min-h-[230px] flex-col justify-between rounded-3xl border border-line bg-surface p-7 transition-colors hover:border-accent/60 hover:bg-raised"
+        >
+          <div>
+            <p className="text-[13px] text-dim">{String(i + 1).padStart(2, '0')}</p>
+            <h3 className="mt-3 text-2xl font-normal tracking-tight text-white">{s.name}</h3>
+            <p className="mt-2 text-[16px] font-light leading-snug text-muted">{s.short}</p>
+          </div>
+          <span className="mt-6 grid h-11 w-11 place-items-center self-end rounded-full bg-white/10 text-white transition-colors group-hover:bg-accent">
+            <svg width="18" height="12" viewBox="0 0 22 12" fill="none" aria-hidden>
+              <path d="M0 6h20M15 1l5 5-5 5" stroke="currentColor" strokeWidth="1.5" />
+            </svg>
+          </span>
+        </Link>
+      ))}
+    </div>
+  );
+}
+
+export function WorkedWith() {
+  const row = [...workedWith, ...workedWith];
+  return (
+    <div className="border-b border-line py-10">
+      <Container>
+        <p className="text-[17px] font-light text-muted">
+          Organizations our specialists have delivered software for
+        </p>
+      </Container>
+      <div className="fade-x mt-6 overflow-hidden" aria-hidden>
+        <div className="flex w-max animate-marquee gap-14 pr-14">
+          {row.map((name, i) => (
+            <span key={`${name}-${i}`} className="whitespace-nowrap text-2xl font-light tracking-tight text-white/45">
+              {name}
+            </span>
+          ))}
+        </div>
+      </div>
+      <p className="sr-only">{workedWith.join(', ')}</p>
+    </div>
+  );
+}
+
+export function Faq({ items = defaultFaqs }: { items?: { q: string; a: string }[] }) {
+  return (
+    <div className="divide-y divide-line border-y border-line">
+      {items.map((f) => (
+        <details key={f.q} className="group">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-6 text-xl font-light text-white [&::-webkit-details-marker]:hidden">
+            {f.q}
+            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-white/20 text-accent-soft transition-transform group-open:rotate-45">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden>
+                <path d="M6 0v12M0 6h12" stroke="currentColor" strokeWidth="1.4" />
+              </svg>
+            </span>
+          </summary>
+          <p className="max-w-3xl pb-7 text-[17px] font-light leading-relaxed text-muted">{f.a}</p>
+        </details>
+      ))}
+    </div>
+  );
+}
+
+/** Closing call to action, used at the end of every page. */
+export function CtaBand({
+  title = 'Have a system that needs building?',
+  emphasis = 'Get a scoped plan and a fixed quote.',
+  body = 'Tell us what you need built. Within one business day you get a scoped plan and a fixed quote, with no obligation.',
+}: {
+  title?: string;
+  emphasis?: string;
+  body?: string;
+}) {
+  return (
+    <Section>
+      <Panel className="px-7 py-14 md:px-16 md:py-20">
+        <Heading size="lg" emphasis={emphasis} className="max-w-3xl">
+          {title}
+        </Heading>
+        <Lead className="mt-6 max-w-2xl">{body}</Lead>
+        <div className="mt-9 flex flex-wrap gap-4">
+          <Button href={cta.href}>{cta.label}</Button>
+          <Button href="/contact" variant="ghost">
+            Send a project brief
+          </Button>
+        </div>
+      </Panel>
+    </Section>
+  );
+}

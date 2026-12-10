@@ -4,55 +4,25 @@ import localFont from 'next/font/local';
 import './globals.css';
 import { siteConfig } from '@/lib/site';
 import { JsonLd } from '@/components/JsonLd';
-import { FloatingContact } from '@/components/FloatingContact';
-import { ScrollProgress } from '@/components/ScrollProgress';
 import { CookieConsent } from '@/components/CookieConsent';
 import { Analytics } from '@/components/Analytics';
-import { SearchOverlay } from '@/components/SearchOverlay';
+import { Header } from '@/components/Header';
+import { Footer } from '@/components/Footer';
 
-// Kadmoon trade-software identity: Space Grotesk for display (technical,
-// geometric), Inter for body, JetBrains Mono for data/eyebrows.
-//
-// Self-hosted (latin woff2 in ./fonts) via next/font/local, so the build has
-// no network dependency on Google Fonts. This removes a class of CI and
-// production build flakes where next/font/google could not fetch at build time.
-const display = localFont({
-  variable: '--font-display',
-  display: 'swap',
-  fallback: ['system-ui', 'sans-serif'],
-  src: [
-    { path: './fonts/spacegrotesk-500.woff2', weight: '500', style: 'normal' },
-    { path: './fonts/spacegrotesk-600.woff2', weight: '600', style: 'normal' },
-    { path: './fonts/spacegrotesk-700.woff2', weight: '700', style: 'normal' },
-  ],
-});
-
+// One self-hosted variable family (Outfit, OFL) for display and body. Loaded
+// with next/font/local so the build never fetches Google Fonts.
 const sans = localFont({
   variable: '--font-sans',
   display: 'swap',
   fallback: ['system-ui', 'sans-serif'],
-  src: [
-    { path: './fonts/inter-400.woff2', weight: '400', style: 'normal' },
-    { path: './fonts/inter-500.woff2', weight: '500', style: 'normal' },
-    { path: './fonts/inter-600.woff2', weight: '600', style: 'normal' },
-  ],
-});
-
-const mono = localFont({
-  variable: '--font-mono',
-  display: 'swap',
-  fallback: ['ui-monospace', 'monospace'],
-  src: [
-    { path: './fonts/jetbrainsmono-400.woff2', weight: '400', style: 'normal' },
-    { path: './fonts/jetbrainsmono-500.woff2', weight: '500', style: 'normal' },
-  ],
+  src: [{ path: './fonts/outfit-variable.woff2', weight: '100 900', style: 'normal' }],
 });
 
 export const viewport: Viewport = {
-  themeColor: '#2E1065',
+  themeColor: '#0A0E1D',
   width: 'device-width',
   initialScale: 1,
-  colorScheme: 'light',
+  colorScheme: 'dark',
 };
 
 export const metadata: Metadata = {
@@ -69,7 +39,6 @@ export const metadata: Metadata = {
   alternates: {
     canonical: siteConfig.url,
     languages: { 'en-US': siteConfig.url, 'x-default': siteConfig.url },
-    types: { 'application/rss+xml': `${siteConfig.url}/feed.xml` },
   },
   openGraph: {
     type: 'website',
@@ -116,7 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en-US"
-      className={`${display.variable} ${sans.variable} ${mono.variable}`}
+      className={sans.variable}
     >
       <head>
         {/* Google Consent Mode: deny all until the user accepts (see the
@@ -144,7 +113,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           </Script>
         )}
       </head>
-      <body className="min-h-screen bg-paper font-sans text-ink antialiased">
+      <body className="min-h-screen bg-base font-sans text-white antialiased">
         {siteConfig.gtmId && (
           <noscript>
             <iframe
@@ -156,19 +125,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             />
           </noscript>
         )}
-        <ScrollProgress />
         <JsonLd />
         <a
-          href="#top"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-navy focus:px-4 focus:py-2 focus:text-sm focus:text-white"
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-accent focus:px-4 focus:py-2 focus:text-sm focus:text-white"
         >
           Skip to content
         </a>
-        {children}
-
-        <FloatingContact />
+        <Header />
+        <main id="main">{children}</main>
+        <Footer />
         <CookieConsent />
-        <SearchOverlay />
         <Analytics />
       </body>
     </html>

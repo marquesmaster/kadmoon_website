@@ -16,12 +16,10 @@ location, cost structure, "low cost", or any affiliate or group** (no Brazil, no
 Fynx). Advanced AI is part of how the team works every day, said plainly as a
 capability that makes speed meet quality.
 
-> The repositioning from the old "Power BI + Microsoft Fabric for finance"
-> identity to the custom-software company above is complete. Every served page is
-> custom-software. The legacy BI pages, section components and `lib/content.ts`
-> data have been deleted, and `app/`, `components/` and `lib/` carry no Power BI,
-> Fabric or Fynx references. Keep it that way: do not reintroduce BI framing or
-> the old exports. Old BI URLs still resolve through redirects in `next.config.js`.
+> The site was rebuilt from scratch (owner's decision): new design, new pages,
+> no blog. The previous site's pages, components, 315 blog articles and BI-era
+> redirects were deleted. Old URLs are redirected to the closest new page in
+> `next.config.js`. Only the deploy setup and the contact backend were kept.
 
 Stack: Next.js 14 (App Router) + TypeScript + Tailwind, statically generated,
 deployed via Docker on a Hostinger VPS.
@@ -43,9 +41,13 @@ deployed via Docker on a Hostinger VPS.
   (the people who scope the build ship it), **advanced AI as part of the daily
   work** (AI does the heavy lifting, senior engineers review every step), and a
   clear delivery method with a gate at every step.
+- **Microsoft solutions are one service line** (owner's decision): business
+  software built on SharePoint, Power Apps, Power Automate and Microsoft 365, in
+  the client's tenant, with custom code where the platform reaches its limit.
+  Kadmoon stays a custom-software company; Microsoft is a line, not the
+  identity. Do not claim a Microsoft partner tier or certification.
 - **No BI positioning.** Do not frame Kadmoon as Power BI, Microsoft Fabric, or a
-  finance/FP&A analytics shop. Dashboards/analytics can be one thing a built
-  system includes, never the company's identity or a headline.
+  finance/FP&A analytics shop.
 - Primary CTA everywhere is **"Book a 30-minute call"**, pointing to
   `siteConfig.bookingUrl` (the owner's Microsoft Bookings URL), not `/contact`.
   `/contact` is the secondary route.
@@ -73,73 +75,54 @@ deployed via Docker on a Hostinger VPS.
 - Apply the humanizer style: **no em/en dashes**, no rule-of-three padding, no
   hype or buzzwords, plain professional English.
 
-## Where content lives (data-driven)
+## Where content lives
 
-- `lib/content.ts` — nav menu (`navMenu`/`nav`), `footer`, `contact`,
-  `groupCompanies` (intentionally empty), and the `testimonials`/`clientLogos`
-  data (render only when populated; the owner-approved "worked with" logos live
-  here). The old BI page data has been removed, not just unused.
-- `lib/products.ts` — the what-we-build product pages (CRM, ERP, management
-  tools, project platforms, websites), rendered by `app/services/[slug]`.
-- `components/sections/Hero.tsx` and `components/sections/home.tsx` — the custom
-  software home (hero, proof stats, what we build, delivery method, the edge, the
-  CTA). Copy is hardcoded here, not in `lib/content.ts`.
-- `lib/site.ts` — `siteConfig` (title, description, keywords, `bookingUrl`,
-  contact email). Already set to the custom-software positioning.
-- `content/blog/*.md` — blog articles (frontmatter + markdown), rendered by
-  `app/blog/[slug]`; `lib/blog.ts` parses them and `lib/hubs.ts` maps each
-  category to its "Related resources" links. `/cases` is a self-contained page of
-  representative builds (not based on specific clients); there is no `lib/cases`
-  or docs hub any more.
-- `internal/scopes/*.md` — internal delivery playbooks; **never served or linked
+- `lib/site.ts`: `siteConfig` (title, description, `bookingUrl`, contact email).
+- `lib/content.ts`: navigation, the owner-attested `stats`, the four `method`
+  phases and their gates, pricing `packages`, `faqs`, the owner-approved
+  `workedWith` list, and the contact form options.
+- `lib/services.ts`: the six service lines (CRM, ERP, internal tools, project
+  platforms, websites and web apps, Microsoft solutions), rendered by
+  `app/services/[slug]`.
+- `components/ui.tsx`: primitives (Container, Section, Heading, Button, Card,
+  Panel). `components/sections.tsx`: shared sections (PageHero, StatsBand,
+  MethodSteps, ServiceGrid, WorkedWith, Faq, CtaBand).
+- Pages: `/`, `/services`, `/services/<slug>`, `/method`, `/pricing`, `/about`,
+  `/contact`, `/privacy`, `/terms`. The header and footer live in
+  `app/layout.tsx`. `app/sitemap.ts` lists the routes.
+- Backend kept from the previous site: `app/api/contact`, `lib/mailer.ts`,
+  `lib/rate-limit.ts`, `lib/suite-intake.ts`, `lib/prisma.ts`, `prisma/`.
+- `internal/scopes/*.md`: internal delivery playbooks, **never served or linked
   from the site.**
-- Global search index: `app/search-index.json/route.ts` (static), overlay in
-  `components/SearchOverlay.tsx`. Update it as pages change.
 
-## Blog content & SEO (DataForSEO)
+## Blog and SEO (DataForSEO)
 
-Articles live in `content/blog/*.md`. Each needs frontmatter: `title`,
-`description`, `category`, `primaryKeyword`, `tags`, `takeaways` (list), `faqs`
-(list of `{q, a}`), then the markdown body. Categories map to internal-link hubs
-in `lib/hubs.ts` (`CRM`, `ERP`, `Internal Tools`, `Websites`, `Project
-Platforms`, `AI in Development`, `Custom Software`). Link each article to the
-relevant `/services/<slug>`, `/pricing`, `/process` and `/contact` pages. The search
-index (`app/search-index.json/route.ts`) and the sitemap pick new articles up
-automatically from `content/blog`, so no manual entry is needed. The
-`e2e/smoke.spec.ts` suite asserts a sample of article routes; keep those in sync
-if a sampled article is renamed or removed.
-
-**Keyword research is mandatory and uses the DataForSEO API.** Before writing an
-article, research its keywords with DataForSEO and choose the primary keyword
-from real data (search volume and difficulty), never by guesswork. The
-credential is a Network secret on the environment for host `api.dataforseo.com`;
-a fresh session picks it up (a long-running session may not). Call it with `curl
--u dummy:dummy ...` (the proxy replaces the Authorization header). US market:
-`location_code 2840`, `language_code "en"`. Endpoints:
-`POST /v3/keywords_data/google_ads/search_volume/live` (search volume and
-competition for a list of keywords); the DataForSEO Labs endpoints
-`/v3/dataforseo_labs/google/keyword_ideas/live`, `/keyword_suggestions/live` and
-`/bulk_keyword_difficulty/live` for related keywords and difficulty. Record the
-chosen primary keyword in the frontmatter. The 10 oldest articles were written
-before this rule; revisit their keywords with DataForSEO when convenient.
+There is no blog in the current site. If content returns, **keyword research is
+mandatory and uses the DataForSEO API**: choose each primary keyword from real
+data (search volume and difficulty). The credential is a Network secret on the
+environment for host `api.dataforseo.com`; call it with `curl -u dummy:dummy`
+(the proxy replaces the Authorization header). US market: `location_code 2840`,
+`language_code "en"`. Endpoints: `/v3/keywords_data/google_ads/search_volume/live`
+and the Labs endpoints `/v3/dataforseo_labs/google/keyword_suggestions/live` and
+`/bulk_keyword_difficulty/live`.
 
 ## Design
 
-- Violet palette: CSS variables in `app/globals.css`, mapped in
-  `tailwind.config.ts` (paper/mist/ice/ink/ink-2/ink-3/navy/accent/line). Accent
-  (sole CTA color) is `#6D28D9`; the dark-section token (`navy`) and `themeColor`
-  are `#2E1065` (deep violet). A lighter violet `#8B5CF6` / `#A78BFA` is used for
-  glows, emphasis and accent text on dark sections. **No red and no blue** —
-  violet is the identity (it also differentiates from the red-accented agencies).
-  The new look leads with a dark, confident deep-violet hero and alternating
-  light/dark bands, in the db1 / Pipefy / Netguru reference direction.
-- Fonts are **self-hosted** via `next/font/local` from `app/fonts/*.woff2`
-  (Space Grotesk display, Inter sans, JetBrains Mono mono). **Do not switch to
-  `next/font/google`** — the build-time Google Fonts fetch flakes in CI and on
-  the VPS build.
-- Imagery: premium 3D renders (generated with Meshy.ai) in the violet glass +
-  chrome style, dropped into the hero, the "what we build" cards, and the method
-  band as they become available.
+- **Dark site, in the direction of db1.com.br** (owner's decision). Every
+  section is dark: `base` `#0A0E1D`, `surface` `#10152A`, `raised` `#161C36`
+  (tokens in `tailwind.config.ts`). No light sections.
+- **Accent is red/pink** (owner's decision, replaces the old violet identity):
+  `accent` `#E11D48` for buttons and `accent-soft` `#FF5C7A` for emphasis text
+  and eyebrows. Headings are white with the second part in `accent-soft`.
+- Large light-weight headings (`text-display-*`, `font-light`), rounded panels
+  with a dotted grid and an accent glow (`bg-dots`, `glow-*` in
+  `app/globals.css`), pill buttons, bordered cards.
+- One font family, **self-hosted**: Outfit variable (OFL) in
+  `app/fonts/outfit-variable.woff2`, loaded with `next/font/local`. **Do not
+  switch to `next/font/google`**: the build-time fetch flakes in CI and on the
+  VPS build.
+- The reference site is a direction for layout and tone only. Do not copy its
+  text, images, logo or font.
 
 ## Dev & checks (run before every push)
 
@@ -150,8 +133,8 @@ PW_CHROME=/opt/pw-browsers/chromium npm run test:e2e   # stable symlink; the ver
 ```
 
 - The e2e smoke suite (`e2e/smoke.spec.ts`) asserts specific copy and routes.
-  **Update those assertions when you change home/page copy or add/remove routes**,
-  or CI goes red. The `/` assertion is now "Custom software".
+  **Update those assertions when you change page copy or add/remove routes**,
+  or CI goes red.
 - The build uses a dummy `DATABASE_URL`; the contact route never needs a live DB
   for the smoke tests.
 

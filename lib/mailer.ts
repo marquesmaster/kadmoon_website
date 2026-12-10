@@ -151,13 +151,13 @@ export async function sendProspectAutoReply(lead: Lead): Promise<boolean> {
     `${siteConfig.url}`,
   ].join('\n');
 
-  const html = `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#241640;max-width:560px;line-height:1.55">
+  const html = `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#10152A;max-width:560px;line-height:1.55">
     <p>Hi ${first},</p>
     <p>Thanks for reaching out to Kadmoon. We are a US custom-software company. A senior team ships complete, production-grade systems in weeks, with advanced AI as part of the work: CRM, ERP, operations, internal tools and web, built around how your business runs.</p>
     <p style="margin:26px 0">
-      <a href="${contactUrl}" style="background:#6D28D9;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;display:inline-block">Book a 30-minute call &rarr;</a>
+      <a href="${contactUrl}" style="background:#E11D48;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;display:inline-block">Book a 30-minute call &rarr;</a>
       &nbsp;&nbsp;
-      <a href="${deckUrl}" style="color:#241640;font-weight:600">View the overview (PDF)</a>
+      <a href="${deckUrl}" style="color:#10152A;font-weight:600">View the overview (PDF)</a>
     </p>
     <p>Tell us what ${lead.company} needs built and how your team works today, and we will come back with a clear next step and a fixed quote.</p>
     <p style="margin-top:24px">Talk soon,<br/>The Kadmoon team<br/><a href="${siteConfig.url}" style="color:#5B6470">${siteConfig.url.replace('https://', '')}</a></p>
