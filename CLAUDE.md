@@ -90,6 +90,8 @@ deployed via Docker on a Hostinger VPS.
 - `lib/services.ts`: the six service lines (CRM, ERP, internal tools, project
   platforms, websites and web apps, Microsoft solutions), rendered by
   `app/services/[slug]`.
+- `public/brand/`: logo pack (SVG and PNG) generated from the site logo by
+  `node internal/brand/build.mjs`. Do not edit the files by hand.
 - `lib/solutions.ts`: twelve more service pages rendered by the same template
   (`group: 'solution'`: AI development, software modernization, SaaS and MVP,
   workflow automation, system integration, client portals; `group: 'system'`:
