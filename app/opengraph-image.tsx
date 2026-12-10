@@ -25,7 +25,7 @@ export default function OpengraphImage() {
             Custom software, built to run your business,
           </div>
           <div style={{ display: 'flex', fontSize: 44, color: '#FF5C7A', letterSpacing: '-0.03em', marginTop: 18 }}>
-            delivered in up to two months at a fixed price.
+            delivered in up to two months.
           </div>
         </div>
         <div style={{ display: 'flex', fontSize: 24, color: '#A7AEC6' }}>

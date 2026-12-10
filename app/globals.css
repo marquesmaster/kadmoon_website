@@ -75,3 +75,124 @@ body {
     animation: none;
   }
 }
+
+@layer components {
+  .prose-article h2 {
+    @apply mt-12 scroll-mt-24 text-3xl font-light tracking-tight text-white;
+  }
+  .prose-article h3 {
+    @apply mt-8 text-xl font-normal text-white;
+  }
+  .prose-article p,
+  .prose-article li {
+    @apply mt-5 text-[18px] font-light leading-[1.75] text-muted;
+  }
+  .prose-article ul {
+    @apply mt-3 list-disc pl-6;
+  }
+  .prose-article ol {
+    @apply mt-3 list-decimal pl-6;
+  }
+  .prose-article li {
+    @apply mt-2;
+  }
+  .prose-article a {
+    @apply text-accent-soft underline underline-offset-4;
+  }
+  .prose-article strong {
+    @apply font-medium text-white;
+  }
+  .prose-article {
+    overflow-wrap: break-word;
+  }
+  .prose-article code {
+    overflow-wrap: anywhere;
+    @apply rounded bg-white/10 px-1.5 py-0.5 text-[15px] text-white;
+  }
+  .prose-article pre {
+    @apply mt-6 overflow-x-auto rounded-2xl border border-line bg-surface p-5;
+  }
+  .prose-article pre code {
+    overflow-wrap: normal;
+    @apply bg-transparent p-0;
+  }
+  .prose-article table {
+    @apply mt-6 block w-full overflow-x-auto text-left text-[16px];
+  }
+  .prose-article th {
+    @apply border-b border-white/25 px-3 py-3 font-medium text-white;
+  }
+  .prose-article td {
+    @apply border-b border-line px-3 py-3 align-top font-light text-muted;
+  }
+}
+
+/* ---- Motion: entrance, scroll reveal, hover. Disabled for reduced motion. ---- */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes breathe {
+  0%, 100% { opacity: 0.65; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.12); }
+}
+@keyframes pulse-dot {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 92, 122, 0.55); }
+  60% { box-shadow: 0 0 0 9px rgba(255, 92, 122, 0); }
+}
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@layer utilities {
+  /* Hero entrance, staggered with rise-1..4. */
+  .rise { animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .rise-1 { animation-delay: 0.1s; }
+  .rise-2 { animation-delay: 0.22s; }
+  .rise-3 { animation-delay: 0.34s; }
+  .rise-4 { animation-delay: 0.46s; }
+
+  /* Scroll reveal. Only hidden when JS is running (html.js), so content is
+     always visible without it. */
+  html.js .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+  }
+  html.js .reveal.is-in { opacity: 1; transform: none; }
+
+  .glow-breathe { animation: breathe 7s ease-in-out infinite; transform-origin: 60% 100%; }
+  .pulse-dot { animation: pulse-dot 2s ease-in-out infinite; }
+  .float-y { animation: float-y 6.5s ease-in-out infinite; }
+
+  /* Cards lift on hover. */
+  .lift { transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease; }
+  .lift:hover { transform: translateY(-4px); border-color: rgba(255, 255, 255, 0.28); box-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.8); }
+
+  /* Buttons: lift, arrow slide, and a light sweep on the primary one. */
+  .btn { position: relative; overflow: hidden; transition: transform 0.25s ease, background-color 0.2s ease, border-color 0.2s ease; }
+  .btn:hover { transform: translateY(-3px) scale(1.03); }
+  .btn svg { transition: transform 0.25s ease; }
+  .btn:hover svg { transform: translateX(5px); }
+  .btn-sheen::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.28) 50%, transparent 70%);
+    transform: translateX(-120%);
+    transition: transform 0.6s ease;
+  }
+  .btn-sheen:hover::after { transform: translateX(120%); }
+
+  .animate-marquee:hover { animation-play-state: paused; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise, .glow-breathe, .pulse-dot, .float-y { animation: none !important; }
+  html.js .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .btn:hover, .lift:hover { transform: none !important; }
+  .btn-sheen::after { display: none; }
+}

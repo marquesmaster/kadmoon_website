@@ -8,6 +8,7 @@ import { CookieConsent } from '@/components/CookieConsent';
 import { Analytics } from '@/components/Analytics';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
+import { RevealObserver } from '@/components/Reveal';
 
 // One self-hosted variable family (Outfit, OFL) for display and body. Loaded
 // with next/font/local so the build never fetches Google Fonts.
@@ -90,6 +91,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         {/* Google Consent Mode: deny all until the user accepts (see the
             cookie banner). Must run before GTM loads. */}
+        {/* Marks that JS runs, so scroll-reveal content is only hidden then. */}
+        <Script id="js-flag" strategy="beforeInteractive">
+          {`document.documentElement.classList.add('js');`}
+        </Script>
         <Script id="consent-default" strategy="beforeInteractive">
           {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
@@ -135,6 +140,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <RevealObserver />
         <CookieConsent />
         <Analytics />
       </body>

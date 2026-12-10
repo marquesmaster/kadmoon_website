@@ -56,7 +56,7 @@ export function ContactForm() {
       <div className="flex min-h-[320px] flex-col items-start justify-center" role="status">
         <h3 className="text-3xl font-light tracking-tight text-white">Thanks. Your message is on its way.</h3>
         <p className="mt-4 max-w-md text-[17px] font-light leading-relaxed text-muted">
-          We reply within one business day with a scoped plan and a fixed quote.
+          We reply within one business day with a scoped plan.
         </p>
         <button
           type="button"

@@ -100,10 +100,10 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           <div>
             <Eyebrow>How it is delivered</Eyebrow>
             <Heading size="lg" emphasis="in up to two months." className="mt-5">
-              Fixed scope and fixed price,
+              Fixed scope, delivered
             </Heading>
           </div>
-          <Lead>From $15,000 to $100,000, agreed before we start. You own the result.</Lead>
+          <Lead>Four phases with a gate at each one. You own the result.</Lead>
         </div>
         <div className="mt-16">
           <MethodSteps />

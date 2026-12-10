@@ -1,14 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kadmoon">
-  <defs>
-    <linearGradient id="kadmoon-tile" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7C3AED"/>
-      <stop offset="1" stop-color="#4C1D95"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="15" fill="url(#kadmoon-tile)"/>
+  <rect width="64" height="64" rx="15" fill="#0A0E1D"/>
   <g transform="translate(32 32) scale(1.16) translate(-24.5 -24)">
-    <path d="M20.12 23 27.66 15.8 41.5 42H30.6Z" fill="#ffffff" opacity="0.72"/>
-    <path d="M17 15.6 27.4 6h12.2L17 27.6Z" fill="#ffffff" opacity="0.88"/>
+    <path d="M20.12 23 27.66 15.8 41.5 42H30.6Z" fill="#E11D48"/>
+    <path d="M17 15.6 27.4 6h12.2L17 27.6Z" fill="#FF5C7A"/>
     <rect x="7.5" y="6" width="9.5" height="36" rx="2.2" fill="#ffffff"/>
   </g>
 </svg>

@@ -5,6 +5,9 @@
 import { siteConfig } from './site';
 import { services } from './services';
 
+/** Owner-provided line. Keep the wording. */
+export const since = 'Since 2018, delivering the best professional IT consulting and services.';
+
 export const cta = { label: 'Book a 30-minute call', href: siteConfig.bookingUrl };
 
 export const nav = {
@@ -12,6 +15,7 @@ export const nav = {
   links: [
     { label: 'Method', href: '/method' },
     { label: 'Pricing', href: '/pricing' },
+    { label: 'Blog', href: '/blog' },
     { label: 'About', href: '/about' },
     { label: 'Contact', href: '/contact' },
   ],
@@ -29,8 +33,8 @@ export const method = [
   {
     n: '01',
     name: 'Scope',
-    body: 'We map the system you need, agree the full scope, and fix the price. You get a clear deliverable and a clear number before anything is built.',
-    gate: 'You approve the scope and the fixed price.',
+    body: 'We map the system you need, and agree the full scope. You get a clear deliverable before anything is built.',
+    gate: 'You approve the scope.',
   },
   {
     n: '02',
@@ -108,15 +112,8 @@ export const alwaysIncluded = [
   'You own everything, with no lock-in and no required subscription',
 ];
 
+/** General questions, shown on the home page. Price questions live in pricingFaqs. */
 export const faqs = [
-  {
-    q: 'How much will my project cost?',
-    a: 'We price by the size of the build, in four packages that start at $15,000 for a complete website, then $20,000, $45,000 and $75,000 for systems, up to $100,000 for the largest builds. We agree the scope and the number before any work starts.',
-  },
-  {
-    q: 'Is the price really fixed?',
-    a: 'Yes. We agree the full scope and the price up front. If you later want something outside that scope, it is a separately priced change that you decide on.',
-  },
   {
     q: 'How fast can you deliver?',
     a: 'Complete, production-grade systems in up to two months. We start from a proven base, roughly half already built, and tailor it to how your business works.',
@@ -130,8 +127,36 @@ export const faqs = [
     a: 'Advanced AI does the heavy lifting on the proven base, and a senior specialist with 10+ years in IT reviews every step and is accountable for it.',
   },
   {
+    q: 'What happens if we need something outside the agreed scope?',
+    a: 'It is handled as a separate change. We describe it, you decide whether to include it, and the agreed scope continues unchanged in the meantime.',
+  },
+  {
     q: 'Do you build on Microsoft 365, SharePoint and the Power Platform?',
     a: 'Yes. When your company already runs on Microsoft 365, we build on SharePoint, Power Apps and Power Automate, and we write custom code where those tools reach their limit.',
+  },
+  {
+    q: 'What if I am not sure what I need yet?',
+    a: 'Book a 30-minute call and we help you shape it. Within one business day you get a scoped plan, with no obligation.',
+  },
+];
+
+/** Shown only on /pricing. */
+export const pricingFaqs = [
+  {
+    q: 'How much will my project cost?',
+    a: 'We price by the size of the build, in four packages that start at $15,000 for a complete website, then $20,000, $45,000 and $75,000 for systems, up to $100,000 for the largest builds. We agree the scope and the number before any work starts.',
+  },
+  {
+    q: 'Is the price really fixed?',
+    a: 'Yes. We agree the full scope and the price up front. If you later want something outside that scope, it is a separately priced change that you decide on.',
+  },
+  {
+    q: 'What affects the price?',
+    a: 'How much we build, how many systems it integrates with, whether data has to be migrated from an old tool, and how custom the design is. We walk through all of this on the call and put it in writing.',
+  },
+  {
+    q: 'Do we own it, and is there an ongoing cost?',
+    a: 'You own the code and the system, in your own environment. There is no required subscription. Support and retainer arrangements after launch are optional.',
   },
   {
     q: 'What if I am not sure what I need yet?',

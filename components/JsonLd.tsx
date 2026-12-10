@@ -61,7 +61,6 @@ export function JsonLd() {
     email: siteConfig.email,
     image: `${siteConfig.url}/opengraph-image`,
     description: siteConfig.description,
-    priceRange: '$15,000 to $100,000',
     ...phone,
     ...founding,
     address,

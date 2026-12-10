@@ -16,9 +16,8 @@ location, cost structure, "low cost", or any affiliate or group** (no Brazil, no
 Fynx). Advanced AI is part of how the team works every day, said plainly as a
 capability that makes speed meet quality.
 
-> The site was rebuilt from scratch (owner's decision): new design, new pages,
-> no blog. The previous site's pages, components, 315 blog articles and BI-era
-> redirects were deleted. Old URLs are redirected to the closest new page in
+> The site was rebuilt from scratch (owner's decision): new design and new pages.
+> The blog was then restored in the new design. Old URLs are redirected to the closest new page in
 > `next.config.js`. Only the deploy setup and the contact backend were kept.
 
 Stack: Next.js 14 (App Router) + TypeScript + Tailwind, statically generated,
@@ -48,6 +47,10 @@ deployed via Docker on a Hostinger VPS.
   identity. Do not claim a Microsoft partner tier or certification.
 - **No BI positioning.** Do not frame Kadmoon as Power BI, Microsoft Fabric, or a
   finance/FP&A analytics shop.
+- **Price appears only on `/pricing` and, where a topic needs it, in blog
+  articles** (owner's decision). No dollar amounts, "fixed price" or "quote"
+  wording on the home, services, method, about or contact pages, in the footer
+  or in metadata. Those pages speak of fixed scope, delivery time and ownership.
 - Primary CTA everywhere is **"Book a 30-minute call"**, pointing to
   `siteConfig.bookingUrl` (the owner's Microsoft Bookings URL), not `/contact`.
   `/contact` is the secondary route.
@@ -62,6 +65,9 @@ deployed via Docker on a Hostinger VPS.
   software delivered**, **$100M+ in projects shipped**, **70+ clients**,
   **specialists in a dedicated team**. These are the owner's real figures. Keep
   them as stated; do not inflate or round them up.
+- The owner's line **"Since 2018, delivering the best professional IT consulting
+  and services."** (`since` in `lib/content.ts`) is shown on the home hero, the
+  about page and the footer. Keep the wording.
 - **Never invent clients, testimonials, logos, team members, case studies, or new
   numbers** beyond the owner-attested figures above. `testimonials`,
   `clientLogos`, and any team array in `lib/content.ts` render ONLY when populated
@@ -97,13 +103,24 @@ deployed via Docker on a Hostinger VPS.
 
 ## Blog and SEO (DataForSEO)
 
-There is no blog in the current site. If content returns, **keyword research is
-mandatory and uses the DataForSEO API**: choose each primary keyword from real
-data (search volume and difficulty). The credential is a Network secret on the
-environment for host `api.dataforseo.com`; call it with `curl -u dummy:dummy`
-(the proxy replaces the Authorization header). US market: `location_code 2840`,
-`language_code "en"`. Endpoints: `/v3/keywords_data/google_ads/search_volume/live`
-and the Labs endpoints `/v3/dataforseo_labs/google/keyword_suggestions/live` and
+Articles live in `content/blog/*.md` (frontmatter: `title`, `description`,
+`category`, `primaryKeyword`, `tags`, `takeaways` (3), `faqs` (`{q, a}`)), parsed
+by `lib/blog.ts` and rendered by `app/blog`, `app/blog/[slug]` and
+`app/blog/category/[category]`. Categories: `CRM`, `ERP`, `Internal Tools`,
+`Websites`, `Project Platforms`, `AI in Development`, `Custom Software`,
+`Microsoft`. `lib/hubs.ts` maps each category to its related pages. The sitemap
+picks articles up automatically. Internal links use the current routes
+(`/method`, `/services/internal-tools`, `/services/web-apps`,
+`/services/microsoft-solutions`). Articles do not state that Kadmoon is or is
+not a Microsoft partner.
+
+**Keyword research is mandatory and uses the DataForSEO API**: choose each
+primary keyword from real data (search volume and difficulty). The credential is
+a Network secret on the environment for host `api.dataforseo.com`; call it with
+`curl -u dummy:dummy` (the proxy replaces the Authorization header). US market:
+`location_code 2840`, `language_code "en"`. Endpoints:
+`/v3/keywords_data/google_ads/search_volume/live` and the Labs endpoints
+`/v3/dataforseo_labs/google/keyword_suggestions/live` and
 `/bulk_keyword_difficulty/live`.
 
 ## Design
@@ -114,6 +131,10 @@ and the Labs endpoints `/v3/dataforseo_labs/google/keyword_suggestions/live` and
 - **Accent is red/pink** (owner's decision, replaces the old violet identity):
   `accent` `#E11D48` for buttons and `accent-soft` `#FF5C7A` for emphasis text
   and eyebrows. Headings are white with the second part in `accent-soft`.
+- Motion follows the reference: hero entrance (`rise`), scroll reveal (`reveal`
+  class plus `components/Reveal.tsx`), card lift (`lift`), button lift and
+  sheen (`btn`, `btn-sheen`), breathing glow. All of it is disabled under
+  `prefers-reduced-motion`.
 - Large light-weight headings (`text-display-*`, `font-light`), rounded panels
   with a dotted grid and an accent glow (`bg-dots`, `glow-*` in
   `app/globals.css`), pill buttons, bordered cards.

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { nav } from '@/lib/content';
+import { nav, since } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { Logo } from './Logo';
 import { Container } from './ui';
@@ -13,8 +13,9 @@ export function Footer() {
             <Logo />
             <p className="mt-5 max-w-sm text-[16px] font-light leading-relaxed text-muted">
               A US custom-software company. Senior specialists ship complete, production-grade
-              systems in up to two months, at a fixed scope and a fixed price.
+              systems in up to two months, at a fixed scope.
             </p>
+            <p className="mt-4 max-w-sm text-[15px] text-white">{since}</p>
             <a href={`mailto:${siteConfig.email}`} className="mt-5 inline-block text-[16px] text-white underline decoration-accent underline-offset-4">
               {siteConfig.email}
             </a>

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { cta } from '@/lib/content';
+import { cta, since } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { Button, Card, Eyebrow, Heading, Lead, Section } from '@/components/ui';
 import { CtaBand, PageHero, StatsBand, WorkedWith } from '@/components/sections';
@@ -26,7 +26,7 @@ const roles = [
   },
   {
     title: 'Delivery lead',
-    body: 'Runs scoping and delivery, and keeps every step on scope, on price and on time.',
+    body: 'Runs scoping and delivery, and keeps every step on scope and on time.',
   },
 ];
 
@@ -34,9 +34,9 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About"
+        eyebrow={since}
         title="A senior US software team"
-        emphasis="that ships complete systems in weeks."
+        emphasis="that ships complete systems in up to two months."
         lead="Kadmoon, Inc. is a US custom-software company. We build the systems a business runs on: CRM, ERP, operations tools, web systems, and solutions on Microsoft 365."
       >
         <Button href={cta.href}>{cta.label}</Button>
@@ -49,19 +49,19 @@ export default function AboutPage() {
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <Eyebrow>Why we exist</Eyebrow>
-            <Heading size="md" emphasis="without a fixed number." className="mt-5">
+            <Heading size="md" emphasis="without a fixed scope." className="mt-5">
               Most custom software runs for quarters
             </Heading>
           </div>
           <div className="space-y-5">
             <Lead>
-              A long project, billed by the hour, with a scope that keeps moving. The buyer carries
-              the risk and finds out the real cost at the end.
+              A long project with a scope that keeps moving. The buyer carries the risk and finds
+              out late what was actually built.
             </Lead>
             <Lead>
-              Kadmoon works the other way. A senior team starts from a proven base, uses advanced
-              AI for the heavy lifting, and reviews every step. You know the scope, the number and
-              the date before we begin.
+              At Kadmoon, a senior team starts from a proven base, uses advanced AI for the heavy
+              lifting, and reviews every step. You know the scope and the date
+              before we begin.
             </Lead>
           </div>
         </div>
@@ -69,8 +69,8 @@ export default function AboutPage() {
 
       <Section tone="surface">
         <Eyebrow>Track record</Eyebrow>
-        <Heading size="lg" emphasis="who have delivered at scale." className="mt-5">
-          Specialists
+        <Heading size="lg" emphasis="on the team." className="mt-5">
+          Track record of the specialists
         </Heading>
         <div className="mt-14">
           <StatsBand />
@@ -81,8 +81,8 @@ export default function AboutPage() {
 
       <Section>
         <Eyebrow>The team on your project</Eyebrow>
-        <Heading size="lg" emphasis="not a rotating bench." className="mt-5">
-          Senior specialists,
+        <Heading size="lg" emphasis="from scope to launch." className="mt-5">
+          The same senior specialists
         </Heading>
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {roles.map((r) => (

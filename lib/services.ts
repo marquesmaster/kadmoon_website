@@ -25,7 +25,7 @@ export const services: Service[] = [
     emphasis: 'how you actually sell.',
     lead: 'Pipelines, accounts, and automation shaped to your sales motion. Built from a proven base, tailored to your team, and launched in your environment.',
     problem:
-      'Most teams outgrow the CRM they bought. The stages do not match how deals move, the fields nobody fills stay empty, and half the work ends up in spreadsheets on the side. We build a CRM around your actual sales motion, so the pipeline reflects reality and your team works inside one system.',
+      'Most teams outgrow the CRM they bought. The stages do not match how deals move, required fields stay empty, and part of the work ends up in spreadsheets outside the CRM. We build a CRM around your actual sales motion, so the pipeline reflects reality and your team works inside one system.',
     includes: [
       'Pipelines and deal stages that match how you sell',
       'Accounts, contacts, and full activity history in one place',
@@ -38,7 +38,7 @@ export const services: Service[] = [
       'Email and calendar, your website and lead forms, billing and invoicing, and the tools your team already runs.',
     metaTitle: 'Custom CRM Development',
     metaDescription:
-      'A custom CRM built around how you sell: pipelines, accounts, automation, and reporting, from a proven base. Fixed scope, fixed price, you own the code.',
+      'A custom CRM built around how you sell: pipelines, accounts, automation, and reporting, from a proven base. Fixed scope, you own the code.',
   },
   {
     slug: 'erp',
@@ -48,7 +48,7 @@ export const services: Service[] = [
     emphasis: 'in one governed system.',
     lead: 'Finance, inventory, and operations in one place, with the roles, permissions, and audit trail a business needs. Tailored to your processes.',
     problem:
-      'When finance, stock, and operations live in separate tools, every number has to be reconciled by hand and nobody trusts the total. We build an ERP that holds them in one governed system, so a sale, a shipment, and an invoice are the same event seen from three sides.',
+      'When finance, stock, and operations live in separate tools, every number has to be reconciled by hand and the totals often do not match. We build an ERP that holds them in one governed system, so a sale, its shipment, and its invoice are linked records in the same database.',
     includes: [
       'Finance, invoicing, and reconciliation',
       'Inventory, orders, and fulfilment',
@@ -61,7 +61,7 @@ export const services: Service[] = [
       'Accounting and payments, logistics and shipping, your CRM, and the systems you already depend on.',
     metaTitle: 'Custom ERP Development',
     metaDescription:
-      'A custom ERP that runs finance, inventory, and operations in one governed system, with roles and an audit trail. Fixed scope, fixed price, you own the code.',
+      'A custom ERP that runs finance, inventory, and operations in one governed system, with roles and an audit trail. Fixed scope, you own the code.',
   },
   {
     slug: 'internal-tools',
@@ -71,7 +71,7 @@ export const services: Service[] = [
     emphasis: 'the spreadsheet sprawl.',
     lead: 'The admin panels, dashboards, and workflow tools your team runs on, built to replace the spreadsheets and manual steps that slow the work down.',
     problem:
-      'Every company runs on a few spreadsheets that were never meant to be systems. They break, they get copied, and only one person knows how they work. We turn that work into proper internal tools, so the process is reliable, shared, and faster for everyone who touches it.',
+      'Many companies run key processes on spreadsheets that were not designed as systems. They break when they are copied, and often only one person knows how they work. We turn that work into proper internal tools, so the process is reliable, shared, and faster for everyone who touches it.',
     includes: [
       'Custom dashboards and admin panels',
       'Approval flows and workflow automation',
@@ -84,7 +84,7 @@ export const services: Service[] = [
       'Your CRM and ERP, finance and HR tools, data warehouses, and the services your team works in day to day.',
     metaTitle: 'Custom Internal Tools and Admin Panels',
     metaDescription:
-      'Custom internal tools, dashboards, and admin panels that replace spreadsheets and manual work, from a proven base. Fixed scope, fixed price, you own the code.',
+      'Custom internal tools, dashboards, and admin panels that replace spreadsheets and manual work, from a proven base. Fixed scope, you own the code.',
   },
   {
     slug: 'project-platforms',
@@ -107,7 +107,7 @@ export const services: Service[] = [
       'Your CRM, finance and billing, calendars and email, and the tools your delivery team already uses.',
     metaTitle: 'Custom Project and Delivery Platforms',
     metaDescription:
-      'A custom project and delivery platform built around your workflow: tasks, timelines, gates, client portals, and reporting. Fixed scope, fixed price, you own the code.',
+      'A custom project and delivery platform built around your workflow: tasks, timelines, gates, client portals, and reporting. Fixed scope, you own the code.',
   },
   {
     slug: 'web-apps',
@@ -117,7 +117,7 @@ export const services: Service[] = [
     emphasis: 'fast and built to convert.',
     lead: 'High-end marketing sites and web apps, built on a proven base, fast by default, and designed to turn visitors into customers.',
     problem:
-      'A website is often the first system a customer touches, so it has to load fast, read as premium, and convert. We build marketing sites and web apps on the same proven foundations we use for everything else.',
+      'A website is often the first system a customer touches, so it has to load fast and make the next step clear. We build marketing sites and web apps on the same proven foundations we use for everything else.',
     includes: [
       'Marketing sites that load fast and convert',
       'Web apps, portals, and customer dashboards',
@@ -130,7 +130,7 @@ export const services: Service[] = [
       'Your CRM and marketing tools, analytics, payment and booking services, and your internal systems.',
     metaTitle: 'Custom Websites and Web Apps',
     metaDescription:
-      'High-end custom websites and web apps, fast by default and built to convert, on a proven base. Fixed scope, fixed price, you own the code.',
+      'High-end custom websites and web apps, fast by default and built to convert, on a proven base. Fixed scope, you own the code.',
   },
   {
     slug: 'microsoft-solutions',
@@ -138,7 +138,7 @@ export const services: Service[] = [
     short: 'SharePoint, Power Apps, Power Automate, Microsoft 365',
     headline: 'Business software on the',
     emphasis: 'Microsoft stack you already run.',
-    lead: 'SharePoint, Power Apps, Power Automate, and Microsoft 365, used to build the systems your team works in every day. Fixed scope, fixed price, delivered in your own tenant.',
+    lead: 'SharePoint, Power Apps, Power Automate, and Microsoft 365, used to build the systems your team works in every day. Fixed scope, delivered in your own tenant.',
     problem:
       'Many companies already pay for Microsoft 365 and use a small part of it. Requests travel by email, approvals sit in inboxes, and documents are spread across personal drives. We build the process inside the tools your people already open every day, in your tenant and under the sign-in and permissions your IT team already manages. Where SharePoint and the Power Platform reach their limit, we write custom code and connect it to them.',
     includes: [
@@ -175,7 +175,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'SharePoint, Power Apps and Power Automate Development',
     metaDescription:
-      'Business software built on Microsoft 365: SharePoint, Power Apps, and Power Automate, in your own tenant. Fixed scope and fixed price, with custom code where needed.',
+      'Business software built on Microsoft 365: SharePoint, Power Apps, and Power Automate, in your own tenant. Fixed scope, with custom code where needed.',
   },
 ];
 

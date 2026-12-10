@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { getAllPostMeta, getCategories } from '@/lib/blog';
 import { services } from '@/lib/services';
 import { siteConfig } from '@/lib/site';
 
@@ -10,6 +11,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...services.map((s) => `/services/${s.slug}`),
     '/method',
     '/pricing',
+    '/blog',
+    ...getCategories().map((c) => `/blog/category/${c.slug}`),
+    ...getAllPostMeta().map((p) => `/blog/${p.slug}`),
     '/about',
     '/contact',
     '/privacy',
@@ -19,6 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${siteConfig.url}${p}`,
     lastModified: now,
     changeFrequency: 'monthly',
-    priority: p === '' ? 1 : p.startsWith('/services') ? 0.8 : 0.6,
+    priority: p === '' ? 1 : p.startsWith('/services') ? 0.8 : p.startsWith('/blog/') ? 0.5 : 0.6,
   }));
 }
