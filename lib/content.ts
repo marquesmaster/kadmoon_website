@@ -37,16 +37,16 @@ export const navMenu: NavItem[] = [
         {
           title: 'Systems',
           items: [
-            { label: 'CRM', href: '/services', desc: 'Sales pipelines and customer operations' },
-            { label: 'ERP', href: '/services', desc: 'Finance, inventory and operations in one' },
-            { label: 'Management & internal tools', href: '/services', desc: 'Replace spreadsheets and manual work' },
+            { label: 'CRM', href: '/services/crm', desc: 'Sales pipelines and customer operations' },
+            { label: 'ERP', href: '/services/erp', desc: 'Finance, inventory and operations in one' },
+            { label: 'Management & internal tools', href: '/services/management-tools', desc: 'Replace spreadsheets and manual work' },
           ],
         },
         {
           title: 'More',
           items: [
-            { label: 'Project & delivery platforms', href: '/services', desc: 'The workflows your team runs on' },
-            { label: 'Websites & web apps', href: '/services', desc: 'High-end, fast, built to convert' },
+            { label: 'Project & delivery platforms', href: '/services/project-platforms', desc: 'The workflows your team runs on' },
+            { label: 'Websites & web apps', href: '/services/websites', desc: 'High-end, fast, built to convert' },
             { label: 'All we build', href: '/services', desc: 'How we scope and ship' },
           ],
         },
@@ -500,11 +500,11 @@ export const footer = {
     {
       heading: 'What we build',
       links: [
-        { label: 'CRM', href: '/services' },
-        { label: 'ERP', href: '/services' },
-        { label: 'Management tools', href: '/services' },
-        { label: 'Project platforms', href: '/services' },
-        { label: 'Websites & web apps', href: '/services' },
+        { label: 'CRM', href: '/services/crm' },
+        { label: 'ERP', href: '/services/erp' },
+        { label: 'Management tools', href: '/services/management-tools' },
+        { label: 'Project platforms', href: '/services/project-platforms' },
+        { label: 'Websites & web apps', href: '/services/websites' },
       ],
     },
     {

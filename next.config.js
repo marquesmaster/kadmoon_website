@@ -419,7 +419,11 @@ const nextConfig = {
       { source: '/cases/:slug', destination: '/cases', permanent: true },
       // Retired Power BI / Fabric pages -> the custom-software equivalents.
       { source: '/power-bi-for-finance', destination: '/services', permanent: true },
-      { source: '/services/:slug', destination: '/services', permanent: true },
+      // Legacy BI service detail slugs. The live /services/<slug> pages are now
+      // the custom-software products (crm, erp, management-tools,
+      // project-platforms, websites), so the old BI slugs redirect to the hub.
+      { source: '/services/power-bi', destination: '/services', permanent: true },
+      { source: '/services/microsoft-fabric', destination: '/services', permanent: true },
       { source: '/pricing/:tier', destination: '/pricing', permanent: true },
       { source: '/docs', destination: '/services', permanent: true },
       { source: '/docs/:slug', destination: '/services', permanent: true },
