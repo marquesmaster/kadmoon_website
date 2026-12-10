@@ -8,7 +8,7 @@ import { CtaBand, MethodSteps, PageHero, ServiceGrid } from '@/components/sectio
 export const metadata: Metadata = {
   title: 'Custom Software Development Services',
   description:
-    'Custom software development services: CRM, ERP, internal tools, web apps, Microsoft 365, AI, integrations, and systems for operations. Fixed scope, you own the code.',
+    'Custom software development services: CRM, ERP, internal tools, web apps, Microsoft 365, AI, and operations systems. Fixed scope, you own the code.',
   alternates: { canonical: `${siteConfig.url}/services` },
 };
 

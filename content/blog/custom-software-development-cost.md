@@ -1,6 +1,6 @@
 ---
 title: "Custom software development cost: what drives the price"
-description: "What determines custom software development cost: scope, integrations, data migration, the pricing model and the starting point. How to get a number you can rely on."
+description: "What determines custom software development cost: scope, integrations, data migration, the pricing model and the starting point. How to get a reliable number."
 category: "Custom Software"
 primaryKeyword: "custom software development cost"
 tags: ["custom software development cost", "software development cost", "software development cost estimation", "custom software", "fixed price"]

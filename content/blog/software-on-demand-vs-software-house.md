@@ -1,6 +1,6 @@
 ---
 title: "Software on demand vs a software house: which one fits your business"
-description: "Software on demand delivers a complete, fixed-price system in weeks. A traditional software house runs a long, open-ended project. How to tell which model fits what you need."
+description: "Software on demand delivers a complete, fixed-price system in weeks. A traditional software house runs a long, open-ended project. How to tell which model fits."
 category: "Custom Software"
 primaryKeyword: "software on demand"
 tags: ["software on demand", "on demand software", "software house", "custom software"]

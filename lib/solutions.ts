@@ -123,7 +123,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'SaaS and MVP Software Development',
     metaDescription:
-      'SaaS development services and MVP software development: a first version of your product with accounts, roles, admin, and payments. Fixed scope, you own the code.',
+      'SaaS development services and MVP software development: a first version of your product with accounts, roles, and payments. Fixed scope, you own the code.',
   },
   {
     group: 'solution',
@@ -237,7 +237,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Client Portal Development',
     metaDescription:
-      'Custom client portal development: a secure customer portal for orders, documents, invoices, and requests, connected to your systems. Fixed scope, you own the code.',
+      'Custom client portal development: a secure customer portal for orders, documents, and invoices, connected to your systems. Fixed scope, you own the code.',
   },
   {
     group: 'system',
@@ -427,7 +427,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Work Order Management Software',
     metaDescription:
-      'Custom work order management software: maintenance requests, work orders, preventive plans, and asset history, with mobile access. Fixed scope, you own the code.',
+      'Custom work order management software: maintenance requests, work orders, preventive plans, and asset history, on mobile. Fixed scope, you own the code.',
   },
   {
     group: 'system',
