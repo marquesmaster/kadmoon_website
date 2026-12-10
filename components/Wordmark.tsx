@@ -1,11 +1,11 @@
 import { nav } from '@/lib/content';
 import { LogoMark } from './LogoMark';
 
-/** Brand lockup: the chart mark, then "Kadmoon" with "Business Intelligence" stacked beneath it. */
+/** Brand lockup: the crescent moon mark, then "Kadmoon" with the suffix stacked beneath it. */
 export function Wordmark({ onDark = false }: { onDark?: boolean }) {
   return (
     <span className="inline-flex items-center gap-2.5">
-      <LogoMark className={`h-7 w-7 ${onDark ? 'text-white' : 'text-ink'}`} />
+      <LogoMark onDark={onDark} className="h-7 w-7" />
       <span className="flex flex-col leading-none">
         <span
           className={`font-display text-xl font-bold leading-none tracking-[-0.03em] ${

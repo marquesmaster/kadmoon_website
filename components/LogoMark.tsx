@@ -1,16 +1,30 @@
-import type { SVGProps } from 'react';
+import { useId, type SVGProps } from 'react';
 
 /**
- * Kadmoon logo mark: three ascending bars, a clean bar-chart glyph for a
- * business-intelligence brand. The two shorter bars use currentColor so the
- * mark adapts to light and dark headers; the tallest bar carries the accent.
+ * Kadmoon logo mark: a geometric "K" monogram in the same family as the Key4T
+ * brand. A solid violet vertical stem, a lighter violet gradient upper arm, and
+ * a deep violet lower leg. On dark headers the three violets are lifted so the
+ * mark reads on the deep-violet ground.
  */
-export function LogoMark({ className, ...props }: SVGProps<SVGSVGElement>) {
+export function LogoMark({
+  onDark = false,
+  className,
+  ...props
+}: SVGProps<SVGSVGElement> & { onDark?: boolean }) {
+  const id = useId();
+  const grad = `km-k-${id}`;
+
   return (
-    <svg viewBox="0 0 24 24" className={className} aria-hidden {...props}>
-      <rect x="3.25" y="12" width="4.5" height="8.75" rx="1.3" fill="currentColor" opacity="0.5" />
-      <rect x="9.75" y="8" width="4.5" height="12.75" rx="1.3" fill="currentColor" opacity="0.8" />
-      <rect x="16.25" y="3.25" width="4.5" height="17.5" rx="1.3" fill="#6D28D9" />
+    <svg viewBox="3.5 2 42 44" className={className} aria-hidden {...props}>
+      <defs>
+        <linearGradient id={grad} gradientUnits="userSpaceOnUse" x1="17" y1="6" x2="38" y2="27">
+          <stop offset="0" stopColor={onDark ? '#C4B5FD' : '#A78BFA'} />
+          <stop offset="1" stopColor={onDark ? '#8B5CF6' : '#7C3AED'} />
+        </linearGradient>
+      </defs>
+      <path d="M20.12 23 27.66 15.8 41.5 42H30.6Z" fill={onDark ? '#6D28D9' : '#4C1D95'} />
+      <path d="M17 15.6 27.4 6h12.2L17 27.6Z" fill={`url(#${grad})`} />
+      <rect x="7.5" y="6" width="9.5" height="36" rx="2.2" fill={onDark ? '#8B5CF6' : '#6D28D9'} />
     </svg>
   );
 }

@@ -1,16 +1,18 @@
 import { footer, groupCompanies } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 
-function BarMark() {
+function KMark() {
   return (
     <span
       aria-hidden
-      className="inline-flex h-7 w-7 items-end gap-[3px] rounded-lg p-1.5"
-      style={{ background: 'linear-gradient(150deg,#8B5CF6,#6D28D9)' }}
+      className="inline-flex h-8 w-8 items-center justify-center rounded-lg"
+      style={{ background: 'linear-gradient(150deg,#7C3AED,#4C1D95)' }}
     >
-      <span className="w-[3px] rounded-[2px] bg-white" style={{ height: 6 }} />
-      <span className="w-[3px] rounded-[2px] bg-white" style={{ height: 10 }} />
-      <span className="w-[3px] rounded-[2px] bg-white" style={{ height: 14 }} />
+      <svg width="19" height="20" viewBox="3.5 2 42 44">
+        <path d="M20.12 23 27.66 15.8 41.5 42H30.6Z" fill="#ffffff" opacity="0.72" />
+        <path d="M17 15.6 27.4 6h12.2L17 27.6Z" fill="#ffffff" opacity="0.88" />
+        <rect x="7.5" y="6" width="9.5" height="36" rx="2.2" fill="#ffffff" />
+      </svg>
     </span>
   );
 }
@@ -22,7 +24,7 @@ export function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_repeat(3,1fr)] lg:gap-12">
           <div className="max-w-sm">
             <a href="/" aria-label="Kadmoon home" className="inline-flex items-center gap-3">
-              <BarMark />
+              <KMark />
               <span className="font-display text-xl font-semibold tracking-[-0.01em] text-[#F6F3EE]">
                 Kadmoon
               </span>

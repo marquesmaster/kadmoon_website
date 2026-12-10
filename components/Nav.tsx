@@ -27,25 +27,29 @@ function Chevron({ open }: { open: boolean }) {
   );
 }
 
-function SearchButton({ className = '' }: { className?: string }) {
+function SearchButton({ className = '', light = false }: { className?: string; light?: boolean }) {
   return (
     <button
       type="button"
       onClick={openSearch}
       aria-label="Search"
-      className={`inline-flex items-center gap-2 rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink-3 transition-colors hover:border-ink-3/40 hover:text-ink-2 ${className}`}
+      className={`inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-sm transition-colors ${
+        light
+          ? 'border-white/25 bg-white/10 text-white/80 hover:border-white/45 hover:text-white'
+          : 'border-line bg-white text-ink-3 hover:border-ink-3/40 hover:text-ink-2'
+      } ${className}`}
     >
       <svg aria-hidden width="15" height="15" viewBox="0 0 16 16">
         <circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" strokeWidth="1.5" />
         <path d="M11 11l3.5 3.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
       </svg>
       <span className="hidden xl:inline">Search</span>
-      <span className="hidden xl:inline font-mono text-[10px] text-ink-3/70">⌘K</span>
+      <span className={`hidden xl:inline font-mono text-[10px] ${light ? 'text-white/50' : 'text-ink-3/70'}`}>⌘K</span>
     </button>
   );
 }
 
-export function Nav() {
+export function Nav({ onDark = false }: { onDark?: boolean } = {}) {
   const [scrolled, setScrolled] = useState(false);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -87,6 +91,7 @@ export function Nav() {
   };
 
   const solid = scrolled || openIndex !== null;
+  const light = onDark && !solid;
   const items = nav.menu;
   const activePanel = openIndex !== null && hasPanel(items[openIndex]) ? items[openIndex] : null;
 
@@ -99,7 +104,7 @@ export function Nav() {
     >
       <div className="mx-auto flex h-16 max-w-shell items-center gap-6 px-6 md:h-[72px]">
         <a href="/" aria-label="Kadmoon, Inc. home" className="shrink-0">
-          <Wordmark />
+          <Wordmark onDark={light} />
         </a>
 
         {/* Desktop top-level items */}
@@ -115,7 +120,11 @@ export function Nav() {
                 onFocus={() => open(i)}
                 onClick={() => setOpenIndex((v) => (v === i ? null : i))}
                 className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                  openIndex === i ? 'bg-mist text-ink' : 'text-ink-2 hover:text-ink'
+                  openIndex === i
+                    ? 'bg-mist text-ink'
+                    : light
+                      ? 'text-white/85 hover:text-white'
+                      : 'text-ink-2 hover:text-ink'
                 }`}
               >
                 {item.label}
@@ -126,7 +135,9 @@ export function Nav() {
                 key={item.label}
                 href={item.href}
                 onMouseEnter={scheduleClose}
-                className="rounded-lg px-3 py-2 text-sm font-medium text-ink-2 transition-colors hover:text-ink"
+                className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+                  light ? 'text-white/85 hover:text-white' : 'text-ink-2 hover:text-ink'
+                }`}
               >
                 {item.label}
               </a>
@@ -136,7 +147,7 @@ export function Nav() {
 
         {/* Desktop utility */}
         <div className="hidden items-center gap-2.5 lg:flex">
-          <SearchButton />
+          <SearchButton light={light} />
           <a
             href={nav.cta.href}
             className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-accent/90"
@@ -151,7 +162,9 @@ export function Nav() {
             type="button"
             onClick={openSearch}
             aria-label="Search"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-ink-2"
+            className={`inline-flex h-10 w-10 items-center justify-center rounded-full border ${
+              light ? 'border-white/25 text-white/90' : 'border-line text-ink-2'
+            }`}
           >
             <svg aria-hidden width="16" height="16" viewBox="0 0 16 16">
               <circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" strokeWidth="1.5" />
@@ -163,7 +176,9 @@ export function Nav() {
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileOpen}
             onClick={() => setMobileOpen((v) => !v)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-ink"
+            className={`inline-flex h-10 w-10 items-center justify-center rounded-full border ${
+              light ? 'border-white/25 text-white' : 'border-line text-ink'
+            }`}
           >
             <span className="relative block h-3.5 w-4">
               <span className={`absolute left-0 block h-0.5 w-4 bg-current transition-all ${mobileOpen ? 'top-1.5 rotate-45' : 'top-0'}`} />
