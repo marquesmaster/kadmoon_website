@@ -21,6 +21,7 @@ export const serviceScreens: Record<string, { Screen: ComponentType; caption: st
   'ai-development': { Screen: Assistant, caption: 'An assistant that answers from company records and proposes actions for approval.' },
   'software-modernization': { Screen: Migration, caption: 'A rebuilt system during migration, with data validation and cutover.' },
   'saas-mvp-development': { Screen: SaaS, caption: 'The admin console of a SaaS product: accounts, plans and revenue.' },
+  'mobile-app-development': { Screen: core.mobile, caption: 'Three apps on one system: field technician, customer and manager.' },
   'workflow-automation': { Screen: Workflow, caption: 'An approval flow with its running requests and deadlines.' },
   'system-integration': { Screen: Integrations, caption: 'Connections between systems, with sync status and error handling.' },
   'client-portals': { Screen: Portal, caption: 'What a customer sees after signing in: orders, invoices and documents.' },

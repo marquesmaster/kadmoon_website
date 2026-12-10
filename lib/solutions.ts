@@ -123,7 +123,45 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'SaaS and MVP Software Development',
     metaDescription:
-      'SaaS development services and MVP software development: a first version of your product with accounts, roles, admin, and payments. Fixed scope, you own the code.',
+      'SaaS development services and MVP software development: a first version of your product with accounts, roles, and payments. Fixed scope, you own the code.',
+  },
+  {
+    group: 'solution',
+    slug: 'mobile-app-development',
+    name: 'Mobile app development',
+    short: 'iOS and Android apps connected to your systems',
+    headline: 'Mobile app development',
+    emphasis: 'for iOS and Android, tied to your systems.',
+    lead: 'Apps for your field teams, your customers, and your managers, working on the same data as the system behind them.',
+    problem:
+      'A mobile app that stands apart from the main system becomes a second place to keep data, and the two drift apart. We build the app as another way into the same system: a technician closes a job on the phone and the office sees it, a customer tracks an order that the warehouse is updating, a manager approves a purchase from anywhere. The app, the back end, and the admin area are delivered together.',
+    includes: [
+      'An app for iOS and Android',
+      'Sign-in, roles, and permissions shared with the main system',
+      'Offline use with sync when the connection returns',
+      'Camera, barcode scanning, location, and signatures',
+      'Push notifications for the events that matter',
+      'Publication in the App Store and Google Play',
+    ],
+    integrations:
+      'Your CRM, ERP, and internal tools, payment providers, maps and routing, push notification services, and single sign-on.',
+    faqs: [
+      {
+        q: 'What is the difference between a native app and a cross-platform app?',
+        a: 'A native app is written separately for iOS and for Android, with the tools of each platform. A cross-platform app is written once and runs on both. Cross-platform covers most business apps at a lower effort. Native is chosen when the app depends heavily on device hardware or on demanding graphics.',
+      },
+      {
+        q: 'Do I need a mobile app or a web app?',
+        a: 'A web app is enough when people use it at a desk or occasionally on a phone. A mobile app is the better choice when the work happens away from a desk, the connection is unreliable, or the app needs the camera, location, or notifications.',
+      },
+      {
+        q: 'How long does it take to publish an app in the stores?',
+        a: 'Each store reviews an app before it is listed. The review usually takes a few days, and it can ask for changes. We prepare the listing, submit the app, and handle the review as part of the delivery.',
+      },
+    ],
+    metaTitle: 'Mobile App Development Services',
+    metaDescription:
+      'Mobile app development services for iOS and Android: apps for field teams, customers, and managers, tied to your systems. Fixed scope, you own the code.',
   },
   {
     group: 'solution',
@@ -237,7 +275,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Client Portal Development',
     metaDescription:
-      'Custom client portal development: a secure customer portal for orders, documents, invoices, and requests, connected to your systems. Fixed scope, you own the code.',
+      'Custom client portal development: a secure customer portal for orders, documents, and invoices, connected to your systems. Fixed scope, you own the code.',
   },
   {
     group: 'system',
@@ -427,7 +465,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Work Order Management Software',
     metaDescription:
-      'Custom work order management software: maintenance requests, work orders, preventive plans, and asset history, with mobile access. Fixed scope, you own the code.',
+      'Custom work order management software: maintenance requests, work orders, preventive plans, and asset history, on mobile. Fixed scope, you own the code.',
   },
   {
     group: 'system',

@@ -149,12 +149,12 @@ test('contact form preselects the service from the URL', async ({ page }) => {
 
 test('footer links to the solution and system pages', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('footer a[href^="/services/"]')).toHaveCount(24);
+  await expect(page.locator('footer a[href^="/services/"]')).toHaveCount(25);
 });
 
 test('home links to solutions, systems and articles', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByTestId('home-solutions').locator('a')).toHaveCount(18);
+  await expect(page.getByTestId('home-solutions').locator('a')).toHaveCount(19);
   await expect(page.getByTestId('home-articles').locator('a')).toHaveCount(3);
 });
 

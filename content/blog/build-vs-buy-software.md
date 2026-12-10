@@ -1,6 +1,6 @@
 ---
 title: "Build vs buy software: how to decide for your business"
-description: "A practical build vs buy analysis for business software: the questions that decide it, the costs each side hides, and when a custom build is the better investment."
+description: "A build vs buy analysis for business software: the questions that decide it, the costs each side hides, and when a custom build is the better investment."
 category: "Custom Software"
 primaryKeyword: "build vs buy software"
 tags: ["build vs buy software", "build vs buy", "build vs buy analysis", "build vs buy framework", "custom software vs off the shelf"]

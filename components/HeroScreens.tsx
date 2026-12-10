@@ -3,7 +3,7 @@
 import { ScreenDeck, useRotation } from './ScreenDeck';
 import { screens } from './screens';
 
-const COUNT = 4;
+const COUNT = 5;
 
 /** Hero visual: a system window that switches between system types. */
 export function HeroScreens({ className = '' }: { className?: string }) {
@@ -17,7 +17,7 @@ export function HeroScreens({ className = '' }: { className?: string }) {
             <span key={s.key} className={`h-1.5 rounded-full transition-all duration-500 ${i === active ? 'w-6 bg-accent-soft' : 'w-1.5 bg-white/25'}`} />
           ))}
         </span>
-        <span key={active} className="sc-caption">{screens[active].label} · example screen, sample data</span>
+        <span key={active} className="sc-caption">{screens[active].label}</span>
       </div>
     </div>
   );

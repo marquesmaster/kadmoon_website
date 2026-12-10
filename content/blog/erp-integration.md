@@ -1,6 +1,6 @@
 ---
 title: "ERP integration: connecting your ERP, CRM and the tools you already run"
-description: "How ERP integration and CRM integration work in practice: what to connect, the methods available, where projects fail, and how a custom API integration is scoped."
+description: "How ERP integration and CRM integration work in practice: what to connect, the methods available, where projects fail, and how a custom integration is scoped."
 category: "Custom Software"
 primaryKeyword: "erp integration"
 tags: ["erp integration", "crm integration", "custom api integration", "software integration services", "system integration services"]

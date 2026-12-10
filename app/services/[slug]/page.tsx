@@ -80,8 +80,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
               </div>
             </div>
             <p className="mt-6 text-center text-[15px] font-light text-dim">
-              {shot.caption} Example screen with sample data. Each system is designed around the client&apos;s own
-              process.
+              {shot.caption} Each system is designed around the client&apos;s own process.
             </p>
           </div>
         </section>

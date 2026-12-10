@@ -1,6 +1,6 @@
 ---
 title: "HubSpot alternatives: when a custom CRM is the better option"
-description: "Most lists of HubSpot alternatives and Salesforce alternatives compare similar products. This one covers the option they leave out: a CRM built for your sales process."
+description: "Most lists of HubSpot and Salesforce alternatives compare similar products. This one covers the option they leave out: a CRM built for your sales process."
 category: "CRM"
 primaryKeyword: "hubspot alternatives"
 tags: ["hubspot alternatives", "salesforce alternatives", "custom crm", "build your own crm", "CRM"]

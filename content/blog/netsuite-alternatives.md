@@ -1,6 +1,6 @@
 ---
 title: "NetSuite alternatives: packaged ERP, lighter tools, or a custom build"
-description: "A practical look at NetSuite alternatives and SAP alternatives for small and mid-sized companies: other ERP platforms, lighter tools, and an ERP built for your operation."
+description: "NetSuite and SAP alternatives for small and mid-sized companies: other ERP platforms, lighter tools, and an ERP built for your operation."
 category: "ERP"
 primaryKeyword: "netsuite alternatives"
 tags: ["netsuite alternatives", "sap alternatives", "erp for small business", "custom erp", "ERP"]
