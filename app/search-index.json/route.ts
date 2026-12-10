@@ -28,6 +28,11 @@ const pages: IndexItem[] = [
   { type: 'Insights', title: 'Delivery platform vs project tool', href: '/blog/delivery-platform-vs-project-tool', text: 'project delivery platform custom project tool client portal time cost margin', desc: 'When to build your own' },
   { type: 'Insights', title: 'Migrating off a legacy system', href: '/blog/migrating-off-a-legacy-system', text: 'legacy system migration data migration cutover staged replace old system', desc: 'Without stopping the business' },
   { type: 'Insights', title: 'Who owns the code, and why it matters', href: '/blog/who-owns-the-code-and-why-it-matters', text: 'software code ownership vendor lock-in intellectual property handover source code', desc: 'Ownership and lock-in' },
+  { type: 'Insights', title: 'Build vs buy software', href: '/blog/build-vs-buy-software', text: 'build vs buy software analysis framework custom software vs off the shelf decide', desc: 'How to decide for your business' },
+  { type: 'Insights', title: 'Custom software development cost', href: '/blog/custom-software-development-cost', text: 'custom software development cost price estimation fixed price hourly scope integrations', desc: 'What drives the price' },
+  { type: 'Insights', title: 'HubSpot alternatives: a custom CRM', href: '/blog/hubspot-alternatives-custom-crm', text: 'hubspot alternatives salesforce alternatives custom crm build your own crm per seat pricing', desc: 'When a custom CRM is the better option' },
+  { type: 'Insights', title: 'NetSuite alternatives', href: '/blog/netsuite-alternatives', text: 'netsuite alternatives sap alternatives erp for small business custom erp renewal', desc: 'Packaged ERP, lighter tools, or a custom build' },
+  { type: 'Insights', title: 'ERP integration', href: '/blog/erp-integration', text: 'erp integration crm integration custom api integration software integration services connect systems', desc: 'Connecting the tools you already run' },
   { type: 'Pages', title: 'Contact', href: '/contact', text: 'contact book a 30-minute call quote project', desc: 'Book a 30-minute call' },
 ];
 
