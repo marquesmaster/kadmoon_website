@@ -5,6 +5,7 @@ import {
   WhatWeBuild,
   DeliveryMethod,
   SeniorEdge,
+  HomeFaq,
   HomeCta,
 } from '@/components/sections/home';
 import { Contact } from '@/components/sections/Contact';
@@ -23,6 +24,7 @@ export default function HomePage() {
         <WhatWeBuild />
         <DeliveryMethod />
         <SeniorEdge />
+        <HomeFaq />
         <HomeCta />
         <Contact />
       </main>
