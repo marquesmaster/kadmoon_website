@@ -361,11 +361,11 @@ const nextConfig = {
       ].map((slug) => ({ source: `/blog/${slug}`, destination: '/blog', permanent: true })),
 
       // Off-positioning industry blog posts (consumer / home-services / niche
-      // verticals) removed in the finance and operations refocus. One hop to
-      // the finance landing page.
+      // verticals), retired in the custom-software rebrand. One hop to the blog
+      // index.
       ...prunedIndustryBlogSlugs.map((slug) => ({
         source: `/blog/${slug}`,
-        destination: '/power-bi-for-finance',
+        destination: '/blog',
         permanent: true,
       })),
 
@@ -439,15 +439,11 @@ const nextConfig = {
         'importers-exporters', 'customs-brokers', 'freight-forwarders',
         'third-party-logistics', 'ports-terminals', 'manufacturers-distributors',
         'shipping-carriers',
-      ].map((slug) => ({ source: `/industries/${slug}`, destination: '/industries', permanent: true })),
-      // Older Power BI-era industry slugs -> the closest live vertical.
-      { source: '/industries/financial-services', destination: '/power-bi-for-finance', permanent: true },
-      { source: '/industries/finance-operations', destination: '/power-bi-for-finance', permanent: true },
-      // The /industries section is retired; the finance and operations frame
-      // lives at /power-bi-for-finance. Everything else under /industries lands
-      // there too.
-      { source: '/industries/:slug*', destination: '/power-bi-for-finance', permanent: true },
-      { source: '/industries', destination: '/power-bi-for-finance', permanent: true },
+      ].map((slug) => ({ source: `/industries/${slug}`, destination: '/services', permanent: true })),
+      // The /industries section is retired in the custom-software rebrand.
+      // Everything under it lands on what we build, in a single hop.
+      { source: '/industries/:slug*', destination: '/services', permanent: true },
+      { source: '/industries', destination: '/services', permanent: true },
 
       // Older retired pages from previous iterations.
       { source: '/software-house', destination: '/services', permanent: true },
