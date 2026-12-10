@@ -12,7 +12,7 @@ export function generateStaticParams() {
 export default function Image({ params }: { params: { slug: string } }) {
   const post = getPostBySlug(params.slug);
   const title = post?.title ?? 'Kadmoon';
-  const category = post?.category ?? 'Power BI';
+  const category = post?.category ?? 'Insights';
 
   return new ImageResponse(
     (
@@ -23,7 +23,7 @@ export default function Image({ params }: { params: { slug: string } }) {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          background: '#0C1D44',
+          background: 'linear-gradient(135deg, #3A1680 0%, #2E1065 55%, #1A0B3D 100%)',
           padding: '72px',
           fontFamily: 'sans-serif',
         }}
@@ -32,8 +32,8 @@ export default function Image({ params }: { params: { slug: string } }) {
           <span style={{ fontSize: 34, fontWeight: 700, color: '#FFFFFF', letterSpacing: '-0.03em' }}>
             Kadmoon
           </span>
-          <span style={{ fontSize: 16, fontWeight: 600, color: '#EA5A1F', letterSpacing: '0.16em' }}>
-            INC.
+          <span style={{ fontSize: 16, fontWeight: 600, color: '#A78BFA', letterSpacing: '0.16em' }}>
+            CUSTOM SOFTWARE
           </span>
         </div>
 
@@ -41,7 +41,7 @@ export default function Image({ params }: { params: { slug: string } }) {
           <div
             style={{
               fontSize: 22,
-              color: '#EA5A1F',
+              color: '#A78BFA',
               letterSpacing: '0.12em',
               textTransform: 'uppercase',
               marginBottom: 20,
@@ -65,7 +65,7 @@ export default function Image({ params }: { params: { slug: string } }) {
         </div>
 
         <div style={{ fontSize: 22, color: 'rgba(255,255,255,0.65)' }}>
-          kadmoon.com · Power BI &amp; Microsoft data
+          kadmoon.com · Custom software, built to run your business
         </div>
       </div>
     ),
