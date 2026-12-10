@@ -3,6 +3,7 @@ import { alwaysIncluded, cta, packages, pricingFaqs } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/components/ui';
 import { CtaBand, Faq, PageHero } from '@/components/sections';
+import { Ld } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
   title: 'Pricing',
@@ -26,9 +27,54 @@ const support = [
   },
 ];
 
+const drivers = [
+  {
+    title: 'Size of the build',
+    body: 'The number of modules, screens and workflows. One tool for one team is a smaller build than a system that runs a core part of the business.',
+  },
+  {
+    title: 'Integrations',
+    body: 'Each system the build exchanges data with, such as accounting, e-commerce or Microsoft 365, is scoped and priced as its own item.',
+  },
+  {
+    title: 'Data migration',
+    body: 'Moving records out of an old tool or spreadsheets, with the cleaning and validation that the data needs before launch.',
+  },
+  {
+    title: 'Design',
+    body: 'How custom the interface is: your visual identity applied to the system, or screens designed specifically for your team.',
+  },
+];
+
+const quoteSteps = [
+  {
+    title: 'A 30-minute call',
+    body: 'You describe what the business needs. We ask about users, current tools, integrations and data.',
+  },
+  {
+    title: 'Scoped plan and fixed quote',
+    body: 'Within one business day you receive the scope in writing, the package it falls in and one price for all of it.',
+  },
+  {
+    title: 'Agreement before work starts',
+    body: 'Scope and price go into the contract. Anything you add later is described and priced as a separate change that you decide on.',
+  },
+];
+
 export default function PricingPage() {
   return (
     <>
+      <Ld
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: pricingFaqs.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        }}
+      />
       <PageHero
         eyebrow="Pricing"
         title="Fixed scope, fixed price,"
@@ -70,6 +116,37 @@ export default function PricingPage() {
           Starting prices. Your exact fixed quote is set when we scope the build, before any work
           starts. The largest builds go up to $100,000.
         </p>
+      </Section>
+
+      <Section tone="surface">
+        <Eyebrow>What sets the price</Eyebrow>
+        <Heading size="md" emphasis="in the written scope." className="mt-5">
+          Four factors, each one
+        </Heading>
+        <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4" data-testid="price-drivers">
+          {drivers.map((d) => (
+            <Card key={d.title} className="bg-base">
+              <h3 className="text-xl font-normal text-white">{d.title}</h3>
+              <p className="mt-2 text-[17px] font-light leading-relaxed text-muted">{d.body}</p>
+            </Card>
+          ))}
+        </div>
+      </Section>
+
+      <Section>
+        <Eyebrow>How the quote works</Eyebrow>
+        <Heading size="md" emphasis="in one business day." className="mt-5">
+          From the first call to a fixed quote
+        </Heading>
+        <ol className="mt-10 grid gap-4 md:grid-cols-3">
+          {quoteSteps.map((q, i) => (
+            <li key={q.title} className="rounded-3xl border border-line bg-surface p-7">
+              <p className="text-[13px] uppercase tracking-[0.14em] text-accent-soft">Step {i + 1}</p>
+              <h3 className="mt-3 text-xl font-normal text-white">{q.title}</h3>
+              <p className="mt-2 text-[17px] font-light leading-relaxed text-muted">{q.body}</p>
+            </li>
+          ))}
+        </ol>
       </Section>
 
       <Section tone="surface">
