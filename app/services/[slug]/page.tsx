@@ -149,9 +149,15 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div>
             <Eyebrow>How it is delivered</Eyebrow>
-            <Heading size="lg" emphasis="in up to two months." className="mt-5">
-              Fixed scope, delivered
-            </Heading>
+            {s.slug === 'software-modernization' ? (
+              <Heading size="lg" emphasis="of the current system." className="mt-5">
+                Scoped after an assessment
+              </Heading>
+            ) : (
+              <Heading size="lg" emphasis="in up to two months." className="mt-5">
+                Fixed scope, delivered
+              </Heading>
+            )}
           </div>
           <Lead>Four phases with a gate at each one. You own the result.</Lead>
         </div>

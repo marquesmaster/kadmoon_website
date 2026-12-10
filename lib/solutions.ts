@@ -85,7 +85,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Legacy Software Modernization Services',
     metaDescription:
-      'Legacy software modernization services: we rebuild an aging system on a current stack, migrate the data, and plan the cutover. Fixed scope, you own the code.',
+      'Legacy software modernization services: we rebuild an aging system on a current stack, migrate the data, and plan the cutover. Scoped after an assessment.',
   },
   {
     group: 'solution',

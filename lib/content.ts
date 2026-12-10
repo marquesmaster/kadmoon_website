@@ -171,7 +171,11 @@ export const pricingFaqs = [
   },
   {
     q: 'Is the price really fixed?',
-    a: 'Yes. We agree the full scope and the price up front. If you later want something outside that scope, it is a separately priced change that you decide on.',
+    a: 'Yes, for new systems. We agree the full scope and the price up front. If you later want something outside that scope, it is a separately priced change that you decide on.',
+  },
+  {
+    q: 'Does the fixed price apply to modernizing a legacy system?',
+    a: 'No. The fixed price applies to new systems. Modernizing or migrating an existing system depends on what is found in its code and data, so that work is scoped and priced after an assessment of the current system.',
   },
   {
     q: 'What affects the price?',
