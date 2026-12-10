@@ -89,17 +89,30 @@ export default function AboutPage() {
             style={{ backgroundImage: 'radial-gradient(900px 480px at 50% -10%, rgba(139,92,246,.26), transparent 62%)' }}
           />
           <div className="relative mx-auto max-w-shell px-6 py-16 md:py-24">
-            <div className="max-w-2xl">
-              <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#A78BFA]">
-                Track record
-              </span>
-              <h2 className="mt-4 font-display text-display-sm font-semibold text-white">
-                Specialists who have delivered at scale.
-              </h2>
-              <p className="mt-4 text-lg leading-relaxed text-white/70">
-                Our specialists have delivered software for companies across many
-                industries, over thousands of hours of real, shipped work.
-              </p>
+            <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+              <div className="max-w-2xl">
+                <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#A78BFA]">
+                  Track record
+                </span>
+                <h2 className="mt-4 font-display text-display-sm font-semibold text-white">
+                  Specialists who have delivered at scale.
+                </h2>
+                <p className="mt-4 text-lg leading-relaxed text-white/70">
+                  Our specialists have delivered software for companies across many
+                  industries, over thousands of hours of real, shipped work.
+                </p>
+              </div>
+              <div className="hidden justify-self-center lg:block">
+                {/* eslint-disable-next-line @next/next/no-img-element -- static export, next/image is not used on this site */}
+                <img
+                  src="/images/scenes/authority-monolith.webp"
+                  alt="A tall 3D render of a violet glass monolith, representing authority and delivery at scale."
+                  width={760}
+                  height={1013}
+                  className="w-full max-w-[280px] rounded-3xl ring-1 ring-white/10 drop-shadow-[0_40px_80px_rgba(124,58,237,0.4)]"
+                  loading="lazy"
+                />
+              </div>
             </div>
 
             <dl className="mt-11 grid gap-6 sm:grid-cols-3">

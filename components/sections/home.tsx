@@ -86,17 +86,32 @@ export function DeliveryMethod() {
     <section className="relative overflow-hidden bg-navy py-16 text-white md:py-24">
       <div className="pointer-events-none absolute inset-0 bg-grid-dark opacity-50" aria-hidden />
       <div className="relative mx-auto max-w-shell px-6">
-        <Eyebrow onDark>How we work</Eyebrow>
-        <h2 className="mt-4 max-w-2xl font-display text-display-md">
-          The Kadmoon delivery, <span className="text-[#A78BFA]">end to end in weeks</span>
-        </h2>
-        <p className="mt-4 max-w-2xl text-lg text-white/70">
-          A senior team and AI-accelerated engineering take a project from first
-          call to a shipped system, with a clear gate at every step so nothing
-          drifts.
-        </p>
+        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+          <div>
+            <Eyebrow onDark>How we work</Eyebrow>
+            <h2 className="mt-4 max-w-2xl font-display text-display-md">
+              The Kadmoon delivery, <span className="text-[#A78BFA]">end to end in weeks</span>
+            </h2>
+            <p className="mt-4 max-w-2xl text-lg text-white/70">
+              A senior team and AI-accelerated engineering take a project from first
+              call to a shipped system, with a clear gate at every step so nothing
+              drifts.
+            </p>
+          </div>
+          <div className="hidden justify-self-center lg:block">
+            {/* eslint-disable-next-line @next/next/no-img-element -- static export, next/image is not used on this site */}
+            <img
+              src="/images/scenes/method-engine.webp"
+              alt="A 3D render of the Kadmoon delivery method as a glowing violet engine of connected modules."
+              width={760}
+              height={1013}
+              className="w-full max-w-[340px] rounded-3xl ring-1 ring-white/10 drop-shadow-[0_40px_80px_rgba(124,58,237,0.4)]"
+              loading="lazy"
+            />
+          </div>
+        </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
             <Reveal
               key={s.n}
@@ -133,6 +148,8 @@ const edges = [
 ];
 
 export function SeniorEdge() {
+  const ai = edges[1];
+  const rest = [edges[0], edges[2]];
   return (
     <section className="bg-paper py-16 md:py-24">
       <div className="mx-auto max-w-shell px-6">
@@ -140,17 +157,59 @@ export function SeniorEdge() {
         <h2 className="mt-4 max-w-2xl font-display text-display-md text-ink">
           Built for companies that can&rsquo;t afford to get it wrong
         </h2>
-        <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
-          {edges.map((e, i) => (
+        <div className="mt-10 grid gap-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-stretch">
+          {/* AI feature tile with the render */}
+          <Reveal className="relative flex flex-col overflow-hidden rounded-3xl bg-navy p-8 text-white">
+            <div className="pointer-events-none absolute inset-0 bg-grid-dark opacity-50" aria-hidden />
+            <div
+              className="pointer-events-none absolute inset-0"
+              aria-hidden
+              style={{ backgroundImage: 'radial-gradient(600px 320px at 70% 0%, rgba(139,92,246,.3), transparent 60%)' }}
+            />
+            <div className="relative">
+              <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#A78BFA]">
+                Advanced AI
+              </span>
+              <h3 className="mt-3 font-display text-2xl font-semibold text-white">{ai.t}</h3>
+              <p className="mt-3 max-w-sm text-[15px] leading-relaxed text-white/70">{ai.d}</p>
+            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element -- static export, next/image is not used on this site */}
+            <img
+              src="/images/scenes/ai-orchestration.webp"
+              alt="A 3D render of advanced AI as a glowing violet glass brain of connected nodes."
+              width={760}
+              height={1013}
+              className="relative mx-auto mt-6 w-full max-w-[260px] drop-shadow-[0_30px_60px_rgba(124,58,237,0.4)]"
+              loading="lazy"
+            />
+          </Reveal>
+          {/* The other reasons */}
+          <div className="grid gap-5 sm:grid-cols-2">
+            {rest.map((e, i) => (
+              <Reveal
+                key={e.t}
+                delay={i * 80}
+                className="flex flex-col rounded-3xl border border-line bg-white p-7 shadow-card"
+              >
+                <h3 className="font-display text-xl font-semibold text-ink">{e.t}</h3>
+                <p className="mt-2.5 text-[15px] leading-relaxed text-ink-2">{e.d}</p>
+              </Reveal>
+            ))}
             <Reveal
-              key={e.t}
-              delay={i * 80}
-              className="rounded-2xl border border-line bg-white p-6 shadow-card"
+              delay={160}
+              className="flex flex-col justify-between rounded-3xl bg-accent p-7 text-white sm:col-span-2"
             >
-              <h3 className="font-display text-lg font-semibold text-ink">{e.t}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink-2">{e.d}</p>
+              <h3 className="font-display text-xl font-semibold">Have a system that needs building?</h3>
+              <a
+                href={siteConfig.bookingUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex w-fit items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-accent transition-transform hover:-translate-y-px"
+              >
+                Book a 30-minute call <span aria-hidden>→</span>
+              </a>
             </Reveal>
-          ))}
+          </div>
         </div>
       </div>
     </section>
