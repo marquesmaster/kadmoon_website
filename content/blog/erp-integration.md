@@ -14,7 +14,7 @@ faqs:
   - q: "What is the difference between a connector tool and a custom API integration?"
     a: "A connector tool links two products through a prebuilt recipe and works well for standard flows. A custom API integration is code written for your case. It can transform data, apply business rules, handle errors precisely and connect systems that have no ready connector."
   - q: "How long does an integration take to build?"
-    a: "It depends on the number of flows and the quality of each system's API. A single well-documented flow is short work. Several two-way flows with matching rules take longer. We scope each flow and include it in a fixed price before starting."
+    a: "It depends on the number of flows and the quality of each system's API. A single well-documented flow is short work. Several two-way flows with matching rules take longer. We scope each flow before starting. In a new system the flows are part of the fixed price. Integration between systems already in place is priced after an assessment."
   - q: "Can a legacy system without an API be integrated?"
     a: "Usually, yes. Options include scheduled file exports and imports, reading from the database where that is permitted, or a small service placed in front of the legacy system. The method is chosen after looking at what the system allows."
   - q: "Is ERP still a thing?"
@@ -77,6 +77,6 @@ Every system we build, whether a [custom ERP](/services/erp), a [custom CRM](/se
 
 ## How we scope it
 
-For each flow we document the owner of the record, the direction, the frequency, the transformation rules and the failure handling. We check the API of each system involved before committing. With that, the integration is included in a [fixed price](/pricing) agreed before work starts, and the build ships in up to two months. Integrations and data migration are among the main factors in [custom software development cost](/blog/custom-software-development-cost), so they are identified at the start and not discovered midway.
+For each flow we document the owner of the record, the direction, the frequency, the transformation rules and the failure handling. We check the API of each system involved before committing. With that, when the integration is part of a new system, it is included in a [fixed price](/pricing) agreed before work starts, and the build ships in up to two months. Integration between systems already in place is scoped and priced after an assessment. Integrations and data migration are among the main factors in [custom software development cost](/blog/custom-software-development-cost), so they are identified at the start and not discovered midway.
 
 If your systems are not exchanging data reliably, or your team is retyping records between them, [book a 30-minute call](/contact). We will map the flows with you and tell you which can be solved with a connector and which need to be built. The delivery steps are in [how we work](/method).

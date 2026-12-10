@@ -23,7 +23,7 @@ const support = [
   },
   {
     title: 'After launch',
-    body: 'A warranty period on what we delivered, set in the contract. Support and retainer arrangements are available and optional.',
+    body: 'A warranty period on what we delivered, set in the contract. Support and retainer arrangements are available, optional and priced separately.',
   },
 ];
 
@@ -114,8 +114,10 @@ export default function PricingPage() {
         </div>
         <p className="mt-6 text-[16px] font-light text-muted">
           Starting prices. Your exact fixed quote is set when we scope the build, before any work
-          starts. The largest builds go up to $100,000. Fixed prices apply to new systems. Modernizing
-          a legacy system is scoped and priced after an assessment.
+          starts. The largest builds go up to $100,000. Fixed prices apply to new systems,
+          including a new system that replaces an old one and migrates its data. Modernizing a legacy
+          system, integrating systems already in place and support after launch are scoped and priced
+          separately.
         </p>
       </Section>
 

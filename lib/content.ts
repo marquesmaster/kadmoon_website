@@ -174,8 +174,8 @@ export const pricingFaqs = [
     a: 'Yes, for new systems. We agree the full scope and the price up front. If you later want something outside that scope, it is a separately priced change that you decide on.',
   },
   {
-    q: 'Does the fixed price apply to modernizing a legacy system?',
-    a: 'No. The fixed price applies to new systems. Modernizing or migrating an existing system depends on what is found in its code and data, so that work is scoped and priced after an assessment of the current system.',
+    q: 'What is not covered by the fixed price?',
+    a: 'The fixed price applies to new systems, including a new system that replaces an old one and migrates its data. Modernizing a legacy system, integrating systems already in place and support after launch are not fixed price. That work is scoped and priced after an assessment, and the two-month delivery time does not apply to modernization.',
   },
   {
     q: 'What affects the price?',
@@ -183,7 +183,7 @@ export const pricingFaqs = [
   },
   {
     q: 'Do we own it, and is there an ongoing cost?',
-    a: 'You own the code and the system, in your own environment. There is no required subscription. Support and retainer arrangements after launch are optional.',
+    a: 'You own the code and the system, in your own environment. There is no required subscription. Support and retainer arrangements after launch are optional and priced separately.',
   },
   {
     q: 'What if I am not sure what I need yet?',

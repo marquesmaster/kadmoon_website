@@ -36,9 +36,12 @@ deployed via Docker on a Hostinger VPS.
 - **The offer:** fixed scope and fixed price, **$15k to $100k**, delivered in up
   to **two months**, complete and production-grade, in the client's environment,
   client owns the code.
-- **Fixed price applies to new systems only** (owner's decision). Modernizing or
-  migrating a legacy system is not fixed price: it is scoped and priced after an
-  assessment of the current system. Never promise a fixed price or the pricing
+- **Fixed price applies to new systems only** (owner's decision). A new system
+  that replaces an old one, with data migration, is a new system and is fixed
+  price. Modernizing a legacy system, integrating systems already in place and
+  support after launch are not fixed price: they are scoped and priced after an
+  assessment. The two-month delivery time does not apply to modernization.
+  Never promise a fixed price or the pricing
   packages for modernization work.
 - **The edge:** senior specialists with **10+ years in IT** in a dedicated team
   (the people who scope the build ship it), **advanced AI as part of the daily

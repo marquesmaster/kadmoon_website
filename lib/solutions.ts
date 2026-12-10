@@ -199,7 +199,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'System Integration and API Integration Services',
     metaDescription:
-      'System integration services and API integration: your CRM, ERP, accounting, and internal tools exchanging data, with monitoring. Fixed scope, you own the code.',
+      'System integration services and API integration: your CRM, ERP, accounting, and internal tools exchanging data, with monitoring. Scoped after an assessment.',
   },
   {
     group: 'solution',
