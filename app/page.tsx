@@ -16,7 +16,7 @@ import { Footer } from '@/components/sections/Footer';
 export default function HomePage() {
   return (
     <>
-      <Nav />
+      <Nav onDark />
       <main>
         <Hero />
         <ProofStats />
