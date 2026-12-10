@@ -17,6 +17,10 @@ faqs:
     a: "An assembly is a group of items priced together from one measurement. A linear foot of interior partition, for example, can carry studs, track, drywall on both sides, insulation, fasteners, finishing and the labor for each, all calculated from the measured length and height."
   - q: "Should estimating be part of the project management system?"
     a: "It helps when the estimate and the budget share the same cost codes, because the winning estimate becomes the job budget without retyping. The estimating tool itself can be separate as long as that handoff is automatic and complete."
+  - q: "What are some construction software products?"
+    a: "Construction software is grouped by function. Estimating and takeoff tools measure drawings and price the work, while project management platforms handle documents, requests for information and change orders. Other categories are scheduling, construction accounting and job costing, and field reporting. Some suites combine several of these, and estimating is often a separate product connected to the rest."
+  - q: "Can ChatGPT do construction takeoffs?"
+    a: "Not reliably. A general chatbot can summarize specifications, draft scope descriptions and help structure a spreadsheet, but a takeoff requires measuring scaled drawings accurately and linking each quantity to an item, which is the job of dedicated takeoff software. Any quantity produced by a general AI tool should be checked by an estimator before it is priced."
 ---
 
 Software for construction estimating turns a set of drawings and specifications into a price. It measures what has to be built, applies costs to those measurements, adds the contractor's overhead and profit, and produces a proposal. Contractors evaluating software for construction estimating often compare products by takeoff features alone, and takeoff is only the first of four layers in an estimate. This article explains the layers, the kinds of products available, how to compare them, the mistakes that distort estimates, and the cases where a contractor should build its own tool.

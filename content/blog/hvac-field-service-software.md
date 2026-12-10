@@ -17,6 +17,8 @@ faqs:
     a: "It can cover dispatch and invoicing. It usually needs configuration or workarounds for maintenance agreements with seasonal visits, equipment records per site, flat-rate pricebooks and refrigerant records."
   - q: "When should an HVAC contractor build a custom system?"
     a: "When the business has contract structures or workflows that products do not model, such as multi-site commercial agreements with customer-specific rates and reporting, or when service, installation projects and maintenance must run in one system connected to its accounting."
+  - q: "Is there a free app for field service management?"
+    a: "Yes. Some field service products offer a free plan, generally limited to one or a few users and to basic scheduling, job records and invoicing. That can work for a contractor who is starting out. Functions that HVAC companies rely on, such as equipment history and maintenance agreements, are often part of paid plans."
 ---
 
 HVAC field service software runs the daily cycle of a heating and cooling contractor: calls come in, technicians are dispatched, work is performed on equipment, and invoices go out. A contractor comparing HVAC field service software will find that most products cover dispatch and invoicing, and that the differences are in how they handle equipment, maintenance agreements and pricing. This article describes the work the software has to support, the functions to require, how to evaluate products, and when a contractor should consider a system built for its operation.

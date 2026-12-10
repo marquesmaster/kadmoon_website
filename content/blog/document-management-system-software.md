@@ -17,6 +17,12 @@ faqs:
     a: "The software can be installed or activated quickly. The time goes into deciding the classification scheme, permissions and workflows, and into migrating existing documents. The more document types and legacy files are in scope, the longer it takes."
   - q: "Can a DMS help with regulatory compliance?"
     a: "It provides tools that support compliance, such as access control, audit trails and retention schedules. Whether a configuration meets a specific regulation has to be confirmed with the company's compliance or legal advisers."
+  - q: "Is SharePoint a document management software?"
+    a: "SharePoint can be used as a document management system. Its document libraries provide version history, check-out, metadata columns, permissions, search and retention settings. It is a general platform, so the library structure, metadata and governance have to be designed by the company. Without that setup it tends to be used as shared file storage."
+  - q: "What is DMS?"
+    a: "DMS stands for document management system. It is software that stores documents in a central repository and controls them with version history, metadata, access permissions and search, often with approval workflows and retention rules. The aim is that staff find the current version of a document and that the company can show who changed or opened it."
+  - q: "What is file management?"
+    a: "File management is the organization of files in folders: naming, storing, moving, copying and deleting them, usually on a file server or a cloud drive. Document management adds control on top of storage, with metadata, version history, permissions per document, audit records and workflows. A company can manage files without a DMS, but it then relies on folder discipline to find the right version."
 ---
 
 Document management system software stores a company's documents as controlled records: each one has properties, versions, permissions and a history. Companies usually start looking for document management system software after a specific failure, such as a contract signed on the wrong version, an audit request that took days to answer, or a departing employee whose files nobody could interpret. This guide explains what the software does, how products differ, how to write requirements, and how to avoid the mistakes that make these projects stall.

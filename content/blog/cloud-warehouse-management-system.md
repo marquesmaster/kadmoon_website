@@ -17,6 +17,10 @@ faqs:
     a: "It can, usually through a local control layer that communicates with the equipment in real time and exchanges tasks with the hosted system. The vendor's experience with the specific equipment should be verified."
   - q: "Is a cloud WMS suitable for a single small warehouse?"
     a: "Yes. A small warehouse benefits from not maintaining a server. The same checks on connectivity and printing still apply."
+  - q: "What is cloud-based inventory management?"
+    a: "It is inventory tracking in software hosted on remote servers and used through a browser or mobile device, so that quantities and movements sit in one shared database. It answers how much stock exists and where. A cloud WMS goes further and directs the warehouse work itself, such as receiving, putaway, picking, packing and shipping tasks."
+  - q: "Is WMS part of SAP?"
+    a: "A WMS is a category of software and does not belong to one vendor. SAP offers warehouse management products as part of its ERP product line, and companies that run SAP can use them. Many others run a WMS from another vendor, or a custom one, and integrate it with their ERP for orders, stock and shipment data."
 ---
 
 A cloud warehouse management system is warehouse software that runs on hosted infrastructure, while the work it directs happens on a concrete floor with scanners, printers and forklifts. That distance between where the software runs and where the work happens is the main subject of this article. The functions of a cloud warehouse management system are the same as those of an on-premise one (receiving, put-away, picking, packing, counting). What differs is how the system reaches the worker's hand, and that affects selection, contracts and day-to-day reliability.

@@ -17,6 +17,8 @@ faqs:
     a: "It can be, depending on the provider's controls and on how the company configures access. Ask for the provider's independent audit reports and review encryption, access logging and administrator access. Regulated documents require confirmation from your compliance or legal advisers."
   - q: "How hard is it to move to a different system later?"
     a: "It depends on the export options. A system that can export every document with its metadata, version history and folder or classification structure in open formats is manageable to leave. Check this before signing, by asking for a sample export."
+  - q: "Does Office 365 have a document management system?"
+    a: "Yes. Microsoft 365, formerly Office 365, includes SharePoint, which provides document libraries with version history, metadata columns, permissions, search and retention settings. These functions cover many document management needs once the libraries and permissions are configured. The features available depend on the plan, so confirm them for your subscription."
 ---
 
 A cloud based document management system stores, organizes and controls a company's documents on infrastructure run by a vendor, with access through a browser and apps. For most companies it has replaced the file server and the on-premises document system. The products look similar in a demonstration, and the differences that matter appear in security, administration and exit terms. This article describes the hosting models, the evaluation questions, the migration work and the cases where document functions belong inside a system built for the company.

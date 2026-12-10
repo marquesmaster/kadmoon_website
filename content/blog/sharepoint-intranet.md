@@ -17,6 +17,12 @@ faqs:
     a: "A basic structure with a home site, a few hubs and department sites can be set up quickly. Most of the elapsed time goes to deciding the structure, collecting and rewriting content, and assigning owners. The schedule depends far more on the organization than on the platform."
   - q: "Can the intranet be opened inside Microsoft Teams?"
     a: "Yes. Microsoft provides a way to surface the home site and its navigation inside Teams. The product and feature names in this area have changed several times, so check the current Microsoft documentation for how it is configured today."
+  - q: "Is Microsoft SharePoint an intranet?"
+    a: "SharePoint is a platform, and an intranet is one of the things commonly built on it. A new SharePoint environment is not an intranet by itself. It becomes one when the company sets up a home site, communication sites, navigation, news and permissions for its own structure and content."
+  - q: "How do you log in to SharePoint?"
+    a: "You sign in with your Microsoft 365 work or school account. Open the address of the SharePoint site in a browser, or sign in to the Microsoft 365 home page and select SharePoint from the app launcher. Access to each site then depends on the permissions your account has been given."
+  - q: "How to get a SharePoint site in Teams?"
+    a: "Every team in Microsoft Teams already has a SharePoint site behind it, where the channel files are stored. To show other SharePoint content in a channel, add a tab and choose the SharePoint option, then select the page, list or document library. Members still need permission on the source site to see the content."
 ---
 
 A SharePoint intranet is an internal website built from the sites, pages and libraries that come with Microsoft 365. For companies already on Microsoft SharePoint it is usually the first option considered, because the content, the permissions and the search are already in the same tenant as email and Teams. This article explains the building blocks, how to plan the structure, what governance is needed, and where the standard platform stops.

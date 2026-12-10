@@ -17,6 +17,10 @@ faqs:
     a: "API integration is one technique: connecting two systems through their programming interfaces. System integration is the broader discipline of deciding which systems should be connected, in what pattern, with which system owning each kind of data."
   - q: "When is it better to replace systems than to integrate them?"
     a: "When several applications hold overlapping versions of the same core records and most of the integration effort goes into keeping them in agreement. In that case one system holding those records, connected outward to the rest, is often simpler to run."
+  - q: "Why is system integration important?"
+    a: "Without integration, the same data is typed into several systems, the copies drift apart, and people spend time reconciling them. Integration lets a record created in one system reach the others automatically, which reduces manual entry and errors and gives managers reports based on consistent data. It also lets a process that crosses departments continue without someone passing information along by hand."
+  - q: "Can you give me five examples of systems?"
+    a: "Five business systems that are commonly integrated are an ERP, a CRM, an accounting system, an e-commerce platform and a warehouse management system. Typical connections include sending online orders to the ERP, sending invoices to accounting, and returning stock levels and shipment status to the store and the CRM."
 ---
 
 System integration is the discipline of making separate applications work together. A typical mid-sized company runs a CRM, an accounting or ERP system, an e-commerce or ordering channel, a payroll service and several department tools, each bought at a different time, and system integration is what lets an order, a customer or an invoice pass between them without being retyped. This article explains the levels at which systems can be connected, the main architectural patterns, how to plan the work and the pitfalls that recur.

@@ -17,6 +17,8 @@ faqs:
     a: "Only if the quotes cover the same scope under the same terms, which is rarely the case. Check what each one includes, who carries the risk of an overrun and what you own at the end before comparing totals."
   - q: "How is Kadmoon different from other development companies?"
     a: "We build from a proven base that is roughly half already built, tailor it to the client, and commit to a fixed scope and a fixed price between $15,000 and $100,000 with delivery in up to two months. The client owns the code."
+  - q: "How much does it cost to develop custom software?"
+    a: "The cost depends on the scope: the number of screens and workflows, the integrations with other systems, the volume of data to migrate, security and compliance needs, and the seniority and location of the team. Pricing models also differ, with hourly billing shifting the risk of overruns to the client. Kadmoon works with a fixed scope and a fixed price between $15,000 and $100,000."
 ---
 
 A custom software development company builds systems to order for clients whose needs are not met by a packaged product. Choosing one is difficult because the buyer usually commissions software a few times in a career, while the seller negotiates such contracts every month. This article sets out a selection method in five steps: prepare a brief, build a shortlist, compare proposals, check the people and the process, and read the contract.

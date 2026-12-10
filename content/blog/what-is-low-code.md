@@ -17,6 +17,8 @@ faqs:
     a: "It can be, for systems that match the patterns the platform supports. For systems with complex transactional logic, very high volume or demanding interfaces, custom development usually gives more control. The decision should follow from the requirements, not from a general preference."
   - q: "Who owns an application built on a low-code platform?"
     a: "The company owns its data and its configuration, but the application runs only on the vendor's platform and under its license terms. This differs from custom software, where the client can own the source code and host it anywhere."
+  - q: "What is high code and low-code?"
+    a: "High code, also called pro code or traditional development, means programmers write the application in a programming language and control every part of it. Low code means most of the application is assembled visually from prebuilt components, with code written only where needed. High code gives more freedom and ownership, and low code gives faster delivery for standard applications."
 ---
 
 The question of what is low code comes up as soon as a company looks for a faster way to build an internal application. Low code is an approach to software development in which most of an application is assembled visually from prebuilt components, and traditional code is written only where needed. This article explains how low-code platforms work, what they build well, where their limits and costs are, and how to decide between low code and custom development.

@@ -17,6 +17,10 @@ faqs:
     a: "It can, but it needs custom records for vehicles, trade-ins and service history, plus integrations with the DMS and lead sources. Most franchised dealers use a product built for dealerships because those connections already exist."
   - q: "Are there rules for calling and texting automotive customers?"
     a: "Yes. Calls, text messages and emails to consumers are regulated, and the handling of customer financial information is as well. The CRM should record consent and opt-outs, and the specific requirements should be confirmed with your legal or compliance advisers."
+  - q: "What is the main role of CRM?"
+    a: "The main role of a CRM is to keep one record of each customer and every interaction with them, so that follow-ups happen on time and nothing depends on one person's memory. In a dealership that means leads from every source, the salesperson's contacts, appointments, the vehicle of interest and later service visits."
+  - q: "Is CRM hard to learn?"
+    a: "Daily use is usually not hard. Logging a lead, recording a call, setting a follow-up and moving a deal between stages can be learned in a few sessions. Adoption fails more often because of habits than difficulty: when staff are not required to record every contact, the data becomes incomplete and people stop trusting it."
 ---
 
 A CRM for automotive businesses has to follow a customer through a purchase that involves a specific vehicle, a possible trade-in and financing, and then through years of service visits until the next purchase. The phrase CRM for automotive most often refers to dealership systems, though repair shops, fleet sellers and parts distributors have their own needs. This article covers the records and workflows involved, the relationship with the dealer management system, how to evaluate products, and where a custom build makes sense.

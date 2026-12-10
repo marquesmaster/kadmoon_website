@@ -17,6 +17,8 @@ faqs:
     a: "Usually not. With a handful of projects, a shared list with owner, status, dates and budget reviewed monthly does the job. Dedicated software pays off when the number of projects and shared resources makes that list unmanageable."
   - q: "Can PPM software be built instead of bought?"
     a: "Yes. A portfolio layer that reads data from the project tools a company already uses, and applies its own scoring and reporting rules, is a well-bounded build. Kadmoon delivers such systems at a fixed price in up to two months."
+  - q: "Is Jira a PPM?"
+    a: "Jira is primarily a tool for tracking the work of teams: issues, backlogs, sprints and boards. Portfolio functions such as prioritizing across projects, capacity planning and budget tracking are not its core purpose. Companies that use Jira for delivery usually add portfolio features through higher plans, add-on products or a separate PPM tool that reads Jira data."
 ---
 
 Project portfolio management software gives leadership one view of every project and proposal in the organization, so that decisions about funding, priority and staffing rest on comparable data. It is commonly shortened to PPM. This article explains how project portfolio management software differs from ordinary project tools, the functions it should provide, what must be in place before it works, and the options for obtaining it.

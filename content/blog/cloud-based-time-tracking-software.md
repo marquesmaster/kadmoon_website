@@ -17,6 +17,8 @@ faqs:
     a: "Reputable vendors apply encryption, access control and backups. You should still review where the data is stored, who can access it, how long it is retained and how to export it. Legal requirements on employee records should be confirmed with your advisers."
   - q: "Can time tracking software calculate overtime?"
     a: "Most products apply overtime rules that you configure. The rules themselves depend on federal and state law and on your policies, so the configuration should be validated with your payroll provider or legal adviser."
+  - q: "Is there a free time tracking app?"
+    a: "Yes. Several time tracking products offer a free plan, usually with limits on the number of users, projects, reports or integrations. A free plan is often enough for one person or a very small team. Check which functions are reserved for paid plans, such as approvals, overtime rules or data export, before committing the team to it."
 ---
 
 Cloud based time tracking software records the hours people work and makes them available to payroll, billing and management without paper timesheets. Because it runs on the vendor's servers and is reached through a browser or phone, it suits teams spread across offices, homes and job sites. This article explains the purposes time data serves, the ways of capturing it, what to check in cloud based time tracking software before buying, and the cases where a tailored system is the better fit.

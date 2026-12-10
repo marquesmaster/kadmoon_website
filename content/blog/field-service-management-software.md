@@ -17,6 +17,10 @@ faqs:
     a: "Most packaged products are subscriptions charged per user or per technician, often with plan tiers that hold back features. The total therefore rises as the field team grows."
   - q: "When does a custom field service system make sense?"
     a: "When the work does not fit the standard one-visit job model, for example service contracts with complex terms, equipment histories, multi-day jobs with crews, or integrations with an ERP that the packaged product does not support."
+  - q: "What is the FSM platform?"
+    a: "FSM stands for field service management. An FSM platform is software that coordinates work done at customer sites: it records service requests, schedules and dispatches technicians, gives them the job details on a mobile device, and captures the completed work for invoicing. Many platforms also track parts, equipment history and service contracts."
+  - q: "What's the difference between CRM and FSM?"
+    a: "A CRM manages the commercial relationship: contacts, leads, opportunities and communication history. FSM software manages the execution of the service: work orders, scheduling, dispatch, mobile job completion and parts. The two share the customer record, so companies usually integrate them or use one product that covers both, so that sales and service staff see the same data."
 ---
 
 Field service management software coordinates work that happens at the customer's location: installations, repairs, inspections and maintenance visits. It links the people who take the request, the people who plan the day and the technicians who do the work. This article explains what field service management software has to do at each stage of a job, how the products on the market differ, how to evaluate them and when a system built for the company is the better choice.

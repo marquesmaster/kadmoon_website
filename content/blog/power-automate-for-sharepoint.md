@@ -17,6 +17,10 @@ faqs:
     a: "The SharePoint connector is a standard connector, and flows that use only standard connectors are generally covered by Microsoft 365 plans that include Power Automate. Adding a premium connector changes that. Confirm against Microsoft's current licensing documentation."
   - q: "What happens to a flow when its owner leaves the company?"
     a: "The flow keeps running until the owner's account or connections stop working, and then it fails. Add at least one co-owner to every production flow and consider building flows under an account kept for automation."
+  - q: "What is Power Automate in SharePoint?"
+    a: "Power Automate is the Microsoft workflow service that SharePoint uses for automation. From a list or library, a user can create a flow that starts when an item or file is created or changed, and then sends notifications, requests approvals, updates columns or copies data to other systems. The flows run in the cloud, outside the SharePoint site."
+  - q: "What happens if a SharePoint list has more than 5,000 items?"
+    a: "The list continues to store items, but queries that scan more items than the list view threshold can fail. In a flow, this affects the Get items action. Use a filter query on indexed columns so SharePoint returns only the matching rows, and turn on pagination in the action settings when more rows than the default are needed."
 ---
 
 Power Automate for SharePoint is the use of Microsoft's flow tool to react to what happens in lists and document libraries: an item is added, a file is uploaded, a status changes. Most teams that adopt Power Automate for SharePoint begin with a notification and soon build approvals, document routing and data synchronization on the same pattern. This article covers how the two products connect, the triggers and actions that matter, the flows worth building first, and the mistakes that cause most failures.

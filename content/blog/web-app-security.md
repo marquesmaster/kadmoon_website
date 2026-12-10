@@ -17,6 +17,8 @@ faqs:
     a: "Automated checks should run on every change to the code. A deeper manual review or penetration test is appropriate before first launch and after significant changes. The right frequency for a given business should be set with its security or compliance adviser."
   - q: "Is a custom web app less secure than a packaged product?"
     a: "Not inherently. A packaged product benefits from a vendor's security team, and a custom app benefits from a smaller attack surface and full control over configuration. In both cases the outcome depends on how the software is built, configured and maintained."
+  - q: "What are the 5 basic security principles?"
+    a: "A commonly cited set is confidentiality, integrity, availability, authentication and non-repudiation. Confidentiality limits who can read data, integrity prevents unauthorized changes, and availability keeps the system usable. Authentication confirms identity, and non-repudiation means actions can be traced to who performed them. Other lists add least privilege and defense in depth."
 ---
 
 Web app security is the practice of making sure an application exposes its data and functions only to the people who should have them. For a company that runs its operations on a browser-based system, web app security determines whether customer records, financial data and internal documents stay private and whether the business can keep working after something goes wrong. This article describes the main risks in plain terms, the controls that address each one, the methods used to test them, and the questions a non-specialist can ask a software builder.

@@ -17,6 +17,10 @@ faqs:
     a: "A hybrid works well: the scope is defined up front, as in a sequential method, and the build is delivered in short increments with regular demonstrations, as in an iterative one. This gives a firm commitment and early visibility."
   - q: "How much of my time will a project need?"
     a: "It varies by phase. Discovery and acceptance testing need the most involvement from the people who know the process. During the build, the usual need is a regular review session and prompt answers to questions."
+  - q: "What are the four phases of SDLC?"
+    a: "There is no single official count. Descriptions of the software development life cycle range from four to seven phases. A four-phase version usually groups the work into planning and requirements, design, development with testing, and deployment with maintenance. The longer versions split the same activities into separate steps."
+  - q: "What is the 40/20/40 rule in software engineering?"
+    a: "The 40/20/40 rule is a rule of thumb for distributing effort in a project: about 40 percent on requirements analysis and design, 20 percent on writing code, and 40 percent on testing. Its purpose is to show that coding is the smaller part of the work. The real proportions vary by project."
 ---
 
 The software development process is the sequence of activities that turns a need into a working system that people use. Buyers of custom software benefit from understanding it, because the software development process determines when they will be asked for decisions, when they will see results and where a project can go wrong. This article describes each phase, compares the main methods, and sets out what the client is expected to do along the way.

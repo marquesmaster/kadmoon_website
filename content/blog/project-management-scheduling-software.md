@@ -17,6 +17,12 @@ faqs:
     a: "Usually not. A project with a short list of tasks and few dependencies is managed well with a board and due dates. A scheduling engine earns its place when many tasks depend on each other and a change has to be propagated."
   - q: "Can a schedule be connected to our other systems?"
     a: "Yes. A schedule can read order dates, material deliveries or staff availability from other systems and send planned dates back. Packaged tools do this through their integrations, and a built system does it as part of its design."
+  - q: "What are scheduling tools in project management?"
+    a: "They are the techniques and software used to plan when project work happens. The main ones are the work breakdown structure, the Gantt chart, the network diagram with task dependencies, the critical path method, milestone charts and resource leveling. Scheduling software applies these techniques, recalculating dates when durations, dependencies or resources change."
+  - q: "Does Microsoft have a PM tool?"
+    a: "Yes. Microsoft Project is its long-established project scheduling product, with Gantt charts, dependencies, resources and critical path calculation. Microsoft Planner is a simpler task board for teams, included in Microsoft 365. The names and packaging of these products have changed over time, so check the current Microsoft documentation for what each plan includes."
+  - q: "What is CPM scheduling software?"
+    a: "It is software that applies the critical path method. The user enters activities, durations and the dependencies between them, and the software calculates early and late dates for each activity, the float available, and the longest chain of dependent activities, which sets the project end date. When any input changes, the dates and the critical path are recalculated."
 ---
 
 Project management scheduling software is the part of a project system that calculates dates. Most teams searching for project management scheduling software already have a place to list tasks, and what they lack is a schedule that updates correctly when one task slips. This article explains how a schedule is computed, what separates a scheduling engine from a drawing of bars, how to evaluate the options, and when the schedule should be built into the company's own platform.

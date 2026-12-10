@@ -17,6 +17,12 @@ faqs:
     a: "A bundle should not have its own stock. Its availability is calculated from its components, and selling it reduces the component quantities. This keeps the same components available for individual sale without double counting."
   - q: "How does a third-party warehouse fit into the system?"
     a: "The warehouse runs its own system and reports receipts, shipments and stock levels. The seller's inventory system sends it orders and expected deliveries and takes back confirmations, then reconciles its own records with the warehouse figures."
+  - q: "What is the best way to manage inventory for a small business?"
+    a: "Keep one record of stock that every sales channel reads from, and update it at each receipt, sale, return and adjustment. Set reorder points for the items that sell regularly, count a few items each week instead of counting everything once a year, and review slow sellers. A spreadsheet can do this at low volume, and software becomes necessary once orders arrive from more than one channel."
+  - q: "What is the order management system in eCommerce?"
+    a: "An order management system (OMS) is the software that takes orders from all sales channels and follows each one through payment, stock allocation, picking, shipping and returns. It decides which warehouse or supplier fulfills an order and sends status updates to the store and the customer. It works closely with the inventory system, and some products combine both."
+  - q: "What is FIFO, LIFO, and JIT?"
+    a: "They are three inventory terms. FIFO (first in, first out) ships or values the oldest units first. LIFO (last in, first out) ships or values the newest units first, and whether it may be used for costing should be confirmed with the company's accountant. JIT (just in time) means ordering stock to arrive shortly before it is needed, which lowers storage cost and raises the risk of stockouts if a supplier is late."
 ---
 
 An inventory management system ecommerce companies can depend on has one central task: showing each sales channel a quantity that is safe to sell, and updating it quickly when anything changes. The physical side (receiving, storing, picking) matters, but the specific difficulty of online selling is that stock is promised by software, at any hour, on several sites at once. This article explains the calculations and flows involved, the product options, and the cases in which a seller needs a system built for its own rules.

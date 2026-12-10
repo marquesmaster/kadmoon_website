@@ -17,6 +17,12 @@ faqs:
     a: "Collect a set of real inputs with the outputs you would consider correct, run the model on them and count how often the result is acceptable. Repeat this every time the prompt or the model changes. Without such a set, quality is a matter of impression."
   - q: "How long does an MVP take to build with AI?"
     a: "It depends on scope. Kadmoon delivers complete systems in up to two months at a fixed price, starting from a base that is roughly half already built. A narrow MVP can take less time than a broad one."
+  - q: "What does MVP mean for a website?"
+    a: "MVP stands for minimum viable product. For a website or web product it means the smallest version that lets real users complete the main task, so the team can learn whether the idea works before building more. It leaves out secondary features on purpose, but what it includes has to work correctly."
+  - q: "How much does it cost to build an MVP in 2026?"
+    a: "The cost depends on the number of user roles and screens, the integrations, whether the product includes its own AI features, the security and compliance requirements, and who builds it. AI tools have reduced the hours needed for standard parts. As a reference, Kadmoon builds custom software at a fixed price from $15,000 to $100,000."
+  - q: "What is MCP vs MVP?"
+    a: "They are unrelated terms. MVP is minimum viable product, the first usable version of a product built to test an idea with real users. MCP is the Model Context Protocol, an open standard that lets AI models connect to external tools and data sources. An MVP that includes an AI agent might use MCP."
 ---
 
 AI MVP development is used to describe two different projects. In one, a team uses AI coding tools to build a minimum viable product faster. In the other, the product itself is built on a model, such as an assistant, a document processor or an agent. This article treats both, because founders often face them together. It covers how AI changes MVP development, how to scope a product whose core is a model, the gap between a generated prototype and a real first version, and what to decide before paying for a build.

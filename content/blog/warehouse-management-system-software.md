@@ -17,6 +17,10 @@ faqs:
     a: "For many companies it is. ERP warehouse modules cover bins, scanning and basic picking. Operations with high order volume, many pickers or complex picking methods usually need a dedicated system."
   - q: "What hardware does a WMS require?"
     a: "Handheld scanners or rugged phones, label printers and reliable wireless coverage across the building. Larger operations add fixed scanners, scales, conveyors or other automation."
+  - q: "Are WMS and ERP the same?"
+    a: "No. An ERP covers company-wide functions such as finance, purchasing, sales orders and inventory quantities. A WMS manages the work inside the warehouse: receiving, putaway, bin locations, picking, packing and shipping. Many ERPs include a warehouse module, and a dedicated WMS is normally integrated with the ERP so that orders and stock quantities stay consistent."
+  - q: "What is the cost of WMS?"
+    a: "The cost depends on the number of users and warehouses, the functions needed, and how the product is licensed, by subscription or by purchase. Implementation is a large part of the total: configuration, integration with the ERP and carriers, data loading, scanners and label printers, and training. Ask vendors for a quote based on your own processes and volumes."
 ---
 
 Warehouse management system software controls what happens to goods between the receiving dock and the shipping dock: where each item is stored, which worker picks which order, in what sequence and from which bin. The term is used loosely, and products sold as warehouse management system software range from a barcode add-on for an accounting package to systems that run automated distribution centers. This article explains what the software does at each step, how it differs from inventory software, the tiers on the market and a method for selecting one.

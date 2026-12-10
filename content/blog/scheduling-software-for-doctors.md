@@ -17,6 +17,10 @@ faqs:
     a: "Appointment data tied to an identifiable patient is generally treated as protected health information. The exact obligations, including agreements with vendors, must be confirmed with the practice's compliance or legal advisers."
   - q: "Can Kadmoon build scheduling for a medical practice?"
     a: "We build systems around a practice's existing clinical software, for example referral intake, routing across locations or on-call schedules. Security and regulatory requirements are defined with the client's compliance advisers before the build is scoped."
+  - q: "What type of scheduling system do many physicians use?"
+    a: "Most practices schedule in the practice management or EHR system they already use, so that appointments link to the patient record and billing. Within it, common methods are fixed time slots by visit type, wave or modified wave scheduling that groups patients within an hour, and open access, which holds part of each day for same-day requests."
+  - q: "What software do most doctors use?"
+    a: "The central system in most practices is an electronic health record, usually paired with practice management software for scheduling, registration and billing. Around it there are patient portals, telehealth tools, e-prescribing and reminder services. Which product a practice uses depends on its size, specialty and any hospital system it is affiliated with."
 ---
 
 Scheduling software for doctors has to do more than show open slots. In a medical practice the appointment is the start of a chain that includes registration, insurance, the clinical encounter and the claim, so scheduling software for doctors is judged by how well it fits that chain. This article describes how a medical schedule is structured, the functions a practice should require, how to evaluate products, and the narrower cases where something built for the practice is appropriate.

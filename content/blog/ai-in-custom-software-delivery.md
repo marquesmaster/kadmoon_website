@@ -15,6 +15,8 @@ faqs:
     a: "No. We build in your environment and hand over the code. AI is a tool in the build, not a destination for your data."
   - q: "If AI is doing the work, why do I need a senior team at all?"
     a: "AI is fast and produces confident output even when it is wrong. The judgment about architecture, trade-offs, security, and what good looks like is what a specialist with 10+ years provides, and what AI does not."
+  - q: "How has AI impacted software engineers?"
+    a: "AI tools now write a large share of routine code, tests and documentation, so engineers spend less time typing and more time specifying what to build, reviewing output and checking that it works. The work shifts toward architecture, security and judgment about requirements, which is why experience matters more when AI is used."
 ---
 
 "We use AI" is now a common claim, so on its own it says little. What matters in AI for software development is what the AI does in the work, and what it does not. Used well, advanced AI is why a small senior team can ship a complete system in weeks. Used badly, it produces a large amount of code that nobody understands.

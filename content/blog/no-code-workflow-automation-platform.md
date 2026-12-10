@@ -25,7 +25,7 @@ A no code workflow automation platform allows people who are not programmers to 
 
 The defining feature of a no-code workflow automation platform is its intended builder. A low-code product assumes someone with technical skill is available. A no-code product assumes the builder is an operations coordinator, a sales administrator or an office manager. Everything in the product follows from that: plain language, templates, guided setup and a large catalog of ready connectors.
 
-This has two consequences. The first is speed. Ideas are tested the day they occur. The second is spread. Over time a company can accumulate many automations created by different people, some critical, some abandoned, and no list of them. The product makes building easy and leaves management to the customer. The comparison with the adjacent category is in the article on the [low code workflow automation tool](/blog/low-code-workflow-automation-tool).
+This has two consequences. The first is speed. Ideas are tested the day they occur. The second is spread. Over time a company can accumulate many automations created by different people, some critical, some abandoned, and no list of them. The product makes building easy and leaves management to the customer. The comparison with the adjacent category is in the article on the [low code workflow automation tool](/blog/low-code-workflow-automation-tools).
 
 ## What works well in no-code
 

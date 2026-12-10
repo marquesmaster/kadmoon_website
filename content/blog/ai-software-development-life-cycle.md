@@ -17,6 +17,10 @@ faqs:
     a: "No. AI changes how long activities take, not the need to decide what to build, verify it and release it. Shorter build cycles do make it more practical to fix scope in advance and deliver in a few weeks."
   - q: "What new risks does AI add to the life cycle?"
     a: "Plausible but incorrect code, larger volumes of change than reviewers can read carefully, exposure of code or data to external model providers, and dependencies suggested by a model that were not checked."
+  - q: "What are the 7 stages of SDLC?"
+    a: "The software development life cycle is commonly described in seven stages: planning, requirements analysis, design, implementation or coding, testing, deployment, and maintenance. Some models merge or rename stages, so lists of five or six also exist. The sequence can run once, as in waterfall, or repeat in short iterations, as in agile."
+  - q: "What are the 5 stages of the AI project cycle?"
+    a: "The AI project cycle is commonly taught in five stages: problem scoping, data acquisition, data exploration, modeling, and evaluation. It describes building a model. It is different from using AI tools inside a software development life cycle, where the stages remain requirements, design, coding, testing, deployment and maintenance."
 ---
 
 The AI software development life cycle is the familiar sequence of phases for building software, carried out with AI tools doing part of the work in each phase. The phases keep their names. What changes is how long each one takes, what its output looks like and where a person has to check the result. This article goes through the AI software development life cycle phase by phase, then looks at the effect on team roles, on project risk and on how projects can be contracted.

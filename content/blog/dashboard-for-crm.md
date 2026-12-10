@@ -17,6 +17,10 @@ faqs:
     a: "As often as the decision requires. Lead queues and task lists need live data. Pipeline and forecast views are adequate with a refresh every few hours. Trend views over months can refresh daily."
   - q: "Why do people stop looking at dashboards?"
     a: "Usually because the numbers are not trusted, the dashboard does not lead to any action, or it shows too much. Fixing the underlying data and removing charts nobody uses is more effective than redesigning the layout."
+  - q: "Can you provide an example of a CRM dashboard?"
+    a: "A sales manager's dashboard could show open pipeline value by stage, deals expected to close this month, win rate, average sales cycle and activity per salesperson, with a list of deals that have had no activity for a set number of days. Each figure should link to the records behind it."
+  - q: "Can ChatGPT create a dashboard?"
+    a: "It can help build one. A model such as ChatGPT can produce charts from an uploaded data file and write the code or queries for a dashboard. It does not by itself give a live dashboard connected to the CRM, so the definitions, data connection and refresh still have to be set up and checked."
 ---
 
 A dashboard for CRM use is a single screen that summarizes the state of sales, service or customer activity from the records in the system. A good one is opened every day because it tells its reader what to do next. This article explains how to design a dashboard for CRM users in different roles, how to define the measures, the options for building one and the mistakes that cause dashboards to be ignored.

@@ -17,6 +17,10 @@ faqs:
     a: "The pipeline is every open deal. The forecast is an estimate of how much of it will close in a given period, based on stage, history and the judgment of the salesperson."
   - q: "How much pipeline does a team need?"
     a: "Enough that, at the team's actual win rate, the expected wins cover the target. A team that wins one in four qualified deals needs open pipeline worth about four times its target for the period, adjusted for the length of its sales cycle."
+  - q: "What is the 2-2-2 rule in sales?"
+    a: "The 2-2-2 rule is a follow-up routine. After a sale or an important contact, the salesperson follows up after two days, again after two weeks and again after two months. It is a rule of thumb for staying in touch at regular intervals, not a measured standard, and the intervals should be adjusted to the length of the sales cycle."
+  - q: "What is the 10-3-1 rule in sales?"
+    a: "The 10-3-1 rule is a rule of thumb about conversion: of every ten prospects contacted, about three become qualified opportunities and one becomes a sale. The ratio is illustrative, not a measured figure. A team should replace it with the conversion rates between stages recorded in its own pipeline."
 ---
 
 A sales pipeline is the list of deals a company is currently trying to win, arranged by how far each has progressed. It is the main working view for salespeople and the main source for revenue forecasts. This article explains how a sales pipeline is structured, the numbers used to read it, how to run a regular review, the mistakes that make it unreliable and what the CRM has to record for any of this to work.

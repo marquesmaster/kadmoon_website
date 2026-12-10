@@ -17,6 +17,8 @@ faqs:
     a: "A computerized maintenance management system includes work orders and adds asset registers, preventive maintenance schedules and spare parts inventory. Work order software can be a simpler tool that covers requests, assignment and tracking."
   - q: "Can we manage work orders in a spreadsheet?"
     a: "A small team can, for a while. The spreadsheet fails when several people update it, when technicians need it on a phone, when recurring tasks must be generated automatically or when history per asset is needed."
+  - q: "Is there a free work order app available?"
+    a: "Yes. Some work order and maintenance products offer a free plan, normally limited in the number of users, work orders, assets or reports. A free plan can suit a very small team with simple needs. Check the limits and whether the data can be exported before recording the maintenance history in it."
 ---
 
 Work order management software gives every maintenance or service task a record that can be assigned, tracked and closed. It is used by facility teams, plants, property managers, equipment service companies, schools, hospitals and municipal departments. This article describes what a work order contains, the lifecycle it passes through, the categories of work order management software on the market and how to decide between a packaged product and a system built for the operation.

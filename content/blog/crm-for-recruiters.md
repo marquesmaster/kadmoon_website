@@ -17,6 +17,8 @@ faqs:
     a: "Email and calendar, job boards and the careers page, a phone or text messaging service, an e-signature tool for agreements, and for staffing agencies the timesheet, payroll and invoicing systems used after a placement."
   - q: "How should candidate data privacy be handled?"
     a: "The system should record the source of each candidate record, the consent given and the date, and support deletion requests. The rules that apply depend on where you and your candidates are, so they should be confirmed with your legal advisers."
+  - q: "What does recruitment marketing do?"
+    a: "Recruitment marketing attracts and keeps the interest of candidates before they apply to a specific job. It covers the careers site, job advertising, email campaigns, events and talent communities. A recruiting CRM supports it by storing prospective candidates, segmenting them by skills or interest, and recording each contact over time."
 ---
 
 A CRM for recruiters has to manage two sets of relationships at once: the candidates who might be placed and the client companies that have roles to fill. A general sales CRM handles one side well and the other poorly. This article describes the records and workflows specific to recruiting, the difference between a recruiting CRM and an applicant tracking system, how to evaluate the options, and when a firm should consider a system built for it.

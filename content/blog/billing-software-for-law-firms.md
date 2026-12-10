@@ -17,6 +17,10 @@ faqs:
     a: "LEDES is a set of standard electronic invoice formats used in legal e-billing. Corporate clients and insurers often require invoices in a LEDES format with task and activity codes, submitted through their e-billing system."
   - q: "Does a small firm need separate billing software?"
     a: "Usually a practice management product that includes time, billing and trust functions is enough. A separate or custom billing system is relevant mainly for firms with complex fee arrangements or heavy e-billing requirements."
+  - q: "What are billables at a law firm?"
+    a: "Billables, or billable hours, are the time lawyers and staff spend on client matters that can be charged to the client, such as drafting, research, meetings and court appearances. Time on administration, training or business development is non-billable. Firms record billable time in small increments against a client and matter, and that record becomes the basis of the invoice."
+  - q: "What software do lawyers use?"
+    a: "Law firms typically use practice management software for matters, contacts and calendars, time and billing software, a document management system, legal research services and an accounting system that handles trust accounts. Litigation practices add e-discovery tools. Some products combine several of these functions, and others are connected through integrations."
 ---
 
 Billing software for law firms turns recorded time and expenses into invoices while keeping client funds properly accounted for. General invoicing tools do not cover this well, because legal billing has its own structure: time in small increments with narratives, several kinds of fee agreement, trust accounts, and corporate clients with detailed billing rules. This article walks through the billing cycle, the fee arrangements a system must support, trust accounting, e-billing, the product options and the cases where a firm should build part of the process.

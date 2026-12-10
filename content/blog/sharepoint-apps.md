@@ -17,6 +17,10 @@ faqs:
     a: "Microsoft has announced the retirement of the add-in model in SharePoint Online. Check the current Microsoft documentation for the dates that apply to your tenant, and plan to replace any add-in you depend on with a SharePoint Framework solution or a Power Platform app."
   - q: "Can I build a business application on SharePoint?"
     a: "Yes, within limits. Lists, forms, Power Apps and Power Automate cover many internal processes. Applications with complex relational data, large volumes or external users often need a database and custom code alongside SharePoint."
+  - q: "Can I use SharePoint if I don't have Microsoft 365?"
+    a: "SharePoint in the cloud is delivered as part of Microsoft 365 subscriptions, so it requires a plan that includes it. The alternative is SharePoint Server, a separately licensed product that an organization installs and runs on its own servers. Confirm with Microsoft or a licensing reseller which option applies to your case."
+  - q: "Is it better to use SharePoint or OneDrive?"
+    a: "They serve different purposes. OneDrive is individual storage for a person's own working files. SharePoint is shared storage for a team or department, with libraries, lists, pages and permissions owned by the organization. Files that a team depends on belong in SharePoint, so access does not depend on one person's account."
 ---
 
 SharePoint apps is a term that confuses people because Microsoft has used it for several different things over the years. Depending on who is speaking, SharePoint apps can mean the lists and libraries on a site, extensions installed from a store, custom components written by developers, or Power Apps that use SharePoint as their data source. This article separates the four meanings, explains how each is installed and governed, and gives criteria for choosing one when you need a business application inside Microsoft SharePoint.

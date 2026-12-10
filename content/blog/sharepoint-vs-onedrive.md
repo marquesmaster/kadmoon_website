@@ -17,6 +17,12 @@ faqs:
     a: "The OneDrive is tied to the user account. After the account is removed, the content is kept for a retention period defined by the administrator and is then deleted unless someone moves it. Check your tenant's settings and the current Microsoft documentation for the exact behavior."
   - q: "Can I move files from OneDrive to SharePoint later?"
     a: "Yes. A user can move files or folders from OneDrive to a SharePoint library they have access to, and version history is normally preserved in a move. Sharing links may need to be reviewed after the move, because permissions come from the destination."
+  - q: "Does anyone use SharePoint anymore?"
+    a: "Yes. SharePoint is part of Microsoft 365 and is the storage behind the files of Microsoft Teams channels, so many organizations use it even when staff rarely open a SharePoint site directly. It is also used for intranets, shared document libraries and lists."
+  - q: "What are the disadvantages of SharePoint?"
+    a: "SharePoint needs planning to work well. Sites, libraries, metadata and permissions have to be designed, and without an owner the number of sites grows and content becomes hard to find. Permissions can become complex when access is granted on individual folders and files. Users who expect a simple folder drive also need some training."
+  - q: "What is the downside to using OneDrive?"
+    a: "OneDrive belongs to one person's account, so files shared from it depend on that person. When they change roles or leave, ownership and shared links have to be dealt with. It also has no shared structure, metadata or team-level permissions, so team documents kept in personal OneDrive folders become hard to find and govern. Shared work is better kept in a SharePoint library."
 ---
 
 The SharePoint vs OneDrive question comes up in almost every company that adopts Microsoft 365, because both products store files, both sync to a computer and both open the same Office documents. The practical answer to SharePoint vs OneDrive is about ownership: one belongs to a person and the other belongs to a group. This article explains the difference, where Microsoft Teams fits, how to decide where each kind of file goes, and the mistakes that cause lost or duplicated documents.

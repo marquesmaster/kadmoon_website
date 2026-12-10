@@ -17,6 +17,12 @@ faqs:
     a: "It needs the function. Whether that is a module of its ERP, a dedicated product or a built system depends on how orders arrive, how prices are set and how many exceptions occur."
   - q: "What should be integrated with an order management system?"
     a: "The sales channels where orders originate, inventory, the warehouse or fulfillment provider, shipping carriers, payment and accounting. Customer service also needs access to order status."
+  - q: "What is the purpose of OMS?"
+    a: "The purpose of an order management system is to keep one authoritative record of every customer order from capture to payment. It receives orders from all channels, validates them, allocates stock, directs fulfillment and tracks status, so that sales, the warehouse, finance and the customer see the same information."
+  - q: "What does order management system mean?"
+    a: "It means the software that handles the life of a customer order. The system receives the order, checks price, credit and stock, assigns inventory, sends instructions to the warehouse or supplier, and follows the order through shipment, invoicing and returns. The term is abbreviated as OMS."
+  - q: "How much does an order management system cost?"
+    a: "The cost depends on order volume, the number of sales channels and warehouses, the integrations required with the store, ERP, carriers and accounting, and whether the system is a subscription product or a custom build. Subscription products charge recurring fees that usually scale with volume or users. A custom system is a one-time project cost plus hosting and maintenance."
 ---
 
 An order management system (OMS) is the software that receives customer orders from every channel, checks them, assigns stock, directs fulfillment, and follows each order until it is delivered, invoiced and paid. The purpose of an order management system is to keep one authoritative record of every order, so that sales, the warehouse, finance and the customer all see the same status. This article follows an order through its life, describes the exceptions that test a system, explains how an OMS relates to other software and gives a method for choosing.

@@ -17,6 +17,10 @@ faqs:
     a: "That is a policy decision for each company. A common approach is to let the agent prepare the refund and have a person approve it, or to allow automatic approval only below a limit and for clearly defined cases."
   - q: "Do AI voice agents work the same way as chat agents?"
     a: "The logic is the same, with speech recognition and speech synthesis added. Voice adds requirements of its own, including low response delay, handling of interruptions and reliable capture of names and numbers."
+  - q: "What can an AI agent do for me?"
+    a: "An AI agent can take a request in plain language, look up information in connected systems, carry out defined actions and report the result. In customer service that means answering questions from the knowledge base, checking an order, updating an address or opening a case, within the permissions it has been given, and handing over to a person otherwise."
+  - q: "Is ChatGPT an example of agentic AI?"
+    a: "Not in its basic use. A chat assistant that answers one question at a time is conversational AI. A system is agentic when the model plans several steps, calls tools or business systems and decides the next action on its own. A customer service agent that looks up an order and changes it is agentic in that sense."
 ---
 
 AI agents for customer service are software agents that use a language model to understand a customer's request, find the relevant information and, where permitted, take the action that resolves it. The difference between a useful deployment and a frustrating one lies mostly in what the agent is connected to. This article covers the requests AI agents for customer service handle well, the knowledge and systems they depend on, how to design escalation, and how to measure the result.

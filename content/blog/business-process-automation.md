@@ -17,6 +17,10 @@ faqs:
     a: "Processes that run often, follow stable rules, involve handoffs between people or systems and have a visible cost when they go wrong. Invoice processing, order entry, onboarding and recurring reporting are common starting points."
   - q: "How do you measure whether automation worked?"
     a: "Record a baseline before the change: time from start to finish, hands-on time per case, error or rework rate and volume handled. Then measure the same figures after go-live under comparable conditions."
+  - q: "Is RPA still relevant in 2026?"
+    a: "Yes, in a narrower role. Robotic process automation remains useful when a system has no interface for integration and the only way to reach it is through its screens. Where an API exists, a direct integration is more stable, because screen-based automation breaks when the screen changes. RPA is best treated as a bridge."
+  - q: "Is BPM still relevant?"
+    a: "Yes. Business process management is the discipline of describing, measuring and improving how work flows through a company, and automation depends on it. A process that has not been mapped and simplified first tends to be automated with its existing flaws. The tools have changed, but the analysis that comes before automation has not."
 ---
 
 Business process automation means using software to perform the repeatable parts of how a company operates, from a request arriving to the work being completed and recorded. It is often presented as a product purchase, but the results depend mostly on the choices made before any tool is selected. This article explains what business process automation covers, how to choose and prepare a process, the technology options, and how to measure and maintain what is automated.

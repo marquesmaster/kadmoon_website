@@ -1,13 +1,14 @@
 import type { Metadata } from 'next';
 import { cta } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
+import { solutions } from '@/lib/solutions';
 import { Button, Eyebrow, Heading, Lead, Section } from '@/components/ui';
 import { CtaBand, MethodSteps, PageHero, ServiceGrid } from '@/components/sections';
 
 export const metadata: Metadata = {
-  title: 'Services',
+  title: 'Custom Software Development Services',
   description:
-    'What Kadmoon builds: CRM, ERP, internal tools, project platforms, websites and web apps, and Microsoft 365 solutions. Fixed scope, delivered in up to two months, you own the code.',
+    'Custom software development services: CRM, ERP, internal tools, web apps, Microsoft 365, AI, integrations, and systems for operations. Fixed scope, you own the code.',
   alternates: { canonical: `${siteConfig.url}/services` },
 };
 
@@ -28,6 +29,26 @@ export default function ServicesPage() {
 
       <Section>
         <ServiceGrid />
+      </Section>
+
+      <Section tone="surface">
+        <Eyebrow>By kind of project</Eyebrow>
+        <Heading size="lg" emphasis="AI, modernization, automation, integration." className="mt-5 max-w-4xl">
+          Solutions:
+        </Heading>
+        <div className="mt-14">
+          <ServiceGrid items={solutions.filter((s) => s.group === 'solution')} />
+        </div>
+      </Section>
+
+      <Section>
+        <Eyebrow>By kind of system</Eyebrow>
+        <Heading size="lg" emphasis="field service, inventory, logistics, orders." className="mt-5 max-w-4xl">
+          Systems for operations:
+        </Heading>
+        <div className="mt-14">
+          <ServiceGrid items={solutions.filter((s) => s.group === 'system')} />
+        </div>
       </Section>
 
       <Section tone="surface">

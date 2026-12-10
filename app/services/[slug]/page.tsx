@@ -1,14 +1,14 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { cta } from '@/lib/content';
-import { getService, services } from '@/lib/services';
+import { allServices, getService } from '@/lib/services';
 import { siteConfig } from '@/lib/site';
 import { Ld } from '@/components/JsonLd';
 import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/components/ui';
-import { CtaBand, MethodSteps, PageHero } from '@/components/sections';
+import { CtaBand, Faq, MethodSteps, PageHero } from '@/components/sections';
 
 export function generateStaticParams() {
-  return services.map((s) => ({ slug: s.slug }));
+  return allServices.map((s) => ({ slug: s.slug }));
 }
 
 export const dynamicParams = false;
@@ -95,6 +95,17 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         </Section>
       ) : null}
 
+      {!s.blocks && s.notes ? (
+        <Section tone="surface">
+          <Eyebrow>Good to know</Eyebrow>
+          <ul className="mt-8 max-w-4xl space-y-4">
+            {s.notes.map((n) => (
+              <Check key={n}>{n}</Check>
+            ))}
+          </ul>
+        </Section>
+      ) : null}
+
       <Section tone={s.blocks ? 'base' : 'surface'}>
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div>
@@ -109,6 +120,29 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           <MethodSteps />
         </div>
       </Section>
+
+      {s.faqs?.length ? (
+        <Section tone={s.blocks ? 'surface' : 'base'}>
+          <Ld
+            data={{
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: s.faqs.map((f) => ({
+                '@type': 'Question',
+                name: f.q,
+                acceptedAnswer: { '@type': 'Answer', text: f.a },
+              })),
+            }}
+          />
+          <Eyebrow>Questions</Eyebrow>
+          <Heading size="lg" emphasis="answered." className="mt-5">
+            Questions people ask,
+          </Heading>
+          <div className="mt-12 max-w-4xl">
+            <Faq items={s.faqs} />
+          </div>
+        </Section>
+      ) : null}
 
       <CtaBand />
     </>

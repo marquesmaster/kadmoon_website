@@ -17,6 +17,12 @@ faqs:
     a: "Complex logic is hard to express and harder to review in a visual canvas, testing tools are often basic, costs grow with usage, and the agent usually cannot be moved to another platform without rebuilding it."
   - q: "When should we move from no code to custom development?"
     a: "When the agent has become part of daily operations and you need precise control over rules, permissions, error handling and cost, or when it has to work with a system the platform does not connect to."
+  - q: "What are the 7 types of AI agents?"
+    a: "A commonly cited list has seven types: simple reflex agents, model-based reflex agents, goal-based agents, utility-based agents, learning agents, hierarchical agents and multi-agent systems. The first five come from the classic classification in AI textbooks. It is a conceptual classification, and it does not map directly to the product categories of agent builders."
+  - q: "What is low-code AI and no-code AI?"
+    a: "No-code AI tools let a person build an AI application or agent entirely through visual configuration: prompts, connectors and steps set up on screen. Low-code AI tools use the same visual approach and also allow scripts or custom code for the parts that configuration does not cover, such as custom integrations or data transformations."
+  - q: "Can you build an app without code?"
+    a: "Yes. No-code platforms let a person assemble forms, tables, screens and workflows visually, and this is enough for many simple internal apps. The limits appear with complex business rules, unusual integrations, high data volumes and detailed control of the interface. At that point low-code extensions or custom development are needed."
 ---
 
 A no code platform for building AI agents lets someone define an agent through a visual interface instead of writing a program. The person describes what the agent should do, connects the applications it may use, and the platform runs it. This article explains what these products provide, how to evaluate a no code platform for building AI agents, where the approach reaches its limits, and how to recognize the point where code becomes the better choice.

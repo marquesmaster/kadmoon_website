@@ -45,6 +45,7 @@ const nextConfig = {
     const to = (source, destination) => ({ source, destination, permanent: true });
     return [
       to('/process', '/method'),
+      to('/blog/low-code-workflow-automation-tool', '/blog/low-code-workflow-automation-tools'),
       to('/services/management-tools', '/services/internal-tools'),
       to('/services/websites', '/services/web-apps'),
       to('/services/power-bi', '/services/microsoft-solutions'),

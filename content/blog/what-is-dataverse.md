@@ -17,6 +17,12 @@ faqs:
     a: "Full Dataverse is not part of the standard Microsoft 365 usage rights. Apps that use it generally need a Power Apps or Dynamics 365 license. A limited edition, Dataverse for Teams, is available with many plans that include Teams. Confirm against your own plan."
   - q: "When should I use Dataverse and not SharePoint lists?"
     a: "Use Dataverse when the data has many related tables, when different people must see different records, when the volume will be large, or when you want a model-driven app. Use lists for simple registers with moderate volume."
+  - q: "Is there a free version of Dataverse?"
+    a: "There are two ways to use Dataverse without buying a separate license. Dataverse for Teams is a limited edition available with many Microsoft 365 plans that include Teams. Microsoft also offers a developer plan for Power Apps, intended for learning and testing, not production use. Confirm the current terms in the Microsoft documentation."
+  - q: "What is Microsoft Dataverse vs Excel?"
+    a: "Excel is a spreadsheet stored as a file, suited to calculations and analysis by one person or a small group. Dataverse is a database with typed columns, relationships between tables, security by role and an API. It is meant to hold the data of business applications that many users change at the same time."
+  - q: "What does Dataverse for Teams do?"
+    a: "Dataverse for Teams provides a reduced edition of Dataverse inside Microsoft Teams. It lets a team build apps and flows on structured tables without a separate Dataverse license. Each environment is tied to one team, has less capacity and fewer features than the full product, and can be upgraded to full Dataverse later."
 ---
 
 The practical answer to what is Dataverse is that it is the database service Microsoft provides for business applications built on the Power Platform and Dynamics 365. It stores records in tables, relates them to each other, applies security and business rules, and exposes everything through an API, without the customer managing a server. This article explains the main concepts, the limited edition for Teams, how licensing and capacity work in general terms, and how to choose between Dataverse, SharePoint lists and a custom database.

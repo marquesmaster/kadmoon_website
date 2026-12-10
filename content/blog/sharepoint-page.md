@@ -17,6 +17,12 @@ faqs:
     a: "In the Site Pages library, select the page and use the command that sets it as the home page. The previous home page stays in the library and can be restored the same way."
   - q: "Can I restrict who sees a single page?"
     a: "Yes. A page can be given unique permissions in the Site Pages library, like a file. Audience targeting is a different feature that controls where content is promoted, and it does not prevent access."
+  - q: "Does anyone use SharePoint anymore?"
+    a: "Yes. SharePoint is part of Microsoft 365 and is still widely used for intranets, team sites and document storage. Microsoft continues to add page and web part features to it, and the files shared in Microsoft Teams channels are stored in SharePoint sites behind the scenes."
+  - q: "What are SharePoint websites?"
+    a: "A SharePoint site is a web space inside an organization's Microsoft 365 tenant, with its own pages, document libraries, lists and permissions. Team sites are meant for collaboration within a group, and communication sites are meant for publishing news and information to a wider audience. Most sites are internal and require a company sign-in."
+  - q: "What is the downside of SharePoint?"
+    a: "The common difficulties are permissions that become hard to follow when they are set item by item, sites and libraries that multiply without governance, and search results that depend on consistent metadata. Pages follow the layouts and web parts the platform provides, so designs or application logic beyond those need custom development."
 ---
 
 A SharePoint page is a web page inside a SharePoint site, used to present information, news, documents and data to the people who visit that site. Creating a SharePoint page requires no code: the author picks a layout and fills it with building blocks called web parts. This article explains how pages are structured, how to create and publish one, how to control editing, and the mistakes that make pages hard to maintain.

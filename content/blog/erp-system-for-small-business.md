@@ -17,6 +17,12 @@ faqs:
     a: "Not necessarily. Many small companies keep a standard accounting package for the ledger and tax, and add an operational system that sends invoices and payments to it through an integration."
   - q: "How long does a small business ERP project take?"
     a: "It depends on the product and the scope. A packaged suite is implemented in phases by a partner over several months in many cases. A Kadmoon build has a fixed scope and is delivered in up to two months."
+  - q: "What are the five ERP modules?"
+    a: "There is no official list of five. The modules most often named as the core are finance, sales and customer orders, purchasing, inventory, and either production or human resources depending on the business. For a small company the practical core is orders, inventory, purchasing, invoicing and finance, with other areas added only where needed."
+  - q: "Can you give me examples of ERP systems?"
+    a: "Widely known ERP products include SAP S/4HANA and SAP Business One, Oracle NetSuite, Microsoft Dynamics 365 Business Central, Sage, Acumatica and Odoo. They differ in target company size, industry coverage and how much they can be adapted. Some small businesses instead use a custom system built around their own process."
+  - q: "What are the three common types of ERP?"
+    a: "ERP systems are commonly grouped by how they are deployed: on-premise, where the company runs the software on its own servers; cloud, where the vendor hosts it and charges a subscription; and hybrid, which combines the two. Most small businesses now choose cloud deployment because it avoids managing servers."
 ---
 
 An ERP system for small business is a single system that records sales orders, purchasing, inventory, invoicing and the financial result of each, so that every department works from the same data. Choosing an ERP system for small business use is different from choosing one for a large company, because the team is small, there is usually no internal IT department and the processes have grown around a few people. This article explains when a small company actually needs an ERP, what it has to cover, the options on the market and how to evaluate them.

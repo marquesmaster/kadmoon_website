@@ -17,6 +17,10 @@ faqs:
     a: "The supplier carries the risk that the work costs more than estimated. The buyer carries the risk that the scope written in the contract does not describe what the business needs, because anything outside it is a change with its own price."
   - q: "Can a fixed price contract be used for software?"
     a: "Yes, when the system can be described before work starts: its modules, users, integrations, data to migrate and acceptance criteria. It is a poor fit for research work or for products whose requirements are expected to change every few weeks."
+  - q: "Who pays for mistakes in a cost-plus contract?"
+    a: "It depends on the contract wording. Under cost plus, the buyer reimburses actual costs, so ordinary rework is often paid by the buyer unless the contract excludes it. Many contracts exclude costs caused by the supplier's negligence or defective work, or set a guaranteed maximum price. The terms should be reviewed with a lawyer before signing."
+  - q: "Which is better, fixed-price or T&M?"
+    a: "Neither is better in general. Fixed price fits work whose result can be described in detail before the start and a buyer who needs to know the total in advance. Time and materials fits work where the result is still being discovered and the buyer wants to change direction freely, accepting the effort risk."
 ---
 
 A fixed price contract is an agreement to deliver a defined result for a price set before the work begins. The supplier is paid that price whether the work takes more or less effort than expected. This article explains how a fixed price contract allocates risk, how it differs from the other common contract types, what the document has to contain, and how the model applies to software and IT projects.

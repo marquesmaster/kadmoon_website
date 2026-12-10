@@ -17,6 +17,8 @@ faqs:
     a: "An ERP covers the whole company's finance and operations and often includes inventory and manufacturing. PSA focuses on the project and people side of a services firm and usually passes invoices and costs to an accounting system or ERP."
   - q: "What metrics does PSA software report?"
     a: "Utilization by person and role, realization (billed value against worked value), project margin, backlog of contracted work, forecast capacity and unbilled work in progress."
+  - q: "What are professional services in software?"
+    a: "In the software industry, professional services are the paid work a vendor or consulting firm performs around a product, as distinct from the license or subscription: implementation, configuration, integration, data migration, customization, training and advisory work. They are usually billed by time or by project, which is the kind of business PSA software is designed to manage."
 ---
 
 Professional services automation software, usually called PSA, is the operating system of a firm that sells people's time and expertise. It links the engagement that sales closed to the people assigned, the hours they record, the invoices issued and the resulting margin. This article explains the cycle that professional services automation software covers, the features that depend on contract type, how to evaluate products and when a firm is better served by a platform built for it.

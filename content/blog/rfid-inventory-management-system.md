@@ -17,6 +17,12 @@ faqs:
     a: "Often, yes. A middleware layer receives the reads, filters them and sends movements to the existing system through its API or import functions. The existing system must be able to accept those transactions."
   - q: "Does RFID give perfect stock accuracy?"
     a: "No. It can improve accuracy considerably when tags are applied consistently and readers are well placed, and it still depends on process discipline. Untagged items, damaged tags and missed reads have to be handled."
+  - q: "What is RFID in supply chains?"
+    a: "In supply chains, RFID is used to identify pallets, cases or individual items by radio, without a line of sight to a label. Readers at dock doors, on conveyors or in handheld devices record many tags at once as goods are received, moved and shipped, which gives each location a record of what passed through it."
+  - q: "Can I print my own RFID tags?"
+    a: "Yes. An RFID label printer prints the visible text and barcode and writes the identifier to the chip in the same pass. It requires blank RFID labels with the inlay already embedded and software that assigns the identifiers. Companies with low volumes can also buy labels that are already printed and encoded by a supplier."
+  - q: "Does RFID stop shoplifting?"
+    a: "RFID does not physically prevent theft. Readers at store exits can detect tagged items that leave without being recorded as sold, and frequent counts show which items are missing sooner than manual counts would. Tags can be removed or shielded, so RFID is normally one part of a loss prevention program."
 ---
 
 An RFID inventory management system identifies stock by radio frequency tags attached to items, cartons or pallets, read automatically by fixed or handheld readers. The appeal of an RFID inventory management system is speed and the removal of manual scanning: a pallet passing through a dock door or a shelf swept with a handheld reader is recorded in seconds. The technology also brings hardware, physics and data volume that barcode systems do not have. This article explains the components, compares RFID with barcodes, describes where it works and where it does not, and outlines how to run a pilot.

@@ -17,6 +17,10 @@ faqs:
     a: "It depends on the product. Some platforms price by the contractor's construction volume and allow unlimited collaborators. Others charge per user. This should be confirmed because every project brings many outside participants."
   - q: "Can a mid-sized contractor build its own system?"
     a: "Yes, when the scope is focused on the workflows that packaged products handle poorly for that firm. Kadmoon builds are fixed price, from $15,000 to $100,000, and ship in up to two months."
+  - q: "What is construction project management software?"
+    a: "It is software that manages a building project from award to closeout. It holds the schedule, drawings and specifications, requests for information, submittals, change orders, daily logs and cost against budget, and it shares that information among the office, the field, subcontractors and the owner so that everyone works from the same current documents."
+  - q: "Is project management still relevant in 2026?"
+    a: "Yes. A construction project still depends on someone coordinating scope, schedule, cost, subcontractors and documents, and that work does not disappear when software or AI is added. The tools change how the information is captured and shared. The responsibility for decisions, sequencing and communication with the owner stays with the project team."
 ---
 
 Project management software for construction has a different job from the task boards used in offices. A building project involves an owner, a design team, a general contractor and many subcontractors, each a separate company with a separate contract, and the software has to keep the formal record of what they ask, approve and change. This article explains the documents and workflows that project management software for construction must handle, how the products differ, and how to decide what fits a given contractor.

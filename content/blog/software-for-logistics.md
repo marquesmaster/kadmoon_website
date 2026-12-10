@@ -17,6 +17,8 @@ faqs:
     a: "No. A shipper needs to choose carriers, compare rates, book and track shipments and audit freight invoices. A carrier needs to dispatch its own trucks and drivers, manage loads, and bill customers."
   - q: "What is the best software for logistics?"
     a: "There is no single answer, because the categories serve different business models. The best choice is the one that matches your role in the supply chain, your shipment volume and the integrations your customers and carriers require."
+  - q: "What are the four types of logistics?"
+    a: "A common classification lists four types. Inbound logistics brings materials and goods from suppliers into the company. Outbound logistics delivers finished goods to customers. Reverse logistics handles returns, repairs and recycling. Third-party logistics is the outsourcing of transport and warehousing to a specialized provider."
 ---
 
 Software for logistics is a broad label covering several distinct kinds of system, each designed for a different role in moving and storing goods. A manufacturer shipping its own products, a trucking company, a freight broker and a fulfillment warehouse all describe their needs as logistics software and need different products. This article maps the categories, explains which roles need which, covers integrations and evaluation, and describes when software for logistics should be built for the company.

@@ -17,6 +17,12 @@ faqs:
     a: "Power Apps builds the screens people use to view and enter data. Power Automate runs the process behind those screens, such as an approval or a notification. The two are usually used together."
   - q: "Do you need to be a developer to use Power Automate?"
     a: "No. Simple flows can be built by a business user from a template. Flows with expressions, loops, error handling and many branches need someone comfortable with data structures and testing, even if no code is written."
+  - q: "Is Power Automate paid?"
+    a: "Partly. Building flows with standard connectors is covered by the usage rights in most Microsoft 365 business and enterprise plans, so many companies use it at no extra charge. Premium connectors, custom connectors, HTTP requests and some desktop automation scenarios need an additional Power Automate license. Check your own plan, because Microsoft changes the terms."
+  - q: "Is Power Automate being phased out?"
+    a: "No. Microsoft continues to develop Power Automate as its automation service within the Power Platform and has not announced a retirement. Individual connectors, actions and older features are deprecated from time to time, so teams should follow Microsoft's deprecation notices and update affected flows."
+  - q: "Is Power Automate actually good?"
+    a: "It works well for linear, event-driven processes between Microsoft 365 applications and other services that have connectors, such as approvals, notifications and copying data between systems. It is a weaker fit for processes with heavy logic, high volume or strict error handling, which are often better served by custom code."
 ---
 
 The short answer to what is Power Automate is that it is Microsoft's service for automating repetitive work between applications. A user defines an event that starts the automation and the steps that follow, and the service runs them without anyone clicking. This article explains how it works, the types of flows, what connectors and licensing mean in practice, where the tool reaches its limits, and how to decide whether a process belongs in a flow or in custom code.

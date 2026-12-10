@@ -17,6 +17,8 @@ faqs:
     a: "Lead sources such as listing portals and the brokerage website, the MLS data feed where the local rules allow it, email, calendar and text messaging, the e-signature and transaction document tools, and the accounting system used for commission payments."
   - q: "Can a brokerage own its CRM instead of licensing one?"
     a: "Yes. A custom system is built around the brokerage's lead routing, transaction steps and commission rules, runs in its own environment and has no per-agent license. It suits brokerages whose process differs from what the packaged products assume."
+  - q: "What are CRM systems in real estate?"
+    a: "They are systems that agents and brokerages use to record leads, contacts, properties of interest and every interaction with a buyer or seller. A real estate CRM typically captures leads from listing portals and websites, schedules follow-up over long buying cycles, and links contacts to transactions and commissions."
 ---
 
 CRM systems for real estate are built for a sales cycle unlike most others: leads come from many places, most of them will not transact for months, and each closed deal involves a property, several parties and a set of deadlines. This article covers what the systems need to do for agents, teams and brokerages, the kinds of products available, how to evaluate them, and when building one is the better decision.

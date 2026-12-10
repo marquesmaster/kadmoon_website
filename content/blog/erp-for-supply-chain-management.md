@@ -17,6 +17,8 @@ faqs:
     a: "Supplier lead times, minimum and multiple order quantities, units of measure and conversion factors, safety stock levels and bills of materials. When these are wrong, the system recommends the wrong quantities at the wrong dates."
   - q: "Can a mid-sized company run its supply chain without a large ERP platform?"
     a: "Yes. Some run an accounting package with inventory and purchasing tools connected to it, and others use a system built for their operation. The requirement is one consistent record of orders, stock and supplier commitments."
+  - q: "What are the five ERP modules?"
+    a: "Vendors divide their products differently, so there is no official list of five. The modules most often named are finance, purchasing, inventory, sales and order management, and production. For supply chain work, the relevant ones are purchasing, inventory, order management and production planning, often with warehouse and transport functions added as further modules or as connected systems."
 ---
 
 An ERP for supply chain management is the system that records what customers have ordered, what is in stock, what is on order from suppliers and what is being produced. It then uses those records to recommend what to buy, make and ship. This article explains the functions involved, the data they depend on, the points where an ERP hands over to specialized tools, and how to judge whether a packaged product or a built system suits the operation.

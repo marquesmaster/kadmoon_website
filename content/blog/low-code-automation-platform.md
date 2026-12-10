@@ -17,6 +17,8 @@ faqs:
     a: "Simple automations can be built by trained business users. Processes that touch financial data, customer records or several systems should be built or reviewed by technical staff, with testing and a controlled release, even though the tool is visual."
   - q: "Does low code remove the need for developers?"
     a: "No. It reduces the amount of code for standard processes. Design, data modeling, integration, security and maintenance remain engineering work, and complex cases still need developers to extend the platform."
+  - q: "Is Pega considered a low-code platform?"
+    a: "Yes. Pegasystems presents its Pega Platform as a low-code platform for workflow automation and case management, aimed mainly at large organizations. Applications are defined mostly through visual models and configuration, and professional developers are still normally involved in integrations and complex rules."
 ---
 
 A low code automation platform lets a company model a business process visually and run it automatically, using prebuilt connectors and components where traditional development would need code. Choosing a low code automation platform means judging more than the designer shown in a demonstration, because the costs and limits appear after the first few processes are live. This article explains what these platforms contain, how to compare them, where they stop, and when custom software is the better fit.

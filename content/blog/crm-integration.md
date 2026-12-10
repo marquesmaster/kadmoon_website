@@ -17,6 +17,12 @@ faqs:
     a: "Not always. Native connectors and automation platforms can be set up by an administrator for common flows. A developer is needed when there is no connector, when data needs transformation or matching logic, or when errors must be handled precisely."
   - q: "What happens when an integration fails?"
     a: "A well-built integration logs the failure, retries where that is safe and alerts someone if the retry does not succeed. A poorly built one drops the record silently, and the gap is discovered weeks later."
+  - q: "What are common CRM platforms?"
+    a: "Widely used CRM platforms include Salesforce, HubSpot, Microsoft Dynamics 365 and Zoho CRM, and there are many products built for specific industries. Most of them provide an API and prebuilt connectors, which is what makes integration with accounting, email, marketing and support systems possible."
+  - q: "Is CRM difficult to learn?"
+    a: "Basic use is not difficult: users learn to record contacts, activities and deals. Configuration is harder, and integration adds another level, because someone has to understand the data model, field mapping and how records are matched between systems. That part is normally handled by an administrator or a developer."
+  - q: "What does CRM stand for in the IT world?"
+    a: "CRM stands for customer relationship management. In IT it refers to the software that stores a company's contacts, accounts, sales opportunities, support cases and the history of interactions with each customer. The term also covers the practice of managing those relationships, but in technical discussions it usually means the system."
 ---
 
 CRM integration is the work of connecting the CRM to the other software a company runs, so that customer information is entered once and available wherever it is needed. A CRM without connections becomes one more place to type data. This article describes which connections are worth making, the methods for making them, the technical details that determine whether they hold up, and the point at which a custom integration is the right approach.

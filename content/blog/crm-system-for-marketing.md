@@ -17,6 +17,12 @@ faqs:
     a: "It connects a contact's source and campaign history to the deals that followed. This allows reporting on leads, qualified leads, pipeline and closed revenue by source or campaign, instead of only opens and clicks."
   - q: "Do marketing agencies need a different kind of CRM?"
     a: "An agency has two needs: a CRM for winning its own clients, and a way to manage client accounts, retainers and deliverables. The second is closer to project and account management and is often handled in a separate or custom system."
+  - q: "What is a CRM system in marketing?"
+    a: "In marketing, a CRM system is the database of contacts and companies together with the history of how each one has interacted with the business. Marketing uses it to segment audiences, record the source of each lead, pass qualified leads to sales and see which campaigns led to revenue."
+  - q: "Is CRM difficult to learn?"
+    a: "The daily functions of a CRM, such as adding contacts, logging activities and updating deals, are usually learned in a few hours. Administration takes longer: custom fields, automation, reports and integrations require someone who understands both the product and the company's process. Adoption depends more on a clear process than on the difficulty of the software."
+  - q: "Do you really need a CRM in 2026?"
+    a: "It depends on the volume of contacts and the number of people involved. A company with few customers and one person handling them can work from a spreadsheet and an inbox. Once several people share leads and customers, or marketing needs to segment and report by source, a CRM becomes the practical way to keep one shared record."
 ---
 
 A CRM system for marketing is the shared record that tells the marketing team whom they can contact, what each person has already received, and what happened afterward. When that record is weak, campaigns go to stale lists and nobody can say which spending produced customers. This article explains what marketing needs from a CRM, how the product categories divide, the design decisions that determine whether reporting works, and when a system built for the company is the better choice.

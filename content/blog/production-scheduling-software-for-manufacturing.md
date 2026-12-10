@@ -17,6 +17,10 @@ faqs:
     a: "Many plants do, and it works while one planner holds the rules in memory and the order count is small. It fails when that planner is absent, when changes arrive faster than the sheet can be rebuilt, or when the floor needs a live view."
   - q: "Does a custom scheduler replace the ERP?"
     a: "No. The usual design keeps the ERP as the system of record for orders, inventory and costs. The scheduler reads orders and material availability from it, and sends back planned dates and reported production."
+  - q: "What is the difference between MRP and MPS?"
+    a: "The master production schedule (MPS) states which finished products will be made, in what quantity and in which period, based on orders and forecasts. Material requirements planning (MRP) takes the MPS as input and uses bills of materials, stock and lead times to calculate the components and materials to buy or make, and when. The MPS plans end items, and MRP plans what they are made from."
+  - q: "Can AI do production scheduling?"
+    a: "Partly. Scheduling has long been handled by optimization algorithms and rules that sequence jobs within capacity and material limits, and these remain the core of scheduling software. Machine learning can improve the inputs, for example by estimating run times and setup times from history. A planner still reviews the result, because the software only knows the constraints that are recorded in its data."
 ---
 
 Production scheduling software for manufacturing decides which job runs on which machine, in what order, and when. Plants that evaluate production scheduling software for manufacturing usually have an ERP that says what to make and by what date, and a planner with a spreadsheet who works out how to make it fit. This article describes what a production scheduler has to model, the kinds of product available, how to evaluate them, and when a scheduler built for the plant is the practical answer.

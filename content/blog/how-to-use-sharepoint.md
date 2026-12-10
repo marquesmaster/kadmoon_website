@@ -17,6 +17,12 @@ faqs:
     a: "Yes, for Word, Excel and PowerPoint files stored in a library. Each person sees the changes of the others while they work. Other file types may need to be checked out or edited one person at a time."
   - q: "How do I recover an older version of a file?"
     a: "Open the version history of the file from its menu in the library. You can view earlier versions and restore one. Deleted files go to the site recycle bin, where they stay for a limited period set by Microsoft and your administrator."
+  - q: "What is SharePoint and how do I use it?"
+    a: "SharePoint is the Microsoft 365 service for team sites, document libraries, lists and intranet pages. You use it in a web browser: open a site you belong to, store and co-edit files in its libraries, track items in lists, and read or publish pages. Files in Microsoft Teams channels are stored in SharePoint as well."
+  - q: "How difficult is it to learn SharePoint?"
+    a: "Everyday use is not difficult. Opening sites, uploading and editing files, sharing links and using version history can be learned in a few hours. Designing sites, permissions, metadata and automation takes longer and is usually the job of a site owner or administrator, who needs training and practice."
+  - q: "Does anyone use SharePoint anymore?"
+    a: "Yes. SharePoint is part of Microsoft 365 and remains in wide use for document storage and intranets. Many people use it without noticing, because the files shared in Microsoft Teams channels are stored in SharePoint sites and OneDrive is built on the same storage service."
 ---
 
 This guide explains how to use SharePoint for everyday work: opening sites, handling files, sharing, updating lists and finding things again. It is written for the person who has been added to a site and told to keep documents there, and who wants to know how to use SharePoint correctly without a training course. Microsoft changes labels and screen layouts regularly, so the instructions describe actions and where they are found, not exact button names.

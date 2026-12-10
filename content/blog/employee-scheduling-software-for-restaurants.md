@@ -17,6 +17,10 @@ faqs:
     a: "Software can apply rules it is configured with, such as advance notice periods and rest between shifts. Which rules apply to a given restaurant depends on its location and must be confirmed with legal or HR advisers."
   - q: "When does a restaurant group need custom scheduling software?"
     a: "When it runs a labor model that packaged tools cannot represent, shares staff across locations or concepts with specific rules, or wants scheduling tied to its own forecasting, catering and event systems without a license for every employee."
+  - q: "What is restaurant POS software?"
+    a: "POS stands for point of sale. Restaurant POS software records orders by table or ticket, sends them to the kitchen, takes payment, and reports sales by item, hour and employee. Many products also handle menus, tips and basic inventory. Its sales data by hour is what scheduling software uses to forecast how many staff a shift needs."
+  - q: "How much does scheduling software cost?"
+    a: "Most scheduling products are sold as a monthly subscription, charged per location or per user. The price depends on the number of locations and employees and on the features included, such as time clocks, labor forecasting, POS and payroll integrations, and compliance rules. Check the vendors' current price pages, and include setup and integration work in the comparison."
 ---
 
 Employee scheduling software for restaurants assigns people to stations and shifts so that each hour of service is covered at a labor cost the business can sustain. Managers who look for employee scheduling software for restaurants are usually replacing a spreadsheet posted in the kitchen and a group text for shift swaps. This article explains what makes a restaurant schedule specific, the functions to require, how the point of sale and payroll connections work, and when a restaurant group should consider a system built for it.

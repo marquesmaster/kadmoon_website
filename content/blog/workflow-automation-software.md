@@ -17,6 +17,12 @@ faqs:
     a: "Processes that are frequent, follow consistent rules, involve handoffs between people or systems, and have a clear start and end. Examples include approvals, onboarding, order processing and document routing."
   - q: "Do we need developers to use workflow automation software?"
     a: "Simple workflows can be configured by non-developers in many products. Workflows with complex rules, several integrations or strict permission requirements usually need technical work, whichever product is used."
+  - q: "Does Microsoft Office have a workflow tool?"
+    a: "Yes. Microsoft 365 includes Power Automate, which builds automated flows across Outlook, SharePoint, Teams, Excel and many third-party services. Many Microsoft 365 plans include rights to flows that use standard connectors, while premium connectors and some features need additional licensing. Confirm the current terms in the Microsoft licensing documentation."
+  - q: "What are examples of workflow automation?"
+    a: "Typical examples are routing a purchase request to the right approver by amount, creating accounts and tasks when a new employee is hired, sending an order from the store to the warehouse and the accounting system, filing a signed contract and notifying the account owner, and escalating a support ticket that has waited too long. In each case the software moves the work to the next step without a person forwarding it."
+  - q: "Does Google have a workflow management tool?"
+    a: "Google Workspace has two tools that are used for this. AppSheet builds apps and automations on top of Sheets and other data without code, and Apps Script lets a developer automate Gmail, Sheets, Docs and Calendar with JavaScript. Neither is a full business process management suite, so larger workflows often use a dedicated product."
 ---
 
 Workflow automation software moves work through a sequence of steps without a person having to push it along: it assigns tasks, applies rules, sends notifications and passes data between systems. The category is large and the products in it are not interchangeable. This article describes the types of workflow automation software, what a workflow consists of, how to evaluate products, and the cases where a workflow should be built into a system the company owns.

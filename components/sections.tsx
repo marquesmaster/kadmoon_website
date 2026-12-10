@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { cta, faqs as defaultFaqs, method, stats, workedWith } from '@/lib/content';
-import { services } from '@/lib/services';
+import { services, type Service } from '@/lib/services';
 import { Button, Container, Eyebrow, Heading, Lead, Panel, Section } from './ui';
 
 /** Top of every inner page. */
@@ -81,10 +81,10 @@ export function MethodSteps({ showGate = false }: { showGate?: boolean }) {
   );
 }
 
-export function ServiceGrid() {
+export function ServiceGrid({ items = services }: { items?: Service[] }) {
   return (
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-      {services.map((s, i) => (
+      {items.map((s, i) => (
         <Link
           key={s.slug}
           href={`/services/${s.slug}`}

@@ -17,6 +17,8 @@ faqs:
     a: "A general contractor that wins work through relationships with owners, architects and developers benefits from a record of those relationships, the pursuits in progress and the estimating effort spent on each. A contractor that only responds to public bids needs a bid calendar more than a CRM."
   - q: "How many systems should a general contractor run?"
     a: "As few as cover the stages of a job without retyping. For many firms that is an accounting system, a project management platform and an estimating tool, with integrations between them. The count matters less than whether the handoffs are automatic."
+  - q: "What are some construction software products?"
+    a: "The main categories a general contractor meets are estimating and takeoff, project management, scheduling, construction accounting with job costing, and field tools for daily logs and safety. Procore and Autodesk Construction Cloud are examples of project management platforms, and Sage and QuickBooks are examples on the accounting side. Many contractors run one product from each of two or three categories."
 ---
 
 Software for general contractors has a different emphasis from software for the trades. A general contractor self-performs little or none of the work. It sells management: it holds the prime contract with the owner, buys the work from subcontractors, coordinates them and carries the risk between the two sets of contracts. The software for general contractors therefore revolves around contracts, commitments, documents and approvals. This article follows a job through its stages, lists what the software has to do at each one, and shows where the handoffs between tools break.

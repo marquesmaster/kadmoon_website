@@ -17,6 +17,8 @@ faqs:
     a: "Many packaged products include these functions. The specific wage, reporting and union requirements that apply to a contractor should be confirmed with its accountant or legal adviser, and the system should then be checked against that list."
   - q: "Can a custom system be built around our existing accounting package?"
     a: "Yes. A common design keeps the accounting package for the general ledger and payroll and builds job costing, commitments, change orders and field data capture as a system that posts to it through an integration."
+  - q: "What are the five ERP modules?"
+    a: "There is no fixed list, and each product divides its modules differently. The five most often named are finance and accounting, human resources and payroll, purchasing, inventory, and sales or customer management. A construction ERP adds modules that general products lack, such as job costing, project management, subcontract management and equipment."
 ---
 
 An ERP system for construction is organized around the job, not around the product or the department. Every cost, purchase, labor hour and invoice belongs to a job and to a cost code inside that job. This article explains the records such a system has to hold, how data gets from the field to the office, the types of product available, the mistakes contractors make when selecting one, and when a system built for the company is the better option.

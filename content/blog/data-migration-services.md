@@ -17,6 +17,10 @@ faqs:
     a: "Often, yes. When moving between two common products with a supported import path, moderate volume and clean data, the vendor's import functions or a migration tool are enough. Outside help is worth paying for when structures differ greatly, data quality is poor or the cutover window is short."
   - q: "What must our own team do during a migration?"
     a: "Provide access to the sources, explain what fields mean in practice, decide how duplicates and invalid records are resolved, validate samples after each trial load and approve the final reconciliation."
+  - q: "How much does a data migration cost?"
+    a: "The cost depends on the number of source systems and objects, the volume and quality of the data, how much history is moved, the complexity of the transformations and the number of trial loads and validations required. Data that needs heavy cleaning costs more than clean data. A provider can only give a reliable price after profiling the data."
+  - q: "What are the four types of data migration?"
+    a: "A common classification lists four types. Storage migration moves data to new storage hardware or media. Database migration moves data to a new database engine or version. Application migration moves data from one business application to another. Cloud migration moves data and systems from local servers to a cloud provider, or between cloud providers."
 ---
 
 Data migration services are offered by firms that move a company's records from one system to another and take responsibility for the method and the verification. Companies usually look for data migration services when they are replacing a system and lack the people or the experience to move years of records without losing or corrupting them. This article describes what a provider does, the deliverables to require, how the work is priced, what remains the client's job, and how to compare proposals.

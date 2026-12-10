@@ -17,6 +17,10 @@ faqs:
     a: "No. ERP grew out of MRP II by adding the functions of the rest of the company, such as accounting, sales, purchasing and human resources. Most manufacturing ERP products today contain MRP II logic as their planning core."
   - q: "Can a small manufacturer use this kind of planning?"
     a: "Yes, when it has multi-level products, long lead times or limited capacity. A shop with simple products and short lead times may be well served by reorder points and a visual schedule."
+  - q: "Is SAP a MRP or ERP?"
+    a: "SAP is a software company, and its main products are ERP systems. MRP is one function inside those systems: the production planning area of the ERP includes a material requirements planning run, alongside finance, sales, purchasing and other modules. So the accurate description is an ERP that contains MRP."
+  - q: "What is an example of an MRP system?"
+    a: "Take a manufacturer with an order for 100 bicycles. The MRP calculation reads the bill of materials, finds that 200 wheels are needed, subtracts the wheels in stock and already on order, and proposes purchase or production orders dated according to lead times. In practice this function is found in the planning module of most ERP products for manufacturers."
 ---
 
 A manufacturing resource planning system is software that plans the materials, capacity and money a factory needs to meet its production schedule. The method behind it is known as MRP II, to distinguish it from the earlier material requirements planning (MRP). A manufacturing resource planning system answers a chain of questions in order: what will be sold, what must be made, what materials and capacity that requires, and what it will cost. This article explains the meaning of the term, how the logic works, what data it depends on and how it is found in software today.

@@ -17,6 +17,12 @@ faqs:
     a: "Material requirements planning becomes useful when there are many components with different lead times and demand that changes. A shop with a short list of materials and steady demand can work with reorder points. The decision depends on the number of items and how costly shortages are."
   - q: "Can lot and serial numbers be tracked from supplier to customer?"
     a: "Yes, if lots are recorded at receipt, at consumption into a production order and at shipment. The system can then show which finished lots contain a given supplier lot and which customers received them."
+  - q: "What are some effective inventory management strategies?"
+    a: "Widely used practices include ABC classification, which gives the tightest control to the items with the highest value or usage; reorder points and safety stock calculated from demand and lead time; cycle counting in place of a single annual count; and regular review of slow-moving and obsolete stock. Each depends on accurate records of receipts, issues and production consumption."
+  - q: "What is FIFO, LIFO, and JIT?"
+    a: "FIFO, first in first out, consumes the oldest lots first, which suits materials with a shelf life. LIFO, last in first out, consumes the newest lots first and is mainly discussed as a costing method; the permitted costing methods should be confirmed with the company's accountant. JIT, just in time, schedules material deliveries close to the production date so that less stock is held, which depends on reliable suppliers and accurate planning."
+  - q: "What is ERP in inventory management?"
+    a: "An ERP is the system that holds inventory together with purchasing, sales, production and finance in one database. For inventory, it records every receipt, issue, transfer and adjustment, values the stock, and makes the quantities available to planning and order entry. Inventory management can be a module of the ERP or a separate system that exchanges data with it."
 ---
 
 A manufacturing inventory management system tracks materials as they change form: purchased components become work in process, and work in process becomes finished goods. That transformation is what separates it from inventory tools made for retail or distribution. This article describes the records and transactions involved, the planning and costing methods, the product categories available, and the cases where a custom system is the better choice.

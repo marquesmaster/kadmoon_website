@@ -17,6 +17,12 @@ faqs:
     a: "The trigger URL contains a signature and must be treated as a secret. The trigger also offers settings to restrict who may call it, for example only users in the tenant. In addition, validate the incoming payload in the first steps and reject anything that does not match."
   - q: "What is the difference between the HTTP action and Send an HTTP request to SharePoint?"
     a: "The HTTP action can call any address and handles authentication itself. The SharePoint action calls only the SharePoint REST API of a site, uses the existing SharePoint connection for authentication, and is a standard action."
+  - q: "What are the limitations of Power Automate desktop flows?"
+    a: "Desktop flows automate applications through their screens, so they need a Windows machine that is available when the flow runs, and they can break when the interface of the target application changes. They are slower than API calls, and unattended runs need additional licensing. Where an API exists, an HTTP request is usually more reliable."
+  - q: "What exactly is a HTTP request?"
+    a: "An HTTP request is a message a client sends to a web server to ask for data or an action. It contains a method such as GET or POST, a URL, headers with details like authentication and content type, and sometimes a body. The server replies with a status code and usually a body, often in JSON."
+  - q: "Can Power Automate do browser automation?"
+    a: "Yes. Power Automate for desktop includes browser automation actions that open pages, click elements, fill forms and extract data in browsers such as Microsoft Edge, Chrome and Firefox. This is a desktop flow and not an HTTP request. When the site offers an API, calling it with the HTTP action is usually more stable."
 ---
 
 A Power Automate HTTP request is how a flow talks to a system that has no ready connector, or how an outside system starts a flow. The term covers two different things, and a Power Automate HTTP request can be outbound (the flow calls an API) or inbound (an API call starts the flow). This article explains both, the settings that matter, how to handle the response and errors, and the limits to check before depending on it.

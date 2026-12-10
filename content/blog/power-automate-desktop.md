@@ -17,6 +17,12 @@ faqs:
     a: "An attended flow runs in the session of a signed-in user, usually started by that user. An unattended flow runs on a registered machine without anyone present, started by a schedule or an event in a cloud flow. Unattended runs require additional licensing."
   - q: "When should a desktop flow be replaced with something else?"
     a: "When the target system gains an API, when the volume grows beyond what one machine session can process, or when the flow breaks often because the interface changes. In those cases an integration through the API, or a system that removes the manual step, is more reliable."
+  - q: "Can I delete Power Automate from Windows 11?"
+    a: "Yes. Power Automate is installed with Windows 11 as an app, and it can be uninstalled from the installed apps list in Windows Settings like other apps. Removing it does not affect Windows itself. Before uninstalling on a work computer, check whether any desktop flows on that machine are still in use."
+  - q: "Is Power Automate being phased out?"
+    a: "Microsoft has not announced that Power Automate is being retired, and it continues to release updates for both cloud flows and desktop flows. Individual features, connectors and older products are sometimes renamed or replaced, so the current Microsoft documentation is the place to check the status of a specific component."
+  - q: "Can Power Automate do browser automation?"
+    a: "Yes. Power Automate Desktop includes browser automation actions. With the browser extension installed, a desktop flow can open pages, fill in forms, click buttons and links, and extract data from web pages. When the target site offers an API, calling the API is usually more stable than automating the screen."
 ---
 
 Power Automate Desktop is the Windows application in Microsoft Power Automate that automates work done on a computer screen: clicking through an application, copying values between windows, filling web forms and moving files. Microsoft now calls the product Power Automate for desktop, but most people still search for Power Automate Desktop, and both names refer to the same tool. This article explains what it does, how a desktop flow is built and run, where these flows break, and how to decide whether it is the right tool for a process.

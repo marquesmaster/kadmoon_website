@@ -17,6 +17,8 @@ faqs:
     a: "It can apply rules that you configure, such as maximum hours, required rest between shifts or break lengths, and warn when a schedule violates them. Which laws apply to your workforce must be confirmed with your legal or HR advisers."
   - q: "How does scheduling connect with payroll?"
     a: "The schedule defines planned hours. A time clock records actual hours. The difference is reviewed and the approved hours are exported to payroll. Good integration avoids typing hours twice."
+  - q: "Does Microsoft have a staff scheduling tool?"
+    a: "Yes. Microsoft Teams includes an app called Shifts, where managers build and publish schedules and employees view shifts, request time off and offer swaps. It covers basic shift scheduling for teams that already use Microsoft 365. Companies with complex labor rules, demand forecasting or payroll integration needs usually compare it with dedicated scheduling products."
 ---
 
 Scheduling software for employees replaces the weekly spreadsheet and the group chat with one place where shifts are planned, published and changed. It serves teams whose work is organized in shifts: stores, restaurants, clinics, warehouses, call centers and plants. This article explains the problem that scheduling software for employees solves, the features that matter, how needs vary by industry, and how to choose between packaged products and a system built for the company.

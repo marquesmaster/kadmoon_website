@@ -17,6 +17,8 @@ faqs:
     a: "If the task is common and a product already handles it, buying the tool is usually faster. Consulting is useful when the process is specific to the company, crosses several systems, or when nobody internal has time to evaluate the options."
   - q: "How is the success of an automation measured?"
     a: "By a measure agreed before the work starts, such as time spent per case, error rate on a sample, or the share of cases handled without manual work. The baseline has to be recorded first so there is something to compare against."
+  - q: "How much does an AI consultant cost?"
+    a: "The cost depends on how the work is sold and on its scope. Consultants bill by the hour or day, by a monthly retainer, or by a fixed price per project. The main drivers are the seniority of the people, the number of processes and systems involved, the quality of the available data, and whether the engagement ends with a recommendation or with a working automation in production."
 ---
 
 AI automation consulting is a service in which an outside specialist identifies work in a company that can be automated with AI, proves that it works, and helps put it into operation. The quality of AI automation consulting varies widely, because the term covers everything from a strategy presentation to a working system. This article describes what a good engagement contains, how to evaluate a consultant, and how to recognize when the project is actually a software build.

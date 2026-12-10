@@ -17,6 +17,12 @@ faqs:
     a: "Time to first response, time to resolution, the number of cases reopened, backlog by age and the reasons customers contact you. Contact reasons are the most useful, because they point to problems that can be removed at the source."
   - q: "Can a customer service CRM be built custom?"
     a: "Yes. It is a sensible choice when cases depend on operational data such as orders, shipments, installations or invoices, and agents need to see and act on that data from the case screen."
+  - q: "Is CRM difficult to learn?"
+    a: "Daily use of a CRM is usually not hard: agents learn to open a case, record what happened and find a customer's history. The harder part is administration, such as configuring fields, routing rules, automation and reports. Adoption depends more on how well the setup matches the team's process than on the software itself."
+  - q: "What are CRM helpdesk tools?"
+    a: "They are the parts of a CRM, or separate products connected to it, that handle support requests. They turn emails, calls and chat messages into cases, assign and prioritize them, track response targets, and store the conversation against the customer record so the next agent can see the full history."
+  - q: "What are the three types of CRM?"
+    a: "CRM systems are commonly grouped as operational, analytical and collaborative. Operational CRM runs daily sales, marketing and service processes. Analytical CRM examines customer data to find patterns. Collaborative CRM shares customer information across teams and channels. Most current products combine all three to some degree."
 ---
 
 CRM tools for customer service keep every request a customer makes in one place, linked to who the customer is and what they bought. The term covers help desk products, the service modules of large CRM platforms and systems built for a single company. This article describes the records and workflows a service CRM needs, the product categories available, how to evaluate them, and when a system built for the company is the better option.

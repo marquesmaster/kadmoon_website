@@ -31,11 +31,11 @@ export const siteConfig = {
   // Google Business Profile / Google Maps URL. Added to sameAs once the
   // listing is live, which links the site and the profile as one entity.
   googleBusinessUrl: '',
-  defaultTitle: 'Kadmoon | Custom Software, Built to Run Your Business',
+  defaultTitle: 'Kadmoon | Custom Software Development Company',
   titleTemplate: '%s | Kadmoon',
   // Kept to 120-160 chars, no em dashes (SEO + humanizer).
   description:
-    'A US custom-software company. Senior specialists ship complete CRM, ERP, operations and web systems in weeks, with advanced AI and a fixed scope. You own the code.',
+    'A US custom software development company. Senior specialists ship complete CRM, ERP, operations and web systems in up to two months, with a fixed scope. You own the code.',
   ogImageAlt: 'Kadmoon: custom software, built to run your business.',
   keywords: [
     'custom software development',

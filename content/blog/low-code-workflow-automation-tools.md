@@ -17,6 +17,10 @@ faqs:
     a: "Pricing models vary by category: per user, per workflow, per task or execution, per automated machine, or a combination. The model matters more than the entry price, because a high-volume process on per-execution pricing behaves very differently from a low-volume one."
   - q: "When should a company build custom software instead?"
     a: "When the process is central to the operation, has its own records and rules, connects to several systems, and is used every day by many people. In that case the workflows become an application, and it is better to build it as one."
+  - q: "Can ChatGPT create workflows?"
+    a: "An AI chat assistant such as ChatGPT can describe the steps of a workflow and draft expressions, formulas or scripts for it. The workflow still has to be built, connected to the company's systems and run in an automation tool. Several automation tools now include an assistant that generates a first version of a flow from a written description, which then needs review and testing."
+  - q: "Is there any free AI automation tool?"
+    a: "Several automation tools offer a free plan or a self-hosted edition without a license fee, and some include AI steps. The limits are usually on the number of runs, the connectors available or the features for teams. The AI model used inside a workflow is often billed separately by usage, so check both costs."
 ---
 
 Low code workflow automation tools let a company define a process visually and have software run it: route a request, collect an approval, copy data between systems, notify the right person. The market for low code workflow automation tools is crowded and the products are described in similar language, which makes comparison difficult. This guide groups the tools into five categories, explains what each handles, and gives a method for shortlisting and testing them.
@@ -94,8 +98,6 @@ Low code automation tools remove a great deal of routine programming, and they h
 - **Data has no home.** Workflows move data but do not replace a database. Processes that need their own records end up storing them in spreadsheets or lists.
 - **Sprawl.** Without an inventory, a company accumulates hundreds of small automations with unknown owners.
 - **Cost growth.** Per-execution and per-user pricing rises with success.
-
-An article on the singular case, choosing one [low-code workflow automation tool](/blog/low-code-workflow-automation-tool), goes further into single-product selection.
 
 ## When a built system is the better option
 

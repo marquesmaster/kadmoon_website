@@ -17,6 +17,10 @@ faqs:
     a: "A list of the tasks that consume the most staff time, the software you use, rough volumes for each task and examples of the real documents or messages involved. With those, a consultant can give specific answers in the first conversation."
   - q: "Is it safe to put customer data into AI tools?"
     a: "It depends on the tool, the plan and its terms. Read how the provider handles your data before using it for customer information. For regulated data such as health or payment records, confirm the requirements with your compliance or legal advisers."
+  - q: "How much does AI consulting cost for a small business?"
+    a: "It depends on what is bought. Cost is driven by whether the engagement is advice only or includes building something, how many processes and systems are involved, the state of the data, and whether pricing is hourly, by retainer or fixed for a defined scope. Ask for a written scope and a fixed price where possible."
+  - q: "What is the 10/20/70 rule for AI?"
+    a: "It is a guideline, associated with Boston Consulting Group, for where effort in an AI project should go: about 10 percent on algorithms, 20 percent on technology and data, and 70 percent on people and processes. The point is that changing how staff work decides the result more than the model does."
 ---
 
 AI consulting for small business means paying an outside specialist to decide where AI can help the company and to put it to work. For a company with ten or fifty employees, the question is rarely about strategy. It is about which of the daily tasks can be taken off people's desks and at what risk. This article explains what a small company can do on its own, when AI consulting for small business is worth the fee, which first projects tend to work, and what to ask before hiring.

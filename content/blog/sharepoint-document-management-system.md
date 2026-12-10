@@ -17,6 +17,10 @@ faqs:
     a: "Microsoft 365 includes retention policies and labels that can keep or delete content on a schedule, and some plans add records management features. Whether a given configuration meets your obligations must be confirmed with your compliance or legal advisers."
   - q: "What is the difference between a SharePoint library and OneDrive?"
     a: "OneDrive is storage for one person's working files. A SharePoint library belongs to a team or a function and continues to exist when people leave. Company documents belong in libraries."
+  - q: "How hard is it to learn SharePoint?"
+    a: "For end users it is not hard: opening, uploading, co-editing and sharing documents works much like other Microsoft 365 applications. Setting it up well is harder. Designing libraries, metadata, permissions and retention requires an understanding of how SharePoint is structured, and mistakes there are what make a system hard to use."
+  - q: "Is SharePoint the same as Outlook?"
+    a: "No. Outlook is the application for email, calendar and contacts. SharePoint is the platform for sites, document libraries and lists that a team or organization shares. Both are part of Microsoft 365 and work together, for example when a document link is sent by email, but they do different jobs."
 ---
 
 A SharePoint document management system is a set of sites and libraries configured so that company documents are stored once, versioned, secured, findable and kept for the right length of time. Most companies with Microsoft 365 already own the product, and many use it as a shared drive with a web address, which wastes most of what it can do. This article explains how to set up a SharePoint document management system properly, the limits to expect, and where custom work is justified.

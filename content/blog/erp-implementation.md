@@ -17,6 +17,12 @@ faqs:
     a: "A project owner from operations or finance with authority to decide how processes will work, supported by an executive sponsor. Leading it from IT alone tends to leave process decisions unmade."
   - q: "What is the most underestimated part of the work?"
     a: "Data migration. Cleaning, mapping and verifying customers, items, open orders and balances takes more time than most plans allow, and it depends on people who know the data."
+  - q: "What is the ERP implementation lifecycle?"
+    a: "It is the sequence of phases an ERP project passes through. A common version has six: scope and selection, process design, configuration or build, data migration, testing and training, and cutover with a support period. Vendors and consultancies use different names and counts, but the same work appears in each version, and data migration usually runs in parallel with the other phases."
+  - q: "Is ERP still a thing?"
+    a: "Yes. ERP systems remain the core record system for finance, purchasing, inventory, sales and production in most mid-sized and large companies. What has changed is delivery: many are now offered as cloud subscriptions, and companies often combine a smaller ERP core with specialized or custom applications connected through integrations."
+  - q: "What are the five ERP modules?"
+    a: "There is no fixed list of five, because vendors divide their products differently. The modules most often named are finance and accounting, purchasing, inventory, sales and order management, and production or manufacturing. Human resources, CRM, warehouse management and project accounting are also common modules, depending on the product and the industry."
 ---
 
 ERP implementation is the project that takes a company from its current systems to a working ERP: deciding the scope, designing the processes, configuring or building the software, moving the data, training people and switching over. The software is only one part of an ERP implementation. Most of the effort and most of the risk sit in decisions about how the company will work and in the quality of its data. This article describes the phases, the roles, the cutover options and the usual causes of delay.

@@ -17,6 +17,10 @@ faqs:
     a: "Multi-tenant products allow configuration and extensions within limits set by the vendor, since all customers share one version. Single-tenant and client-owned deployments allow deeper changes."
   - q: "What does it mean to run an ERP in your own cloud account?"
     a: "The system is deployed in an account the company controls with a cloud provider. The company holds the data, the backups and the access keys, and can change the software or the provider without depending on a software vendor."
+  - q: "Is SAP a cloud-based ERP?"
+    a: "SAP sells both cloud and on-premise ERP. SAP S/4HANA Cloud is delivered as a cloud service, while other SAP products can be installed on a company's own servers or hosted by a third party. Whether a given SAP installation is cloud based depends on the edition and the deployment model the customer chose."
+  - q: "Is ERP still a thing?"
+    a: "Yes. Companies still need one system of record for finance, inventory, purchasing and orders, and that is what an ERP provides. What has changed is the delivery model: most new projects are cloud deployments, and many companies combine a smaller core ERP with separate systems connected through integrations."
 ---
 
 A cloud based enterprise resource planning system is an ERP that runs on infrastructure operated outside the company's premises and is used through a web browser. Enterprise resource planning itself has not changed: it is still one system that records sales, purchasing, inventory, production and finance in a shared database. What the cloud changes is who runs the servers, how upgrades happen, how the system is paid for and who controls the data. This guide explains the deployment models, what to check in a contract and when a system in your own cloud account is the better arrangement.

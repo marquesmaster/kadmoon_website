@@ -17,6 +17,10 @@ faqs:
     a: "For a small residential job with a simple sequence, a free tool or a spreadsheet bar chart can be sufficient. It is not sufficient when the contract requires critical path schedules, baselines and formal updates."
   - q: "Do subcontractors need the same scheduling software as the general contractor?"
     a: "Usually not. Subcontractors need to see the dates that affect them and to plan their own crews across several projects, which is a dispatch problem more than a critical path problem."
+  - q: "Which software is widely used for construction scheduling?"
+    a: "Oracle Primavera P6 and Microsoft Project are two long-established scheduling products widely used in construction. Both build schedules from activities, durations and dependencies and calculate the critical path. Many contractors also use the scheduling functions included in construction management products, or simpler Gantt chart tools on smaller jobs."
+  - q: "Does Microsoft have a construction scheduling tool?"
+    a: "Microsoft does not sell a scheduling product made specifically for construction. Microsoft Project is a general project scheduling tool with Gantt charts, task dependencies, resources and critical path calculation, and many contractors use it for construction schedules. It has no built-in construction features such as look-ahead schedules tied to daily logs, so those are handled in other tools."
 ---
 
 Scheduling software for construction is not one category. A general contractor planning a two-year building, a superintendent coordinating next week's trades and a concrete subcontractor assigning crews across twelve sites all say they need a schedule, and each means something different. This article describes the three kinds of schedule used in the industry, the software for construction scheduling that matches each, how to keep schedules current, and when a tailored system is worth building.

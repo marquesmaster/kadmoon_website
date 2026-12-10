@@ -17,6 +17,8 @@ faqs:
     a: "Processes where an error is costly and hard to detect, where the correct answer depends on judgment that is not written down, or where the volume is too small to justify the work. Regulated decisions also need review by compliance or legal advisers before any automation."
   - q: "Does AI automation require replacing existing systems?"
     a: "Usually not. The AI step is added to the existing flow and reads from and writes to the systems already in use, through their APIs or through the system that holds the core records."
+  - q: "Will AI replace automation?"
+    a: "No. AI extends automation and does not replace it. Rule-based automation remains the better choice for structured, predictable steps because it gives the same output every time and is simpler to test. AI is added for the steps where unstructured input has to be read or interpreted, and its output is then passed back to conventional rules."
 ---
 
 AI automation is the use of AI models to carry out steps in a business process that used to need a person's reading or writing. The promise of AI automation is easy to overstate, so this article stays close to operations: what the technology adds to ordinary automation, which processes are suitable, what the options for implementing it are, and what has to be in place before it runs unattended.

@@ -17,6 +17,8 @@ faqs:
     a: "It depends on the tool, the plan and the type of data. Read the provider's terms on retention and training, prefer business plans, and avoid entering regulated data such as health or payment details unless a compliance or legal adviser has confirmed it is permitted."
   - q: "Does a small business need custom AI software?"
     a: "Most do not. Custom work is justified when a frequent, specific process depends on the company's own records and rules, and packaged tools cannot reach them."
+  - q: "How can AI be used for small businesses?"
+    a: "Common uses are drafting emails, proposals and marketing text, summarizing meetings and documents, answering routine customer questions, extracting data from invoices and forms, and searching company documents in plain language. The useful starting point is a repetitive task that takes staff hours every week and whose output a person can check quickly."
 ---
 
 AI for small business is mostly a matter of using widely available tools well, and only occasionally a matter of building something. Owners looking into AI for small business are presented with a long list of products and very little guidance on order. This article gives a sequence: what to do first with almost no setup, what rules to set, what to try next, and which mistakes cost time and money.

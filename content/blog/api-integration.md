@@ -17,6 +17,12 @@ faqs:
     a: "For simple, standard flows a connector tool can be configured without programming. When the data needs transformation, matching by business rules, precise error handling or high volume, the integration should be written and maintained as code."
   - q: "What can go wrong with an integration after it is live?"
     a: "Credentials expire, the other system changes or retires a version, rate limits are reached as volume grows, and records are rejected for reasons that did not appear in testing. Logging, alerts and a retry mechanism are what keep these from becoming data problems."
+  - q: "What is an API with an example?"
+    a: "An API is a set of operations one system offers to other software. A payment provider is a common example: an online store sends a request to the provider's API with the amount and card token, and the API responds with an approval or a decline. The store never handles the bank's internal systems directly."
+  - q: "Is ChatGPT an API?"
+    a: "No. ChatGPT is an application that people use through a browser or a mobile app. OpenAI separately offers an API that gives programs access to the same kind of models, so a company's software can send text and receive a response. An integration uses that API, with its own keys, limits and billing."
+  - q: "Is API difficult to learn?"
+    a: "The basics are not difficult. A person with some programming experience can learn to send a request, read a JSON response and handle authentication in a few days of practice. The harder part is building an integration that stays correct over time, which requires handling errors, retries, duplicates, rate limits and version changes."
 ---
 
 API integration is the practice of connecting software systems through the interfaces they expose for other programs. When a paid order in an online store appears in the accounting system a few seconds later, an API integration did that work. This article explains the mechanics in plain terms, the design questions that determine reliability, the ways to build one, and what to check before starting.

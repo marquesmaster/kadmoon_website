@@ -17,6 +17,10 @@ faqs:
     a: "Yes. Sales reps record inspections on the roof or in the driveway and crews confirm work on site. A system that only works well at a desk will be filled in late or not at all."
   - q: "How long does it take to build a custom CRM for a roofing company?"
     a: "Kadmoon builds from a proven base and delivers in up to two months, at a fixed price agreed before work starts. The scope is defined together with the contractor in the first days."
+  - q: "What is a CRM for roofing?"
+    a: "It is customer relationship management software set up for the way a roofing company sells and delivers work. It tracks each lead from first contact through inspection, estimate, contract, production and payment, and keeps the property address, photos, measurements, documents and communication for each job in one record. Insurance claim details are usually tracked as well where the company does that kind of work."
+  - q: "How much does a CRM usually cost?"
+    a: "Subscription CRM products are usually charged per user per month, with the price rising by feature tier, and the total also includes setup, data import, integrations and training. A custom CRM is priced by scope as a one-time build, plus hosting and maintenance. Compare options on total cost over several years for the number of users expected."
 ---
 
 A CRM for roofers has a different job from a CRM for a software sales team. The record it manages is a roof on a specific property, and that record has to survive from the first phone call through inspection, estimate, contract, material delivery, installation and the last payment. This article describes what a CRM for roofers has to track, the kinds of products available, how to evaluate them, and when a system built for the company is the better choice.

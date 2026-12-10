@@ -17,6 +17,8 @@ faqs:
     a: "A small company with few document types can work well with disciplined cloud storage. The need appears when documents must be found by attributes such as client or contract number, when approvals have to be recorded, or when retention is an obligation."
   - q: "How are existing documents moved into a new system?"
     a: "Documents are inventoried, duplicates and obsolete files are removed, and each remaining file is assigned a type and metadata, partly by rules based on folder and file name and partly by hand. The load is then verified against the source by counts and samples."
+  - q: "What is the purpose of DMS?"
+    a: "The purpose of a document management system is to keep the company's documents in one controlled place. It records each version, controls who can view and edit each document, makes documents searchable by content and metadata, and applies retention rules. The result is that people find the current version and the company can show who changed what."
 ---
 
 An electronic document management system, often shortened to EDMS, is software that stores a company's documents in one place and controls how they are classified, changed, found, shared and retained. Companies look for an electronic document management system when shared folders stop working: nobody is sure which version is current, files are found by asking a colleague, and there is no record of who approved what. This article explains what such a system has to do, the kinds of products available, how to evaluate them, the mistakes that undermine these projects, and when building one is the better option.

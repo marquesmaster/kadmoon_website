@@ -17,6 +17,8 @@ faqs:
     a: "A free tier or a spreadsheet can serve a handful of vehicles with simple service intervals. Limits usually appear in the number of units, users or history retained. A fleet subject to inspection and record-keeping regulations should verify that the tool keeps the records it is required to hold."
   - q: "Does fleet maintenance software handle regulatory compliance?"
     a: "It can store the inspection reports, repair records and periodic inspection dates that regulations require. The software does not determine which rules apply to a fleet. That must be confirmed with the company's compliance or legal advisers."
+  - q: "Which software is used for fleet management?"
+    a: "Fleets use several categories of software. Telematics systems track vehicle location, mileage and engine data. Fleet maintenance software schedules service and records work orders and parts. Fuel management, driver inspection apps and dispatch or routing tools cover other areas. Many products combine several of these, and some fleets connect separate systems."
 ---
 
 Fleet maintenance software keeps vehicles and mobile equipment in service by scheduling their upkeep and recording everything done to them. A fleet manager typically looks for fleet maintenance software after a missed service leads to a roadside breakdown, or when an audit request shows that the repair history lives in a filing cabinet. This article describes the records the software keeps, the daily processes it supports, the differences between in-house and outsourced repair, the criteria for comparing products, and the cases in which a fleet operator should consider a system built for its operation.
