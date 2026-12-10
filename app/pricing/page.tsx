@@ -105,7 +105,7 @@ const included = [
 const support = [
   {
     phase: 'While we build',
-    body: 'A working version to look at every week, and a gate you sign off at each step. You have one senior point of contact throughout. Nothing is a black box, and nothing ships that you have not seen.',
+    body: 'A working version to look at every week, and a gate you sign off at each step. You have one senior point of contact throughout, and nothing ships that you have not seen.',
   },
   {
     phase: 'At launch',
@@ -113,7 +113,7 @@ const support = [
   },
   {
     phase: 'After launch',
-    body: 'A warranty period on what we delivered, set in the contract. If you want us to keep building, add features, or stay on hand, we offer optional support and retainer arrangements. Always your choice, never required.',
+    body: 'A warranty period on what we delivered, set in the contract. If you want us to keep building, add features, or stay on hand, we offer support and retainer arrangements. These are optional.',
   },
 ];
 

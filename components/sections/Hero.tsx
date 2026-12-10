@@ -51,9 +51,9 @@ export function Hero() {
 
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70 md:text-xl">
               Specialists with 10+ years in IT ship complete, production-grade
-              systems in weeks. Advanced AI is part of our day, so speed never
-              costs quality. CRM, ERP, operations, and web, built around how your
-              company works.
+              systems in weeks. Advanced AI does the heavy lifting and senior
+              engineers review every step. CRM, ERP, operations, and web, built
+              around how your company works.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">

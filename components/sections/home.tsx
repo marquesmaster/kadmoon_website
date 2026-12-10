@@ -44,7 +44,7 @@ export function WhatWeBuild() {
           Proven foundations, tailored to you
         </h2>
         <p className="mt-4 max-w-2xl text-lg text-ink-2">
-          Every build starts from a battle-tested base, so you get a complete,
+          Every build starts from a proven base, so you get a complete,
           production-grade system in weeks instead of starting from zero.
         </p>
 
@@ -155,7 +155,7 @@ export function SeniorEdge() {
       <div className="mx-auto max-w-shell px-6">
         <Eyebrow>Why Kadmoon</Eyebrow>
         <h2 className="mt-4 max-w-2xl font-display text-display-md text-ink">
-          Built for companies that can&rsquo;t afford to get it wrong
+          A senior team, advanced AI, and a fixed price
         </h2>
         <div className="mt-10 grid gap-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-stretch">
           {/* AI feature tile with the render */}

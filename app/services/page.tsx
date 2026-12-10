@@ -80,7 +80,7 @@ const faqs = [
   },
   {
     q: 'How fast do you deliver?',
-    a: 'Complete, production-grade systems in up to two months. We start from proven foundations and use advanced AI across the work, with senior specialists reviewing every step, so speed never costs quality.',
+    a: 'Complete, production-grade systems in up to two months. We start from proven foundations and use advanced AI across the work, with senior specialists reviewing every step.',
   },
   {
     q: 'How much does it cost?',
@@ -122,7 +122,7 @@ export default function ServicesPage() {
                 Five foundations, tailored to you.
               </h2>
               <p className="mt-4 text-[15px] leading-relaxed text-ink-2">
-                Every build starts from a battle-tested base, roughly half already
+                Every build starts from a proven base, roughly half already
                 done, so you get a complete, production-grade system in weeks
                 instead of starting from zero.
               </p>

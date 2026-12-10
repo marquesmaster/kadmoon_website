@@ -129,7 +129,7 @@ export const products: Product[] = [
     title: 'Websites and web apps, fast and built to convert',
     lead: 'High-end marketing sites and web apps, built on a proven base, fast by default, and designed to turn visitors into customers.',
     overview:
-      'A site is not a brochure, it is the first system a customer touches. We build marketing sites and web apps that load fast, read as premium, and are built to convert, on the same proven foundations we use for everything else.',
+      'A website is often the first system a customer touches, so it has to load fast, read as premium, and convert. We build marketing sites and web apps on the same proven foundations we use for everything else.',
     capabilities: [
       'Marketing sites that load fast and convert',
       'Web apps, portals, and customer dashboards',
