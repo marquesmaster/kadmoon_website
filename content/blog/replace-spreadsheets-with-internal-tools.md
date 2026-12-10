@@ -1,9 +1,9 @@
 ---
-title: "When to replace a spreadsheet with an internal tool"
-description: "Spreadsheets work until a process depends on them. How to tell when a spreadsheet has become a liability, and what an internal tool gives you instead."
+title: "Spreadsheet to database: when to replace a spreadsheet with a tool"
+description: "When to move from spreadsheet to database: how to tell that a spreadsheet has become a liability, and what an internal tool built on a database gives you."
 category: "Internal Tools"
-primaryKeyword: "internal tools development"
-tags: ["internal tools development", "custom software", "spreadsheets", "operations"]
+primaryKeyword: "spreadsheet to database"
+tags: ["spreadsheet to database", "replace excel", "excel alternatives", "internal tools"]
 takeaways:
   - "A spreadsheet becomes a liability when more than one person depends on it, the logic is complex, and a mistake is expensive."
   - "An internal tool keeps what a spreadsheet does well, fast data entry and a clear grid, and adds what it does badly: shared edits, validation, access control, and an audit trail."
@@ -17,7 +17,7 @@ faqs:
     a: "Yes. An internal tool is usually built to read from and write to the systems you already run, so the data lives in one place instead of being copied by hand."
 ---
 
-Most companies run on a few spreadsheets that were never meant to be systems. A spreadsheet is quick to make, so it gets used for a job that grows past what it can safely handle. The point where it stops being a convenience and starts being a risk is usually clear in hindsight and easy to miss while it happens.
+Most companies run on a few spreadsheets that were never meant to be systems. A spreadsheet is quick to make, so it gets used for a job that grows past what it can safely handle. The point where it stops being a convenience and starts being a risk is usually clear in hindsight and easy to miss while it happens. This article covers when moving from spreadsheet to database is justified, and what the resulting tool should do.
 
 ## The spreadsheet that became a system
 
@@ -37,7 +37,7 @@ Any one of these is manageable. Together they mean the spreadsheet is load-beari
 
 ## What an internal tool changes
 
-An [internal tool](/services/management-tools) keeps the parts of a spreadsheet that work: fast data entry and a clear view of the data. It adds the parts a spreadsheet cannot provide:
+Moving from spreadsheet to database means the data is stored once, in a structured form, and people work with it through screens built for the process. An [internal tool](/services/management-tools) built this way keeps the parts of a spreadsheet that work: fast data entry and a clear view of the data. It adds the parts a spreadsheet cannot provide:
 
 - Shared access, so several people can work at once without overwriting each other
 - Validation, so bad data is caught at entry instead of discovered later

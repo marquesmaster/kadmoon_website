@@ -120,8 +120,9 @@ a fresh session picks it up (a long-running session may not). Call it with `curl
 competition for a list of keywords); the DataForSEO Labs endpoints
 `/v3/dataforseo_labs/google/keyword_ideas/live`, `/keyword_suggestions/live` and
 `/bulk_keyword_difficulty/live` for related keywords and difficulty. Record the
-chosen primary keyword in the frontmatter. The 10 oldest articles were written
-before this rule; revisit their keywords with DataForSEO when convenient.
+chosen primary keyword in the frontmatter. Every article, including the 10
+oldest, now has a primary keyword chosen from DataForSEO data. Keep slugs
+stable when a keyword is revised, so URLs do not change.
 
 ## Design
 

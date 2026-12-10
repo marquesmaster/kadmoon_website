@@ -1,9 +1,9 @@
 ---
-title: "Who owns the code, and why it matters"
-description: "With a lot of custom software, you pay for the build but do not fully own or control it. What code ownership means in practice, and why it protects you."
+title: "Vendor lock in and code ownership: who owns your software"
+description: "How vendor lock in happens with custom software: you pay for the build but do not control it. What code ownership means in practice and how to check it."
 category: "Custom Software"
-primaryKeyword: "software code ownership"
-tags: ["software code ownership", "custom software", "vendor lock-in", "intellectual property"]
+primaryKeyword: "vendor lock in"
+tags: ["vendor lock in", "software intellectual property", "source code ownership", "source code escrow"]
 takeaways:
   - "Owning the code means you have the source, it runs in your environment, and you can change vendors or developers without rebuilding from scratch."
   - "The common alternatives, a platform you rent or a build you cannot take elsewhere, leave you dependent on one vendor for changes, pricing, and continuity."
@@ -17,7 +17,7 @@ faqs:
     a: "The full source code, the system running in your own environment, and the documentation needed to run and extend it. That is what lets another developer, or your own team, take it forward without rebuilding it."
 ---
 
-When you pay for custom software, it is reasonable to assume you own it. That is often not the case. Ownership depends on how the work is set up and what the contract says, and a lot of arrangements leave you paying for a system you cannot fully control. The difference matters most later, when you want to change something or change who maintains it.
+When you pay for custom software, it is reasonable to assume you own it. That is often not the case. Ownership depends on how the work is set up and what the contract says, and a lot of arrangements leave you paying for a system you cannot fully control. The result is vendor lock in: the difference matters most later, when you want to change something or change who maintains it.
 
 ## What ownership actually means
 
@@ -36,7 +36,7 @@ Two arrangements leave you without ownership, and both are common:
 - **A platform you rent.** The software is built on a proprietary platform you pay to keep using. The features are there, but you cannot take the system off the platform, and you are exposed to its pricing and its future.
 - **A build you cannot move.** The software is custom, but the contract keeps the intellectual property with the developer, or the system is tied to their infrastructure. You can use it, but only through them.
 
-In both cases you depend on one vendor for every future change, for the price of those changes, and for the vendor continuing to operate. That dependency is fine while the relationship is good and expensive when it is not.
+Both are forms of vendor lock in. In both cases you depend on one vendor for every future change, for the price of those changes, and for the vendor continuing to operate. That dependency is fine while the relationship is good and expensive when it is not.
 
 ## Why it protects you
 
@@ -46,7 +46,7 @@ It also keeps the leverage balanced. A vendor who knows you cannot leave has lit
 
 ## Check it before you start
 
-Ownership is decided by the contract and delivered by the handover, so it is worth confirming before the build, not after. Before you commit, check that the agreement gives you the source code, that the system will run in [your own environment](/services), and that the documentation is part of the delivery.
+Avoiding vendor lock in is decided by the contract and delivered by the handover, so it is worth confirming before the build, not after. Before you commit, check that the agreement gives you the source code, that the system will run in [your own environment](/services), and that the documentation is part of the delivery.
 
 At Kadmoon, this is the default. Every build is launched in your environment, documented, and handed over, and you own the code with no lock-in, at [a fixed price agreed up front](/pricing).
 

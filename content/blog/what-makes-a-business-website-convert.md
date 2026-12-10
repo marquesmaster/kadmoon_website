@@ -1,9 +1,9 @@
 ---
-title: "What makes a business website convert, and what slows it down"
-description: "A website's job is to turn visitors into enquiries. The factors that affect conversion, the common problems that hurt it, and when a custom build is worth it over a template."
+title: "How to increase website conversion: what works and what slows it"
+description: "How to increase website conversion: the factors that turn visitors into enquiries, the problems that hurt it, and when a custom build beats a template."
 category: "Websites"
-primaryKeyword: "custom website development"
-tags: ["custom website development", "websites", "conversion", "custom software"]
+primaryKeyword: "how to increase website conversion"
+tags: ["how to increase website conversion", "website that converts", "website conversion rate", "custom website development"]
 takeaways:
   - "Conversion depends on a few controllable factors: load speed, a clear message, one job per page, visible proof, and an obvious next step."
   - "The most common things that hurt conversion are slow pages, a vague message, too many competing calls to action, and forms that ask for too much."
@@ -17,7 +17,7 @@ faqs:
     a: "Yes. Lead capture, analytics, booking, payments, and your CRM are part of the build, so an enquiry on the site reaches the system your team works in without a manual step."
 ---
 
-A business website has one job: turn visitors into enquiries or customers. Most of what affects whether it does that is controllable, and most of what prevents it is a short list of common problems. The design matters, but it matters in service of the conversion, not on its own.
+A business website has one job: turn visitors into enquiries or customers. Most of what affects whether it does that is controllable, and most of what prevents it is a short list of common problems. Working out how to increase website conversion starts with that list. The design matters, but it matters in service of the conversion, not on its own.
 
 ## What affects conversion
 
@@ -56,4 +56,4 @@ The usual objection to custom is cost. Because we start from a proven base, a cu
 
 ## Where to start
 
-If your site is not producing enquiries, the first step is to find which of the factors above is missing, not to redesign everything. If you want help with that, [book a 30-minute call](/contact). We will look at the site, identify what is costing you conversions, and scope the build that fixes it.
+If your site is not producing enquiries, the first step in how to increase website conversion is to find which of the factors above is missing, not to redesign everything. If you want help with that, [book a 30-minute call](/contact). We will look at the site, identify what is costing you conversions, and scope the build that fixes it.

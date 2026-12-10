@@ -1,9 +1,9 @@
 ---
-title: "When your team needs a delivery platform, not another project tool"
-description: "Generic project tools make your team fit their workflow. A custom delivery platform fits yours. How to tell when the switch is worth it, and what it should include."
+title: "Project management software for agencies: tool or custom platform"
+description: "Project management software for agencies and client-service teams: when a general tool is enough, and when a custom delivery platform is worth it."
 category: "Project Platforms"
-primaryKeyword: "project delivery platform"
-tags: ["project delivery platform", "custom software", "operations", "project management"]
+primaryKeyword: "project management software for agencies"
+tags: ["project management software for agencies", "custom project management software", "agency management software", "project profitability"]
 takeaways:
   - "Generic project tools work when your delivery looks like the tool's assumptions. They cost you when your stages, handoffs, or reporting do not."
   - "A custom delivery platform is built around how your team actually delivers, including client access, time and cost, and the gates you use to stay in control."
@@ -17,11 +17,11 @@ faqs:
     a: "Time, cost, and margin can be tracked inside the platform against each project, so delivery and leadership see the real position instead of reconciling it after the fact."
 ---
 
-Most teams run delivery on a general project tool. These tools are capable, and for teams whose work matches their assumptions they are a good fit. The cost appears when your delivery does not match those assumptions and the team spends its time adapting to the tool instead of the other way around.
+Most project management software for agencies and other client-service teams is a general project tool. These tools are capable, and for teams whose work matches their assumptions they are a good fit. The cost appears when your delivery does not match those assumptions and the team spends its time adapting to the tool instead of the other way around.
 
 ## The signs the tool is the problem
 
-A general project tool starts to cost you in specific ways:
+For an agency or a services firm, where every project has a client, a budget and a margin, a general project tool starts to cost you in specific ways:
 
 - Your delivery stages do not match the tool's stages, so people force work into the wrong status and the reporting is inaccurate.
 - Time, cost, or margin lives in a separate spreadsheet, because the tool does not model them the way you need.
@@ -50,6 +50,6 @@ You do not have to replace every tool at once. The practical approach is to buil
 
 ## When a general tool is still right
 
-If your delivery fits a general project tool and the team works well inside it, keep it. A custom platform earns its cost when the workarounds are constant: separate spreadsheets for the numbers, manual client updates, and reporting that is always put together after the fact.
+If your delivery fits a general project tool and the team works well inside it, keep it. Packaged project management software for agencies covers standard client work well. A custom platform earns its cost when the workarounds are constant: separate spreadsheets for the numbers, manual client updates, and reporting that is always put together after the fact.
 
 If that is where your team is, [book a 30-minute call](/contact). We will look at how you deliver, scope a platform around it, and give you a fixed price and a date.

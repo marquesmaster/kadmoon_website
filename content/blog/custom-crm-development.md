@@ -1,9 +1,9 @@
 ---
-title: "Custom CRM development: when an off-the-shelf CRM stops fitting"
+title: "Custom CRM: when an off-the-shelf CRM stops fitting"
 description: "Off-the-shelf CRMs work until your sales motion outgrows them. How to tell when a custom CRM pays off, and what a custom build should include."
 category: "CRM"
-primaryKeyword: "custom CRM development"
-tags: ["custom CRM development", "CRM", "sales operations", "custom software"]
+primaryKeyword: "custom crm"
+tags: ["custom crm", "custom crm systems", "custom crm development", "custom crm software"]
 takeaways:
   - "An off-the-shelf CRM is cheap to start with. When it stops fitting, the cost shows up as workarounds, separate spreadsheets, and unreliable data."
   - "A custom CRM is worth it when your pipeline, your pricing, or your handoffs do not fit the tool's assumptions and the team works around it instead of in it."
@@ -17,7 +17,7 @@ faqs:
     a: "A focused CRM typically ships in three to five weeks, and a full CRM across sales, clients, and reporting in five to seven. We start from a proven base and tailor it, so you are not paying for a system to be built from scratch."
 ---
 
-Every growing company reaches the same point with its CRM. The tool that worked at ten people starts to get in the way at forty. Usually nobody decides to replace it. The workarounds accumulate until the CRM slows the team down and the data in it is no longer trusted.
+Every growing company reaches the same point with its CRM. The tool that worked at ten people starts to get in the way at forty. Usually nobody decides to replace it. The workarounds accumulate until the CRM slows the team down and the data in it is no longer trusted. This article covers the signs that point to a custom CRM, what one changes, and when to stay with a packaged product.
 
 ## The signs you have outgrown it
 

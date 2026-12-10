@@ -1,9 +1,9 @@
 ---
-title: "Migrating off a legacy system without stopping the business"
-description: "Replacing an old system is risky because the business cannot stop while you do it. How to plan a migration that moves data and users across safely, in stages."
+title: "Legacy system migration without stopping the business"
+description: "Legacy system migration is risky because the business cannot stop during it. How to plan a migration that moves data and users safely, in stages."
 category: "Custom Software"
 primaryKeyword: "legacy system migration"
-tags: ["legacy system migration", "custom software", "data migration", "operations"]
+tags: ["legacy system migration", "legacy migration", "legacy data migration", "cutover plan"]
 takeaways:
   - "The risk in a migration is not the new system, it is the cutover: moving data and users off the old system without losing either."
   - "A staged migration, where the new system runs alongside the old one before the switch, removes most of that risk compared with a single hard cutover."
@@ -17,11 +17,11 @@ faqs:
     a: "The goal is that it does not. A staged migration is designed so the business keeps running throughout, with the switch for each area happening only once the new system is handling it correctly."
 ---
 
-Replacing a system that a business runs on is harder than building a new one from nothing, because the business cannot pause while you do it. The old system keeps running the operation, with live data and real users, right up to the moment it is switched off. Most of the risk in a migration is in that switch, not in the new software.
+Replacing a system that a business runs on is harder than building a new one from nothing, because the business cannot pause while you do it. The old system keeps running the operation, with live data and real users, right up to the moment it is switched off. Most of the risk in a legacy system migration is in that switch, not in the new software.
 
 ## Where the risk actually is
 
-A new system can be built and tested in isolation. The dangerous part is the cutover: moving the live data across, moving the users across, and turning the old system off without losing anything in the process.
+A new system can be built and tested in isolation. The dangerous part of a legacy system migration is the cutover: moving the live data across, moving the users across, and turning the old system off without losing anything in the process.
 
 Two things make this hard. The data in the old system has years of history, inconsistencies, and special cases that are not documented. And the users know the old system, so a switch that changes how they work, without preparation, stalls the operation even if the new system is better.
 

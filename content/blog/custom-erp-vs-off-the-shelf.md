@@ -2,8 +2,8 @@
 title: "Custom ERP vs off-the-shelf: when it is worth building your own"
 description: "Off-the-shelf ERP makes your business match the software. A custom ERP matches your operations. How to decide, and what a custom build should cover."
 category: "ERP"
-primaryKeyword: "custom ERP development"
-tags: ["custom ERP development", "ERP", "operations", "custom software"]
+primaryKeyword: "custom erp"
+tags: ["custom erp", "custom erp software", "custom erp development", "off the shelf software"]
 takeaways:
   - "Off-the-shelf ERP is a template you conform to. The cost is the reimplementation, the consultants, and the processes you change to fit the tool."
   - "A custom ERP is worth it when your operations are part of how you compete and the large platforms make you work their way."

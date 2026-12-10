@@ -1,9 +1,9 @@
 ---
-title: "Fixed scope, fixed price software: how it works and what it protects you from"
-description: "Hourly software billing places the risk of a project running long on you. A fixed scope and a fixed price moves it to the builder. How the model works."
+title: "Fixed price vs time and materials: who carries the project risk"
+description: "Fixed price vs time and materials in software: hourly billing puts the risk of a long project on you, a fixed scope and price moves it to the builder."
 category: "Custom Software"
-primaryKeyword: "fixed price software development"
-tags: ["fixed price software development", "custom software", "software pricing", "scope"]
+primaryKeyword: "fixed price vs time and materials"
+tags: ["fixed price vs time and materials", "time and materials vs fixed price", "time and materials contract", "fixed price software development"]
 takeaways:
   - "Hourly billing means a project that runs twice as long costs you twice as much, and it rewards the builder for taking longer."
   - "A fixed scope and a fixed price agree the build and the number before work starts, so the risk of it running long is the builder's, not yours."
@@ -17,9 +17,9 @@ faqs:
     a: "It can be, with a builder who pads to cover their risk. Done properly, it is a tight scope on a proven base, so the price reflects real, known work. You get one clear number for a finished system, and the builder carries the risk of it running long."
 ---
 
-Most software is billed by the hour. That sounds fair, but it places the main risk in the project on you. The alternative is a fixed scope and a fixed price. The difference between them is not the rate, it is who pays when the work runs long.
+Most software is billed by the hour, under a time and materials contract. That sounds fair, but it places the main risk in the project on you. The alternative is a fixed scope and a fixed price. In the choice of fixed price vs time and materials, the difference is not the rate, it is who pays when the work runs long.
 
-## The problem with hourly
+## The problem with time and materials
 
 When you pay by the hour, a project that takes twice as long costs twice as much. Software projects run over regularly, and in an hourly model every week of overrun is your cost.
 
@@ -47,6 +47,6 @@ The scope limits runaway bills. The change process keeps you able to adjust, on 
 
 ## What you get
 
-With a fixed scope and a fixed price, you get one clear number for a complete, production-grade system, delivered in up to two months, [in your own environment and owned by you](/services). The builder carries the risk of the build running long, and you keep the certainty.
+Time and materials still suits work that cannot be specified in advance, such as open-ended research or a product whose direction changes every week. For a system whose purpose is known, the comparison of fixed price vs time and materials favors the fixed model. With a fixed scope and a fixed price, you get one clear number for a complete, production-grade system, delivered in up to two months, [in your own environment and owned by you](/services). The builder carries the risk of the build running long, and you keep the certainty.
 
 If that is how you prefer to buy software, [book a 30-minute call](/contact). We will scope your system, price it, and tell you what you will have and when.
