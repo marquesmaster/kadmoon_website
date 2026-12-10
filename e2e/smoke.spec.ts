@@ -19,6 +19,8 @@ test.describe('pages load', () => {
     ['/process', 'How we work'],
     ['/about', 'software team'],
     ['/blog', 'Insights'],
+    ['/blog/software-on-demand-vs-software-house', 'software on demand'],
+    ['/blog/category/crm', 'CRM'],
     ['/custom-software-development', 'United States'],
     ['/custom-software-development/austin-tx', 'What we build'],
     ['/privacy', 'Privacy'],

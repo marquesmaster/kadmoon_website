@@ -226,17 +226,17 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
             <div className="pointer-events-none absolute inset-0 bg-grid-dark opacity-50" aria-hidden />
             <div className="relative">
               <h2 className="font-display text-2xl font-semibold text-white">
-                Have a project that fits this?
+                Have a system that needs building?
               </h2>
               <p className="mt-3 max-w-lg text-[15px] leading-relaxed text-white/70">
-                Tell us about it and you get a technical proposal within one business day, covering
-                scope, architecture, timeline, and investment.
+                Book a 30-minute call. We will scope it, price it, and tell you
+                exactly what you will have in two months, at a fixed price.
               </p>
               <a
-                href="/#contact"
+                href="/contact"
                 className="mt-6 inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-medium text-white transition-all hover:-translate-y-0.5 hover:bg-accent/90"
               >
-                Start a project <span aria-hidden>→</span>
+                Book a 30-minute call <span aria-hidden>→</span>
               </a>
             </div>
           </div>
