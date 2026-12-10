@@ -109,6 +109,21 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
           </div>
         ) : null}
 
+        {tocItems.length > 2 ? (
+          <details className="mt-8 rounded-2xl border border-line bg-surface px-6 py-4 lg:hidden">
+            <summary className="cursor-pointer text-[15px] text-white">On this page</summary>
+            <ul className="mt-3 space-y-2.5 pb-1">
+              {tocItems.map((t) => (
+                <li key={t.id}>
+                  <a href={`#${t.id}`} className="text-[15px] font-light text-muted hover:text-white">
+                    {t.text}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ) : null}
+
         <article className="prose-article mt-12" dangerouslySetInnerHTML={{ __html: post.html }} />
 
         <div className="mt-14 rounded-3xl border border-line bg-surface p-7 md:p-9">

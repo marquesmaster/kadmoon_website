@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import { cta, faqs as defaultFaqs, method, stats, workedWith } from '@/lib/content';
+import { builtForYou, cta, faqs as defaultFaqs, method, readySystems, stats, workedWith } from '@/lib/content';
 import { services, type Service } from '@/lib/services';
-import { Button, Container, Eyebrow, Heading, Lead, Panel, Section } from './ui';
+import { Button, Card, Check, Container, Eyebrow, Heading, Lead, Panel, Section } from './ui';
 
 /** Top of every inner page. */
 export function PageHero({
@@ -36,16 +36,16 @@ export function PageHero({
 
 export function StatsBand() {
   return (
-    <div className="grid overflow-hidden rounded-3xl border border-line sm:grid-cols-2 lg:grid-cols-4">
+    <div className="grid grid-cols-2 overflow-hidden rounded-3xl border border-line lg:grid-cols-4">
       {stats.map((s, i) => (
         <div
           key={s.label}
-          className="border-line p-7 max-lg:border-b sm:max-lg:odd:border-r lg:border-r lg:last:border-r-0 md:p-8"
+          className="border-line p-5 max-lg:border-b max-lg:odd:border-r max-lg:[&:nth-last-child(-n+2)]:border-b-0 sm:p-7 lg:border-r lg:last:border-r-0 md:p-8"
         >
-          <p className={`origin-left text-6xl font-extralight transition-transform duration-300 hover:scale-105 tracking-[-0.05em] ${i === 2 ? 'text-accent-soft' : 'text-white'}`}>
+          <p className={`origin-left text-[40px] sm:text-6xl font-extralight transition-transform duration-300 hover:scale-105 tracking-[-0.05em] ${i === 2 ? 'text-accent-soft' : 'text-white'}`}>
             {s.value}
           </p>
-          <p className="mt-4 text-[18px] text-white">{s.label}</p>
+          <p className="mt-3 text-[16px] leading-snug text-white sm:mt-4 sm:text-[18px]">{s.label}</p>
           <p className="mt-1.5 text-[15px] font-light leading-snug text-muted">{s.note}</p>
         </div>
       ))}
@@ -88,14 +88,14 @@ export function ServiceGrid({ items = services }: { items?: Service[] }) {
         <Link
           key={s.slug}
           href={`/services/${s.slug}`}
-          className="lift group flex min-h-[230px] flex-col justify-between rounded-3xl border border-line bg-surface p-7 hover:!border-accent/60 hover:bg-raised"
+          className="lift group flex flex-col justify-between rounded-3xl border border-line bg-surface p-6 hover:!border-accent/60 hover:bg-raised sm:min-h-[230px] sm:p-7"
         >
           <div>
             <p className="text-[13px] text-dim">{String(i + 1).padStart(2, '0')}</p>
             <h3 className="mt-3 text-2xl font-normal tracking-tight text-white">{s.name}</h3>
             <p className="mt-2 text-[16px] font-light leading-snug text-muted">{s.short}</p>
           </div>
-          <span className="mt-6 grid h-11 w-11 place-items-center self-end rounded-full bg-white/10 text-white transition-all duration-300 group-hover:-rotate-45 group-hover:bg-accent">
+          <span className="mt-4 grid h-10 w-10 place-items-center self-end rounded-full bg-white/10 sm:mt-6 sm:h-11 sm:w-11 text-white transition-all duration-300 group-hover:-rotate-45 group-hover:bg-accent">
             <svg width="18" height="12" viewBox="0 0 22 12" fill="none" aria-hidden>
               <path d="M0 6h20M15 1l5 5-5 5" stroke="currentColor" strokeWidth="1.5" />
             </svg>
@@ -174,5 +174,38 @@ export function CtaBand({
         </div>
       </Panel>
     </Section>
+  );
+}
+
+/** The systems Kadmoon already has built, next to what is done for each client. */
+export function ReadySystems() {
+  return (
+    <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr]">
+      <Card className="bg-base">
+        <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">Ready systems</p>
+        <div className="mt-6 grid gap-8 sm:grid-cols-3">
+          {readySystems.map((g) => (
+            <div key={g.group}>
+              <h3 className="text-xl font-normal text-white">{g.group}</h3>
+              <ul className="mt-4 space-y-2.5">
+                {g.items.map((i) => (
+                  <li key={i} className="text-[15px] font-light leading-snug text-muted">
+                    {i}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </Card>
+      <Card className="bg-base">
+        <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">Built for you</p>
+        <ul className="mt-6 space-y-3.5">
+          {builtForYou.map((i) => (
+            <Check key={i}>{i}</Check>
+          ))}
+        </ul>
+      </Card>
+    </div>
   );
 }

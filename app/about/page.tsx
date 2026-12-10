@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { cta, since } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { Button, Card, Eyebrow, Heading, Lead, Section } from '@/components/ui';
-import { CtaBand, PageHero, StatsBand, WorkedWith } from '@/components/sections';
+import { CtaBand, PageHero, ReadySystems, StatsBand, WorkedWith } from '@/components/sections';
 
 export const metadata: Metadata = {
   title: 'About',
@@ -64,6 +64,16 @@ export default function AboutPage() {
               before we begin.
             </Lead>
           </div>
+        </div>
+      </Section>
+
+      <Section>
+        <Eyebrow>What we start from</Eyebrow>
+        <Heading size="lg" emphasis="tailored to each client." className="mt-5 max-w-3xl">
+          Systems we have already built,
+        </Heading>
+        <div className="mt-14">
+          <ReadySystems />
         </div>
       </Section>
 

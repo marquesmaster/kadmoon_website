@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import { builtForYou, cta, method, readySystems } from '@/lib/content';
+import { cta, method } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
-import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/components/ui';
-import { CtaBand, PageHero } from '@/components/sections';
+import { Button, Card, Eyebrow, Heading, Lead, Section } from '@/components/ui';
+import { CtaBand, PageHero, ReadySystems } from '@/components/sections';
 
 export const metadata: Metadata = {
   title: 'Method',
@@ -69,7 +69,7 @@ export default function MethodPage() {
                 />
                 <div className="mt-4 flex items-center gap-2">
                   <span className="text-[13px] text-accent-soft">{m.n}</span>
-                  <span className="truncate text-[17px] text-white">{m.name}</span>
+                  <span className="hidden truncate text-[17px] text-white sm:inline">{m.name}</span>
                 </div>
                 <p className="mt-1 hidden text-[14px] font-light leading-snug text-dim md:block">{m.gate}</p>
               </div>
@@ -119,32 +119,8 @@ export default function MethodPage() {
             starts with that part done.
           </Lead>
         </div>
-        <div className="mt-14 grid gap-4 lg:grid-cols-[1.5fr_1fr]">
-          <Card className="bg-base">
-            <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">Ready systems</p>
-            <div className="mt-6 grid gap-8 sm:grid-cols-3">
-              {readySystems.map((g) => (
-                <div key={g.group}>
-                  <h3 className="text-xl font-normal text-white">{g.group}</h3>
-                  <ul className="mt-4 space-y-2.5">
-                    {g.items.map((i) => (
-                      <li key={i} className="text-[15px] font-light leading-snug text-muted">
-                        {i}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </Card>
-          <Card className="bg-base">
-            <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">Built for you</p>
-            <ul className="mt-6 space-y-3.5">
-              {builtForYou.map((i) => (
-                <Check key={i}>{i}</Check>
-              ))}
-            </ul>
-          </Card>
+        <div className="mt-14">
+          <ReadySystems />
         </div>
       </Section>
 
