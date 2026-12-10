@@ -188,10 +188,41 @@ body {
   .btn-sheen:hover::after { transform: translateX(120%); }
 
   .animate-marquee:hover { animation-play-state: paused; }
+
+  .showcase-progress { animation: showcase-progress linear forwards; }
+  @keyframes showcase-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+  /* Showcase: the window tilts in, then its contents build. */
+  .sc-screen {
+    opacity: 0;
+    transform: translateY(28px) rotateX(10deg) scale(0.94);
+    transform-origin: 50% 100%;
+    transition: opacity 0.45s ease, transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+    pointer-events: none;
+  }
+  .sc-screen.is-active { opacity: 1; transform: none; z-index: 1; pointer-events: auto; }
+  .sc-caption { animation: sc-caption 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  @keyframes sc-caption { from { opacity: 0; transform: translateY(14px); } }
+  .sc-draw, .sc-ping { transform-box: fill-box; }
+  .sc-grow { transform-origin: 50% 100%; }
+  .sc-growx { transform-origin: 0 50%; }
+  .is-active .sc-grow { animation: sc-grow 0.9s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .is-active .sc-growx { animation: sc-growx 0.9s 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .is-active .sc-pop { animation: sc-pop 0.6s 0.2s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .is-active .sc-draw { stroke-dasharray: 1; animation: sc-draw 1.4s 0.3s ease-out both; }
+  .is-active .sc-fade { animation: sc-fade 1s 0.9s ease-out both; }
+  .is-active .sc-ping { transform-origin: center; animation: sc-ping 1.8s ease-out infinite; }
+  @keyframes sc-grow { from { transform: scaleY(0); } }
+  @keyframes sc-growx { from { transform: scaleX(0); } }
+  @keyframes sc-pop { from { opacity: 0; transform: translateY(12px); } }
+  @keyframes sc-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes sc-fade { from { opacity: 0; } }
+  @keyframes sc-ping { from { transform: scale(0.5); opacity: 0.5; } to { transform: scale(1.6); opacity: 0; } }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .rise, .glow-breathe, .pulse-dot, .float-y { animation: none !important; }
+  .sc-screen, .sc-caption, .sc-screen * { animation: none !important; transition: none !important; }
   html.js .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
   .btn:hover, .lift:hover { transform: none !important; }
   .btn-sheen::after { display: none; }

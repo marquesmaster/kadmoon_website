@@ -2,6 +2,8 @@ import Link from 'next/link';
 import { cta, faqs, since } from '@/lib/content';
 import { Ld } from '@/components/JsonLd';
 import { Button, Card, Container, Eyebrow, Heading, Lead, Panel, Section } from '@/components/ui';
+import { HeroScreens } from '@/components/HeroScreens';
+import { Showcase } from '@/components/Showcase';
 import { CtaBand, Faq, MethodSteps, ServiceGrid, StatsBand, WorkedWith } from '@/components/sections';
 
 const pillars = [
@@ -43,7 +45,8 @@ export default function HomePage() {
       <section className="relative overflow-hidden border-b border-line">
         <div className="pointer-events-none absolute inset-0 bg-dots opacity-60" aria-hidden />
         <div className="pointer-events-none absolute inset-0 glow-hero" aria-hidden />
-        <Container className="relative pb-20 pt-16 md:pb-28 md:pt-28">
+        <Container className="relative pb-20 pt-16 md:pb-28 md:pt-24">
+          <div className="lg:w-[47%]">
           <div className="rise flex items-center gap-3">
             <span className="pulse-dot h-2 w-2 rounded-full bg-accent-soft" aria-hidden />
             <Eyebrow>{since}</Eyebrow>
@@ -64,7 +67,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <Heading as="h1" size="xl" className="rise rise-1 mt-8 max-w-5xl">
+          <Heading as="h1" size="xl" className="rise rise-1 mt-8 max-w-5xl lg:text-[clamp(2.6rem,4.3vw,4rem)]">
             Custom software, built to run your business,
           </Heading>
           <p className="rise rise-2 mt-4 max-w-3xl text-[clamp(1.6rem,3vw,2.6rem)] font-light leading-[1.1] tracking-[-0.03em] text-accent-soft">
@@ -89,10 +92,27 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
+          </div>
+          <div className="mt-14 lg:absolute lg:left-[52%] lg:top-1/2 lg:mt-0 lg:w-[1000px] lg:-translate-y-1/2">
+            <HeroScreens className="rise rise-3" />
+          </div>
         </Container>
       </section>
 
       <WorkedWith />
+
+      {/* Systems showcase */}
+      <section className="overflow-hidden border-b border-line py-20 md:py-28">
+        <Container className="reveal text-center">
+          <Eyebrow>Systems we build</Eyebrow>
+          <Heading size="lg" emphasis="each built around one business." className="mx-auto mt-5 max-w-4xl">
+            CRM, ERP, management, logistics,
+          </Heading>
+        </Container>
+        <div className="mt-12">
+          <Showcase />
+        </div>
+      </section>
 
       {/* The offer */}
       <Section>
