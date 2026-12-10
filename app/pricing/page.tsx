@@ -18,40 +18,58 @@ export const metadata: Metadata = {
 const packages = [
   {
     name: 'Focused build',
-    forLine: 'A single tool, website, or focused app',
+    forLine: 'One system, tool, or site, built and launched.',
     price: 'From $20k',
     timeline: '3 to 5 weeks',
     includes: [
-      'One system or tool, from a proven base',
-      'The core workflows your team needs',
-      'Launched in your environment',
-      'You own the code',
+      'One system or tool, built from a proven base',
+      'The core screens and workflows your team uses every day',
+      'User accounts and the access rules you need',
+      'Launched in your environment, the code handed to you',
+    ],
+    canBuild: [
+      'A focused CRM for clients, leads, and pipeline',
+      'An internal tool that replaces a spreadsheet or a manual process',
+      'A booking, intake, or request system',
+      'A marketing site or web app on a proven base',
     ],
     featured: false,
   },
   {
     name: 'Full system',
-    forLine: 'A complete CRM, ERP, or operations platform',
+    forLine: 'A complete system that runs a core part of the business.',
     price: 'From $45k',
     timeline: '5 to 7 weeks',
     includes: [
-      'A full system with roles and permissions',
-      'Integrations with the tools you run',
-      'Data migration from your old system',
-      'Launched, documented, handed over',
+      'A full system with roles, permissions, and reporting',
+      'Integrations with the tools you already run',
+      'Your data migrated from the old system',
+      'Custom design, launched, documented, and handed over',
+    ],
+    canBuild: [
+      'A CRM across sales, clients, and pipeline',
+      'An ERP or operations system for orders, stock, and finance',
+      'A management or back-office platform for your team',
+      'A project or delivery platform that runs your work',
     ],
     featured: true,
   },
   {
     name: 'Platform',
-    forLine: 'Several connected systems or a larger build',
+    forLine: 'Several connected systems, or one larger build.',
     price: 'From $75k',
     timeline: '7 to 8 weeks',
     includes: [
-      'Multiple connected modules',
-      'Deeper integrations and custom design',
-      'A dedicated senior team',
-      'Full handover and support',
+      'Multiple connected modules in one platform',
+      'Deeper integrations and automation across your tools',
+      'Fully custom design and workflows',
+      'A dedicated senior team, full handover and support',
+    ],
+    canBuild: [
+      'A CRM and ERP connected end to end',
+      'A customer portal plus an internal back office',
+      'An operations platform spanning several departments',
+      'A larger build with custom integrations and automation',
     ],
     featured: false,
   },
@@ -59,10 +77,25 @@ const packages = [
 
 const included = [
   'A fixed price, agreed before we start, with no open-ended billing',
-  'A complete, production-grade system, not a prototype',
+  'A complete, production-grade system, not a prototype or a demo',
   'Senior specialists and advanced AI, shipped in up to two months',
   'Launched in your environment, with the code and documentation handed over',
-  'You own everything, with no lock-in',
+  'You own everything, with no lock-in and no required subscription',
+];
+
+const support = [
+  {
+    phase: 'While we build',
+    body: 'A working version to look at every week, and a gate you sign off at each step. You have one senior point of contact throughout. Nothing is a black box, and nothing ships that you have not seen.',
+  },
+  {
+    phase: 'At launch',
+    body: 'We deploy the system in your own environment, hand over the full source code and the documentation, and walk your team through how it runs so they can own it from day one.',
+  },
+  {
+    phase: 'After launch',
+    body: 'A warranty period on what we delivered, set in the contract. If you want us to keep building, add features, or stay on hand, we offer optional support and retainer arrangements. Always your choice, never required.',
+  },
 ];
 
 const faqs = [
@@ -155,22 +188,43 @@ export default function PricingPage() {
                 >
                   {p.timeline}
                 </span>
-                <ul className="mt-6 flex-1 space-y-3">
-                  {p.includes.map((item) => (
-                    <li
-                      key={item}
-                      className={`flex items-start gap-2.5 text-[14px] leading-relaxed ${
-                        p.featured ? 'text-white/80' : 'text-ink-2'
+                <div className="flex-1">
+                  <ul className="mt-6 space-y-3">
+                    {p.includes.map((item) => (
+                      <li
+                        key={item}
+                        className={`flex items-start gap-2.5 text-[14px] leading-relaxed ${
+                          p.featured ? 'text-white/80' : 'text-ink-2'
+                        }`}
+                      >
+                        <span
+                          aria-hidden
+                          className={`mt-1.5 h-1.5 w-1.5 flex-none rounded-sm ${p.featured ? 'bg-[#A78BFA]' : 'bg-accent'}`}
+                        />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className={`mt-6 border-t pt-5 ${p.featured ? 'border-white/15' : 'border-line'}`}>
+                    <span
+                      className={`font-mono text-[10px] uppercase tracking-[0.12em] ${
+                        p.featured ? 'text-white/50' : 'text-ink-3'
                       }`}
                     >
-                      <span
-                        aria-hidden
-                        className={`mt-1.5 h-1.5 w-1.5 flex-none rounded-sm ${p.featured ? 'bg-[#A78BFA]' : 'bg-accent'}`}
-                      />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
+                      Typically used for
+                    </span>
+                    <ul className="mt-3 space-y-2">
+                      {p.canBuild.map((item) => (
+                        <li
+                          key={item}
+                          className={`text-[13px] leading-relaxed ${p.featured ? 'text-white/70' : 'text-ink-2'}`}
+                        >
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
                 <a
                   href={siteConfig.bookingUrl}
                   target="_blank"
@@ -217,6 +271,41 @@ export default function PricingPage() {
                 </Reveal>
               ))}
             </ul>
+          </div>
+        </section>
+
+        {/* Support and follow-up */}
+        <section className="py-16 md:py-20">
+          <div className="mx-auto max-w-shell px-6">
+            <div className="max-w-2xl">
+              <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">
+                Support and follow-up
+              </span>
+              <h2 className="mt-4 font-display text-display-sm text-ink">
+                With you before, during, and after launch.
+              </h2>
+              <p className="mt-4 text-[15px] leading-relaxed text-ink-2">
+                You are not handed a system and left alone with it. You see the
+                work as it happens, you own it at launch, and we stay reachable
+                after.
+              </p>
+            </div>
+            <div className="mt-11 grid gap-5 md:grid-cols-3">
+              {support.map((s, i) => (
+                <Reveal
+                  as="div"
+                  key={s.phase}
+                  delay={(i % 3) * 70}
+                  className="flex h-full flex-col rounded-3xl border border-line bg-white p-7 shadow-card"
+                >
+                  <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">
+                    {`0${i + 1}`}
+                  </span>
+                  <h3 className="mt-3 font-display text-lg font-semibold text-ink">{s.phase}</h3>
+                  <p className="mt-3 text-[14px] leading-relaxed text-ink-2">{s.body}</p>
+                </Reveal>
+              ))}
+            </div>
           </div>
         </section>
 
