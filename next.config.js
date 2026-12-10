@@ -415,6 +415,8 @@ const nextConfig = {
       { source: '/dashboards', destination: '/cases', permanent: true },
       // The standalone platform page is retired; services covers it.
       { source: '/platform', destination: '/services', permanent: true },
+      // Case detail pages are retired; /cases shows representative builds.
+      { source: '/cases/:slug', destination: '/cases', permanent: true },
 
       // Old retired Power BI industry slugs -> new trade industries.
       // Retired foreign-trade industry pages -> the industries index (the new
