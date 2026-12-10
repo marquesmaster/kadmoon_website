@@ -465,7 +465,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Estimating and Quoting Software',
     metaDescription:
-      'Custom estimating software and quoting software built on your price lists, labor rates, and margin rules, with approvals and e-signature. Fixed scope, you own the code.',
+      'Custom estimating and quoting software built on your price lists, labor rates, and margin rules, with approvals and e-signature. Fixed scope, you own the code.',
   },
   {
     group: 'system',
