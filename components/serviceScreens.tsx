@@ -7,7 +7,7 @@ import { screens } from './screens';
 import { FieldService, Orders, Quote, WorkOrders } from './screens-ops';
 import { Assistant, Integrations, Portal, Workflow } from './screens-solutions';
 import { Migration, Requests, SaaS, WebApp } from './screens-platform';
-import { Contracts, People, Procurement } from './screens-backoffice';
+import { Assets, Contracts, Finance, People, Procurement, ServiceDesk } from './screens-backoffice';
 
 const core = Object.fromEntries(screens.map((s) => [s.key, s.Screen])) as Record<string, ComponentType>;
 
@@ -32,8 +32,8 @@ export const serviceScreens: Record<string, { Screen: ComponentType; caption: st
   'procurement-software': { Screen: Procurement, caption: 'Purchase orders with approvals, spend by category and vendor delivery.' },
   'hr-software': { Screen: People, caption: 'Time-off requests with balances, approvals and the team calendar.' },
   'contract-and-document-management': { Screen: Contracts, caption: 'A contract register with status, renewal dates and review stages.' },
-  'service-desk': { Screen: core.management, caption: 'Requests in a shared queue, with owners, approvals and team workload.' },
-  'asset-management': { Screen: WorkOrders, caption: 'Asset health and history next to the maintenance work on each asset.' },
-  'finance-software': { Screen: core.erp, caption: 'Revenue, receivables, payables and invoices in one view.' },
+  'service-desk': { Screen: ServiceDesk, caption: 'A ticket queue with priorities, resolution targets and agent workload.' },
+  'asset-management': { Screen: Assets, caption: 'An asset register with assignments, locations, warranties and cost.' },
+  'finance-software': { Screen: Finance, caption: 'Invoices and bills with collections, approvals and a cash flow forecast.' },
   'estimating-and-quoting': { Screen: Quote, caption: 'A quote builder with line items, margin and approval.' },
 };
