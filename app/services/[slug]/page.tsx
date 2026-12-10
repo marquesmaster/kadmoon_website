@@ -8,6 +8,10 @@ import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/componen
 import { CtaBand, Faq, MethodSteps, PageHero } from '@/components/sections';
 import { ScaledScreen } from '@/components/ScaledScreen';
 import { serviceScreens } from '@/components/serviceScreens';
+import { PostCard } from '@/components/BlogExplorer';
+import { getAllPostMeta } from '@/lib/blog';
+import { relatedServices, serviceArticles } from '@/lib/serviceLinks';
+import Link from 'next/link';
 
 export function generateStaticParams() {
   return allServices.map((s) => ({ slug: s.slug }));
@@ -29,6 +33,9 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
   const s = getService(params.slug);
   if (!s) notFound();
   const shot = serviceScreens[s.slug];
+  const posts = getAllPostMeta();
+  const articles = (serviceArticles[s.slug] ?? []).flatMap((slug) => posts.filter((p) => p.slug === slug));
+  const related = (relatedServices[s.slug] ?? []).flatMap((slug) => allServices.filter((x) => x.slug === slug));
 
   return (
     <>
@@ -41,6 +48,16 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           provider: { '@id': `${siteConfig.url}/#business` },
           areaServed: { '@type': 'Country', name: siteConfig.country },
           url: `${siteConfig.url}/services/${s.slug}`,
+        }}
+      />
+      <Ld
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Services', item: `${siteConfig.url}/services` },
+            { '@type': 'ListItem', position: 2, name: s.name, item: `${siteConfig.url}/services/${s.slug}` },
+          ],
         }}
       />
 
@@ -163,6 +180,38 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           <div className="mt-12 max-w-4xl">
             <Faq items={s.faqs} />
           </div>
+        </Section>
+      ) : null}
+
+      {articles.length || related.length ? (
+        <Section tone={s.blocks ? 'base' : 'surface'}>
+          {articles.length ? (
+            <div data-testid="service-articles">
+              <Eyebrow>From the blog</Eyebrow>
+              <div className="mt-8 grid gap-4 md:grid-cols-3">
+                {articles.map((p) => (
+                  <PostCard key={p.slug} post={p} />
+                ))}
+              </div>
+            </div>
+          ) : null}
+          {related.length ? (
+            <div className={articles.length ? 'mt-14' : ''}>
+              <Eyebrow>Often built together</Eyebrow>
+              <ul className="mt-6 flex flex-wrap gap-3">
+                {related.map((r) => (
+                  <li key={r.slug}>
+                    <Link
+                      href={`/services/${r.slug}`}
+                      className="inline-block rounded-full border border-white/20 px-5 py-2.5 text-[16px] text-white transition-colors hover:border-accent"
+                    >
+                      {r.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
         </Section>
       ) : null}
 
