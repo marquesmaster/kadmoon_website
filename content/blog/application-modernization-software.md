@@ -16,7 +16,7 @@ faqs:
   - q: "Does application modernization software convert old code automatically?"
     a: "Some tools convert code from one language or framework to another. The result usually needs substantial review, because the converted code keeps the structure and the defects of the original. Automatic conversion works best for well-structured code with tests."
   - q: "How long does it take to modernize a business application?"
-    a: "It depends on the size of the application and the approach. Moving infrastructure can be short. A rebuild depends on the number of screens, rules and integrations. Kadmoon scopes rebuilds at a fixed price and delivers in up to two months."
+    a: "It depends on the size of the application and the approach. Moving infrastructure can be short. A rebuild depends on the number of screens, rules and integrations. Kadmoon scopes and prices a modernization after an assessment of the current application."
 ---
 
 Application modernization software is the group of tools used to analyze, move, convert or replace an existing application that has become hard to maintain. Companies search for application modernization software when a system still does its job but runs on an unsupported platform, depends on one person who understands it, or cannot be connected to anything else. This article defines modernization, describes the categories of tools and what each can and cannot do, compares the main approaches, and explains when a rebuild is the more practical route.
@@ -89,6 +89,6 @@ For business applications of small and medium size, a rebuild as a web applicati
 
 This is how Kadmoon approaches [software modernization](/services/software-modernization). We document what the current application does, confirm with the client which rules stay, and rebuild on a proven base, roughly half already built. Advanced AI does the heavy lifting in reading old code and producing the new one, and senior engineers review every step. The data is migrated and verified, and the new system is delivered in the client's environment with the code owned by the client.
 
-As a web application development service, the work has a fixed scope and a fixed price, from $15,000 to $100,000 (see [pricing](/pricing)), and is delivered in up to two months. Where a packaged product or a simple rehost solves the problem, we say so during scoping.
+Modernization work is scoped and priced after an assessment of the current application, and its schedule is set in that assessment. The fixed prices and the delivery time on the [pricing](/pricing) page apply to new systems. Where a packaged product or a simple rehost solves the problem, we say so during scoping.
 
 If you have an application that needs to be moved off old technology, [book a 30-minute call](/contact). The delivery steps are in [how we work](/method).

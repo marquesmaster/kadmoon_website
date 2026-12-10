@@ -149,8 +149,8 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div>
             <Eyebrow>How it is delivered</Eyebrow>
-            {s.slug === 'software-modernization' ? (
-              <Heading size="lg" emphasis="of the current system." className="mt-5">
+            {s.slug === 'software-modernization' || s.slug === 'system-integration' ? (
+              <Heading size="lg" emphasis={s.slug === 'system-integration' ? 'of the systems involved.' : 'of the current system.'} className="mt-5">
                 Scoped after an assessment
               </Heading>
             ) : (

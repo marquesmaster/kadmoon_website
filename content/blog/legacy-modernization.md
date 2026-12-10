@@ -14,7 +14,7 @@ faqs:
   - q: "Is it better to modernize a system gradually or replace it at once?"
     a: "Gradual replacement, one module at a time with the old system still running, carries less risk and is the usual recommendation. A single cutover can work for small systems with few integrations and a clear fallback plan."
   - q: "How long does a modernization project take?"
-    a: "It depends on the approach and the size of the system. Moving a system to new infrastructure can be short. A rebuild is scoped by module. Kadmoon rebuilds a defined scope in up to two months, and a large system is split into several such scopes."
+    a: "It depends on the approach and the size of the system. Moving a system to new infrastructure can be short. A rebuild is scoped by module. Kadmoon sets the schedule after an assessment of the current system, and a large system is split into several scopes."
   - q: "What do legacy modernization services include?"
     a: "They normally include an assessment of the current system, documentation of its business rules and data, a recommended approach, the technical work itself, data migration, parallel running and cutover, and support after go-live."
   - q: "What does legacy data mean?"
