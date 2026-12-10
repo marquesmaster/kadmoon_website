@@ -36,7 +36,7 @@ export function Header() {
                 </div>
                 {[
                   { title: 'Solutions', items: nav.solutions },
-                  { title: 'Systems for operations', items: nav.systems },
+                  { title: 'Systems', items: nav.systems },
                 ].map((col) => (
                   <div key={col.title} className="border-l border-line pl-2">
                     <p className="px-3 pb-1 pt-2 text-[11px] uppercase tracking-[0.16em] text-dim">{col.title}</p>

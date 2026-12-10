@@ -35,6 +35,12 @@ export const serviceArticles: Record<string, string[]> = {
     'preventive-maintenance-software',
   ],
   'estimating-and-quoting': ['ai-quoting-software', 'software-for-construction-estimating', 'quoting-software-for-manufacturing'],
+  'procurement-software': ['e-procurement-software', 'procurement-to-pay-software', 'vendor-management-software'],
+  'service-desk': ['help-desk-software-for-small-business', 'powerapps-help-desk', 'crm-tools-for-customer-service'],
+  'asset-management': ['asset-management-inventory-system', 'preventive-maintenance-software', 'computerized-maintenance-management-software'],
+  'hr-software': ['scheduling-software-for-employees', 'employee-scheduling-software-for-restaurants', 'business-process-automation'],
+  'contract-and-document-management': ['contract-management-software-for-small-business', 'document-management-system-software', 'what-is-a-document-management-system'],
+  'finance-software': ['vendor-invoice-management-software', 'expense-management-software-for-small-business', 'financial-reporting-software'],
 };
 
 export const relatedServices: Record<string, string[]> = {
@@ -56,4 +62,10 @@ export const relatedServices: Record<string, string[]> = {
   'order-management': ['inventory-management', 'transportation-management', 'client-portals'],
   'work-order-management': ['field-service-management', 'inventory-management', 'internal-tools'],
   'estimating-and-quoting': ['crm', 'field-service-management', 'order-management'],
+  'procurement-software': ['finance-software', 'inventory-management', 'contract-and-document-management'],
+  'service-desk': ['asset-management', 'client-portals', 'workflow-automation'],
+  'asset-management': ['work-order-management', 'service-desk', 'procurement-software'],
+  'hr-software': ['workflow-automation', 'internal-tools', 'service-desk'],
+  'contract-and-document-management': ['workflow-automation', 'procurement-software', 'microsoft-solutions'],
+  'finance-software': ['erp', 'procurement-software', 'system-integration'],
 };

@@ -7,7 +7,7 @@ import { CtaBand, PageHero, ReadySystems } from '@/components/sections';
 export const metadata: Metadata = {
   title: 'Method',
   description:
-    'How Kadmoon ships custom software in up to two months: each build starts from a ready system, with the scope in writing, a design you approve, weekly working versions and launch in your environment.',
+    'How Kadmoon ships custom software in up to two months: a ready system as the start, scope in writing, a design you approve and weekly working versions.',
   alternates: { canonical: `${siteConfig.url}/method` },
 };
 

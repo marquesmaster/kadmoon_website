@@ -4,6 +4,7 @@ import localFont from 'next/font/local';
 import './globals.css';
 import { siteConfig } from '@/lib/site';
 import { JsonLd } from '@/components/JsonLd';
+import { FloatingContact } from '@/components/FloatingContact';
 import { CookieConsent } from '@/components/CookieConsent';
 import { Analytics } from '@/components/Analytics';
 import { Header } from '@/components/Header';
@@ -141,6 +142,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <main id="main">{children}</main>
         <Footer />
         <RevealObserver />
+        <FloatingContact />
         <CookieConsent />
         <Analytics />
       </body>

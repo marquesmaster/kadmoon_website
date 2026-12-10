@@ -7,7 +7,7 @@ import { CtaBand, PageHero, ReadySystems, StatsBand, WorkedWith } from '@/compon
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Kadmoon, Inc. is a US custom-software company. A senior team of specialists with 10+ years in IT ships complete CRM, ERP, operations and web systems in up to two months.',
+    'Kadmoon, Inc. is a US custom-software company. Senior specialists with 10+ years in IT ship complete CRM, ERP and operations systems in up to two months.',
   alternates: { canonical: `${siteConfig.url}/about` },
 };
 

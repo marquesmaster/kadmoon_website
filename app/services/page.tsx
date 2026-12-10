@@ -43,8 +43,8 @@ export default function ServicesPage() {
 
       <Section>
         <Eyebrow>By kind of system</Eyebrow>
-        <Heading size="lg" emphasis="field service, inventory, logistics, orders." className="mt-5 max-w-4xl">
-          Systems for operations:
+        <Heading size="lg" emphasis="operations, purchasing, finance, HR, documents." className="mt-5 max-w-4xl">
+          Systems:
         </Heading>
         <div className="mt-14">
           <ServiceGrid items={solutions.filter((s) => s.group === 'system')} />

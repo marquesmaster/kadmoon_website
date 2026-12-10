@@ -51,6 +51,8 @@ const nextConfig = {
       to('/services/power-bi', '/services/microsoft-solutions'),
       to('/services/microsoft-fabric', '/services/microsoft-solutions'),
       to('/power-bi-for-finance', '/services/microsoft-solutions'),
+      to('/power-bi', '/services/microsoft-solutions'),
+      to('/blog/what-is-microsoft-fabric', '/blog/category/microsoft'),
       to('/platform', '/services'),
       to('/feed.xml', '/blog'),
       to('/cases', '/services'),

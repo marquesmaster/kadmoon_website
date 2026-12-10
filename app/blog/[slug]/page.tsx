@@ -22,7 +22,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (!post) return {};
   const url = `${siteConfig.url}/blog/${post.slug}`;
   return {
-    title: post.title,
+    // The " | Kadmoon" suffix pushes long titles past what Google shows, so drop it for them.
+    title: post.title.length > 50 ? { absolute: post.title } : post.title,
     description: post.description,
     keywords: [post.primaryKeyword, ...post.tags],
     alternates: { canonical: url },
