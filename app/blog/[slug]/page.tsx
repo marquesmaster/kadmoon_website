@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { categorySlug, getAllPosts, getPostBySlug, getRelatedPosts } from '@/lib/blog';
-import { hubsForCategory } from '@/lib/hubs';
+import { hubsForArticle } from '@/lib/hubs';
 import { ArticleToc } from '@/components/ArticleToc';
 import { cta } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
@@ -41,7 +41,7 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
   const post = getPostBySlug(params.slug);
   if (!post) notFound();
   const related = getRelatedPosts(post.slug, 3);
-  const hubs = hubsForCategory(post.category);
+  const hubs = hubsForArticle(post.slug, post.category);
   const tocItems = post.toc.filter((t) => t.level === 2).map(({ id, text }) => ({ id, text }));
   const url = `${siteConfig.url}/blog/${post.slug}`;
 

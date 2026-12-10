@@ -80,8 +80,13 @@ test('contact form validates and submits', async ({ page }) => {
 test('mobile menu opens and lists the services', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 800 });
   await page.goto('/');
-  await page.getByRole('button', { name: 'Open menu' }).click();
-  await expect(page.locator('#mobile-menu')).toContainText('Microsoft solutions');
+  // The button is server-rendered; a click before hydration does nothing, so retry.
+  await expect(async () => {
+    if (!(await page.locator('#mobile-menu').isVisible())) {
+      await page.getByRole('button', { name: 'Open menu' }).click();
+    }
+    await expect(page.locator('#mobile-menu')).toContainText('Microsoft solutions', { timeout: 1000 });
+  }).toPass({ timeout: 10000 });
 });
 
 test('blog search filters the list', async ({ page }) => {
@@ -151,6 +156,11 @@ test('home links to solutions, systems and articles', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByTestId('home-solutions').locator('a')).toHaveCount(12);
   await expect(page.getByTestId('home-articles').locator('a')).toHaveCount(3);
+});
+
+test('article links to the service page that matches its topic', async ({ page }) => {
+  await page.goto('/blog/field-service-management-software');
+  await expect(page.locator('main a[href="/services/field-service-management"]').first()).toBeVisible();
 });
 
 test('overview PDF is served', async ({ request }) => {

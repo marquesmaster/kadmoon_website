@@ -52,6 +52,33 @@ export const categoryIntro: Record<string, string> = {
   'Custom Software': 'How custom software projects work: scope, cost drivers, integrations, modernization and how to choose a development company.',
 };
 
+/**
+ * Service pages matched to an article by words in its slug, so an article
+ * about one kind of system links to that system's page and not only to the
+ * page of its category.
+ */
+const bySlugWord: [RegExp, HubLink][] = [
+  [/field-service/, { label: 'Field service management', href: '/services/field-service-management' }],
+  [/inventory|warehouse/, { label: 'Inventory management', href: '/services/inventory-management' }],
+  [/dispatch|transportation|fleet|freight|trucking/, { label: 'Transportation and dispatch', href: '/services/transportation-management' }],
+  [/work-order|maintenance-management/, { label: 'Work order management', href: '/services/work-order-management' }],
+  [/(?<!work-)order-management/, { label: 'Order management', href: '/services/order-management' }],
+  [/estimating|quoting/, { label: 'Estimating and quoting', href: '/services/estimating-and-quoting' }],
+  [/portal/, { label: 'Client portals', href: '/services/client-portals' }],
+  [/integration/, { label: 'System integration', href: '/services/system-integration' }],
+  [/workflow|automation/, { label: 'Workflow automation', href: '/services/workflow-automation' }],
+  [/moderniz|legacy|migration/, { label: 'Software modernization', href: '/services/software-modernization' }],
+  [/(^|-)(saas|mvp)(-|$)/, { label: 'SaaS and MVP development', href: '/services/saas-mvp-development' }],
+  [/(^|-)ai(-|$)|agent/, { label: 'AI development', href: '/services/ai-development' }],
+];
+
+/** Related pages for one article: up to two matched service pages, then the category pages. */
+export function hubsForArticle(slug: string, category: string): HubLink[] {
+  const matched = bySlugWord.filter(([re]) => re.test(slug)).map(([, link]) => link).slice(0, 2);
+  const rest = hubsForCategory(category).filter((h) => !matched.some((m) => m.href === h.href));
+  return [...matched, ...rest];
+}
+
 export function hubsForCategory(category: string): HubLink[] {
   return byCategory[category] ?? [SERVICES, PRICING, METHOD];
 }
