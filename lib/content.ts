@@ -373,13 +373,6 @@ export const migrationHighlight = {
   },
 };
 
-// ---------------------------------------------------------------------------
-// Case studies live in lib/cases/studies.ts (30+ analytics cases plus a few
-// software builds). Re-exported here so existing imports keep working.
-// ---------------------------------------------------------------------------
-export type { CaseStudy, CaseMetric } from './cases/studies';
-export { caseStudies } from './cases/studies';
-
 export const industries = {
   eyebrow: 'Who we serve',
   title: 'Power BI for the teams that run on data.',
