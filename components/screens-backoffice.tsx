@@ -276,3 +276,258 @@ export function Contracts() {
     </Shell>
   );
 }
+
+/* --------------------------------------------------------- Service desk */
+
+export function ServiceDesk() {
+  const rows: [string, string, string, string, Tone, string, string, Tone, string, string, Tone][] = [
+    ['T-10482', 'Cannot connect to plant VPN', 'Daniel Ortiz · Field Eng.', 'High', 'amber', 'Network', 'GL', 'blue', '38 min left', 'In progress', 'blue'],
+    ['T-10481', 'Label printer offline, dock 3', 'Tom Keller · Warehouse', 'Critical', 'red', 'Hardware', 'OH', 'violet', 'Breached 12 min', 'In progress', 'red'],
+    ['T-10479', 'New hire account, starts Aug 25', 'Priya Nair · HR', 'Medium', 'blue', 'Access', 'MB', 'red', '1 d 4 h left', 'Waiting on requester', 'amber'],
+    ['T-10476', 'ERP report times out', 'Maya Brooks · Finance', 'High', 'amber', 'Applications', 'GL', 'blue', '2 h left', 'In progress', 'blue'],
+    ['T-10474', 'Replace cracked laptop screen', 'Ana Ribeiro · Sales', 'Low', 'gray', 'Hardware', 'OH', 'violet', '3 d left', 'Scheduled', 'gray'],
+    ['T-10471', 'Shared drive permission', 'Marcus Hale · Design', 'Medium', 'blue', 'Access', 'MB', 'red', '6 h left', 'New', 'violet'],
+    ['T-10468', 'Meeting room display flickers', 'Grace Lin · Design', 'Low', 'gray', 'Facilities', 'TK', 'amber', '2 d left', 'Scheduled', 'gray'],
+    ['T-10465', 'Password reset', 'James Whitfield · Operations', 'Medium', 'blue', 'Access', 'MB', 'red', 'Met', 'Resolved', 'green'],
+  ];
+  const grid = 'grid grid-cols-[74px_minmax(0,1fr)_80px_104px_44px_116px_156px]';
+  return (
+    <Shell app="Service Desk" org="Redwood Packaging Co." crumb={['Service desk', 'All tickets']} search="Search tickets, people, assets" action="New ticket" alerts={7}
+      nav={[
+        { title: 'Tickets', items: [{ l: 'My queue', i: 'inbox', b: '6' }, { l: 'All tickets', i: 'columns', on: true, b: '42' }, { l: 'Unassigned', i: 'flag', b: '3', bt: 'red' }, { l: 'Resolved', i: 'check' }] },
+        { title: 'Service', items: [{ l: 'Request catalog', i: 'layers' }, { l: 'Knowledge base', i: 'file', b: '128' }, { l: 'Assets', i: 'box' }] },
+        { title: 'Admin', items: [{ l: 'Service levels', i: 'clock' }, { l: 'Routing rules', i: 'route' }, { l: 'Reports', i: 'chart' }, { l: 'Settings', i: 'cog' }] },
+      ]}
+      side={<SidePlan label="Resolved within target" value="93%" p={0.93} note="Target 95% · 212 tickets this month" />}>
+      <Main title="All tickets" sub="42 open · 3 unassigned · 1 past its target · IT and facilities"
+        tools={<><Seg items={['Open', 'Mine', 'All']} /><Btn icon="filter">Queue: All</Btn><Btn icon="users">Agents</Btn></>}>
+        <div className="flex gap-3.5">
+          <Kpi label="Open tickets" value="42" delta="+5" t="blue" sub="27 IT · 15 facilities" p={0.56} icon="inbox" />
+          <Kpi label="Past target" value="1" delta="Critical" t="red" sub="Label printer, dock 3" p={0.05} icon="flag" />
+          <Kpi label="First response" value="14 min" delta="-3 min" sub="Median, last 30 days" p={0.35} icon="clock" />
+          <Kpi label="Solved by an article" value="31%" delta="+4 pts" t="amber" sub="Closed without an agent" p={0.31} icon="file" />
+        </div>
+        <Card className="flex-1" pad={false} title="Open and recent" right={<span>1 to 8 of 42</span>}>
+          <div className={`${grid} ${head}`}><span>Ticket</span><span>Subject and requester</span><span>Priority</span><span>Category</span><span>Agent</span><span>Target</span><span>Status</span></div>
+          {rows.map(([id, subject, who, pr, pt, cat, ini, at, sla, s, t], i) => (
+            <div key={id} className={`${grid} ${row} !py-[5px] ${i === 0 ? 'bg-accent/[0.07]' : ''}`} style={{ animationDelay: `${i * 45}ms` }}>
+              <span className="font-mono text-[11.5px] text-muted">{id}</span>
+              <span className="min-w-0 pr-3"><span className="block truncate font-medium leading-tight text-white">{subject}</span><span className="block truncate text-[10.5px] leading-tight text-dim">{who}</span></span>
+              <span><Tag t={pt} dot>{pr}</Tag></span>
+              <span className="truncate text-muted">{cat}</span>
+              <span><Av i={ini} t={at} s={20} /></span>
+              <span className={`whitespace-nowrap ${sla.startsWith('Breached') ? 'text-accent-soft' : 'text-muted'}`}>{sla}</span>
+              <span><Tag t={t} dot>{s}</Tag></span>
+            </div>
+          ))}
+        </Card>
+        <div className="flex h-[168px] shrink-0 gap-3.5">
+          <Card className="flex-1" pad={false} title="Tickets by category" right="Last 30 days">
+            <Bars items={[['Access', 0.82, 'blue', '68'], ['Hardware', 0.61, 'violet', '51'], ['Applications', 0.48, 'amber', '40'], ['Network', 0.3, 'green', '25'], ['Facilities', 0.34, 'gray', '28']]} />
+          </Card>
+          <Card className="w-[400px] shrink-0" pad={false} title="Agent workload" right="Open tickets">
+            <Bars items={[['Grace Lin', 0.7, 'amber', '14 open'], ['Omar Haddad', 0.55, 'blue', '11 open'], ['Maya Brooks', 0.45, 'blue', '9 open'], ['Tom Keller', 0.25, 'green', '5 open']]} />
+          </Card>
+        </div>
+      </Main>
+      <Rail>
+        <RailTitle right={<Tag t="blue" dot>In progress</Tag>}>T-10482</RailTitle>
+        <div className="rounded-[12px] border border-line bg-raised p-3 text-[12px]">
+          <div className="text-[13px] font-medium text-white">Cannot connect to plant VPN</div>
+          <div className="mt-1 text-dim">Daniel Ortiz · opened 9:22 AM by email</div>
+          <div className="mt-3 grid grid-cols-2 gap-y-2 text-muted">
+            <span>Priority</span><span className="text-right text-white">High</span>
+            <span>Resolve by</span><span className="text-right">11:22 AM</span>
+            <span>Asset</span><span className="text-right font-mono text-[11.5px]">LT-0318</span>
+            <span>Similar tickets</span><span className="text-right">3 this week</span>
+          </div>
+          <div className="mt-3 flex gap-2">
+            <span className="inline-flex h-[30px] flex-1 items-center justify-center rounded-[9px] bg-accent text-[12px] font-medium text-white">Reply</span>
+            <Btn>Escalate</Btn>
+          </div>
+        </div>
+        <RailTitle right="Today">Activity</RailTitle>
+        <Feed items={[
+          ['red', 'Target', '10:31 AM', 'T-10481 passed its resolution target and was escalated to the IT lead.', 'Critical · 1 hour target'],
+          ['blue', 'Reply', '10:12 AM', 'Grace Lin asked Daniel Ortiz for the VPN client version.', 'T-10482'],
+          ['green', 'Article', '9:40 AM', 'A password reset was solved by the self-service article.', 'No agent time'],
+          ['amber', 'Pattern', '9:05 AM', 'Three VPN tickets this week come from the same site.', 'Problem record opened'],
+        ]} />
+      </Rail>
+    </Shell>
+  );
+}
+
+/* --------------------------------------------------------------- Assets */
+
+export function Assets() {
+  const rows: [string, string, string, string, string, string, string, string, Tone][] = [
+    ['LT-0318', 'Laptop, 16 in', 'IT equipment', 'Daniel Ortiz', 'Austin office', 'Mar 2027', '$2,340', 'In use', 'green'],
+    ['FL-0012', 'Electric forklift', 'Vehicles', 'Warehouse team', 'Austin plant', 'Lease to Aug 31', '$3,300 / mo', 'Lease ending', 'amber'],
+    ['PR-0044', 'Label printer', 'IT equipment', 'Dock 3', 'Austin plant', 'Expired', '$1,180', 'In repair', 'red'],
+    ['DC-0004', 'Rotary die cutter', 'Machinery', 'Line 2', 'Austin plant', 'Nov 2026', '$186,000', 'In use', 'green'],
+    ['VH-0007', 'Service van', 'Vehicles', 'Tom Keller', 'Field', 'Jan 2026', '$41,500', 'In use', 'green'],
+    ['MN-0126', 'Monitor, 27 in', 'IT equipment', 'Unassigned', 'IT storage', 'Jun 2027', '$310', 'In stock', 'blue'],
+    ['AC-0002', 'Air compressor', 'Machinery', 'Utilities', 'Austin plant', 'Expired', '$24,800', 'In use', 'green'],
+    ['LT-0207', 'Laptop, 14 in', 'IT equipment', 'Former employee', 'IT storage', 'Expired', '$1,420', 'To dispose', 'gray'],
+  ];
+  const grid = 'grid grid-cols-[72px_minmax(0,1fr)_104px_124px_104px_110px_92px_110px]';
+  return (
+    <Shell app="Assets" org="Redwood Packaging Co." crumb={['Assets', 'Register']} search="Search assets, tags, people" action="Add asset" alerts={4}
+      nav={[
+        { title: 'Assets', items: [{ l: 'Register', i: 'box', on: true, b: '1,284' }, { l: 'Assignments', i: 'users' }, { l: 'Locations', i: 'pin' }, { l: 'Audits', i: 'checkSq', b: '1', bt: 'amber' }] },
+        { title: 'Lifecycle', items: [{ l: 'Warranties', i: 'shield', b: '6', bt: 'red' }, { l: 'Leases', i: 'file' }, { l: 'Maintenance', i: 'cal' }, { l: 'Disposals', i: 'layers' }] },
+        { title: 'Admin', items: [{ l: 'Categories', i: 'columns' }, { l: 'Reports', i: 'chart' }, { l: 'Settings', i: 'cog' }] },
+      ]}
+      side={<SidePlan label="Assets found in last audit" value="98%" p={0.98} note="1,258 of 1,284 scanned · 26 to locate" />}>
+      <Main title="Asset register" sub="1,284 assets · 3 sites · $4.2M purchase value · audit due Sep 15"
+        tools={<><Seg items={['All', 'IT', 'Machinery', 'Vehicles']} /><Btn icon="filter">Status: All</Btn><Btn icon="file">Export</Btn></>}>
+        <div className="flex gap-3.5">
+          <Kpi label="Assets in use" value="1,142" delta="89%" t="blue" sub="96 in stock · 46 other" p={0.89} icon="box" />
+          <Kpi label="Warranties ending" value="6" delta="60 days" t="red" sub="2 machines · 4 laptops" p={0.2} icon="shield" />
+          <Kpi label="Unassigned" value="96" delta="-12" sub="$38k in IT storage" p={0.3} icon="users" />
+          <Kpi label="Maintenance cost" value="$18.4k" delta="+6%" t="amber" sub="This quarter, all assets" p={0.52} icon="chart" />
+        </div>
+        <Card className="flex-1" pad={false} title="Register" right={<span>1 to 8 of 1,284</span>}>
+          <div className={`${grid} ${head}`}><span>Tag</span><span>Asset</span><span>Category</span><span>Assigned to</span><span>Location</span><span>Warranty</span><span>Cost</span><span>Status</span></div>
+          {rows.map(([tag, name, cat, who, loc, war, cost, s, t], i) => (
+            <div key={tag} className={`${grid} ${row} ${i === 1 ? 'bg-accent/[0.07]' : ''}`} style={{ animationDelay: `${i * 45}ms` }}>
+              <span className="font-mono text-[11.5px] text-muted">{tag}</span>
+              <span className="truncate pr-3 font-medium text-white">{name}</span>
+              <span className="truncate text-muted">{cat}</span>
+              <span className="truncate pr-2 text-muted">{who}</span>
+              <span className="truncate text-muted">{loc}</span>
+              <span className={`truncate ${war === 'Expired' ? 'text-dim' : 'text-muted'}`}>{war}</span>
+              <span className="truncate tabular-nums text-white">{cost}</span>
+              <span><Tag t={t} dot>{s}</Tag></span>
+            </div>
+          ))}
+        </Card>
+        <div className="flex h-[168px] shrink-0 gap-3.5">
+          <Card className="flex-1" pad={false} title="Assets by category" right="Count">
+            <Bars items={[['IT equipment', 0.78, 'blue', '642'], ['Machinery', 0.22, 'violet', '184'], ['Furniture', 0.36, 'gray', '297'], ['Vehicles', 0.05, 'green', '38'], ['Tools', 0.15, 'amber', '123']]} />
+          </Card>
+          <Card className="w-[400px] shrink-0" pad={false} title="By site" right="In use">
+            <Bars items={[['Austin plant', 0.92, 'green', '92%'], ['Austin office', 0.9, 'green', '90%'], ['Field', 0.84, 'amber', '84%'], ['IT storage', 0.12, 'gray', '12%']]} />
+          </Card>
+        </div>
+      </Main>
+      <Rail>
+        <RailTitle right={<Tag t="amber" dot>Lease ending</Tag>}>FL-0012</RailTitle>
+        <div className="rounded-[12px] border border-line bg-raised p-3 text-[12px]">
+          <div className="text-[13px] font-medium text-white">Electric forklift, 2.5 t</div>
+          <div className="mt-1 text-dim">Vehicles · Austin plant · Warehouse team</div>
+          <div className="mt-3 grid grid-cols-2 gap-y-2 text-muted">
+            <span>In service since</span><span className="text-right text-white">Sep 2023</span>
+            <span>Lease ends</span><span className="text-right">Aug 31</span>
+            <span>Maintenance to date</span><span className="text-right tabular-nums">$4,120</span>
+            <span>Last scanned</span><span className="text-right">Aug 4</span>
+          </div>
+          <div className="mt-3 flex gap-2">
+            <span className="inline-flex h-[30px] flex-1 items-center justify-center rounded-[9px] bg-accent text-[12px] font-medium text-white">Open record</span>
+            <Btn>Transfer</Btn>
+          </div>
+        </div>
+        <RailTitle right="Today">Activity</RailTitle>
+        <Feed items={[
+          ['amber', 'Lease', '9:00 AM', 'Lease for FL-0012 ends in 18 days. The owner was asked to renew or return it.', 'Marlow Lift Services'],
+          ['blue', 'Assignment', '8:45 AM', 'LT-0318 checked out to Daniel Ortiz with a signed receipt.', 'Austin office'],
+          ['red', 'Repair', 'Aug 12', 'PR-0044 sent for repair. Warranty expired in May.', 'Ticket T-10481'],
+          ['gray', 'Disposal', 'Aug 11', 'LT-0207 wiped and queued for disposal approval.', 'Finance review'],
+        ]} />
+      </Rail>
+    </Shell>
+  );
+}
+
+/* -------------------------------------------------------------- Finance */
+
+export function Finance() {
+  const rows: [string, string, string, string, string, string, string, Tone][] = [
+    ['INV-2291', 'Brightwell Logistics', 'Receivable', 'Aug 14', '$48,200', '12 days overdue', 'Second reminder sent', 'red'],
+    ['BILL-884', 'Northgate Paper Supply', 'Payable', 'Aug 15', '$18,420', 'Due in 2 days', 'Approved for payment', 'blue'],
+    ['INV-2304', 'Calder & Finch Retail', 'Receivable', 'Aug 20', '$22,750', 'Due in 7 days', 'Sent', 'gray'],
+    ['BILL-879', 'Halden Color Works', 'Payable', 'Aug 16', '$7,140', 'Due in 3 days', 'Mismatch, on hold', 'amber'],
+    ['INV-2298', 'Harlow Home Goods', 'Receivable', 'Aug 12', '$31,600', 'Paid Aug 12', 'Paid', 'green'],
+    ['BILL-881', 'Marlow Lift Services', 'Payable', 'Aug 18', '$3,300', 'Due in 5 days', 'Awaiting approval', 'amber'],
+    ['INV-2306', 'Brightwell Logistics', 'Receivable', 'Aug 30', '$58,000', 'Milestone 2 of 3', 'Draft', 'gray'],
+    ['BILL-876', 'Stonefield Properties', 'Payable', 'Aug 1', '$14,200', 'Paid Aug 1', 'Paid', 'green'],
+  ];
+  const grid = 'grid grid-cols-[82px_minmax(0,1fr)_94px_70px_90px_124px_168px]';
+  const weeks: [string, number, number][] = [['Aug 11', 0.62, 0.48], ['Aug 18', 0.74, 0.55], ['Aug 25', 0.5, 0.7], ['Sep 1', 0.82, 0.44], ['Sep 8', 0.58, 0.52], ['Sep 15', 0.7, 0.6]];
+  return (
+    <Shell app="Finance" org="Redwood Packaging Co." crumb={['Finance', 'Invoices and bills']} search="Search invoices, bills, customers" action="New invoice" alerts={5}
+      nav={[
+        { title: 'Money in', items: [{ l: 'Invoices', i: 'file', on: true, b: '64' }, { l: 'Collections', i: 'flag', b: '7', bt: 'red' }, { l: 'Recurring billing', i: 'cal' }] },
+        { title: 'Money out', items: [{ l: 'Bills', i: 'inbox', b: '23' }, { l: 'Approvals', i: 'checkSq', b: '4', bt: 'amber' }, { l: 'Expenses', i: 'note' }, { l: 'Payments', i: 'route' }] },
+        { title: 'Planning', items: [{ l: 'Cash flow', i: 'line' }, { l: 'Budgets', i: 'chart' }, { l: 'Settings', i: 'cog' }] },
+      ]}
+      side={<SidePlan label="Invoices paid on time" value="84%" p={0.84} note="Target 90% · 7 overdue today" />}>
+      <Main title="Invoices and bills" sub="$386,400 receivable · $142,900 payable · 7 invoices overdue"
+        tools={<><Seg items={['All', 'Receivable', 'Payable']} /><Btn icon="filter">Status: Open</Btn><Btn icon="file">Export to accounting</Btn></>}>
+        <div className="flex gap-3.5">
+          <Kpi label="Receivable" value="$386.4k" delta="+4%" t="blue" sub="64 open invoices" p={0.72} icon="file" />
+          <Kpi label="Overdue" value="$71.9k" delta="7 invoices" t="red" sub="Oldest 34 days" p={0.19} icon="flag" />
+          <Kpi label="Payable in 14 days" value="$96.3k" delta="15 bills" t="amber" sub="4 awaiting approval" p={0.45} icon="inbox" />
+          <Kpi label="Cash in 30 days" value="$412k" delta="+$58k" sub="Forecast from open items" p={0.66} icon="line" />
+        </div>
+        <Card className="flex-1" pad={false} title="Open and recent" right={<span>1 to 8 of 87</span>}>
+          <div className={`${grid} ${head}`}><span>Number</span><span>Customer or vendor</span><span>Type</span><span>Due</span><span>Amount</span><span>Timing</span><span>Status</span></div>
+          {rows.map(([id, party, type, due, amount, timing, s, t], i) => (
+            <div key={id} className={`${grid} ${row} ${i === 0 ? 'bg-accent/[0.07]' : ''}`} style={{ animationDelay: `${i * 45}ms` }}>
+              <span className="font-mono text-[11.5px] text-muted">{id}</span>
+              <span className="truncate pr-3 font-medium text-white">{party}</span>
+              <span><Tag t={type === 'Receivable' ? 'blue' : 'violet'}>{type}</Tag></span>
+              <span className="whitespace-nowrap text-muted">{due}</span>
+              <span className="tabular-nums text-white">{amount}</span>
+              <span className={`truncate ${t === 'red' ? 'text-accent-soft' : 'text-muted'}`}>{timing}</span>
+              <span><Tag t={t} dot>{s}</Tag></span>
+            </div>
+          ))}
+        </Card>
+        <div className="flex h-[168px] shrink-0 gap-3.5">
+          <Card className="flex-1" pad={false} title="Cash flow forecast" right={<>{([['In', 'blue'], ['Out', 'violet']] as [string, Tone][]).map(([l, t]) => <span key={l} className="flex items-center gap-1"><span className="h-2 w-2 rounded-[3px]" style={{ backgroundColor: solid[t] }} />{l}</span>)}</>}>
+            <div className="flex h-full items-end gap-4 px-4 pb-3 pt-4">
+              {weeks.map(([w, a, b], i) => (
+                <div key={w} className="flex min-w-0 flex-1 flex-col items-center gap-1.5">
+                  <div className="flex h-[84px] w-full items-end justify-center gap-1.5">
+                    <span className="sc-grow w-[16px] rounded-t-[4px]" style={{ height: `${a * 100}%`, backgroundColor: solid.blue, animationDelay: `${i * 60}ms` }} />
+                    <span className="sc-grow w-[16px] rounded-t-[4px]" style={{ height: `${b * 100}%`, backgroundColor: solid.violet, animationDelay: `${i * 60 + 30}ms` }} />
+                  </div>
+                  <span className="whitespace-nowrap text-[10.5px] text-dim">{w}</span>
+                </div>
+              ))}
+            </div>
+          </Card>
+          <Card className="w-[400px] shrink-0" pad={false} title="Receivables by age" right="Open amount">
+            <Bars items={[['Not yet due', 0.81, 'green', '$314.5k'], ['1 to 15 days', 0.12, 'amber', '$48.2k'], ['16 to 30 days', 0.04, 'amber', '$14.1k'], ['Over 30 days', 0.03, 'red', '$9.6k']]} />
+          </Card>
+        </div>
+      </Main>
+      <Rail>
+        <RailTitle right={<Tag t="red" dot>12 days overdue</Tag>}>INV-2291</RailTitle>
+        <div className="rounded-[12px] border border-line bg-raised p-3 text-[12px]">
+          <div className="text-[13px] font-medium text-white">Brightwell Logistics</div>
+          <div className="mt-1 text-dim">Milestone 1 of 3 · Net 30</div>
+          <div className="mt-3 grid grid-cols-2 gap-y-2 text-muted">
+            <span>Amount</span><span className="text-right tabular-nums text-white">$48,200</span>
+            <span>Issued</span><span className="text-right">Jul 3</span>
+            <span>Reminders sent</span><span className="text-right">2 of 3</span>
+            <span>Promised date</span><span className="text-right">Aug 19</span>
+          </div>
+          <div className="mt-3 flex gap-2">
+            <span className="inline-flex h-[30px] flex-1 items-center justify-center rounded-[9px] bg-accent text-[12px] font-medium text-white">Record payment</span>
+            <Btn>Remind</Btn>
+          </div>
+        </div>
+        <RailTitle right="Today">Activity</RailTitle>
+        <Feed items={[
+          ['red', 'Collections', '10:10 AM', 'Brightwell Logistics promised payment of INV-2291 by Aug 19.', 'Logged by Maya Brooks'],
+          ['amber', 'Matching', '9:48 AM', 'BILL-879 is $420 above its purchase order and is on hold.', 'Halden Color Works'],
+          ['blue', 'Approval', '9:15 AM', 'BILL-884 approved by the plant manager and scheduled for Aug 15.', '$18,420'],
+          ['green', 'Payment', 'Aug 12', 'Harlow Home Goods paid INV-2298 in full by bank transfer.', 'Posted to accounting'],
+        ]} />
+      </Rail>
+    </Shell>
+  );
+}
