@@ -75,7 +75,7 @@ export function Showcase() {
       </div>
 
       <p className="mt-10 text-center text-[14px] font-light text-dim">
-        Example screens with sample data. Every system is designed around the client&apos;s own process.
+        Every system is designed around the client&apos;s own process.
       </p>
     </div>
   );
