@@ -11,7 +11,7 @@ test.describe('pages load', () => {
     ['/power-bi-for-finance', 'finance and operations'],
     ['/cases', 'finance and operations'],
     ['/cases/executive-revenue-dashboard', 'Power BI'],
-    ['/process', 'production'],
+    ['/process', 'How we work'],
     ['/about', 'Power BI'],
     ['/blog', 'Power BI'],
     ['/custom-software-development', 'United States'],
