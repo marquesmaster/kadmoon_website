@@ -15,11 +15,46 @@ export const metadata: Metadata = {
   openGraph: { url: `${siteConfig.url}/pricing`, type: 'website', images: ['/opengraph-image'] },
 };
 
-const factors = [
-  { name: 'How much we build', body: 'A single tool and a full multi-module platform sit at different ends of the range.' },
-  { name: 'Integrations', body: 'Connecting to the systems you already run (payments, ERP, email, your data) adds scope.' },
-  { name: 'Data migration', body: 'Moving and cleaning data from an old system is work we scope up front.' },
-  { name: 'Custom design', body: 'A bespoke interface and brand treatment versus a clean, standard one.' },
+const packages = [
+  {
+    name: 'Focused build',
+    forLine: 'A single tool, website, or focused app',
+    price: 'From $20k',
+    timeline: '3 to 5 weeks',
+    includes: [
+      'One system or tool, from a proven base',
+      'The core workflows your team needs',
+      'Launched in your environment',
+      'You own the code',
+    ],
+    featured: false,
+  },
+  {
+    name: 'Full system',
+    forLine: 'A complete CRM, ERP, or operations platform',
+    price: 'From $45k',
+    timeline: '5 to 7 weeks',
+    includes: [
+      'A full system with roles and permissions',
+      'Integrations with the tools you run',
+      'Data migration from your old system',
+      'Launched, documented, handed over',
+    ],
+    featured: true,
+  },
+  {
+    name: 'Platform',
+    forLine: 'Several connected systems or a larger build',
+    price: 'From $75k',
+    timeline: '7 to 8 weeks',
+    includes: [
+      'Multiple connected modules',
+      'Deeper integrations and custom design',
+      'A dedicated senior team',
+      'Full handover and support',
+    ],
+    featured: false,
+  },
 ];
 
 const included = [
@@ -33,7 +68,7 @@ const included = [
 const faqs = [
   {
     q: 'How much will my project cost?',
-    a: 'Custom software with Kadmoon is $20,000 to $100,000, fixed. Where your project lands in that range depends on scope, which we agree with you before any work starts. You get one clear number, not an hourly estimate that drifts.',
+    a: 'We price by the size of the build, in three packages that start at $20,000, $45,000 and $75,000. Which one fits depends on scope, which we agree with you before any work starts. You get one clear, fixed number, not an hourly estimate that drifts.',
   },
   {
     q: 'What sets the price?',
@@ -64,40 +99,99 @@ export default function PricingPage() {
           breadcrumbs={<Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Pricing' }]} />}
         >
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">
-            Custom software from $20,000 to $100,000, delivered in up to two
-            months, complete and production-grade. One clear number, agreed before
-            we start, and the code is yours.
+            Priced by the size of the build, in three clear packages. Fixed scope,
+            fixed price, delivered in up to two months, and the code is yours.
           </p>
         </PageHero>
 
-        {/* The range */}
+        {/* Packages */}
         <section className="mx-auto max-w-shell px-6 py-14 md:py-20">
-          <div className="grid gap-6 rounded-3xl border border-line bg-white p-8 shadow-card md:grid-cols-[auto_1fr] md:items-center md:gap-12 md:p-12">
-            <div>
-              <div className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
-                Typical project
-              </div>
-              <div className="mt-3 font-display text-5xl font-bold tracking-[-0.03em] text-ink md:text-6xl">
-                $20k&ndash;$100k
-              </div>
-              <div className="mt-2 font-mono text-[12px] uppercase tracking-[0.1em] text-ink-2">
-                Fixed · up to 2 months · you own the code
-              </div>
-            </div>
-            <div>
-              <h2 className="font-display text-display-sm font-semibold text-ink">
-                What sets the price
-              </h2>
-              <div className="mt-6 grid gap-5 sm:grid-cols-2">
-                {factors.map((f) => (
-                  <div key={f.name}>
-                    <h3 className="font-display text-base font-semibold text-ink">{f.name}</h3>
-                    <p className="mt-1.5 text-[14px] leading-relaxed text-ink-2">{f.body}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
+          <div className="max-w-2xl">
+            <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">
+              Packages
+            </span>
+            <h2 className="mt-4 font-display text-display-sm font-semibold text-ink">
+              Priced by the size of the build.
+            </h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-ink-2">
+              Three packages, each a fixed scope and a fixed price, delivered in up
+              to two months. Where you land depends on the build, agreed before we
+              start.
+            </p>
           </div>
+
+          <div className="mt-11 grid items-stretch gap-5 lg:grid-cols-3">
+            {packages.map((p, i) => (
+              <Reveal
+                as="div"
+                key={p.name}
+                delay={(i % 3) * 70}
+                className={`flex h-full flex-col rounded-3xl p-8 ${
+                  p.featured
+                    ? 'bg-navy text-white shadow-card-hover'
+                    : 'border border-line bg-white text-ink shadow-card'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className={`font-display text-lg font-semibold ${p.featured ? 'text-white' : 'text-ink'}`}>
+                    {p.name}
+                  </span>
+                  {p.featured && (
+                    <span className="rounded-full bg-accent px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.12em] text-white">
+                      Most chosen
+                    </span>
+                  )}
+                </div>
+                <p className={`mt-1 text-[13.5px] ${p.featured ? 'text-white/60' : 'text-ink-3'}`}>
+                  {p.forLine}
+                </p>
+                <div className={`mt-5 font-display text-4xl font-bold tracking-[-0.03em] ${p.featured ? 'text-white' : 'text-ink'}`}>
+                  {p.price}
+                </div>
+                <span
+                  className={`mt-3 inline-flex w-fit items-center rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-[0.1em] ${
+                    p.featured ? 'bg-white/10 text-white/80' : 'border border-line bg-mist text-ink-2'
+                  }`}
+                >
+                  {p.timeline}
+                </span>
+                <ul className="mt-6 flex-1 space-y-3">
+                  {p.includes.map((item) => (
+                    <li
+                      key={item}
+                      className={`flex items-start gap-2.5 text-[14px] leading-relaxed ${
+                        p.featured ? 'text-white/80' : 'text-ink-2'
+                      }`}
+                    >
+                      <span
+                        aria-hidden
+                        className={`mt-1.5 h-1.5 w-1.5 flex-none rounded-sm ${p.featured ? 'bg-[#A78BFA]' : 'bg-accent'}`}
+                      />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href={siteConfig.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`mt-7 inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold transition-all ${
+                    p.featured
+                      ? 'bg-accent text-white hover:-translate-y-px hover:bg-accent/90'
+                      : 'border border-ink-3/30 text-ink hover:border-ink'
+                  }`}
+                >
+                  Book a 30-minute call
+                </a>
+              </Reveal>
+            ))}
+          </div>
+
+          <p className="mt-6 text-[13px] leading-relaxed text-ink-3">
+            Starting prices. Your exact fixed quote is set when we scope the build,
+            within one business day. You own the code, in your own environment, with
+            no lock-in.
+          </p>
         </section>
 
         {/* Always included */}
