@@ -163,6 +163,30 @@ test('article links to the service page that matches its topic', async ({ page }
   await expect(page.locator('main a[href="/services/field-service-management"]').first()).toBeVisible();
 });
 
+test('floating button opens a short form that submits', async ({ page }) => {
+  await page.route('**/api/contact', (route) => route.fulfill({ json: { ok: true } }));
+  await page.goto('/pricing');
+  await page.evaluate(() => localStorage.setItem('kadmoon-consent', 'denied'));
+  await page.reload();
+  await expect(async () => {
+    if (!(await page.locator('#quick-brief').isVisible())) {
+      await page.getByTestId('floating-contact').click();
+    }
+    await expect(page.locator('#quick-brief')).toBeVisible({ timeout: 1000 });
+  }).toPass({ timeout: 10000 });
+  await page.locator('#q-name').fill('Jane Doe');
+  await page.locator('#q-email').fill('jane@acme.com');
+  await page.locator('#q-company').fill('Acme Corp');
+  await page.locator('#q-message').fill('We need an inventory system.');
+  await page.locator('#quick-brief button[type="submit"]').click();
+  await expect(page.locator('#quick-brief').getByRole('status')).toContainText('Thanks');
+});
+
+test('floating button is not shown on the contact page', async ({ page }) => {
+  await page.goto('/contact');
+  await expect(page.getByTestId('floating-contact')).toHaveCount(0);
+});
+
 test('overview PDF is served', async ({ request }) => {
   const res = await request.get('/kadmoon-overview.pdf');
   expect(res.status()).toBe(200);
