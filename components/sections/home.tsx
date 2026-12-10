@@ -199,7 +199,7 @@ export function SeniorEdge() {
               delay={160}
               className="flex flex-col justify-between rounded-3xl bg-accent p-7 text-white sm:col-span-2"
             >
-              <h3 className="font-display text-xl font-semibold">Have a system that needs building?</h3>
+              <h3 className="font-display text-xl font-semibold">Start with a 30-minute scoping call</h3>
               <a
                 href={siteConfig.bookingUrl}
                 target="_blank"
@@ -211,6 +211,65 @@ export function SeniorEdge() {
             </Reveal>
           </div>
         </div>
+      </div>
+    </section>
+  );
+}
+
+const homeFaqs = [
+  {
+    q: 'How much does it cost?',
+    a: 'Fixed scope and fixed price, in four packages that start at $15,000 for a complete website, then $20,000, $45,000 and $75,000 for systems. We agree the scope and the number before any work starts.',
+  },
+  {
+    q: 'How fast can you deliver?',
+    a: 'Complete, production-grade systems in up to two months. We start from a proven base, roughly half already built, and tailor it, so you are not paying for a system to be built from scratch.',
+  },
+  {
+    q: 'Do we own the code?',
+    a: 'Yes. Everything is launched in your own environment, documented, and handed over. You own the code and the system, with no lock-in and no required subscription.',
+  },
+  {
+    q: 'What if I am not sure what I need yet?',
+    a: 'That is normal. Book a 30-minute call and we help you shape it. Within one business day you get a scoped plan and a fixed quote, with no obligation.',
+  },
+  {
+    q: 'How does AI fit in without hurting quality?',
+    a: 'Advanced AI does the heavy lifting on the proven base, and a senior specialist with 10+ years in IT reviews every step and is accountable for it. The speed comes from the repetitive work being faster, not from doing less.',
+  },
+  {
+    q: 'Is the price really fixed?',
+    a: 'Yes. If you later want something outside the agreed scope, it is a separately priced change that you decide on, never a surprise on an invoice.',
+  },
+];
+
+export function HomeFaq() {
+  return (
+    <section className="border-t border-line bg-mist py-16 md:py-24">
+      <div className="mx-auto max-w-3xl px-6">
+        <div className="text-center">
+          <Eyebrow center>Common questions</Eyebrow>
+          <h2 className="mt-4 font-display text-display-md text-ink">
+            Straight answers before you call
+          </h2>
+        </div>
+        <dl className="mt-11 divide-y divide-line border-y border-line">
+          {homeFaqs.map((item) => (
+            <Reveal as="div" key={item.q} className="py-6">
+              <dt className="font-display text-base font-medium tracking-[-0.01em] text-ink md:text-lg">
+                {item.q}
+              </dt>
+              <dd className="mt-3 text-[15px] leading-relaxed text-ink-2">{item.a}</dd>
+            </Reveal>
+          ))}
+        </dl>
+        <p className="mt-8 text-center text-[15px] text-ink-2">
+          Have a different question?{' '}
+          <a href="/contact" className="font-semibold text-accent hover:underline">
+            Book a 30-minute call
+          </a>{' '}
+          and ask.
+        </p>
       </div>
     </section>
   );
