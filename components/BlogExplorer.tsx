@@ -6,6 +6,9 @@ import { BlogCard } from './BlogCard';
 
 type Cat = { name: string; slug: string; count: number };
 
+// Cards rendered per step; the rest load on demand so a large library stays light.
+const PAGE_SIZE = 24;
+
 export function BlogExplorer({
   posts,
   categories,
@@ -15,6 +18,7 @@ export function BlogExplorer({
 }) {
   const [query, setQuery] = useState('');
   const [active, setActive] = useState<string>('all');
+  const [visible, setVisible] = useState(PAGE_SIZE);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -46,7 +50,10 @@ export function BlogExplorer({
           <input
             type="search"
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setVisible(PAGE_SIZE);
+            }}
             placeholder="Search articles…"
             aria-label="Search articles"
             className="w-full rounded-full border border-line bg-paper py-3 pl-11 pr-4 text-[15px] text-ink outline-none transition-colors placeholder:text-ink-3 focus:border-accent"
@@ -57,7 +64,10 @@ export function BlogExplorer({
         <div className="flex flex-wrap gap-2">
           <button
             type="button"
-            onClick={() => setActive('all')}
+            onClick={() => {
+              setActive('all');
+              setVisible(PAGE_SIZE);
+            }}
             className={`rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
               active === 'all'
                 ? 'border-navy bg-navy text-white'
@@ -71,7 +81,10 @@ export function BlogExplorer({
             <button
               key={cat.slug}
               type="button"
-              onClick={() => setActive(cat.name)}
+              onClick={() => {
+                setActive(cat.name);
+                setVisible(PAGE_SIZE);
+              }}
               className={`rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
                 active === cat.name
                   ? 'border-navy bg-navy text-white'
@@ -91,11 +104,24 @@ export function BlogExplorer({
       </p>
 
       {filtered.length > 0 ? (
-        <div className="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((post) => (
-            <BlogCard key={post.slug} post={post} />
-          ))}
-        </div>
+        <>
+          <div className="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {filtered.slice(0, visible).map((post) => (
+              <BlogCard key={post.slug} post={post} />
+            ))}
+          </div>
+          {filtered.length > visible && (
+            <div className="mt-10 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setVisible((v) => v + PAGE_SIZE)}
+                className="rounded-full border border-line bg-paper px-6 py-3 text-sm font-medium text-ink-2 transition-colors hover:border-navy/30 hover:text-ink"
+              >
+                Show more articles
+              </button>
+            </div>
+          )}
+        </>
       ) : (
         <div className="mt-5 rounded-2xl border border-line bg-mist p-10 text-center">
           <p className="text-ink-2">
