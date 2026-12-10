@@ -40,7 +40,7 @@ export const serviceArticles: Record<string, string[]> = {
   'asset-management': ['asset-management-inventory-system', 'preventive-maintenance-software', 'computerized-maintenance-management-software'],
   'hr-software': ['scheduling-software-for-employees', 'employee-scheduling-software-for-restaurants', 'business-process-automation'],
   'contract-and-document-management': ['contract-management-software-for-small-business', 'document-management-system-software', 'what-is-a-document-management-system'],
-  'mobile-app-development': ['low-code-mobile-app-development', 'field-service-management-software', 'customer-portal-software'],
+  'mobile-app-development': ['custom-mobile-app-development', 'mobile-app-development-cost', 'cross-platform-mobile-app-development'],
   'finance-software': ['vendor-invoice-management-software', 'expense-management-software-for-small-business', 'financial-reporting-software'],
 };
 
