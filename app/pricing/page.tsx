@@ -10,15 +10,34 @@ import { siteConfig } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'Pricing | Kadmoon',
   description:
-    'Fixed scope and fixed price for custom software: from $20,000 to $100,000, delivered in up to two months, complete and production-grade, with the code handed over to you.',
+    'Fixed scope and fixed price for custom software: from $15,000 to $100,000, delivered in up to two months, complete and production-grade, with the code handed over to you.',
   alternates: { canonical: `${siteConfig.url}/pricing` },
   openGraph: { url: `${siteConfig.url}/pricing`, type: 'website', images: ['/opengraph-image'] },
 };
 
 const packages = [
   {
+    name: 'Website',
+    forLine: 'A complete marketing website, launched.',
+    price: 'From $15k',
+    timeline: '2 to 4 weeks',
+    includes: [
+      'A complete marketing website on a proven base',
+      'Custom design, fast and built to convert',
+      'SEO-ready, accessible, and easy to run',
+      'Launched in your environment, the code is yours',
+    ],
+    canBuild: [
+      'A premium marketing or company site',
+      'A landing page system for campaigns',
+      'A multi-page site your team can update',
+      'A fast, SEO-ready web presence',
+    ],
+    featured: false,
+  },
+  {
     name: 'Focused build',
-    forLine: 'One system, tool, or site, built and launched.',
+    forLine: 'One system, tool, or app, built and launched.',
     price: 'From $20k',
     timeline: '3 to 5 weeks',
     includes: [
@@ -31,7 +50,7 @@ const packages = [
       'A focused CRM for clients, leads, and pipeline',
       'An internal tool that replaces a spreadsheet or a manual process',
       'A booking, intake, or request system',
-      'A marketing site or web app on a proven base',
+      'A web app or customer portal on a proven base',
     ],
     featured: false,
   },
@@ -101,7 +120,7 @@ const support = [
 const faqs = [
   {
     q: 'How much will my project cost?',
-    a: 'We price by the size of the build, in three packages that start at $20,000, $45,000 and $75,000. Which one fits depends on scope, which we agree with you before any work starts. You get one clear, fixed number, not an hourly estimate that drifts.',
+    a: 'We price by the size of the build, in four packages that start at $15,000 for a complete website, then $20,000, $45,000 and $75,000 for systems. Which one fits depends on scope, which we agree with you before any work starts. You get one clear, fixed number, not an hourly estimate that drifts.',
   },
   {
     q: 'What sets the price?',
@@ -132,7 +151,7 @@ export default function PricingPage() {
           breadcrumbs={<Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Pricing' }]} />}
         >
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">
-            Priced by the size of the build, in three clear packages. Fixed scope,
+            Priced by the size of the build, in four clear packages. Fixed scope,
             fixed price, delivered in up to two months, and the code is yours.
           </p>
         </PageHero>
@@ -147,13 +166,13 @@ export default function PricingPage() {
               Priced by the size of the build.
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-ink-2">
-              Three packages, each a fixed scope and a fixed price, delivered in up
+              Four packages, each a fixed scope and a fixed price, delivered in up
               to two months. Where you land depends on the build, agreed before we
               start.
             </p>
           </div>
 
-          <div className="mt-11 grid items-stretch gap-5 lg:grid-cols-3">
+          <div className="mt-11 grid items-stretch gap-5 md:grid-cols-2 xl:grid-cols-4">
             {packages.map((p, i) => (
               <Reveal
                 as="div"

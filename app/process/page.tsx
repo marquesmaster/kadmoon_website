@@ -48,7 +48,7 @@ const phases = [
 ];
 
 const principles = [
-  { name: 'Fixed scope, fixed price', body: 'From $20,000 to $100,000. A clear build and a clear number, agreed before we start.' },
+  { name: 'Fixed scope, fixed price', body: 'From $15,000 to $100,000. A clear build and a clear number, agreed before we start.' },
   { name: 'A senior team, AI-accelerated', body: 'Specialists with 10+ years in IT, with advanced AI as part of the daily work. The people who scope it ship it.' },
   { name: 'Shipped in weeks, yours to own', body: 'Up to two months from first call to live, in your environment, with the code handed over.' },
 ];
