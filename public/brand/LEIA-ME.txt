@@ -1,0 +1,33 @@
+Kadmoon · pacote de logos
+=========================
+
+Marca: monograma "K" na mesma família do logo da Key4T, na paleta violeta da
+Kadmoon. Haste violeta sólida (#6D28D9), braço superior em gradiente
+(#A78BFA -> #7C3AED) e perna inferior em violeta profundo (#4C1D95).
+
+Cada versão vem em SVG (vetor) e PNG. Os SVG de lockup trazem a fonte
+Space Grotesk embutida, então o texto "Kadmoon" renderiza igual em qualquer
+lugar. Fundo transparente, exceto onde indicado.
+
+Arquivos
+--------
+kadmoon-symbol            Só o "K", cor cheia. Favicon, app, selo.
+kadmoon-symbol-white      "K" branco, para fundo escuro.
+kadmoon-symbol-black      "K" preto, uma cor.
+kadmoon-avatar            "K" branco no bloco violeta. Avatar/app icon.
+kadmoon-avatar-dark       Avatar em bloco escuro.
+kadmoon-logo              Logo horizontal (K + Kadmoon + CUSTOM SOFTWARE).
+kadmoon-logo-dark         Horizontal para fundo escuro.
+kadmoon-logo-white        Horizontal em branco (uma cor).
+kadmoon-logo-vertical     Logo vertical.
+kadmoon-logo-vertical-white  Vertical em branco.
+
+previa.png                Mosaico com todas as versões.
+
+Cores da marca
+--------------
+Violeta (CTA)     #6D28D9
+Violeta claro     #8B5CF6 / #A78BFA
+Violeta profundo  #4C1D95
+Violeta escuro    #2E1065  (faixas escuras)
+Tinta             #141019

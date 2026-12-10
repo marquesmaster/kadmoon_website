@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 const systems = [
   {
     title: 'CRM',
+    slug: 'crm',
     tagline: 'A CRM shaped to your sales motion, not a generic tool bent to fit.',
     includes: [
       'Pipelines and deal stages that match how you sell',
@@ -28,6 +29,7 @@ const systems = [
   },
   {
     title: 'ERP',
+    slug: 'erp',
     tagline: 'Finance, inventory and operations in one governed system.',
     includes: [
       'Finance, invoicing and reconciliation',
@@ -38,6 +40,7 @@ const systems = [
   },
   {
     title: 'Management & internal tools',
+    slug: 'management-tools',
     tagline: 'Internal tools that replace spreadsheets and manual work.',
     includes: [
       'Custom dashboards and admin panels',
@@ -48,6 +51,7 @@ const systems = [
   },
   {
     title: 'Project & delivery platforms',
+    slug: 'project-platforms',
     tagline: 'The platform your delivery and operations run on.',
     includes: [
       'Projects, tasks and dependencies',
@@ -58,6 +62,7 @@ const systems = [
   },
   {
     title: 'Websites & web apps',
+    slug: 'websites',
     tagline: 'High-end marketing sites and web apps, fast and built to convert.',
     includes: [
       'Marketing sites that load fast and convert',
@@ -124,15 +129,18 @@ export default function ServicesPage() {
             </div>
             <div className="mt-11 grid gap-5 md:grid-cols-2">
               {systems.map((s, i) => (
-                <div
+                <a
                   key={s.title}
-                  className="hover-glow flex flex-col rounded-2xl border border-line bg-white p-8"
+                  href={`/services/${s.slug}`}
+                  className="hover-glow group flex flex-col rounded-2xl border border-line bg-white p-8 transition-colors"
                 >
                   <div className="flex items-baseline gap-3.5">
                     <span className="font-sans text-sm font-semibold text-accent">
                       {String(i + 1).padStart(2, '0')}
                     </span>
-                    <h3 className="font-display text-2xl font-semibold text-ink">{s.title}</h3>
+                    <h3 className="font-display text-2xl font-semibold text-ink group-hover:text-accent">
+                      {s.title}
+                    </h3>
                   </div>
                   <p className="mt-3.5 text-[15px] leading-relaxed text-ink-2">{s.tagline}</p>
                   <div className="mt-5 font-sans text-[12px] font-semibold uppercase tracking-[0.12em] text-ink-3">
@@ -146,7 +154,10 @@ export default function ServicesPage() {
                       </li>
                     ))}
                   </ul>
-                </div>
+                  <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                    Explore {s.title} <span aria-hidden>→</span>
+                  </span>
+                </a>
               ))}
             </div>
           </div>

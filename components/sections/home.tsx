@@ -28,11 +28,11 @@ export function ProofStats() {
 }
 
 const products = [
-  { k: 'CRM', d: 'Pipelines, accounts and automation shaped to your sales motion.' },
-  { k: 'ERP', d: 'Finance, inventory and operations in one governed system.' },
-  { k: 'Management', d: 'Back-office and internal tools that replace spreadsheets and manual work.' },
-  { k: 'Projects', d: 'Project and delivery platforms with the workflows your team runs on.' },
-  { k: 'Websites', d: 'High-end marketing sites and web apps, fast and built to convert.' },
+  { k: 'CRM', slug: 'crm', d: 'Pipelines, accounts and automation shaped to your sales motion.' },
+  { k: 'ERP', slug: 'erp', d: 'Finance, inventory and operations in one governed system.' },
+  { k: 'Management', slug: 'management-tools', d: 'Back-office and internal tools that replace spreadsheets and manual work.' },
+  { k: 'Projects', slug: 'project-platforms', d: 'Project and delivery platforms with the workflows your team runs on.' },
+  { k: 'Websites', slug: 'websites', d: 'High-end marketing sites and web apps, fast and built to convert.' },
 ];
 
 export function WhatWeBuild() {
@@ -50,16 +50,22 @@ export function WhatWeBuild() {
 
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {products.map((p, i) => (
-            <Reveal
-              key={p.k}
-              delay={i * 70}
-              className="hover-glow rounded-2xl border border-line bg-white p-6 shadow-card"
-            >
-              <div className="grid h-10 w-10 place-items-center rounded-xl bg-brand-soft font-display text-lg font-bold text-accent">
-                {p.k[0]}
-              </div>
-              <h3 className="mt-4 font-display text-xl font-semibold text-ink">{p.k}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-ink-2">{p.d}</p>
+            <Reveal key={p.k} delay={i * 70}>
+              <a
+                href={`/services/${p.slug}`}
+                className="hover-glow group flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card transition-colors"
+              >
+                <div className="grid h-10 w-10 place-items-center rounded-xl bg-brand-soft font-display text-lg font-bold text-accent">
+                  {p.k[0]}
+                </div>
+                <h3 className="mt-4 font-display text-xl font-semibold text-ink group-hover:text-accent">
+                  {p.k}
+                </h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-ink-2">{p.d}</p>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                  Explore <span aria-hidden>→</span>
+                </span>
+              </a>
             </Reveal>
           ))}
         </div>

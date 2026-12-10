@@ -3,220 +3,221 @@ import { notFound } from 'next/navigation';
 import { Nav } from '@/components/Nav';
 import { Footer } from '@/components/sections/Footer';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { Eyebrow } from '@/components/Eyebrow';
 import { Button } from '@/components/Button';
-import { PageHero } from '@/components/sections/PageHero';
-import { BlogCard } from '@/components/BlogCard';
-import { services, serviceAnalytics, caseStudies } from '@/lib/content';
-import { getPostsByCategorySlug, categorySlug } from '@/lib/blog';
+import { Reveal } from '@/components/Reveal';
+import { products, getProduct } from '@/lib/products';
 import { siteConfig } from '@/lib/site';
 
 export function generateStaticParams() {
-  return services.map((s) => ({ slug: s.slug }));
+  return products.map((p) => ({ slug: p.slug }));
 }
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const s = services.find((x) => x.slug === params.slug);
-  if (!s) return {};
-  const url = `${siteConfig.url}/services/${s.slug}`;
+  const p = getProduct(params.slug);
+  if (!p) return {};
+  const url = `${siteConfig.url}/services/${p.slug}`;
   return {
-    title: s.seoTitle ?? s.title,
-    description: s.tagline,
+    title: p.metaTitle,
+    description: p.metaDescription,
     alternates: { canonical: url },
-    openGraph: { title: `${s.title} | Kadmoon`, description: s.tagline, url, type: 'website', images: ['/opengraph-image'] },
+    openGraph: {
+      title: p.metaTitle,
+      description: p.metaDescription,
+      url,
+      type: 'website',
+      images: ['/opengraph-image'],
+    },
   };
 }
 
-export default function ServiceDetail({ params }: { params: { slug: string } }) {
-  const s = services.find((x) => x.slug === params.slug);
-  if (!s) notFound();
+export default function ProductPage({ params }: { params: { slug: string } }) {
+  const p = getProduct(params.slug);
+  if (!p) notFound();
 
-  const related = getPostsByCategorySlug(categorySlug(s.blogCategory)).slice(0, 3);
-  const others = services.filter((x) => x.slug !== s.slug);
-
-  // Analytics tie-in: the analytics we deliver first, which this platform grows
-  // from. Resolve case slugs to their titles so labels never drift.
-  const tie = serviceAnalytics[s.slug];
-  const tieCases = (tie?.cases ?? [])
-    .map((slug) => caseStudies.find((c) => c.slug === slug))
-    .filter((c): c is (typeof caseStudies)[number] => Boolean(c));
-
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    serviceType: s.title,
-    provider: { '@type': 'Organization', name: siteConfig.legalName, url: siteConfig.url },
-    areaServed: { '@type': 'Country', name: siteConfig.country },
-    description: s.tagline,
-    url: `${siteConfig.url}/services/${s.slug}`,
-  };
-
-  const faqJsonLd = s.faqs?.length
-    ? {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: s.faqs.map((f) => ({
-          '@type': 'Question',
-          name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
-        })),
-      }
-    : null;
+  const others = products.filter((x) => x.slug !== p.slug);
 
   return (
     <>
-      <Nav />
+      <Nav onDark />
       <main>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
-        {faqJsonLd && (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        {/* Hero with the product render */}
+        <section className="relative overflow-hidden bg-navy text-white">
+          <div className="pointer-events-none absolute inset-0 bg-grid-dark opacity-50" aria-hidden />
+          <div
+            className="pointer-events-none absolute inset-0"
+            aria-hidden
+            style={{ backgroundImage: 'radial-gradient(900px 480px at 85% 10%, rgba(139,92,246,.3), transparent 60%)' }}
           />
-        )}
-
-        <PageHero
-          eyebrow="Capability"
-          title={s.title}
-          breadcrumbs={
-            <Breadcrumbs
-              items={[
-                { label: 'Home', href: '/' },
-                { label: 'Services', href: '/services' },
-                { label: s.title },
-              ]}
-            />
-          }
-        >
-          <p className="mt-5 max-w-2xl text-xl font-medium text-navy">{s.tagline}</p>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ink-2">{s.intro}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Button href={siteConfig.bookingUrl} size="lg">
-              Book a 30-minute call <span aria-hidden>→</span>
-            </Button>
-            <Button href="/services" size="lg" variant="ghost">
-              All solutions
-            </Button>
-          </div>
-        </PageHero>
-
-        <section className="bg-mist py-16 md:py-20">
-          <div className="mx-auto max-w-shell px-6">
-            <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-              <div>
-                <h2 className="font-mono text-[11px] uppercase tracking-[0.12em] text-navy">
-                  What’s included
-                </h2>
-                <ul className="mt-5 space-y-3">
-                  {s.includes.map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-[15px] text-ink">
-                      <span aria-hidden className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
+          <div className="relative mx-auto grid max-w-shell items-center gap-10 px-6 pb-16 pt-28 md:pb-20 md:pt-32 lg:grid-cols-[1.1fr_0.9fr]">
+            <div>
+              <Breadcrumbs
+                onDark
+                items={[
+                  { label: 'Home', href: '/' },
+                  { label: 'What we build', href: '/services' },
+                  { label: p.name },
+                ]}
+              />
+              <span className="mt-6 inline-block font-mono text-[11px] uppercase tracking-[0.14em] text-[#A78BFA]">
+                What we build
+              </span>
+              <h1 className="mt-4 max-w-xl font-display text-display-lg font-semibold tracking-[-0.02em] text-white">
+                {p.title}
+              </h1>
+              <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">{p.lead}</p>
+              <div className="mt-9 flex flex-wrap gap-3.5">
+                <Button href={siteConfig.bookingUrl} size="lg">
+                  Book a 30-minute call <span aria-hidden>→</span>
+                </Button>
+                <a
+                  href="/pricing"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/20 px-6 py-4 text-[15px] font-semibold text-white transition-colors hover:border-white/50 hover:bg-white/5"
+                >
+                  See pricing
+                </a>
               </div>
-              <div>
-                <h2 className="font-mono text-[11px] uppercase tracking-[0.12em] text-navy">
-                  Typical outcomes
-                </h2>
-                <ul className="mt-5 space-y-3">
-                  {s.outcomes.map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-[15px] text-ink">
-                      <span aria-hidden className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-navy" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+            </div>
+            <div className="relative mx-auto w-full max-w-sm lg:max-w-none">
+              {/* eslint-disable-next-line @next/next/no-img-element -- static export, next/image is not used on this site */}
+              <img
+                src={p.image}
+                alt={p.imageAlt}
+                width={760}
+                height={1013}
+                className="mx-auto w-full max-w-[380px] rounded-3xl ring-1 ring-white/10 drop-shadow-[0_30px_60px_rgba(124,58,237,0.35)]"
+                loading="eager"
+              />
             </div>
           </div>
         </section>
 
-        {s.faqs && s.faqs.length > 0 && (
-          <section className="mx-auto max-w-shell px-6 py-16 md:py-20">
-            <Eyebrow>FAQ</Eyebrow>
-            <h2 className="mt-4 max-w-2xl font-display text-display-sm text-ink">
-              Common questions
-            </h2>
-            <div className="mt-10 grid gap-4 md:grid-cols-2">
-              {s.faqs.map((f) => (
-                <div key={f.q} className="rounded-2xl border border-line bg-paper p-6 shadow-card">
-                  <h3 className="font-display text-lg font-semibold text-ink">{f.q}</h3>
-                  <p className="mt-3 text-[15px] leading-relaxed text-ink-2">{f.a}</p>
+        {/* Overview + capabilities */}
+        <section className="bg-paper py-16 md:py-24">
+          <div className="mx-auto grid max-w-shell gap-12 px-6 lg:grid-cols-[0.9fr_1.1fr]">
+            <div className="max-w-md">
+              <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">
+                What it is
+              </span>
+              <p className="mt-5 text-lg leading-relaxed text-ink-2">{p.overview}</p>
+              <div className="mt-8 rounded-2xl border border-line bg-white p-6 shadow-card">
+                <div className="font-sans text-[12px] font-semibold uppercase tracking-[0.12em] text-ink-3">
+                  Connects with
+                </div>
+                <p className="mt-2.5 text-[15px] leading-relaxed text-ink-2">{p.integrations}</p>
+              </div>
+            </div>
+            <div>
+              <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">
+                What it can include
+              </span>
+              <h2 className="mt-4 font-display text-display-sm font-semibold text-ink">
+                Built around your {p.phrase}, not a template.
+              </h2>
+              <ul className="mt-8 grid gap-x-8 gap-y-4 sm:grid-cols-2">
+                {p.capabilities.map((c, i) => (
+                  <Reveal
+                    as="li"
+                    key={c}
+                    delay={(i % 2) * 60}
+                    className="flex items-start gap-3 border-t border-line pt-4"
+                  >
+                    <span aria-hidden className="mt-1.5 h-1.5 w-1.5 flex-none rounded-sm bg-accent" />
+                    <span className="text-[15px] leading-relaxed text-ink-2">{c}</span>
+                  </Reveal>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* How we build it */}
+        <section className="border-t border-line bg-mist py-16 md:py-20">
+          <div className="mx-auto max-w-shell px-6">
+            <div className="max-w-2xl">
+              <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">
+                How it is built
+              </span>
+              <h2 className="mt-4 font-display text-display-sm font-semibold text-ink">
+                From a proven base, shipped in weeks.
+              </h2>
+            </div>
+            <div className="mt-10 grid gap-5 sm:grid-cols-3">
+              {[
+                {
+                  k: 'Half already built',
+                  d: 'We start from a proven base, roughly half done, and tailor it to how you work. That is how a complete system ships in weeks.',
+                },
+                {
+                  k: 'Senior team and AI',
+                  d: 'Specialists with 10+ years in IT, with advanced AI doing the heavy lifting and reviewing every step, so speed never costs quality.',
+                },
+                {
+                  k: 'Fixed scope, you own it',
+                  d: 'A clear build and a clear price up front, launched in your environment, documented and handed over. No lock-in.',
+                },
+              ].map((e) => (
+                <div key={e.k} className="rounded-2xl border border-line bg-white p-7 shadow-card">
+                  <h3 className="font-display text-lg font-semibold text-ink">{e.k}</h3>
+                  <p className="mt-2 text-[15px] leading-relaxed text-ink-2">{e.d}</p>
                 </div>
               ))}
             </div>
-          </section>
-        )}
-
-        {/* Analytics tie-in: analytics-first, software as what grows from it */}
-        {tie && tieCases.length > 0 && (
-          <section className="mx-auto max-w-shell px-6 py-16 md:py-20">
-            <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
-              <div>
-                <Eyebrow>Analytics first</Eyebrow>
-                <h2 className="mt-4 font-display text-display-sm font-semibold text-ink">
-                  The analytics behind it.
-                </h2>
-                <p className="mt-4 max-w-md text-[15px] leading-relaxed text-ink-2">{tie.note}</p>
-                <a
-                  href="/docs/data-integration"
-                  className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-accent"
-                >
-                  How we integrate your data <span aria-hidden>→</span>
-                </a>
-              </div>
-              <div className="grid gap-4 sm:grid-cols-2">
-                {tieCases.map((c) => (
-                  <a
-                    key={c.slug}
-                    href={`/cases/${c.slug}`}
-                    className="group flex flex-col rounded-2xl border border-line bg-paper p-6 shadow-card transition-all hover:-translate-y-0.5"
-                  >
-                    <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-accent">
-                      {c.sector}
-                    </span>
-                    <span className="mt-2 font-display text-[15px] font-semibold leading-snug text-ink group-hover:text-accent">
-                      {c.title}
-                    </span>
-                    <span className="mt-4 inline-flex items-center gap-2 text-[13px] font-medium text-accent">
-                      See the case{' '}
-                      <span aria-hidden className="transition-transform group-hover:translate-x-0.5">→</span>
-                    </span>
-                  </a>
-                ))}
-              </div>
+            <div className="mt-8 flex flex-wrap gap-5 text-[15px]">
+              <a href="/process" className="font-semibold text-accent hover:underline">
+                See how we work →
+              </a>
+              <a href="/pricing" className="font-semibold text-accent hover:underline">
+                See pricing →
+              </a>
             </div>
-          </section>
-        )}
+          </div>
+        </section>
 
-        {related.length > 0 && (
-          <section className="mx-auto max-w-shell px-6 pb-16 md:pb-20">
-            <h2 className="mb-6 font-display text-display-sm text-ink">Related reading</h2>
-            <div className="grid gap-5 md:grid-cols-3">
-              {related.map((p) => (
-                <BlogCard key={p.slug} post={p} />
+        {/* Other products */}
+        <section className="bg-paper py-16 md:py-20">
+          <div className="mx-auto max-w-shell px-6">
+            <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent">
+              Also what we build
+            </span>
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {others.map((o) => (
+                <a
+                  key={o.slug}
+                  href={`/services/${o.slug}`}
+                  className="hover-glow group rounded-2xl border border-line bg-white p-6 shadow-card"
+                >
+                  <h3 className="font-display text-lg font-semibold text-ink group-hover:text-accent">
+                    {o.name}
+                  </h3>
+                  <p className="mt-1.5 text-[13.5px] leading-relaxed text-ink-3">{o.navDesc}</p>
+                  <span className="mt-4 inline-block text-sm font-semibold text-accent">Explore →</span>
+                </a>
               ))}
             </div>
-          </section>
-        )}
+          </div>
+        </section>
 
-        <section className="mx-auto max-w-shell px-6 pb-24">
-          <h2 className="mb-6 font-display text-display-sm text-ink">Other capabilities</h2>
-          <div className="flex flex-wrap gap-2">
-            {others.map((o) => (
-              <a
-                key={o.slug}
-                href={`/services/${o.slug}`}
-                className="rounded-full border border-line bg-paper px-4 py-2 text-sm font-medium text-ink-2 transition-colors hover:border-navy/30 hover:text-ink"
-              >
-                {o.title}
-              </a>
-            ))}
+        {/* CTA */}
+        <section className="relative overflow-hidden bg-navy text-paper">
+          <div className="pointer-events-none absolute inset-0 bg-grid-dark opacity-50" aria-hidden />
+          <div
+            className="pointer-events-none absolute inset-0"
+            aria-hidden
+            style={{ backgroundImage: 'radial-gradient(900px 500px at 50% 120%, rgba(139,92,246,.28), transparent 60%)' }}
+          />
+          <div className="relative mx-auto max-w-2xl px-6 py-20 text-center md:py-24">
+            <h2 className="font-display text-display-md font-semibold text-white">
+              Build your {p.phrase} with Kadmoon.
+            </h2>
+            <p className="mx-auto mt-5 max-w-lg text-lg leading-relaxed text-white/65">
+              Book a 30-minute call. We will scope it, price it, and map exactly
+              what you will have in two months.
+            </p>
+            <div className="mt-9 flex justify-center">
+              <Button href={siteConfig.bookingUrl} size="lg">
+                Book a 30-minute call <span aria-hidden>→</span>
+              </Button>
+            </div>
           </div>
         </section>
       </main>
