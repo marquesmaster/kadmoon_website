@@ -65,7 +65,7 @@ export default function AboutPage() {
                 works.
               </p>
               <p className="text-lg leading-relaxed text-ink-2">
-                Kadmoon is built the other way. A senior team starts from proven
+                Kadmoon works differently. A senior team starts from proven
                 foundations, uses advanced AI to do the heavy lifting, and reviews
                 every step, so a complete system ships in weeks at a fixed price.
                 You know the scope, the number and the date before we begin.

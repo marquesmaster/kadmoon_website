@@ -149,7 +149,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
                 },
                 {
                   k: 'Senior team and AI',
-                  d: 'Specialists with 10+ years in IT, with advanced AI doing the heavy lifting and reviewing every step, so speed never costs quality.',
+                  d: 'Specialists with 10+ years in IT, with advanced AI doing the heavy lifting and senior engineers reviewing every step.',
                 },
                 {
                   k: 'Fixed scope, you own it',

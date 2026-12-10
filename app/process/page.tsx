@@ -64,8 +64,8 @@ export default function ProcessPage() {
           breadcrumbs={<Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'How we work' }]} />}
         >
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-2">
-            No black boxes. Four phases with a clear gate at each one, so you
-            always know what ships, when, and that nothing drifts.
+            Four phases with a clear gate at each one, so you always know what
+            ships, when, and that nothing drifts.
           </p>
         </PageHero>
 
