@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test.describe('pages load', () => {
   const pages = [
-    ['/', 'Power BI'],
+    ['/', 'Custom software'],
     ['/platform', 'Power BI'],
     ['/pricing', 'Fixed scope'],
     ['/services', 'Power BI'],
