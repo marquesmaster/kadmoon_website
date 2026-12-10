@@ -31,25 +31,25 @@ export const siteConfig = {
   // Google Business Profile / Google Maps URL. Added to sameAs once the
   // listing is live, which links the site and the profile as one entity.
   googleBusinessUrl: '',
-  defaultTitle: 'Kadmoon | Power BI & Microsoft Fabric Consulting for Finance Teams',
+  defaultTitle: 'Kadmoon | Custom Software, Built to Run Your Business',
   titleTemplate: '%s | Kadmoon',
   // Kept to 120-160 chars, no em dashes (SEO + humanizer).
   description:
-    'US Power BI and Microsoft Fabric consultancy for finance and operations teams. Fixed-scope projects, published prices, built in your own Microsoft tenant.',
-  ogImageAlt: 'Kadmoon: Power BI and Microsoft Fabric for finance and operations teams.',
+    'A US custom-software company. Senior specialists ship complete CRM, ERP, operations and web systems in weeks, with advanced AI, fixed scope and fixed price.',
+  ogImageAlt: 'Kadmoon: custom software, built to run your business.',
   keywords: [
-    'Power BI consulting',
-    'Power BI for finance',
-    'Power BI for CFOs',
-    'budget vs actual Power BI',
-    'month-end close Power BI',
-    'FP&A dashboards',
-    'Microsoft Fabric consulting',
-    'Power BI NetSuite',
-    'Power BI Business Central',
-    'Power BI Sage Intacct',
-    'Power BI migration',
-    'financial reporting Power BI',
+    'custom software development',
+    'custom software company',
+    'software on demand',
+    'custom CRM development',
+    'custom ERP development',
+    'internal tools development',
+    'web application development',
+    'AI software development',
+    'fixed scope software',
+    'bespoke software',
+    'product engineering',
+    'US software development company',
   ],
   // Microsoft Bookings link for the "Book a 30-minute call" CTA. External, so
   // the Button opens it in a new tab.

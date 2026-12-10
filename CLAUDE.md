@@ -1,137 +1,116 @@
 # Kadmoon website — working notes
 
-Kadmoon, Inc. is a **US consultancy that builds Power BI and Microsoft Fabric
-for finance and operations teams**. One-liner: *Power BI and Microsoft Fabric
-for finance and operations teams. Fixed scope, fixed price, built in your own
-Microsoft tenant.* We connect the systems a business already runs (ERP and
-spreadsheets), build one governed Power BI model, and ship the dashboards
-finance and operations open daily. Everything is delivered in the client's own
-Microsoft tenant, and the client owns it. The market is the **United States**,
-in English.
+Kadmoon, Inc. is a **US custom-software company: software on demand**. One-liner:
+*Custom software, built to run your business.* A senior team ships complete,
+production-grade systems in weeks, not quarters: CRM, ERP, operations and
+internal tools, project platforms, and websites and web apps, each built from a
+proven, reusable base and tailored to how the client actually works. Fixed scope,
+fixed price, the client owns the code. The market is the **United States**, in
+English.
 
-**Delivery model (state it honestly, never hide it):** Kadmoon is a US company.
-The **senior delivery team is based in Brazil and works US business hours**, and
-it is the team behind our affiliate **Fynx**. São Paulo is 1 to 2 hours ahead of
-US Eastern Time, so the US business day is covered. Say "a senior team working US
-business hours" and name Brazil and Fynx plainly on About and the FAQ. **Never
-say "US-based team".**
+**Positioning principle (the owner's decision):** the brand is **premium and
+American**. It sells outcome, authority and direction, never price. Quality,
+presence and copy are first-class. Kadmoon is a US company with a US team, which
+is true and may be said. The site **does not mention the delivery team's
+location, cost structure, "low cost", or any affiliate or group** (no Brazil, no
+Fynx). Advanced AI is part of how the team works every day, said plainly as a
+capability that makes speed meet quality.
 
-> This site is being repositioned from a broad 6-service / 7-industry Microsoft
-> shop to the focused Power BI + Fabric for finance & operations above. Some
-> surfaces may still carry older copy mid-migration; when you touch one, move it
-> toward this positioning. The structural changes (removed city/industry pages,
-> narrowed services) are already in.
+> This site is being repositioned from the old "Power BI + Microsoft Fabric for
+> finance" identity to the custom-software company above. The home, nav, footer,
+> contact and site metadata are already migrated. Several deeper pages still
+> carry Power BI / Fabric / finance copy (`/services`, `/services/[slug]`,
+> `/power-bi-for-finance`, `/platform`, `/pricing` + `/pricing/[tier]`, `/cases`
+> + `/cases/[slug]`, `/process`, `/about`, `/docs`, `/custom-software-development`
+> + city pages, parts of `/blog`). When you touch one, move it to the
+> custom-software positioning (or retire it). The old BI exports still live in
+> `lib/content.ts`; treat them as legacy to replace, not to extend.
 
 Stack: Next.js 14 (App Router) + TypeScript + Tailwind, statically generated,
 deployed via Docker on a Hostinger VPS.
 
 ## Positioning (keep every surface consistent)
 
-- **Lead with Power BI, framed for finance and operations.** Dashboards and
-  reports, governed semantic models, migration (legacy BI and spreadsheets to
-  Power BI), embedded analytics, and Power BI governance (row-level security,
-  workspaces, lineage). The buyer is a CFO, Controller, VP Finance, Head of
-  FP&A, or COO. `/power-bi-for-finance` is the finance landing page (it replaced
-  the retired `/industries` section).
-- **Two service lines only:** **Power BI** (lead) and **Microsoft Fabric** (data
-  engineering: lakehouse, pipelines, the governed model Power BI sits on; slug
-  `/services/microsoft-fabric`). **Power Platform and Copilot/AI are retired as
-  standalone services** — Copilot is at most a feature inside Power BI
-  ("Copilot-ready models"); do not add them back as services or nav items.
-- Data comes from the systems clients already run — **QuickBooks, NetSuite,
-  Dynamics 365 Business Central, Sage Intacct, SQL Server, Salesforce, Excel,
-  SharePoint, APIs** — and the analytics is delivered on the Microsoft stack
-  (Power BI, Fabric, Azure) **in the client's own tenant**.
-- Market is the **United States**, in English. Verticals are use cases; finance
-  and operations is the frame, never a different industry headline.
-- **Two engagement models:** **by project** (fixed scope, defined deliverables,
-  milestone billing) and a **monthly subscription** branded **"Managed Power BI"**
-  (the plan also calls it "Managed BI"; keep "Managed Power BI" as the canonical
-  name and keep the `monthly-subscription` doc anchor/slug stable). The **Power
-  BI assessment** is the paid on-ramp (a short first project), not a third model.
-- **Published, fixed prices** (this reverses the earlier no-public-prices rule).
-  The live published tiers (the owner's mid-market choice): **Assessment $5,000 /
-  2 weeks**, **Dashboard Build from $20,000 / 4–6 weeks**, **Fabric Data Platform
-  from $45,000 / 8–12 weeks**, **Managed Power BI from $3,500/month**. These are
-  the values in `pricing`/`pricingDetail`; keep them in sync. Bracketed limits in
-  the plan (sources, report pages, hours) are owner decisions; do not invent them.
-- Primary CTA everywhere is **"Book a 30-minute call"**. The booking link is
-  wired: the CTA points to `siteConfig.bookingUrl` (the owner's Microsoft Bookings
-  URL). Use `siteConfig.bookingUrl` for the primary CTA, not `/contact`. **No
-  "Client sign-in".** Existing clients who need access or a new report use
-  `/contact` (still the secondary contact route).
+- **Lead with custom software, built to run the client's business.** The systems
+  we build: **CRM**, **ERP**, **management and internal tools**, **project and
+  delivery platforms**, and **websites and web apps**. Each starts from a proven
+  base (roughly half pre-built) and is tailored, which is how a complete system
+  ships in weeks.
+- **The buyer** is a founder, owner, COO/operations leader, or CTO at a US
+  company that needs a real system built and does not want a long, uncertain
+  project.
+- **The offer:** fixed scope and fixed price, **$20k to $100k**, delivered in up
+  to **two months**, complete and production-grade, in the client's environment,
+  client owns the code.
+- **The edge:** senior specialists with **10+ years in IT** in a dedicated team
+  (the people who scope the build ship it), **advanced AI as part of the daily
+  work** (AI does the heavy lifting, senior engineers review every step), and a
+  clear delivery method with a gate at every step.
+- **No BI positioning.** Do not frame Kadmoon as Power BI, Microsoft Fabric, or a
+  finance/FP&A analytics shop. Dashboards/analytics can be one thing a built
+  system includes, never the company's identity or a headline.
+- Primary CTA everywhere is **"Book a 30-minute call"**, pointing to
+  `siteConfig.bookingUrl` (the owner's Microsoft Bookings URL), not `/contact`.
+  `/contact` is the secondary route.
 
 ## Hard content rules
 
-- **Brazil and Fynx are now stated honestly, not hidden** (this reverses the
-  earlier no-Brazil rule). The delivery team is based in Brazil and works US
-  business hours, through the affiliate **Fynx**; say so on About and the FAQ.
-  The `clientLogos` band is framed as **"Our team's work in Brazil, through our
-  affiliate Fynx"**. Still **never say "US-based team"** — it is false.
-- **Never invent clients, testimonials, logos, team members, case studies, or
-  numbers.** `testimonials`, `clientLogos`, and any team array in `lib/content.ts`
-  render ONLY when populated with real, owner-provided, approved data. Real Fynx
-  case studies with a named client require **written client permission**. The
-  case studies render at `/cases` as **representative builds** ("a finance
-  team...") that state plainly they are **not based on specific clients** and
-  describe what the client receives in the present tense (never "anonymized",
-  which implies a real client, and never a past-tense claim of delivered work
-  for a specific client); until a client gives written permission, no case names
-  a real client or presents its figures as that client's real result. Team
-  names, photos, LinkedIn, and certifications come from the owner only.
-- **No unverifiable numbers.** Do not state years, client counts, or project
-  counts the owner has not confirmed. Real track record is attributed to the team
-  via Fynx, with real figures only; otherwise leave the numbers out.
-- **Do not use "Sample", "Example", "illustrative", "demo", or "figures are
-  illustrative" labels** on the product-UI dashboards, report cards, or the
-  `/cases` pages (owner preference: these read as cases, not demos). The mock
-  figures stay as representative product UI. The hard line still holds: **never
-  attribute a figure to a named real client or present it as a specific client's
-  real result.** The case studies state plainly, once and understatedly, that
-  they are "not based on specific clients"; keep that honest framing. Real case
-  studies with real numbers require written client permission.
-- Name Microsoft products factually (we build on them). **Do not say "Microsoft
-  Partner" or claim a partnership tier, certification, or Solutions-Partner status
-  before that designation actually exists and is verified.**
-- Apply the humanizer style: no em/en dashes, no rule-of-three padding, no hype
-  or buzzwords, plain professional English.
+- **Premium American brand, no delivery-location or cost talk.** Never put Brazil,
+  Fynx, an affiliate group, nearshore, or "cheap/low cost" on the site. Price is
+  US-market; the site never competes on being cheap. Saying Kadmoon is a US
+  company with a US team is fine and true.
+- **Owner-attested proof figures are real and may be used:** **20,000+ hours of
+  software delivered**, **$100M+ in projects shipped**, **70+ clients**,
+  **specialists in a dedicated team**. These are the owner's real figures. Keep
+  them as stated; do not inflate or round them up.
+- **Never invent clients, testimonials, logos, team members, case studies, or new
+  numbers** beyond the owner-attested figures above. `testimonials`,
+  `clientLogos`, and any team array in `lib/content.ts` render ONLY when populated
+  with real, owner-provided, approved data. A named-client case study needs
+  written client permission; until then, `/cases` are **representative builds**
+  ("a logistics company...") that state plainly they are **not based on specific
+  clients** and describe what the client receives in the present tense.
+- Name third-party products (AWS, Microsoft, Stripe, etc.) factually where a
+  built system uses them. **Do not claim a partnership tier, certification, or
+  partner status before it exists and is verified.**
+- Apply the humanizer style: **no em/en dashes**, no rule-of-three padding, no
+  hype or buzzwords, plain professional English.
 
 ## Where content lives (data-driven)
 
-- `lib/content.ts` — nav menu, hero, stats, capabilities, comparison, faq,
-  footer, `services[]` (now just `power-bi` + `microsoft-fabric`),
-  `serviceAnalytics` (platform→cases tie-in), `powerBiForFinance` (the finance
-  landing page), `pricing` (four published tiers, each with a `slug`),
-  `pricingDetail` (client-facing scope per tier, rendered at `/pricing/[tier]`),
-  `assessment`, `analyticsSolutions`, etc. The `industryPages[]`/`industries`
-  exports are retired (the `/industries` pages and home section were removed);
-  do not render them.
-- `internal/scopes/*.md` — the team's delivery playbooks per tier (process,
-  access, scripts, QA, hours). **Internal company asset; not part of the Next.js
-  app, never served or linked from the site.** Keep in sync with `pricingDetail`:
-  the site page states what the client receives; the playbook states how we
-  produce it.
-- `lib/cases/studies.ts` — case studies (`kind: 'analytics' | 'software'`),
-  multi-vendor `dataSources`, inline `metrics`.
-- `lib/docs.ts` — docs hub content (methodology, data integration, security,
-  KPI library, glossary). Rendered at `/docs` and `/docs/[slug]`.
+- `lib/content.ts` — nav menu (`navMenu`/`nav`), `footer`, `contact`, and the
+  legacy page data (`services`, `pricing`, `pricingDetail`, `powerBiForFinance`,
+  `process`, `faq`, etc.). The home no longer reads the old `hero`/`stats`
+  exports; they are legacy. `groupCompanies` is intentionally empty (no group on
+  the site).
+- `components/sections/Hero.tsx` and `components/sections/home.tsx` — the custom
+  software home (hero, proof stats, what we build, delivery method, the edge, the
+  CTA). Copy is hardcoded here, not in `lib/content.ts`.
+- `lib/site.ts` — `siteConfig` (title, description, keywords, `bookingUrl`,
+  contact email). Already set to the custom-software positioning.
+- `lib/cases/studies.ts` — case studies. `lib/docs.ts` — docs hub content.
+- `internal/scopes/*.md` — internal delivery playbooks; **never served or linked
+  from the site.**
 - Global search index: `app/search-index.json/route.ts` (static), overlay in
-  `components/SearchOverlay.tsx`.
+  `components/SearchOverlay.tsx`. Update it as pages change.
 
 ## Design
 
 - Violet palette: CSS variables in `app/globals.css`, mapped in
-  `tailwind.config.ts` (paper/mist/ice/ink/ink-2/ink-3/navy/accent/line).
-  Accent (sole CTA color) is `#6D28D9`; the dark-section token (`navy`) and
-  `themeColor` are `#2E1065` (a vivid deep violet, not near-black, so the dark
-  bands read as purple). Changing a token value cascades site-wide. A lighter
-  violet `#8B5CF6` / `#A78BFA` is used for glows, gradients and eyebrow text on
-  dark sections. There is no blue anywhere; if you find a `rgba(20,92,230,…)` or
-  `#8FB8FF`, it is an ocean-era leftover to convert to violet.
+  `tailwind.config.ts` (paper/mist/ice/ink/ink-2/ink-3/navy/accent/line). Accent
+  (sole CTA color) is `#6D28D9`; the dark-section token (`navy`) and `themeColor`
+  are `#2E1065` (deep violet). A lighter violet `#8B5CF6` / `#A78BFA` is used for
+  glows, emphasis and accent text on dark sections. **No red and no blue** —
+  violet is the identity (it also differentiates from the red-accented agencies).
+  The new look leads with a dark, confident deep-violet hero and alternating
+  light/dark bands, in the db1 / Pipefy / Netguru reference direction.
 - Fonts are **self-hosted** via `next/font/local` from `app/fonts/*.woff2`
-  (Space Grotesk display, Inter sans, JetBrains Mono). **Do not switch back to
+  (Space Grotesk display, Inter sans, JetBrains Mono mono). **Do not switch to
   `next/font/google`** — the build-time Google Fonts fetch flakes in CI and on
   the VPS build.
+- Imagery: premium 3D renders (generated with Meshy.ai) in the violet glass +
+  chrome style, dropped into the hero, the "what we build" cards, and the method
+  band as they become available.
 
 ## Dev & checks (run before every push)
 
@@ -141,9 +120,9 @@ npm run lint       # must be clean
 PW_CHROME=/opt/pw-browsers/chromium npm run test:e2e   # stable symlink; the versioned path changes per container
 ```
 
-- The e2e smoke suite (`e2e/smoke.spec.ts`) asserts specific hero copy, routes,
-  and the stat-band values. **Update those assertions when you change hero/stat
-  copy or add/remove routes**, or CI goes red.
+- The e2e smoke suite (`e2e/smoke.spec.ts`) asserts specific copy and routes.
+  **Update those assertions when you change home/page copy or add/remove routes**,
+  or CI goes red. The `/` assertion is now "Custom software".
 - The build uses a dummy `DATABASE_URL`; the contact route never needs a live DB
   for the smoke tests.
 

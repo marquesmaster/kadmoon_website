@@ -31,70 +31,38 @@ export type NavItem =
 // Every href points to a page that exists, so the menu never dead-ends.
 export const navMenu: NavItem[] = [
   {
-    label: 'Services',
+    label: 'What we build',
     panel: {
       groups: [
         {
-          title: 'Power BI',
+          title: 'Systems',
           items: [
-            { label: 'Dashboards & reports', href: '/services/power-bi', desc: 'Built on a governed model' },
-            { label: 'Semantic models & governance', href: '/services/power-bi', desc: 'One definition per metric, RLS' },
-            { label: 'Power BI migration', href: '/services/power-bi', desc: 'Legacy BI and spreadsheets to Power BI' },
-            { label: 'Embedded analytics', href: '/services/power-bi', desc: 'Power BI inside your own apps' },
+            { label: 'CRM', href: '/services', desc: 'Sales pipelines and customer operations' },
+            { label: 'ERP', href: '/services', desc: 'Finance, inventory and operations in one' },
+            { label: 'Management & internal tools', href: '/services', desc: 'Replace spreadsheets and manual work' },
           ],
         },
         {
-          title: 'Microsoft Fabric',
+          title: 'More',
           items: [
-            { label: 'Data engineering on Fabric', href: '/services/microsoft-fabric', desc: 'Lakehouse, pipelines, the governed model' },
-            { label: 'Power BI for finance', href: '/power-bi-for-finance', desc: 'Close, budget vs actual, margin, cash' },
-            { label: 'All services', href: '/services', desc: 'How we scope and deliver' },
+            { label: 'Project & delivery platforms', href: '/services', desc: 'The workflows your team runs on' },
+            { label: 'Websites & web apps', href: '/services', desc: 'High-end, fast, built to convert' },
+            { label: 'All we build', href: '/services', desc: 'How we scope and ship' },
           ],
         },
       ],
       featured: {
         eyebrow: 'Start here',
-        title: 'A Power BI assessment',
-        body: 'A short, fixed-scope engagement that delivers first dashboards in about two weeks, with a clear next step and a quote.',
+        title: 'Scope your build',
+        body: 'A 30-minute call to scope the system, fix the price, and map exactly what you will have in two months.',
         href: siteConfig.bookingUrl,
         cta: 'Book a 30-minute call',
       },
     },
   },
+  { label: 'How we work', href: '/process' },
+  { label: 'Work', href: '/cases' },
   { label: 'Pricing', href: '/pricing' },
-  { label: 'For Finance', href: '/power-bi-for-finance' },
-  { label: 'Cases', href: '/cases' },
-  {
-    label: 'Docs',
-    panel: {
-      groups: [
-        {
-          title: 'Get started',
-          items: [
-            { label: 'Overview', href: '/docs', desc: 'What the docs cover' },
-            { label: 'Methodology', href: '/docs/methodology', desc: 'How we scope and deliver' },
-            { label: 'Engagement models', href: '/docs/engagement-models', desc: 'Project, squad, or managed' },
-          ],
-        },
-        {
-          title: 'Reference',
-          items: [
-            { label: 'Data integration', href: '/docs/data-integration', desc: 'SQL Server, Dynamics, SAP, APIs' },
-            { label: 'Security & your tenant', href: '/docs/security', desc: 'Where data lives and who can see it' },
-            { label: 'Metric library', href: '/docs/kpi-library', desc: 'The measures we model in Power BI' },
-            { label: 'Glossary', href: '/docs/glossary', desc: 'Power BI and data terms' },
-          ],
-        },
-      ],
-      featured: {
-        eyebrow: 'Documentation',
-        title: 'How we work, in the open',
-        body: 'Our methodology, data integration, security model, and the measures we build, documented.',
-        href: '/docs',
-        cta: 'Open the docs',
-      },
-    },
-  },
   {
     label: 'Company',
     panel: {
@@ -102,14 +70,14 @@ export const navMenu: NavItem[] = [
         {
           title: 'Company',
           items: [
-            { label: 'About', href: '/about', desc: 'A US Microsoft data team' },
-            { label: 'Process', href: '/process', desc: 'Four phases, value from week two' },
+            { label: 'About', href: '/about', desc: 'A senior US software team' },
+            { label: 'How we work', href: '/process', desc: 'From first call to shipped' },
           ],
         },
         {
           title: 'Resources',
           items: [
-            { label: 'Blog', href: '/blog', desc: 'Notes on Power BI and the data stack' },
+            { label: 'Insights', href: '/blog', desc: 'Notes on building software with AI' },
             { label: 'Contact', href: '/contact', desc: 'Book a 30-minute call' },
           ],
         },
@@ -120,7 +88,7 @@ export const navMenu: NavItem[] = [
 
 export const nav = {
   wordmark: 'Kadmoon',
-  suffix: 'Business Intelligence',
+  suffix: 'Custom Software',
   menu: navMenu,
   // No "Client sign-in" for now: there is no platform at launch, so the top bar
   // carries only the primary CTA. Existing clients use /contact.
@@ -168,7 +136,10 @@ export const stats = [
 // Companies in the group Kadmoon belongs to. Shown as a continuous marquee in
 // the hero. Names scroll (no logo files yet); confirm exact names and add logos
 // to public/logos when available.
-export const groupCompanies = ['Bradata', 'Fynx', 'Kadmoon', 'Cyberwalk', 'Vigiles AI'];
+// The owner's decision: the site does not name the delivery team's location or
+// the affiliate group. Left empty so the footer "group" band and any group
+// listing render nothing.
+export const groupCompanies: string[] = [];
 
 export const capabilities = {
   eyebrow: 'What we deliver',
@@ -491,15 +462,15 @@ export const faq = {
 
 export const contact = {
   eyebrow: 'Book a 30-minute call',
-  title: 'Tell us what you need to see. Get a quote.',
-  sub: 'Share how your team works and where the reporting hurts today. Within one business day you get a response with a clear path forward and a quote, no obligation.',
+  title: 'Tell us what you need built. Get a quote.',
+  sub: 'Share the system you need and how your team works today. Within one business day you get a response with a clear path forward and a quote, no obligation.',
   needOptions: [
-    'Power BI dashboards & reports',
-    'Finance & operations analytics',
-    'Semantic model & governance',
-    'Power BI migration',
-    'Data engineering (Microsoft Fabric)',
-    'Managed Power BI',
+    'CRM',
+    'ERP',
+    'Management or internal tool',
+    'Project or delivery platform',
+    'Website or web app',
+    'Not sure yet',
     'Other',
   ],
   sizeOptions: [
@@ -512,36 +483,35 @@ export const contact = {
 
 export const footer = {
   tagline:
-    'A US consultancy that builds Power BI and Microsoft Fabric for finance and operations teams. We turn the data in your ERP and spreadsheets into decisions, on the Microsoft stack and in your own tenant.',
+    'A US custom-software company. Senior specialists ship complete, production-grade systems in weeks, with advanced AI as part of the daily work. CRM, ERP, operations, and web, built around how your business runs.',
   columns: [
     {
       heading: 'Company',
       links: [
-        { label: 'Services', href: '/services' },
+        { label: 'What we build', href: '/services' },
+        { label: 'How we work', href: '/process' },
+        { label: 'Work', href: '/cases' },
         { label: 'Pricing', href: '/pricing' },
-        { label: 'For Finance', href: '/power-bi-for-finance' },
-        { label: 'Cases', href: '/cases' },
-        { label: 'Docs', href: '/docs' },
-        { label: 'Blog', href: '/blog' },
         { label: 'About', href: '/about' },
+        { label: 'Insights', href: '/blog' },
         { label: 'Contact', href: '/contact' },
       ],
     },
     {
-      heading: 'Services',
+      heading: 'What we build',
       links: [
-        { label: 'Power BI', href: '/services/power-bi' },
-        { label: 'Microsoft Fabric', href: '/services/microsoft-fabric' },
-        { label: 'Power BI for finance', href: '/power-bi-for-finance' },
-        { label: 'Methodology', href: '/docs/methodology' },
-        { label: 'All services', href: '/services' },
+        { label: 'CRM', href: '/services' },
+        { label: 'ERP', href: '/services' },
+        { label: 'Management tools', href: '/services' },
+        { label: 'Project platforms', href: '/services' },
+        { label: 'Websites & web apps', href: '/services' },
       ],
     },
     {
       heading: 'Get started',
       links: [
         { label: 'Pricing', href: '/pricing' },
-        { label: 'Power BI for finance', href: '/power-bi-for-finance' },
+        { label: 'How we work', href: '/process' },
         { label: 'About', href: '/about' },
         { label: 'Start a project', href: '/contact' },
       ],
