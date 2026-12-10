@@ -97,9 +97,9 @@ export default function HomePage() {
 
       {/* Systems showcase */}
       <section className="overflow-hidden border-b border-line py-20 md:py-28">
-        <Container className="reveal">
+        <Container className="reveal text-center">
           <Eyebrow>Systems we build</Eyebrow>
-          <Heading size="lg" emphasis="each built around one business." className="mt-5 max-w-4xl">
+          <Heading size="lg" emphasis="each built around one business." className="mx-auto mt-5 max-w-4xl">
             CRM, ERP, management, logistics,
           </Heading>
         </Container>
