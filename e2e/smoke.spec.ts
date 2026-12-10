@@ -15,7 +15,7 @@ test.describe('pages load', () => {
     ['/about', 'software team'],
     ['/blog', 'Power BI'],
     ['/custom-software-development', 'United States'],
-    ['/custom-software-development/austin-tx', 'Power BI'],
+    ['/custom-software-development/austin-tx', 'What we build'],
     ['/privacy', 'Privacy'],
     ['/terms', 'Terms'],
   ] as const;
