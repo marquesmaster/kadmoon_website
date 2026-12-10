@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'Kadmoon: Power BI and Microsoft data analytics for US businesses, in your own tenant.';
+export const alt = 'Kadmoon: custom software, built to run your business.';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -24,7 +24,7 @@ export default function OpengraphImage() {
             Kadmoon
           </span>
           <span style={{ fontSize: 16, fontWeight: 600, color: '#A78BFA', letterSpacing: '0.14em', textTransform: 'uppercase' }}>
-            Business Intelligence
+            Custom Software
           </span>
         </div>
 
@@ -38,7 +38,7 @@ export default function OpengraphImage() {
               marginBottom: 20,
             }}
           >
-            Power BI · Microsoft Fabric · United States
+            Custom Software · United States
           </div>
           <div
             style={{
@@ -50,12 +50,12 @@ export default function OpengraphImage() {
               maxWidth: 980,
             }}
           >
-            Power BI for finance and operations teams.
+            Custom software, built to run your business.
           </div>
         </div>
 
         <div style={{ fontSize: 22, color: 'rgba(255,255,255,0.65)' }}>
-          Power BI · Microsoft Fabric · Finance &amp; Operations
+          CRM · ERP · Operations · Web
         </div>
       </div>
     ),
