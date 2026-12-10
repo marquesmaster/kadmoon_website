@@ -154,10 +154,12 @@ export function CtaBand({
   title = 'Tell us what you need built.',
   emphasis = 'You get a scoped plan in one business day.',
   body = 'Book a 30-minute call or send a project brief. The scoped plan comes with no obligation.',
+  briefHref = '/contact',
 }: {
   title?: string;
   emphasis?: string;
   body?: string;
+  briefHref?: string;
 }) {
   return (
     <Section>
@@ -168,7 +170,7 @@ export function CtaBand({
         <Lead className="mt-6 max-w-2xl">{body}</Lead>
         <div className="mt-9 flex flex-wrap gap-4">
           <Button href={cta.href}>{cta.label}</Button>
-          <Button href="/contact" variant="ghost">
+          <Button href={briefHref} variant="ghost">
             Send a project brief
           </Button>
         </div>

@@ -202,6 +202,18 @@ export const contactOptions = {
     'Project platform',
     'Website or web app',
     'Microsoft 365, SharePoint or Power Platform',
+    ...solutions.map((s) => s.name),
     'Not sure yet',
   ],
+};
+
+/** Maps a service slug to its option in contactOptions.need, for /contact?service=slug. */
+export const needBySlug: Record<string, string> = {
+  crm: 'CRM',
+  erp: 'ERP',
+  'internal-tools': 'Internal tools',
+  'project-platforms': 'Project platform',
+  'web-apps': 'Website or web app',
+  'microsoft-solutions': 'Microsoft 365, SharePoint or Power Platform',
+  ...Object.fromEntries(solutions.map((s) => [s.slug, s.name])),
 };
