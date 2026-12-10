@@ -14,6 +14,10 @@ test.describe('pages load', () => {
     ['/pricing', '$45,000'],
     ['/about', 'US custom-software company'],
     ['/contact', 'Project brief'],
+    ['/blog', 'Search articles'],
+    ['/blog/netsuite-alternatives', 'Key takeaways'],
+    ['/blog/what-is-sharepoint', 'SharePoint'],
+    ['/blog/category/microsoft', 'Microsoft'],
     ['/privacy', 'Privacy'],
     ['/terms', 'Terms'],
   ] as const;
@@ -38,7 +42,6 @@ test.describe('pages load', () => {
 test.describe('retired URLs redirect', () => {
   const redirects = [
     ['/process', '/method'],
-    ['/blog/build-vs-buy-software', '/'],
     ['/cases', '/services'],
     ['/services/websites', '/services/web-apps'],
   ] as const;
@@ -73,6 +76,13 @@ test('mobile menu opens and lists the services', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Open menu' }).click();
   await expect(page.locator('#mobile-menu')).toContainText('Microsoft solutions');
+});
+
+test('blog search filters the list', async ({ page }) => {
+  await page.goto('/blog');
+  await page.getByLabel('Search articles').fill('power automate');
+  await expect(page.getByRole('status')).not.toContainText(/^0 /);
+  await expect(page.locator('a[href^="/blog/"]').first()).toBeVisible();
 });
 
 test('security headers are present', async ({ request }) => {

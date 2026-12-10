@@ -1,19 +1,19 @@
 import Link from 'next/link';
-import { cta, faqs } from '@/lib/content';
+import { cta, faqs, since } from '@/lib/content';
 import { Ld } from '@/components/JsonLd';
 import { Button, Card, Container, Eyebrow, Heading, Lead, Panel, Section } from '@/components/ui';
 import { CtaBand, Faq, MethodSteps, ServiceGrid, StatsBand, WorkedWith } from '@/components/sections';
 
 const pillars = [
   {
-    figure: '$15k to $100k',
-    label: 'Fixed scope, fixed price',
-    body: 'A clear build and a clear number, agreed in writing before any work starts. A change outside the scope is priced separately and decided by you.',
+    figure: 'In writing',
+    label: 'Scope agreed before the build',
+    body: 'A clear deliverable, agreed in writing before any work starts. A change outside the scope is a separate decision, made by you.',
   },
   {
     figure: '2 months',
     label: 'Maximum delivery time',
-    body: 'Every build starts from a proven base, roughly half already built, and is tailored to how your business works. That is how a complete system ships in weeks.',
+    body: 'Every build starts from a proven base, roughly half already built, and is tailored to how your business works. That is how a complete system ships in up to two months.',
   },
   {
     figure: '100%',
@@ -43,13 +43,17 @@ export default function HomePage() {
       <section className="relative overflow-hidden border-b border-line">
         <div className="pointer-events-none absolute inset-0 bg-dots opacity-60" aria-hidden />
         <div className="pointer-events-none absolute inset-0 glow-hero" aria-hidden />
-        <Container className="relative pb-20 pt-20 md:pb-28 md:pt-32">
-          <div className="flex flex-wrap gap-3">
+        <Container className="relative pb-20 pt-16 md:pb-28 md:pt-28">
+          <div className="rise flex items-center gap-3">
+            <span className="pulse-dot h-2 w-2 rounded-full bg-accent-soft" aria-hidden />
+            <Eyebrow>{since}</Eyebrow>
+          </div>
+          <div className="rise rise-1 mt-6 flex flex-wrap gap-3">
             <span className="inline-flex items-center gap-3 rounded-full border border-white/20 py-1.5 pl-1.5 pr-4 text-[14px] text-white/85">
               <span className="rounded-full bg-accent px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-white">
-                Fixed price
+                Fixed scope
               </span>
-              From $15,000 to $100,000, agreed before we start
+              Agreed in writing before we start
             </span>
             <Link
               href="/services/microsoft-solutions"
@@ -60,25 +64,25 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <Heading as="h1" size="xl" className="mt-8 max-w-5xl">
+          <Heading as="h1" size="xl" className="rise rise-1 mt-8 max-w-5xl">
             Custom software, built to run your business,
           </Heading>
-          <p className="mt-4 max-w-3xl text-[clamp(1.6rem,3vw,2.6rem)] font-light leading-[1.1] tracking-[-0.03em] text-accent-soft">
-            delivered in up to two months at a fixed price.
+          <p className="rise rise-2 mt-4 max-w-3xl text-[clamp(1.6rem,3vw,2.6rem)] font-light leading-[1.1] tracking-[-0.03em] text-accent-soft">
+            delivered in up to two months.
           </p>
-          <Lead className="mt-8 max-w-2xl">
+          <Lead className="rise rise-3 mt-8 max-w-2xl">
             A senior team ships complete CRM, ERP, internal tools and web systems. Advanced AI does
             the heavy lifting and a senior engineer reviews every step. You own the code.
           </Lead>
 
-          <div className="mt-10 flex flex-wrap gap-4">
+          <div className="rise rise-4 mt-10 flex flex-wrap gap-4">
             <Button href={cta.href}>{cta.label}</Button>
             <Button href="/services" variant="ghost">
               See what we build
             </Button>
           </div>
 
-          <ul className="mt-10 flex flex-wrap gap-2.5">
+          <ul className="rise rise-4 mt-10 flex flex-wrap gap-2.5">
             {['20,000+ hours of software delivered', '$100M+ in projects shipped', '70+ clients'].map((t) => (
               <li key={t} className="rounded-md border border-white/15 px-3 py-1.5 text-[14px] font-light text-white/70">
                 {t}
@@ -93,8 +97,8 @@ export default function HomePage() {
       {/* The offer */}
       <Section>
         <Eyebrow>Why Kadmoon</Eyebrow>
-        <Heading size="lg" emphasis="Here is what you get in writing." className="mt-5 max-w-4xl">
-          Most custom software is slow and open-ended.
+        <Heading size="lg" emphasis="agreed before the work starts." className="mt-5 max-w-4xl">
+          What every build includes,
         </Heading>
 
         <Panel className="mt-14 px-7 py-12 md:px-14 md:py-16">
@@ -103,18 +107,18 @@ export default function HomePage() {
               <span className="rounded-md bg-accent/25 px-2.5 py-1 text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">
                 The offer
               </span>
-              <Heading size="md" emphasis="not a prototype." className="mt-6">
+              <Heading size="md" emphasis="launched in your environment." className="mt-6">
                 A complete, production-grade system,
               </Heading>
               <p className="mt-6 max-w-xl text-[18px] font-light leading-relaxed text-muted">
-                We agree the scope and the price first. Then a senior team builds the system on a
+                We agree the scope first. Then a senior team builds the system on a
                 proven base, shows you working software every week, and launches it in your
                 environment.
               </p>
               <dl className="mt-9 grid gap-6 border-t border-line pt-7 sm:grid-cols-3">
                 {[
                   ['Scope', 'agreed and fixed before the build'],
-                  ['Price', 'one number, no hourly billing'],
+                  ['Team', 'senior specialists from scope to launch'],
                   ['Ownership', 'code and documentation handed over'],
                 ].map(([k, v]) => (
                   <div key={k}>
@@ -126,7 +130,7 @@ export default function HomePage() {
             </div>
 
             {/* How a build is composed: proven base plus tailoring. */}
-            <div className="rounded-3xl border border-line bg-base/70 p-7">
+            <div className="float-y rounded-3xl border border-line bg-base/70 p-7">
               <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-dim">
                 How a build is composed
               </p>
@@ -164,8 +168,8 @@ export default function HomePage() {
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div>
             <Eyebrow>Track record</Eyebrow>
-            <Heading size="lg" emphasis="who have delivered at scale." className="mt-5">
-              Numbers from specialists
+            <Heading size="lg" emphasis="on the team." className="mt-5">
+              Track record of the specialists
             </Heading>
           </div>
           <Lead>
@@ -203,8 +207,8 @@ export default function HomePage() {
       {/* Services */}
       <Section tone="surface">
         <Eyebrow>What we build</Eyebrow>
-        <Heading size="lg" emphasis="your business runs on." className="mt-5 max-w-3xl">
-          The systems
+        <Heading size="lg" emphasis="for sales, operations and the web." className="mt-5 max-w-3xl">
+          Systems we build
         </Heading>
         <div className="mt-14">
           <ServiceGrid />
@@ -234,7 +238,7 @@ export default function HomePage() {
             {microsoft.map((m, i) => (
               <li
                 key={m}
-                className={`flex items-center gap-4 rounded-full border border-line bg-surface py-3 pl-3 pr-6 ${i === 0 ? 'sm:col-span-2' : ''}`}
+                className={`lift flex items-center gap-4 rounded-full border border-line bg-surface py-3 pl-3 pr-6 ${i === 0 ? 'sm:col-span-2' : ''}`}
               >
                 <span className="grid h-11 w-11 place-items-center rounded-full bg-raised text-[12px] font-medium text-accent-soft">
                   {String(i + 1).padStart(2, '0')}
@@ -251,8 +255,8 @@ export default function HomePage() {
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <Eyebrow>Questions</Eyebrow>
-            <Heading size="md" emphasis="before you call." className="mt-5">
-              Direct answers
+            <Heading size="md" emphasis="questions." className="mt-5">
+              Frequently asked
             </Heading>
           </div>
           <Faq />

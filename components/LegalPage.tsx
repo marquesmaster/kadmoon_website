@@ -3,7 +3,7 @@ import { Container, Eyebrow, Heading } from './ui';
 
 export function LegalPage({ title, updated, children }: { title: string; updated: string; children: ReactNode }) {
   return (
-    <Container className="max-w-3xl py-20 md:py-28">
+    <Container className="!max-w-3xl py-20 md:py-28">
       <Eyebrow>Legal</Eyebrow>
       <Heading as="h1" size="lg" className="mt-5">
         {title}

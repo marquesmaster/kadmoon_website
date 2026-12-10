@@ -7,14 +7,14 @@ import { Button, Container, Eyebrow, Heading, Lead } from '@/components/ui';
 export const metadata: Metadata = {
   title: 'Contact',
   description:
-    'Tell Kadmoon what you need built. Within one business day you get a scoped plan and a fixed quote, with no obligation.',
+    'Tell Kadmoon what you need built. Within one business day you get a scoped plan, with no obligation.',
   alternates: { canonical: `${siteConfig.url}/contact` },
 };
 
 const next = [
   'We read your brief and reply within one business day.',
   'A 30-minute call to understand the system and how your team works.',
-  'You receive a scoped plan and a fixed quote, with no obligation.',
+  'You receive a scoped plan, with no obligation.',
 ];
 
 export default function ContactPage() {
@@ -25,7 +25,7 @@ export default function ContactPage() {
       <Container className="relative grid gap-14 py-20 md:py-28 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
           <Eyebrow>Contact</Eyebrow>
-          <Heading as="h1" size="lg" emphasis="Get a fixed quote." className="mt-5">
+          <Heading as="h1" size="lg" emphasis="Get a scoped plan." className="mt-5">
             Tell us what you need built.
           </Heading>
           <Lead className="mt-7">

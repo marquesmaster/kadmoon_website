@@ -21,7 +21,7 @@ export function Section({
       id={id}
       className={`relative py-20 md:py-28 ${tone === 'surface' ? 'border-y border-line bg-surface' : ''} ${className}`}
     >
-      <Container>{children}</Container>
+      <Container className="reveal">{children}</Container>
     </section>
   );
 }
@@ -84,10 +84,10 @@ export function Button({
 }) {
   const external = /^https?:/.test(href);
   const base =
-    'inline-flex items-center justify-center gap-3 rounded-full font-medium transition-colors duration-200';
+    'btn inline-flex items-center justify-center gap-3 rounded-full font-medium';
   const sizes = { sm: 'px-5 py-2.5 text-[15px]', md: 'px-7 py-4 text-[17px]' };
   const variants = {
-    primary: 'bg-accent text-white shadow-[0_10px_40px_-10px_rgba(225,29,72,0.7)] hover:bg-accent-hover',
+    primary: 'btn-sheen bg-accent text-white shadow-[0_10px_40px_-10px_rgba(225,29,72,0.7)] hover:bg-accent-hover',
     ghost: 'border border-white/20 text-white hover:border-white/50 hover:bg-white/5',
   };
   const cls = `${base} ${sizes[size]} ${variants[variant]} ${className}`;
@@ -110,7 +110,7 @@ export function Button({
 
 export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`rounded-3xl border border-line bg-surface p-7 md:p-8 ${className}`}>{children}</div>
+    <div className={`lift rounded-3xl border border-line bg-surface p-7 md:p-8 ${className}`}>{children}</div>
   );
 }
 
@@ -119,7 +119,7 @@ export function Panel({ children, className = '' }: { children: ReactNode; class
   return (
     <div className={`relative overflow-hidden rounded-panel border border-line bg-surface ${className}`}>
       <div className="pointer-events-none absolute inset-0 bg-dots" aria-hidden />
-      <div className="pointer-events-none absolute inset-0 glow-bottom" aria-hidden />
+      <div className="glow-breathe pointer-events-none absolute inset-0 glow-bottom" aria-hidden />
       <div className="relative">{children}</div>
     </div>
   );

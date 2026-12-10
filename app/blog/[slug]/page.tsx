@@ -1,0 +1,149 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { categorySlug, getAllPosts, getPostBySlug, getRelatedPosts } from '@/lib/blog';
+import { hubsForCategory } from '@/lib/hubs';
+import { cta } from '@/lib/content';
+import { siteConfig } from '@/lib/site';
+import { Ld } from '@/components/JsonLd';
+import { PostCard } from '@/components/BlogExplorer';
+import { Button, Container, Heading, Lead, Section } from '@/components/ui';
+import { Faq } from '@/components/sections';
+
+export function generateStaticParams() {
+  return getAllPosts().map((p) => ({ slug: p.slug }));
+}
+
+export const dynamicParams = false;
+
+export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+  const post = getPostBySlug(params.slug);
+  if (!post) return {};
+  const url = `${siteConfig.url}/blog/${post.slug}`;
+  return {
+    title: post.title,
+    description: post.description,
+    keywords: [post.primaryKeyword, ...post.tags],
+    alternates: { canonical: url },
+    openGraph: {
+      title: post.title,
+      description: post.description,
+      url,
+      type: 'article',
+      publishedTime: post.date,
+      authors: [siteConfig.legalName],
+    },
+  };
+}
+
+export default function BlogPost({ params }: { params: { slug: string } }) {
+  const post = getPostBySlug(params.slug);
+  if (!post) notFound();
+  const related = getRelatedPosts(post.slug, 3);
+  const hubs = hubsForCategory(post.category);
+  const url = `${siteConfig.url}/blog/${post.slug}`;
+
+  return (
+    <>
+      <Ld
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: post.title,
+          description: post.description,
+          datePublished: post.date,
+          dateModified: post.date,
+          mainEntityOfPage: url,
+          author: { '@type': 'Organization', name: siteConfig.legalName, url: siteConfig.url },
+          publisher: { '@id': `${siteConfig.url}/#business` },
+        }}
+      />
+      {post.faqs.length ? (
+        <Ld
+          data={{
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: post.faqs.map((f) => ({
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: { '@type': 'Answer', text: f.a },
+            })),
+          }}
+        />
+      ) : null}
+
+      <section className="relative overflow-hidden border-b border-line">
+        <div className="pointer-events-none absolute inset-0 bg-dots opacity-60" aria-hidden />
+        <div className="pointer-events-none absolute inset-0 glow-hero" aria-hidden />
+        <Container className="relative !max-w-4xl py-16 md:py-24">
+          <nav aria-label="Breadcrumb" className="text-[14px] font-light text-dim">
+            <Link href="/blog" className="hover:text-white">Blog</Link>
+            <span className="mx-2">/</span>
+            <Link href={`/blog/category/${categorySlug(post.category)}`} className="text-accent-soft hover:text-white">
+              {post.category}
+            </Link>
+          </nav>
+          <Heading as="h1" size="lg" className="mt-6">
+            {post.title}
+          </Heading>
+          <Lead className="mt-6">{post.description}</Lead>
+          <p className="mt-6 text-[14px] font-light text-dim">{post.readingTime}</p>
+        </Container>
+      </section>
+
+      <Container className="!max-w-4xl py-14 md:py-20">
+        {post.takeaways.length ? (
+          <div className="rounded-3xl border border-line bg-surface p-7 md:p-9">
+            <h2 className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">Key takeaways</h2>
+            <ul className="mt-5 space-y-3">
+              {post.takeaways.map((t) => (
+                <li key={t} className="flex gap-3 text-[17px] font-light leading-relaxed text-white/90">
+                  <span className="mt-[11px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
+
+        <article className="prose-article mt-12" dangerouslySetInnerHTML={{ __html: post.html }} />
+
+        <div className="mt-14 rounded-3xl border border-line bg-surface p-7 md:p-9">
+          <h2 className="text-[12px] font-medium uppercase tracking-[0.14em] text-dim">Related pages</h2>
+          <ul className="mt-4 flex flex-wrap gap-2.5">
+            {hubs.map((h) => (
+              <li key={h.href}>
+                <Link href={h.href} className="inline-block rounded-full border border-white/20 px-4 py-2 text-[15px] text-white transition-colors hover:border-accent">
+                  {h.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-7">
+            <Button href={cta.href}>{cta.label}</Button>
+          </div>
+        </div>
+
+        {post.faqs.length ? (
+          <div className="mt-14">
+            <h2 className="text-3xl font-light tracking-tight text-white">Frequently asked questions</h2>
+            <div className="mt-6">
+              <Faq items={post.faqs} />
+            </div>
+          </div>
+        ) : null}
+      </Container>
+
+      {related.length ? (
+        <Section tone="surface">
+          <h2 className="text-3xl font-light tracking-tight text-white">Related articles</h2>
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            {related.map((p) => (
+              <PostCard key={p.slug} post={p} />
+            ))}
+          </div>
+        </Section>
+      ) : null}
+    </>
+  );
+}

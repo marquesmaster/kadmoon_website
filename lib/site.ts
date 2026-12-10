@@ -35,7 +35,7 @@ export const siteConfig = {
   titleTemplate: '%s | Kadmoon',
   // Kept to 120-160 chars, no em dashes (SEO + humanizer).
   description:
-    'A US custom-software company. Senior specialists ship complete CRM, ERP, operations and web systems in weeks, with advanced AI, fixed scope and fixed price.',
+    'A US custom-software company. Senior specialists ship complete CRM, ERP, operations and web systems in weeks, with advanced AI and a fixed scope. You own the code.',
   ogImageAlt: 'Kadmoon: custom software, built to run your business.',
   keywords: [
     'custom software development',

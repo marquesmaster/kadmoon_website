@@ -7,7 +7,7 @@ import { CtaBand, MethodSteps, PageHero, ServiceGrid } from '@/components/sectio
 export const metadata: Metadata = {
   title: 'Services',
   description:
-    'What Kadmoon builds: CRM, ERP, internal tools, project platforms, websites and web apps, and Microsoft 365 solutions. Fixed scope, fixed price, you own the code.',
+    'What Kadmoon builds: CRM, ERP, internal tools, project platforms, websites and web apps, and Microsoft 365 solutions. Fixed scope, delivered in up to two months, you own the code.',
   alternates: { canonical: `${siteConfig.url}/services` },
 };
 
@@ -17,8 +17,8 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="Services"
         title="What we build:"
-        emphasis="the systems your business runs on."
-        lead="Six lines of work, one way of delivering. Each build has a fixed scope and a fixed price, ships in up to two months, and is handed over with the code."
+        emphasis="six service lines, one delivery method."
+        lead="Each build has a fixed scope, ships in up to two months, and is handed over with the code."
       >
         <Button href={cta.href}>{cta.label}</Button>
         <Button href="/pricing" variant="ghost">
@@ -34,8 +34,8 @@ export default function ServicesPage() {
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div>
             <Eyebrow>How every build is delivered</Eyebrow>
-            <Heading size="lg" emphasis="four phases." className="mt-5">
-              One method,
+            <Heading size="lg" emphasis="in four phases." className="mt-5">
+              The delivery method
             </Heading>
           </div>
           <Lead>The same four phases apply to every service line, with a gate you sign off at each one.</Lead>

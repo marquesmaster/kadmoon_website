@@ -23,12 +23,12 @@ export function PageHero({
       <div className="pointer-events-none absolute inset-0 bg-dots opacity-60" aria-hidden />
       <div className="pointer-events-none absolute inset-0 glow-hero" aria-hidden />
       <Container className="relative py-20 md:py-28">
-        <Eyebrow>{eyebrow}</Eyebrow>
-        <Heading as="h1" size="lg" emphasis={emphasis} className="mt-5 max-w-4xl">
+        <div className="rise"><Eyebrow>{eyebrow}</Eyebrow></div>
+        <Heading as="h1" size="lg" emphasis={emphasis} className="rise rise-1 mt-5 max-w-4xl">
           {title}
         </Heading>
-        <Lead className="mt-7 max-w-2xl">{lead}</Lead>
-        {children ? <div className="mt-9 flex flex-wrap gap-4">{children}</div> : null}
+        <Lead className="rise rise-2 mt-7 max-w-2xl">{lead}</Lead>
+        {children ? <div className="rise rise-3 mt-9 flex flex-wrap gap-4">{children}</div> : null}
       </Container>
     </section>
   );
@@ -42,7 +42,7 @@ export function StatsBand() {
           key={s.label}
           className="border-line p-7 max-lg:border-b sm:max-lg:odd:border-r lg:border-r lg:last:border-r-0 md:p-8"
         >
-          <p className={`text-6xl font-extralight tracking-[-0.05em] ${i === 2 ? 'text-accent-soft' : 'text-white'}`}>
+          <p className={`origin-left text-6xl font-extralight transition-transform duration-300 hover:scale-105 tracking-[-0.05em] ${i === 2 ? 'text-accent-soft' : 'text-white'}`}>
             {s.value}
           </p>
           <p className="mt-4 text-[18px] text-white">{s.label}</p>
@@ -58,9 +58,9 @@ export function MethodSteps({ showGate = false }: { showGate?: boolean }) {
   return (
     <ol className="grid gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-0">
       {method.map((m, i) => (
-        <li key={m.n} className="relative lg:pr-8">
+        <li key={m.n} className="group relative lg:pr-8">
           <div className="flex items-center">
-            <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full border border-white/70 text-[17px] text-white">
+            <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full border border-white/70 text-[17px] text-white transition-colors duration-300 group-hover:border-accent group-hover:bg-accent">
               {m.n}
             </span>
             {i < method.length - 1 ? (
@@ -88,14 +88,14 @@ export function ServiceGrid() {
         <Link
           key={s.slug}
           href={`/services/${s.slug}`}
-          className="group flex min-h-[230px] flex-col justify-between rounded-3xl border border-line bg-surface p-7 transition-colors hover:border-accent/60 hover:bg-raised"
+          className="lift group flex min-h-[230px] flex-col justify-between rounded-3xl border border-line bg-surface p-7 hover:!border-accent/60 hover:bg-raised"
         >
           <div>
             <p className="text-[13px] text-dim">{String(i + 1).padStart(2, '0')}</p>
             <h3 className="mt-3 text-2xl font-normal tracking-tight text-white">{s.name}</h3>
             <p className="mt-2 text-[16px] font-light leading-snug text-muted">{s.short}</p>
           </div>
-          <span className="mt-6 grid h-11 w-11 place-items-center self-end rounded-full bg-white/10 text-white transition-colors group-hover:bg-accent">
+          <span className="mt-6 grid h-11 w-11 place-items-center self-end rounded-full bg-white/10 text-white transition-all duration-300 group-hover:-rotate-45 group-hover:bg-accent">
             <svg width="18" height="12" viewBox="0 0 22 12" fill="none" aria-hidden>
               <path d="M0 6h20M15 1l5 5-5 5" stroke="currentColor" strokeWidth="1.5" />
             </svg>
@@ -151,9 +151,9 @@ export function Faq({ items = defaultFaqs }: { items?: { q: string; a: string }[
 
 /** Closing call to action, used at the end of every page. */
 export function CtaBand({
-  title = 'Have a system that needs building?',
-  emphasis = 'Get a scoped plan and a fixed quote.',
-  body = 'Tell us what you need built. Within one business day you get a scoped plan and a fixed quote, with no obligation.',
+  title = 'Tell us what you need built.',
+  emphasis = 'You get a scoped plan in one business day.',
+  body = 'Book a 30-minute call or send a project brief. The scoped plan comes with no obligation.',
 }: {
   title?: string;
   emphasis?: string;

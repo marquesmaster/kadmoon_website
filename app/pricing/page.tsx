@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { alwaysIncluded, cta, faqs, packages } from '@/lib/content';
+import { alwaysIncluded, cta, packages, pricingFaqs } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/components/ui';
 import { CtaBand, Faq, PageHero } from '@/components/sections';
@@ -105,11 +105,11 @@ export default function PricingPage() {
             </Heading>
             <Lead className="mt-5">The price depends on how much we build, how many systems it integrates with, whether data is migrated, and how custom the design is.</Lead>
           </div>
-          <Faq items={faqs.filter((f) => !f.q.includes('Microsoft'))} />
+          <Faq items={pricingFaqs} />
         </div>
       </Section>
 
-      <CtaBand title="Get a fixed quote this week." />
+      <CtaBand title="Get a fixed quote this week." emphasis="Scoped in one business day." body="Tell us what you need built. Within one business day you get a scoped plan and a fixed quote, with no obligation." />
     </>
   );
 }

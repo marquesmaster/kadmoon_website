@@ -23,7 +23,7 @@ export function Header() {
                 <path d="M1 1l4 4 4-4" stroke="currentColor" strokeWidth="1.4" />
               </svg>
             </Link>
-            <div className="invisible absolute left-1/2 top-full w-[620px] -translate-x-1/2 opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+            <div className="invisible absolute left-0 top-full w-[620px] -translate-x-1/4 xl:left-1/2 xl:-translate-x-1/2 opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
               <div className="grid grid-cols-2 gap-1 rounded-3xl border border-line bg-raised p-3 shadow-2xl">
                 {nav.services.map((s) => (
                   <Link key={s.href} href={s.href} className="rounded-2xl p-4 transition-colors hover:bg-white/5">

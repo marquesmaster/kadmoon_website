@@ -7,14 +7,14 @@ import { CtaBand, PageHero } from '@/components/sections';
 export const metadata: Metadata = {
   title: 'Method',
   description:
-    'How Kadmoon ships custom software in up to two months: scope and fixed price in days, a design approved before build, AI-accelerated engineering reviewed by senior specialists, and launch in your environment.',
+    'How Kadmoon ships custom software in up to two months: scope agreed in days, a design approved before build, AI-accelerated engineering reviewed by senior specialists, and launch in your environment.',
   alternates: { canonical: `${siteConfig.url}/method` },
 };
 
 const principles = [
   {
-    title: 'Fixed scope, fixed price',
-    body: 'From $15,000 to $100,000. A clear build and a clear number, agreed before we start.',
+    title: 'Fixed scope',
+    body: 'A clear build, agreed in writing before we start. Changes outside it are decided by you.',
   },
   {
     title: 'A senior team with AI',
@@ -25,7 +25,7 @@ const principles = [
     body: 'AI does the heavy lifting on the proven base. A senior engineer reviews each step and is accountable for it.',
   },
   {
-    title: 'Yours to own',
+    title: 'Ownership',
     body: 'Up to two months from first call to live, in your environment, with the code and documentation handed over.',
   },
 ];
@@ -37,7 +37,7 @@ export default function MethodPage() {
         eyebrow="Method"
         title="From first call to launch"
         emphasis="in four phases, with a gate at each one."
-        lead="You know the scope, the price, and the date before we begin. At every gate you see the work and decide whether it moves forward."
+        lead="You know the scope and the date before we begin. At every gate you see the work and decide whether it moves forward."
       >
         <Button href={cta.href}>{cta.label}</Button>
       </PageHero>
