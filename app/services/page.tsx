@@ -18,7 +18,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="Services"
         title="What we build:"
-        emphasis="six service lines, one delivery method."
+        emphasis="business systems, on one delivery method."
         lead="Each build has a fixed scope, ships in up to two months, and is handed over with the code."
       >
         <Button href={cta.href}>{cta.label}</Button>

@@ -55,6 +55,15 @@ deployed via Docker on a Hostinger VPS.
   `siteConfig.bookingUrl` (the owner's Microsoft Bookings URL), not `/contact`.
   `/contact` is the secondary route.
 
+- **The method rests on ready systems** (owner's decision): Kadmoon already
+  has complete systems built (CRM and ERP; operations: work orders, field
+  service, logistics, orders, quotes; management and portals: projects,
+  approvals, client portal, dashboards). A project starts from the closest
+  one and the team builds what is specific to the client. `readySystems` in
+  `lib/content.ts` holds the owner-confirmed list; do not add to it without
+  the owner. The site presents this as the reason for the short schedule
+  only: never as a lower cost, and never as a smaller or reduced scope.
+
 ## Hard content rules
 
 - **Premium American brand, no delivery-location or cost talk.** Never put Brazil,

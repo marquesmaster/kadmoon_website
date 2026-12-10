@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { categorySlug, getAllPosts, getPostBySlug, getRelatedPosts } from '@/lib/blog';
 import { hubsForCategory } from '@/lib/hubs';
+import { ArticleToc } from '@/components/ArticleToc';
 import { cta } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { Ld } from '@/components/JsonLd';
@@ -41,6 +42,7 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
   if (!post) notFound();
   const related = getRelatedPosts(post.slug, 3);
   const hubs = hubsForCategory(post.category);
+  const tocItems = post.toc.filter((t) => t.level === 2).map(({ id, text }) => ({ id, text }));
   const url = `${siteConfig.url}/blog/${post.slug}`;
 
   return (
@@ -75,7 +77,7 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
       <section className="relative overflow-hidden border-b border-line">
         <div className="pointer-events-none absolute inset-0 bg-dots opacity-60" aria-hidden />
         <div className="pointer-events-none absolute inset-0 glow-hero" aria-hidden />
-        <Container className="relative !max-w-4xl py-16 md:py-24">
+        <Container className="relative py-16 md:py-24">
           <nav aria-label="Breadcrumb" className="text-[14px] font-light text-dim">
             <Link href="/blog" className="hover:text-white">Blog</Link>
             <span className="mx-2">/</span>
@@ -83,15 +85,16 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
               {post.category}
             </Link>
           </nav>
-          <Heading as="h1" size="lg" className="mt-6">
+          <Heading as="h1" size="lg" className="mt-6 max-w-4xl">
             {post.title}
           </Heading>
-          <Lead className="mt-6">{post.description}</Lead>
+          <Lead className="mt-6 max-w-3xl">{post.description}</Lead>
           <p className="mt-6 text-[14px] font-light text-dim">{post.readingTime}</p>
         </Container>
       </section>
 
-      <Container className="!max-w-4xl py-14 md:py-20">
+      <Container className="py-14 md:py-20 lg:grid lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-16">
+        <div className="min-w-0 max-w-[820px]">
         {post.takeaways.length ? (
           <div className="rounded-3xl border border-line bg-surface p-7 md:p-9">
             <h2 className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">Key takeaways</h2>
@@ -131,6 +134,23 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
               <Faq items={post.faqs} />
             </div>
           </div>
+        ) : null}
+        </div>
+
+        {tocItems.length > 2 ? (
+          <aside className="hidden lg:block">
+            <div className="sticky top-28 max-h-[calc(100vh-9rem)] overflow-y-auto pr-2">
+              <ArticleToc items={tocItems} />
+              <div className="mt-8 rounded-2xl border border-line bg-surface p-5">
+                <p className="text-[15px] font-light leading-snug text-white">Have a system like this to build?</p>
+                <div className="mt-4">
+                  <Button href={cta.href} size="sm">
+                    {cta.label}
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </aside>
         ) : null}
       </Container>
 

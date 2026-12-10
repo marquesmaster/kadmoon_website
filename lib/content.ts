@@ -4,6 +4,7 @@
  */
 import { siteConfig } from './site';
 import { services } from './services';
+import { solutions } from './solutions';
 
 /** Owner-provided line. Keep the wording. */
 export const since = 'Since 2018, delivering the best professional IT consulting and services.';
@@ -12,6 +13,8 @@ export const cta = { label: 'Book a 30-minute call', href: siteConfig.bookingUrl
 
 export const nav = {
   services: services.map((s) => ({ label: s.name, href: `/services/${s.slug}`, desc: s.short })),
+  solutions: solutions.filter((s) => s.group === 'solution').map((s) => ({ label: s.name, href: `/services/${s.slug}` })),
+  systems: solutions.filter((s) => s.group === 'system').map((s) => ({ label: s.name, href: `/services/${s.slug}` })),
   links: [
     { label: 'Method', href: '/method' },
     { label: 'Pricing', href: '/pricing' },
@@ -33,19 +36,19 @@ export const method = [
   {
     n: '01',
     name: 'Scope',
-    body: 'We map the system you need, and agree the full scope. You get a clear deliverable before anything is built.',
+    body: 'We map how your operation works and match it against our ready systems. You get the scope in writing: what comes from a ready system, what is built for you, and the delivery date.',
     gate: 'You approve the scope.',
   },
   {
     n: '02',
     name: 'Design',
-    body: 'We design the architecture and the interface around how your business works, starting from a proven base. You see the design before we build.',
+    body: 'We design the screens, flows and architecture around your process, on top of the ready system chosen in the scope. You see the complete design before the build starts.',
     gate: 'You approve the design.',
   },
   {
     n: '03',
     name: 'Build',
-    body: 'Senior specialists build the system. Advanced AI does the heavy lifting on the proven base and an engineer reviews every step. You see working software every week.',
+    body: 'The ready system is the starting point, so the team works on what is specific to you: your rules, integrations and data. Advanced AI does the heavy lifting and a senior engineer reviews every step. You see working software every week.',
     gate: 'You review a working version each week.',
   },
   {
@@ -54,6 +57,25 @@ export const method = [
     body: 'We launch in your environment, hand over the code and the documentation, and support you through go-live. You own the system end to end.',
     gate: 'You accept the system in production.',
   },
+];
+
+/**
+ * Systems Kadmoon already has built and uses as the base of a project
+ * (owner-confirmed groups). Do not add a system here without the owner.
+ */
+export const readySystems = [
+  { group: 'CRM and ERP', items: ['CRM: pipeline, accounts, proposals', 'ERP: finance, inventory, purchasing, invoicing'] },
+  { group: 'Operations', items: ['Work orders and field service', 'Logistics and dispatch', 'Orders and quotes'] },
+  { group: 'Management and portals', items: ['Projects, approvals and workflow', 'Client portal', 'Dashboards and reports'] },
+];
+
+/** What is done for each client on top of a ready system. */
+export const builtForYou = [
+  'Your processes, rules and approval paths',
+  'Screens and reports in your terms',
+  'Integrations with the systems you already run',
+  'Migration and validation of your data',
+  'Your visual identity and access profiles',
 ];
 
 export const packages = [
@@ -116,7 +138,7 @@ export const alwaysIncluded = [
 export const faqs = [
   {
     q: 'How fast can you deliver?',
-    a: 'Complete, production-grade systems in up to two months. We start from a proven base, roughly half already built, and tailor it to how your business works.',
+    a: 'Complete, production-grade systems in up to two months. We start from one of our ready systems, roughly half of the work already done, and tailor it to how your business works.',
   },
   {
     q: 'Do we own the code?',
@@ -124,7 +146,7 @@ export const faqs = [
   },
   {
     q: 'How does AI fit in without hurting quality?',
-    a: 'Advanced AI does the heavy lifting on the proven base, and a senior specialist with 10+ years in IT reviews every step and is accountable for it.',
+    a: 'Advanced AI does the heavy lifting on top of the ready system, and a senior specialist with 10+ years in IT reviews every step and is accountable for it.',
   },
   {
     q: 'What happens if we need something outside the agreed scope?',

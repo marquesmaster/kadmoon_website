@@ -6,10 +6,10 @@
  */
 import type { CSSProperties, ReactNode } from 'react';
 
-type Tone = 'red' | 'blue' | 'green' | 'amber' | 'gray' | 'violet';
-const fg: Record<Tone, string> = { red: '#FF5C7A', blue: '#8E9BFF', green: '#34D399', amber: '#FBBF24', gray: '#A7AEC6', violet: '#C4A1FF' };
-const solid: Record<Tone, string> = { red: '#E11D48', blue: '#6C7CFF', green: '#34D399', amber: '#FBBF24', gray: '#5B6384', violet: '#A678FF' };
-const tint = (t: Tone, a = 0.14): CSSProperties => ({ color: fg[t], backgroundColor: `${solid[t]}${Math.round(a * 255).toString(16).padStart(2, '0')}` });
+export type Tone = 'red' | 'blue' | 'green' | 'amber' | 'gray' | 'violet';
+export const fg: Record<Tone, string> = { red: '#FF5C7A', blue: '#8E9BFF', green: '#34D399', amber: '#FBBF24', gray: '#A7AEC6', violet: '#C4A1FF' };
+export const solid: Record<Tone, string> = { red: '#E11D48', blue: '#6C7CFF', green: '#34D399', amber: '#FBBF24', gray: '#5B6384', violet: '#A678FF' };
+export const tint = (t: Tone, a = 0.14): CSSProperties => ({ color: fg[t], backgroundColor: `${solid[t]}${Math.round(a * 255).toString(16).padStart(2, '0')}` });
 
 const icons: Record<string, string> = {
   grid: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',
@@ -49,7 +49,7 @@ const icons: Record<string, string> = {
   note: 'M5 4h14v12l-4 4H5zM15 20v-4h4M8 9h8M8 13h5',
 };
 
-function Ico({ n, s = 16, className = '', style }: { n: string; s?: number; className?: string; style?: CSSProperties }) {
+export function Ico({ n, s = 16, className = '', style }: { n: string; s?: number; className?: string; style?: CSSProperties }) {
   return (
     <svg viewBox="0 0 24 24" width={s} height={s} fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" className={`shrink-0 ${className}`} style={style} aria-hidden>
       <path d={icons[n]} />
@@ -57,7 +57,7 @@ function Ico({ n, s = 16, className = '', style }: { n: string; s?: number; clas
   );
 }
 
-function Av({ i, t = 'blue', s = 26 }: { i: string; t?: Tone; s?: number }) {
+export function Av({ i, t = 'blue', s = 26 }: { i: string; t?: Tone; s?: number }) {
   return (
     <span className="grid shrink-0 place-items-center rounded-full font-medium" style={{ ...tint(t, 0.28), color: '#fff', width: s, height: s, fontSize: s * 0.38 }}>
       {i}
@@ -65,7 +65,7 @@ function Av({ i, t = 'blue', s = 26 }: { i: string; t?: Tone; s?: number }) {
   );
 }
 
-function Tag({ children, t = 'gray', dot = false }: { children: ReactNode; t?: Tone; dot?: boolean }) {
+export function Tag({ children, t = 'gray', dot = false }: { children: ReactNode; t?: Tone; dot?: boolean }) {
   return (
     <span className="inline-flex h-[20px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-2 text-[11px] font-medium" style={tint(t)}>
       {dot && <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: solid[t] }} />}
@@ -74,7 +74,7 @@ function Tag({ children, t = 'gray', dot = false }: { children: ReactNode; t?: T
   );
 }
 
-function Meter({ p, t = 'red', h = 5, delay = 0 }: { p: number; t?: Tone; h?: number; delay?: number }) {
+export function Meter({ p, t = 'red', h = 5, delay = 0 }: { p: number; t?: Tone; h?: number; delay?: number }) {
   return (
     <span className="block w-full overflow-hidden rounded-full bg-white/[0.07]" style={{ height: h }}>
       <span className="sc-growx block h-full rounded-full" style={{ width: `${p * 100}%`, backgroundColor: solid[t], animationDelay: `${delay}ms` }} />
@@ -82,7 +82,7 @@ function Meter({ p, t = 'red', h = 5, delay = 0 }: { p: number; t?: Tone; h?: nu
   );
 }
 
-function Card({ title, right, children, className = '', pad = true }: { title?: ReactNode; right?: ReactNode; children: ReactNode; className?: string; pad?: boolean }) {
+export function Card({ title, right, children, className = '', pad = true }: { title?: ReactNode; right?: ReactNode; children: ReactNode; className?: string; pad?: boolean }) {
   return (
     <div className={`flex min-h-0 flex-col rounded-[14px] border border-line bg-raised ${className}`}>
       {title && (
@@ -96,7 +96,7 @@ function Card({ title, right, children, className = '', pad = true }: { title?: 
   );
 }
 
-function Kpi({ label, value, delta, t = 'green', sub, p, icon }: { label: string; value: string; delta?: string; t?: Tone; sub: string; p?: number; icon: string }) {
+export function Kpi({ label, value, delta, t = 'green', sub, p, icon }: { label: string; value: string; delta?: string; t?: Tone; sub: string; p?: number; icon: string }) {
   return (
     <div className="flex-1 rounded-[14px] border border-line bg-raised px-4 py-3.5">
       <div className="flex items-center justify-between text-[12.5px] text-muted">
@@ -113,7 +113,7 @@ function Kpi({ label, value, delta, t = 'green', sub, p, icon }: { label: string
   );
 }
 
-function Btn({ children, icon }: { children: ReactNode; icon?: string }) {
+export function Btn({ children, icon }: { children: ReactNode; icon?: string }) {
   return (
     <span className="inline-flex h-[30px] items-center gap-1.5 whitespace-nowrap rounded-[9px] border border-line bg-base/60 px-2.5 text-[12px] text-muted">
       {icon && <Ico n={icon} s={13} />}
@@ -122,7 +122,7 @@ function Btn({ children, icon }: { children: ReactNode; icon?: string }) {
   );
 }
 
-function Seg({ items, active = 0 }: { items: string[]; active?: number }) {
+export function Seg({ items, active = 0 }: { items: string[]; active?: number }) {
   return (
     <span className="inline-flex h-[30px] items-center rounded-[9px] border border-line bg-base/60 p-[3px] text-[12px]">
       {items.map((it, i) => (
@@ -132,14 +132,14 @@ function Seg({ items, active = 0 }: { items: string[]; active?: number }) {
   );
 }
 
-type NavItem = { l: string; i: string; b?: string; bt?: Tone; on?: boolean };
+export type NavItem = { l: string; i: string; b?: string; bt?: Tone; on?: boolean };
 type ShellProps = {
   app: string; org: string; crumb: string[]; search: string; action: string; alerts: number;
   nav: { title: string; items: NavItem[] }[];
   side: ReactNode; children: ReactNode;
 };
 
-function Shell({ app, org, crumb, search, action, alerts, nav, side, children }: ShellProps) {
+export function Shell({ app, org, crumb, search, action, alerts, nav, side, children }: ShellProps) {
   return (
     <div className="flex h-[900px] w-[1440px] select-none bg-surface text-[13px] leading-snug text-muted">
       <aside className="flex w-[236px] shrink-0 flex-col border-r border-line bg-base">
@@ -210,7 +210,7 @@ function Shell({ app, org, crumb, search, action, alerts, nav, side, children }:
   );
 }
 
-function Main({ title, sub, tools, children }: { title: string; sub: string; tools: ReactNode; children: ReactNode }) {
+export function Main({ title, sub, tools, children }: { title: string; sub: string; tools: ReactNode; children: ReactNode }) {
   return (
     <div className="flex min-w-0 flex-1 flex-col gap-3.5 p-5">
       <div className="flex items-end justify-between">
@@ -225,11 +225,11 @@ function Main({ title, sub, tools, children }: { title: string; sub: string; too
   );
 }
 
-function Rail({ children }: { children: ReactNode }) {
+export function Rail({ children }: { children: ReactNode }) {
   return <div className="flex w-[304px] shrink-0 flex-col gap-3.5 border-l border-line bg-base/40 p-4">{children}</div>;
 }
 
-function RailTitle({ children, right }: { children: ReactNode; right?: ReactNode }) {
+export function RailTitle({ children, right }: { children: ReactNode; right?: ReactNode }) {
   return (
     <div className="flex items-center justify-between">
       <span className="text-[13.5px] font-medium text-white">{children}</span>
@@ -238,7 +238,7 @@ function RailTitle({ children, right }: { children: ReactNode; right?: ReactNode
   );
 }
 
-function Feed({ items }: { items: [Tone, string, string, string, string][] }) {
+export function Feed({ items }: { items: [Tone, string, string, string, string][] }) {
   return (
     <div className="flex flex-col">
       {items.map(([t, who, when, text, meta], i) => (
@@ -261,7 +261,7 @@ function Feed({ items }: { items: [Tone, string, string, string, string][] }) {
   );
 }
 
-function SidePlan({ label, value, p, note }: { label: string; value: string; p: number; note: string }) {
+export function SidePlan({ label, value, p, note }: { label: string; value: string; p: number; note: string }) {
   return (
     <div className="rounded-[12px] border border-line bg-raised/70 p-3">
       <div className="flex items-center justify-between text-[11.5px]">

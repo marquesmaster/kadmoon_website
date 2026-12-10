@@ -59,7 +59,7 @@ export default function AboutPage() {
               out late what was actually built.
             </Lead>
             <Lead>
-              At Kadmoon, a senior team starts from a proven base, uses advanced AI for the heavy
+              At Kadmoon, a senior team starts from a ready system, uses advanced AI for the heavy
               lifting, and reviews every step. You know the scope and the date
               before we begin.
             </Lead>
