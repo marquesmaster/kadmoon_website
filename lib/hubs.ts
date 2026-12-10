@@ -1,24 +1,28 @@
-// Internal-linking hubs. Maps each blog category to the most relevant service
-// pages so every article links out to them in a contextual "Related" block,
-// concentrating internal link equity on the pages we want to rank.
-// All routes here are valid Power BI / Microsoft-stack pages.
+// Internal-linking hubs. Maps each blog category to the most relevant pages so
+// every article links out to them in a contextual "Related" block,
+// concentrating internal link equity on the pages we want to rank. All routes
+// here are live custom-software pages.
 
 export type HubLink = { label: string; href: string };
 
-const POWER_BI: HubLink = { label: 'Power BI', href: '/services/power-bi' };
-const FABRIC: HubLink = { label: 'Microsoft Fabric', href: '/services/microsoft-fabric' };
-const FINANCE: HubLink = { label: 'Power BI for finance', href: '/power-bi-for-finance' };
-const SERVICES: HubLink = { label: 'All services', href: '/services' };
+const WHAT_WE_BUILD: HubLink = { label: 'What we build', href: '/services' };
+const PRICING: HubLink = { label: 'Pricing', href: '/pricing' };
+const PROCESS: HubLink = { label: 'How we work', href: '/process' };
+const CRM: HubLink = { label: 'Custom CRM', href: '/services/crm' };
+const ERP: HubLink = { label: 'Custom ERP', href: '/services/erp' };
+const TOOLS: HubLink = { label: 'Management & internal tools', href: '/services/management-tools' };
+const WEB: HubLink = { label: 'Websites & web apps', href: '/services/websites' };
 
-// Power Platform and Copilot are no longer standalone services or blog
-// categories (Copilot is covered inside Power BI). Categories not listed here
-// fall back to the Power BI / finance hub below.
+// Categories not listed here fall back to the general what-we-build hub below.
 const byCategory: Record<string, HubLink[]> = {
-  'Power BI': [POWER_BI, FINANCE, SERVICES],
-  'Data Engineering': [FABRIC, POWER_BI, SERVICES],
-  'Analytics': [POWER_BI, FINANCE, SERVICES],
+  'CRM': [CRM, WHAT_WE_BUILD, PRICING],
+  'ERP': [ERP, WHAT_WE_BUILD, PRICING],
+  'Internal Tools': [TOOLS, WHAT_WE_BUILD, PRICING],
+  'Websites': [WEB, WHAT_WE_BUILD, PRICING],
+  'AI in Development': [WHAT_WE_BUILD, PROCESS, PRICING],
+  'Custom Software': [WHAT_WE_BUILD, PRICING, PROCESS],
 };
 
 export function hubsForCategory(category: string): HubLink[] {
-  return byCategory[category] ?? [POWER_BI, FINANCE, SERVICES];
+  return byCategory[category] ?? [WHAT_WE_BUILD, PRICING, PROCESS];
 }

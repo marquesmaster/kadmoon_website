@@ -427,11 +427,9 @@ const nextConfig = {
       { source: '/pricing/:tier', destination: '/pricing', permanent: true },
       { source: '/docs', destination: '/services', permanent: true },
       { source: '/docs/:slug', destination: '/services', permanent: true },
-      // The Power BI blog is retired. Until the new software library exists,
-      // any blog article URL lands on the /blog index (temporary). Note: match
-      // the article and category sub-paths only, never /blog itself.
-      { source: '/blog/:slug', destination: '/blog', permanent: false },
-      { source: '/blog/category/:slug', destination: '/blog', permanent: false },
+      // The new software article library is live under /blog, so article and
+      // category URLs render as real pages. (The retired Power BI articles are
+      // gone; their old URLs now 404, which is correct after the rebrand.)
 
       // Old retired Power BI industry slugs -> new trade industries.
       // Retired foreign-trade industry pages -> the industries index (the new

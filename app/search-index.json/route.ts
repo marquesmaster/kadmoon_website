@@ -18,6 +18,11 @@ const pages: IndexItem[] = [
   { type: 'Pages', title: 'Work', href: '/cases', text: 'work representative builds crm erp operations platform internal tools customer portal web app', desc: 'Representative software builds' },
   { type: 'Pages', title: 'About', href: '/about', text: 'about us custom software company senior team ai specialists', desc: 'A senior US software team' },
   { type: 'Pages', title: 'Insights', href: '/blog', text: 'insights notes building software with ai', desc: 'Notes on building software' },
+  { type: 'Insights', title: 'Software on demand vs a software house', href: '/blog/software-on-demand-vs-software-house', text: 'software on demand vs software house fixed price custom software which model fits', desc: 'Which model fits your business' },
+  { type: 'Insights', title: 'Custom CRM development', href: '/blog/custom-crm-development', text: 'custom crm development off the shelf crm stops fitting sales pipeline', desc: 'When an off-the-shelf CRM stops fitting' },
+  { type: 'Insights', title: 'Custom ERP vs off-the-shelf', href: '/blog/custom-erp-vs-off-the-shelf', text: 'custom erp vs off the shelf operations finance inventory build your own', desc: 'When it is worth building your own' },
+  { type: 'Insights', title: 'Advanced AI in software delivery', href: '/blog/ai-in-custom-software-delivery', text: 'ai software development advanced ai speeds up delivery quality senior review', desc: 'Speed without lowering quality' },
+  { type: 'Insights', title: 'Fixed scope, fixed price software', href: '/blog/fixed-scope-fixed-price-software', text: 'fixed scope fixed price software development hourly billing risk scope', desc: 'How the model works' },
   { type: 'Pages', title: 'Contact', href: '/contact', text: 'contact book a 30-minute call quote project', desc: 'Book a 30-minute call' },
 ];
 
