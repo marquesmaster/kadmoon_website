@@ -114,7 +114,8 @@ export default function PricingPage() {
         </div>
         <p className="mt-6 text-[16px] font-light text-muted">
           Starting prices. Your exact fixed quote is set when we scope the build, before any work
-          starts. The largest builds go up to $100,000.
+          starts. The largest builds go up to $100,000. Fixed prices apply to new systems. Modernizing
+          a legacy system is scoped and priced after an assessment.
         </p>
       </Section>
 
