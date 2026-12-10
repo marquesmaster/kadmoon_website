@@ -1,33 +1,39 @@
 Kadmoon · pacote de logos
 =========================
 
-Marca: monograma "K" na mesma família do logo da Key4T, na paleta violeta da
-Kadmoon. Haste violeta sólida (#6D28D9), braço superior em gradiente
-(#A78BFA -> #7C3AED) e perna inferior em violeta profundo (#4C1D95).
+Marca: monograma "K" e a palavra KADMOON, iguais aos do site
+(components/Logo.tsx). Haste na cor do texto, braço superior em carmim claro
+(#FF5C7A) e perna inferior em carmim (#E11D48). Palavra em Outfit, peso 400,
+caixa alta, espaçamento de 0.14em.
 
-Cada versão vem em SVG (vetor) e PNG. Os SVG de lockup trazem a fonte
-Space Grotesk embutida, então o texto "Kadmoon" renderiza igual em qualquer
-lugar. Fundo transparente, exceto onde indicado.
+Cada versão vem em SVG (vetor) e PNG com fundo transparente. Os SVG com a
+palavra trazem a fonte Outfit embutida. Os avatares têm fundo próprio.
 
 Arquivos
 --------
-kadmoon-symbol            Só o "K", cor cheia. Favicon, app, selo.
-kadmoon-symbol-white      "K" branco, para fundo escuro.
-kadmoon-symbol-black      "K" preto, uma cor.
-kadmoon-avatar            "K" branco no bloco violeta. Avatar/app icon.
-kadmoon-avatar-dark       Avatar em bloco escuro.
-kadmoon-logo              Logo horizontal (K + Kadmoon + CUSTOM SOFTWARE).
-kadmoon-logo-dark         Horizontal para fundo escuro.
-kadmoon-logo-white        Horizontal em branco (uma cor).
-kadmoon-logo-vertical     Logo vertical.
-kadmoon-logo-vertical-white  Vertical em branco.
+kadmoon-symbol               Só o "K", colorido, haste escura. Fundo claro.
+kadmoon-symbol-dark          "K" colorido, haste branca. Fundo escuro.
+kadmoon-symbol-white         "K" branco, uma cor.
+kadmoon-symbol-black         "K" preto, uma cor.
+kadmoon-avatar               "K" branco no bloco carmim. Avatar, ícone de app.
+kadmoon-avatar-dark          "K" colorido no bloco escuro.
+kadmoon-logo                 Logo horizontal para fundo claro.
+kadmoon-logo-dark            Horizontal para fundo escuro (a versão do site).
+kadmoon-logo-white           Horizontal em branco, uma cor.
+kadmoon-logo-vertical        Logo vertical para fundo claro.
+kadmoon-logo-vertical-dark   Vertical para fundo escuro.
+kadmoon-logo-vertical-white  Vertical em branco, uma cor.
 
-previa.png                Mosaico com todas as versões.
+previa.png                   Mosaico com todas as versões.
 
 Cores da marca
 --------------
-Violeta (CTA)     #6D28D9
-Violeta claro     #8B5CF6 / #A78BFA
-Violeta profundo  #4C1D95
-Violeta escuro    #2E1065  (faixas escuras)
-Tinta             #141019
+Carmim (CTA)      #E11D48
+Carmim claro      #FF5C7A
+Fundo             #0A0E1D
+Superfície        #10152A
+Texto secundário  #A7AEC6
+Branco            #FFFFFF
+
+Os arquivos são gerados por internal/brand/build.mjs. Para alterar a marca,
+edite o script e rode: node internal/brand/build.mjs
