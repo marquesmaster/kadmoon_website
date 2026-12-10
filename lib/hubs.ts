@@ -70,6 +70,7 @@ const bySlugWord: [RegExp, HubLink][] = [
   [/contract-management|document-management/, { label: 'Contracts and documents', href: '/services/contract-and-document-management' }],
   [/invoic|expense-management|financial-reporting|billing|accounts-(payable|receivable)/, { label: 'Finance and billing', href: '/services/finance-software' }],
   [/estimating|quoting/, { label: 'Estimating and quoting', href: '/services/estimating-and-quoting' }],
+  [/mobile-app/, { label: 'Mobile app development', href: '/services/mobile-app-development' }],
   [/portal/, { label: 'Client portals', href: '/services/client-portals' }],
   [/integration/, { label: 'System integration', href: '/services/system-integration' }],
   [/workflow|automation/, { label: 'Workflow automation', href: '/services/workflow-automation' }],

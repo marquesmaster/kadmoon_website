@@ -914,10 +914,195 @@ function Inventory() {
   );
 }
 
+/* ----------------------------------------------------------- Mobile apps */
+
+function Phone({ label, note, children, lift = false }: { label: string; note: string; children: ReactNode; lift?: boolean }) {
+  return (
+    <div className={`sc-pop flex flex-col items-center ${lift ? '-mt-8' : ''}`}>
+      <div className="relative h-[664px] w-[326px] rounded-[46px] border border-white/15 bg-base p-[9px] shadow-[0_40px_90px_-30px_rgba(0,0,0,0.9)]">
+        <div className="relative flex h-full w-full flex-col overflow-hidden rounded-[38px] border border-line bg-surface text-[12.5px] leading-snug text-muted">
+          <div className="flex h-[40px] shrink-0 items-center justify-between px-6 text-[11.5px] font-medium text-white">
+            <span>9:41</span>
+            <span className="absolute left-1/2 top-[9px] h-[22px] w-[92px] -translate-x-1/2 rounded-full bg-base" />
+            <span className="flex items-center gap-1.5">
+              <span className="flex items-end gap-[2px]">{[5, 7, 9, 11].map((h) => <span key={h} className="w-[3px] rounded-[1px] bg-white" style={{ height: h }} />)}</span>
+              <span className="h-[10px] w-[20px] rounded-[3px] border border-white/60 p-[1px]"><span className="block h-full w-[72%] rounded-[1px] bg-white" /></span>
+            </span>
+          </div>
+          {children}
+          <span className="absolute bottom-[7px] left-1/2 h-[4px] w-[112px] -translate-x-1/2 rounded-full bg-white/30" />
+        </div>
+      </div>
+      <div className="mt-5 text-center">
+        <div className="text-[15px] font-medium text-white">{label}</div>
+        <div className="mt-0.5 text-[12.5px] text-dim">{note}</div>
+      </div>
+    </div>
+  );
+}
+
+function Tabs({ items, on }: { items: [string, string][]; on: number }) {
+  return (
+    <div className="flex h-[62px] shrink-0 items-start justify-around border-t border-line bg-base/70 px-3 pt-2.5">
+      {items.map(([l, i], k) => (
+        <span key={l} className={`flex flex-col items-center gap-1 text-[10px] ${k === on ? 'text-accent-soft' : 'text-dim'}`}>
+          <Ico n={i} s={17} />
+          {l}
+        </span>
+      ))}
+    </div>
+  );
+}
+
+function MobileApps() {
+  const jobs: [string, string, string, string, Tone][] = [
+    ['8:30 AM', 'Rooftop unit, no cooling', 'Harlow Home Goods · 4.2 mi', 'In progress', 'blue'],
+    ['11:00 AM', 'Quarterly maintenance', 'Calder & Finch Retail · 7.8 mi', 'Next', 'amber'],
+    ['1:30 PM', 'Thermostat replacement', 'Brightwell Logistics · 3.1 mi', 'Scheduled', 'gray'],
+    ['3:45 PM', 'Leak inspection', 'Stonefield Properties · 9.4 mi', 'Scheduled', 'gray'],
+  ];
+  const steps: [string, string, boolean][] = [
+    ['Order confirmed', 'Aug 12, 9:14 AM', true],
+    ['Packed at Austin warehouse', 'Aug 12, 3:40 PM', true],
+    ['Out for delivery', 'Today, 8:05 AM', true],
+    ['Delivered', 'Expected by 2:30 PM', false],
+  ];
+  const approvals: [string, string, string, string, Tone][] = [
+    ['Purchase order PO-2291', 'Northgate Paper Supply', '$18,420', 'MB', 'blue'],
+    ['Time off, Aug 25 to 29', 'Daniel Ortiz · Field Eng.', '5 days', 'DO', 'violet'],
+    ['Expense report, July', 'Ana Ribeiro · Sales', '$1,284', 'AR', 'amber'],
+  ];
+  return (
+    <div className="relative flex h-[900px] w-[1440px] select-none items-center justify-center gap-[72px] overflow-hidden bg-surface">
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-[radial-gradient(60%_100%_at_50%_0%,rgba(225,29,72,0.16),transparent)]" aria-hidden />
+
+      <Phone label="Field technician app" note="Jobs, checklists and photos, with offline use">
+        <div className="flex items-center justify-between px-5 pb-3 pt-2">
+          <span>
+            <span className="block text-[11.5px] text-dim">Thursday, Aug 14</span>
+            <span className="block text-[19px] font-medium tracking-tight text-white">Today&apos;s jobs</span>
+          </span>
+          <Av i="TK" t="amber" s={34} />
+        </div>
+        <div className="mx-5 flex gap-2">
+          {([['4', 'Jobs'], ['1', 'Done'], ['24.5 mi', 'Route']] as [string, string][]).map(([v, l]) => (
+            <span key={l} className="flex-1 rounded-[12px] border border-line bg-raised px-3 py-2">
+              <span className="block text-[15px] font-medium text-white">{v}</span>
+              <span className="block text-[10.5px] text-dim">{l}</span>
+            </span>
+          ))}
+        </div>
+        <div className="mt-3 flex-1 space-y-2 px-5">
+          {jobs.map(([time, title, where, st, t], i) => (
+            <div key={title} className={`sc-pop rounded-[14px] border p-3 ${i === 0 ? 'border-accent/50 bg-accent/[0.08]' : 'border-line bg-raised'}`} style={{ animationDelay: `${i * 70}ms` }}>
+              <div className="flex items-center justify-between">
+                <span className="text-[11px] text-dim">{time}</span>
+                <Tag t={t} dot>{st}</Tag>
+              </div>
+              <div className="mt-1 text-[13.5px] font-medium text-white">{title}</div>
+              <div className="mt-0.5 flex items-center gap-1 text-[11.5px] text-dim"><Ico n="pin" s={12} />{where}</div>
+              {i === 0 && (
+                <div className="mt-2.5 flex gap-2">
+                  <span className="inline-flex h-[32px] flex-1 items-center justify-center rounded-[10px] bg-accent text-[12px] font-medium text-white">Open checklist</span>
+                  <span className="inline-flex h-[32px] items-center justify-center rounded-[10px] border border-line px-3 text-[12px] text-white">Navigate</span>
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+        <Tabs on={0} items={[['Jobs', 'checkSq'], ['Route', 'route'], ['Parts', 'box'], ['Profile', 'users']]} />
+      </Phone>
+
+      <Phone lift label="Customer app" note="Orders, tracking, invoices and support">
+        <div className="px-5 pb-3 pt-2">
+          <span className="block text-[11.5px] text-dim">Order SO-48231</span>
+          <span className="block text-[19px] font-medium tracking-tight text-white">Arriving today</span>
+        </div>
+        <div className="relative mx-5 h-[150px] overflow-hidden rounded-[16px] border border-line bg-base">
+          <svg viewBox="0 0 280 150" className="absolute inset-0 h-full w-full" aria-hidden>
+            {[30, 70, 110].map((y) => <path key={y} d={`M0 ${y}H280`} stroke="rgba(255,255,255,0.06)" />)}
+            {[50, 120, 190, 250].map((x) => <path key={x} d={`M${x} 0V150`} stroke="rgba(255,255,255,0.06)" />)}
+            <path d="M28 120C70 118 76 70 120 70s60 -36 132 -42" fill="none" stroke="#6C7CFF" strokeWidth="3" strokeLinecap="round" pathLength={1} className="sc-draw" />
+            <circle cx="28" cy="120" r="5" fill="#5B6384" />
+            <circle cx="252" cy="28" r="6" fill="#E11D48" />
+            <circle cx="252" cy="28" r="6" fill="none" stroke="#E11D48" className="sc-ping" />
+            <circle cx="150" cy="58" r="7" fill="#fff" />
+          </svg>
+          <span className="absolute bottom-2 left-2 rounded-full bg-raised px-2.5 py-1 text-[11px] text-white">3 stops away · 2:10 PM to 2:30 PM</span>
+        </div>
+        <div className="mx-5 mt-3 flex-1 rounded-[16px] border border-line bg-raised p-3.5">
+          {steps.map(([l, when, done], i) => (
+            <div key={l} className="flex gap-3">
+              <span className="flex flex-col items-center">
+                <span className={`grid h-[18px] w-[18px] place-items-center rounded-full ${done ? 'bg-accent text-white' : 'border border-line text-dim'}`}>{done && <Ico n="check" s={11} />}</span>
+                {i < steps.length - 1 && <span className={`w-px flex-1 ${done ? 'bg-accent/60' : 'bg-line'}`} />}
+              </span>
+              <span className="pb-3.5">
+                <span className={`block text-[13px] font-medium leading-[18px] ${done ? 'text-white' : 'text-muted'}`}>{l}</span>
+                <span className="block text-[11px] text-dim">{when}</span>
+              </span>
+            </div>
+          ))}
+          <div className="flex items-center justify-between border-t border-line pt-3 text-[12px]">
+            <span>4 items · Invoice INV-2304</span>
+            <span className="font-medium tabular-nums text-white">$1,286.40</span>
+          </div>
+          <span className="mt-3 flex h-[36px] items-center justify-center rounded-[11px] border border-line text-[12.5px] font-medium text-white">Message support</span>
+        </div>
+        <div className="h-3 shrink-0" />
+        <Tabs on={1} items={[['Home', 'grid'], ['Orders', 'box'], ['Invoices', 'file'], ['Account', 'users']]} />
+      </Phone>
+
+      <Phone label="Manager app" note="Approvals and daily numbers from the main system">
+        <div className="flex items-center justify-between px-5 pb-3 pt-2">
+          <span>
+            <span className="block text-[11.5px] text-dim">Redwood Packaging Co.</span>
+            <span className="block text-[19px] font-medium tracking-tight text-white">Approvals</span>
+          </span>
+          <span className="relative grid h-[34px] w-[34px] place-items-center rounded-full border border-line text-muted">
+            <Ico n="bell" s={15} />
+            <span className="absolute -right-1 -top-1 grid h-[16px] min-w-[16px] place-items-center rounded-full bg-accent px-1 text-[9.5px] font-medium text-white">3</span>
+          </span>
+        </div>
+        <div className="mx-5 rounded-[16px] border border-line bg-raised p-3.5">
+          <div className="flex items-center justify-between text-[11.5px]"><span>Orders shipped today</span><Tag t="green">+8%</Tag></div>
+          <div className="mt-1 text-[24px] font-medium tracking-tight text-white">412</div>
+          <div className="mt-2.5 flex h-[46px] items-end gap-[7px]">
+            {[0.42, 0.58, 0.5, 0.72, 0.64, 0.86, 0.78].map((h, i) => (
+              <span key={i} className="sc-grow flex-1 rounded-t-[4px]" style={{ height: `${h * 100}%`, backgroundColor: i === 5 ? solid.red : solid.blue, opacity: i === 5 ? 1 : 0.55, animationDelay: `${i * 50}ms` }} />
+            ))}
+          </div>
+        </div>
+        <div className="mt-3 flex-1 space-y-2 px-5">
+          {approvals.map(([title, who, amount, ini, t], i) => (
+            <div key={title} className="sc-pop rounded-[14px] border border-line bg-raised p-3" style={{ animationDelay: `${i * 70}ms` }}>
+              <div className="flex items-center gap-2.5">
+                <Av i={ini} t={t} s={30} />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-[13px] font-medium text-white">{title}</span>
+                  <span className="block truncate text-[11px] text-dim">{who}</span>
+                </span>
+                <span className="text-[12.5px] font-medium tabular-nums text-white">{amount}</span>
+              </div>
+              <div className="mt-2.5 flex gap-2">
+                <span className="inline-flex h-[30px] flex-1 items-center justify-center rounded-[10px] bg-accent text-[12px] font-medium text-white">Approve</span>
+                <span className="inline-flex h-[30px] flex-1 items-center justify-center rounded-[10px] border border-line text-[12px] text-white">Decline</span>
+              </div>
+            </div>
+          ))}
+        </div>
+        <Tabs on={1} items={[['Today', 'chart'], ['Approvals', 'checkSq'], ['Alerts', 'bell'], ['Team', 'users']]} />
+      </Phone>
+    </div>
+  );
+}
+
+
 export const screens = [
   { key: 'crm', label: 'CRM', line: 'Pipeline, accounts and follow-ups in one screen.', href: '/services/crm', Screen: Crm },
   { key: 'erp', label: 'ERP', line: 'Revenue, receivables, payables and invoices in one system.', href: '/services/erp', Screen: Erp },
   { key: 'management', label: 'Management', line: 'Requests, approvals and team workload in one dashboard.', href: '/services/internal-tools', Screen: Management },
+  { key: 'mobile', label: 'Mobile apps', line: 'Apps for field teams, customers and managers, on the same data as the main system.', href: '/services/mobile-app-development', Screen: MobileApps },
   { key: 'logistics', label: 'Logistics', line: 'Every shipment on the map, with status and arrival time.', href: '/services/erp', Screen: Logistics },
   { key: 'projects', label: 'Projects', line: 'Tasks, owners and progress on one delivery timeline.', href: '/services/project-platforms', Screen: Projects },
   { key: 'inventory', label: 'Inventory', line: 'Stock by warehouse, with levels and reorder status.', href: '/services/erp', Screen: Inventory },
