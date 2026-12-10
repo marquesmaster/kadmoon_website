@@ -5,7 +5,7 @@ test.describe('pages load', () => {
     ['/', 'Custom software'],
     ['/platform', 'Power BI'],
     ['/pricing', 'Fixed scope'],
-    ['/services', 'Power BI'],
+    ['/services', 'What we build'],
     ['/services/power-bi', 'Power BI'],
     ['/services/microsoft-fabric', 'Fabric'],
     ['/power-bi-for-finance', 'finance and operations'],
