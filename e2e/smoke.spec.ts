@@ -127,6 +127,11 @@ test('blog index shows the most searched topics', async ({ page }) => {
   await expect(page.getByTestId('blog-featured').locator('a')).toHaveCount(6);
 });
 
+test('service page links to related articles', async ({ page }) => {
+  await page.goto('/services/erp');
+  await expect(page.getByTestId('service-articles').locator('a')).toHaveCount(3);
+});
+
 test('overview PDF is served', async ({ request }) => {
   const res = await request.get('/kadmoon-overview.pdf');
   expect(res.status()).toBe(200);

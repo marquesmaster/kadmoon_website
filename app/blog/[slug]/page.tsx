@@ -60,6 +60,22 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
           publisher: { '@id': `${siteConfig.url}/#business` },
         }}
       />
+      <Ld
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Blog', item: `${siteConfig.url}/blog` },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: post.category,
+              item: `${siteConfig.url}/blog/category/${categorySlug(post.category)}`,
+            },
+            { '@type': 'ListItem', position: 3, name: post.title, item: `${siteConfig.url}/blog/${post.slug}` },
+          ],
+        }}
+      />
       {post.faqs.length ? (
         <Ld
           data={{

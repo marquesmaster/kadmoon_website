@@ -40,6 +40,18 @@ export const featuredSlugs = [
   'computerized-maintenance-management-software',
 ];
 
+/** One-sentence description of each blog category, shown on its page. */
+export const categoryIntro: Record<string, string> = {
+  CRM: 'How to choose, structure and build a CRM: pipelines, integrations, industry cases and the decision between a product and a system of your own.',
+  ERP: 'Finance, inventory, purchasing and operations in one system: how ERP products are organized, what an implementation involves and when to build.',
+  'Internal Tools': 'Software a company builds for its own staff: approvals, documents, maintenance, estimating and the tools that replace spreadsheets.',
+  Websites: 'Websites and web applications that a business depends on: design, performance, security and what to ask a development company.',
+  'Project Platforms': 'Project, scheduling and field work software: what each type handles, how to evaluate it and where a platform of your own fits.',
+  Microsoft: 'SharePoint, Power Apps, Power Automate and Microsoft 365 explained in practical terms, with the limits of each and when custom code is the better choice.',
+  'AI in Development': 'What AI does in business software today: assistants, agents, automation and AI-assisted development, with the controls each one needs.',
+  'Custom Software': 'How custom software projects work: scope, cost drivers, integrations, modernization and how to choose a development company.',
+};
+
 export function hubsForCategory(category: string): HubLink[] {
   return byCategory[category] ?? [SERVICES, PRICING, METHOD];
 }
