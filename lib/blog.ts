@@ -39,150 +39,7 @@ marked.setOptions({ gfm: true, breaks: false });
  * per target per post, only in body text (never in headings, code, or existing
  * links), never pointing a post at itself, and only when the target exists.
  */
-const PILLAR_LINKS: { phrase: string; slug: string }[] = [
-  // ERP + FP&A cluster (anchor: power-bi-for-your-erp). Longer phrases win
-  // first; the generic ERP names catch mentions in the wider finance posts.
-  { phrase: 'power bi for your erp', slug: 'power-bi-for-your-erp' },
-  { phrase: 'power bi for netsuite', slug: 'power-bi-for-netsuite' },
-  { phrase: 'power bi for business central', slug: 'power-bi-for-business-central' },
-  { phrase: 'power bi for sage intacct', slug: 'power-bi-for-sage-intacct' },
-  { phrase: 'power bi for quickbooks', slug: 'power-bi-for-quickbooks' },
-  { phrase: 'power bi for dynamics 365', slug: 'power-bi-for-dynamics-365-finance' },
-  { phrase: 'dynamics 365 finance', slug: 'power-bi-for-dynamics-365-finance' },
-  { phrase: 'finance & operations', slug: 'power-bi-for-dynamics-365-finance' },
-  { phrase: 'business central', slug: 'power-bi-for-business-central' },
-  { phrase: 'sage intacct', slug: 'power-bi-for-sage-intacct' },
-  { phrase: 'power bi governance', slug: 'power-bi-governance-rls-workspaces' },
-  { phrase: 'netsuite', slug: 'power-bi-for-netsuite' },
-  { phrase: 'quickbooks', slug: 'power-bi-for-quickbooks' },
-  { phrase: 'fp&a software', slug: 'fpa-and-consolidation-software-vs-power-bi' },
-  { phrase: 'fp&a dashboard', slug: 'fpa-dashboards-in-power-bi' },
-  { phrase: 'fp&a', slug: 'fpa-dashboards-in-power-bi' },
-  // Finance cluster (pillar: /power-bi-for-finance). Common finance phrases
-  // link to the deep-dive post for each.
-  { phrase: 'budget versus actual', slug: 'budget-vs-actual-reporting-in-power-bi' },
-  { phrase: 'budget vs actual', slug: 'budget-vs-actual-reporting-in-power-bi' },
-  { phrase: 'board pack', slug: 'the-board-pack-in-power-bi' },
-  { phrase: 'month-end reporting', slug: 'automating-month-end-reporting-with-power-bi' },
-  { phrase: 'month-end close', slug: 'automating-month-end-reporting-with-power-bi' },
-  { phrase: 'ar aging', slug: 'cash-flow-and-ar-aging-in-power-bi' },
-  { phrase: 'executive dashboard', slug: 'the-executive-dashboard-leadership-actually-needs' },
-  { phrase: 'operations dashboard', slug: 'the-operations-dashboard-a-coo-opens-daily' },
-  { phrase: 'on-premises data gateway', slug: 'power-bi-on-premises-data-gateway-explained' },
-  { phrase: 'import vs directquery', slug: 'import-vs-directquery-how-power-bi-connects-to-your-data' },
-  { phrase: 'row-level security', slug: 'power-bi-row-level-security-explained' },
-  { phrase: 'deployment pipelines', slug: 'power-bi-deployment-pipelines-explained' },
-  { phrase: 'deployment pipeline', slug: 'power-bi-deployment-pipelines-explained' },
-  { phrase: 'customer segmentation', slug: 'customer-segmentation-with-power-bi' },
-  { phrase: 'what-if parameters', slug: 'power-bi-what-if-parameters-explained' },
-  { phrase: 'incremental refresh', slug: 'power-bi-incremental-refresh-explained' },
-  { phrase: 'certified datasets', slug: 'power-bi-certified-and-promoted-datasets' },
-  { phrase: 'calculated columns', slug: 'power-bi-measures-vs-calculated-columns' },
-  { phrase: 'cohort analysis', slug: 'cohort-analysis-explained' },
-  { phrase: 'semantic models', slug: 'power-bi-semantic-models-explained' },
-  { phrase: 'semantic model', slug: 'power-bi-semantic-models-explained' },
-  { phrase: 'shared datasets', slug: 'power-bi-shared-datasets-one-model-many-reports' },
-  { phrase: 'shared dataset', slug: 'power-bi-shared-datasets-one-model-many-reports' },
-  { phrase: 'data gateway', slug: 'power-bi-on-premises-data-gateway-explained' },
-  { phrase: 'data lineage', slug: 'power-bi-data-lineage-explained' },
-  { phrase: 'star schema', slug: 'star-schema-why-your-data-model-shape-matters' },
-  { phrase: 'directquery', slug: 'import-vs-directquery-how-power-bi-connects-to-your-data' },
-  { phrase: 'date table', slug: 'power-bi-why-you-need-a-date-table' },
-  // Finance metric deep-dives (Wave 1 additions).
-  { phrase: 'variance analysis', slug: 'variance-analysis-in-power-bi' },
-  { phrase: 'days sales outstanding', slug: 'dso-days-sales-outstanding-in-power-bi' },
-  { phrase: 'dso', slug: 'dso-days-sales-outstanding-in-power-bi' },
-  { phrase: 'financial consolidation software', slug: 'fpa-and-consolidation-software-vs-power-bi' },
-  { phrase: 'consolidation software', slug: 'fpa-and-consolidation-software-vs-power-bi' },
-  // Microsoft Fabric pricing, licensing, capacity, and platform comparisons (Wave 1 additions).
-  { phrase: 'microsoft fabric vs databricks', slug: 'microsoft-fabric-vs-databricks' },
-  { phrase: 'fabric vs databricks', slug: 'microsoft-fabric-vs-databricks' },
-  { phrase: 'microsoft fabric vs snowflake', slug: 'microsoft-fabric-vs-snowflake' },
-  { phrase: 'fabric vs snowflake', slug: 'microsoft-fabric-vs-snowflake' },
-  { phrase: 'microsoft fabric pricing', slug: 'microsoft-fabric-pricing-explained' },
-  { phrase: 'microsoft fabric licensing', slug: 'microsoft-fabric-licensing-explained' },
-  { phrase: 'microsoft fabric license', slug: 'microsoft-fabric-licensing-explained' },
-  { phrase: 'microsoft fabric capacity', slug: 'microsoft-fabric-capacity-explained' },
-  // Finance concept library (Wave 2 additions): each links to its explainer.
-  { phrase: 'statement of cash flows', slug: 'statement-of-cash-flows-in-power-bi' },
-  { phrase: 'cash flow statement', slug: 'statement-of-cash-flows-in-power-bi' },
-  { phrase: 'cost of goods sold', slug: 'cost-of-goods-sold-cogs-in-power-bi' },
-  { phrase: 'capital expenditure', slug: 'capex-vs-opex-in-power-bi' },
-  { phrase: 'capex vs opex', slug: 'capex-vs-opex-in-power-bi' },
-  { phrase: 'working capital', slug: 'working-capital-in-power-bi' },
-  { phrase: 'net income', slug: 'net-income-in-power-bi' },
-  { phrase: 'ebitda', slug: 'ebitda-explained-and-in-power-bi' },
-  { phrase: 'cogs', slug: 'cost-of-goods-sold-cogs-in-power-bi' },
-  { phrase: 'capex', slug: 'capex-vs-opex-in-power-bi' },
-  // Finance concept library (Wave 2 batch 2 additions).
-  { phrase: 'contribution margin', slug: 'contribution-margin-in-power-bi' },
-  { phrase: 'operating margin', slug: 'operating-margin-in-power-bi' },
-  { phrase: 'revenue vs profit', slug: 'revenue-vs-profit-in-power-bi' },
-  { phrase: 'inventory turnover', slug: 'inventory-turnover-in-power-bi' },
-  { phrase: 'customer acquisition cost', slug: 'customer-acquisition-cost-cac-in-power-bi' },
-  { phrase: 'liquidity ratios', slug: 'liquidity-ratios-current-and-quick-in-power-bi' },
-  { phrase: 'current ratio', slug: 'liquidity-ratios-current-and-quick-in-power-bi' },
-  { phrase: 'quick ratio', slug: 'liquidity-ratios-current-and-quick-in-power-bi' },
-  // Finance concept library (Wave 2 batch 3 additions).
-  { phrase: 'return on equity', slug: 'return-on-equity-and-assets-in-power-bi' },
-  { phrase: 'return on assets', slug: 'return-on-equity-and-assets-in-power-bi' },
-  { phrase: 'deferred revenue', slug: 'deferred-revenue-in-power-bi' },
-  { phrase: 'break-even analysis', slug: 'break-even-analysis-in-power-bi' },
-  { phrase: 'break even analysis', slug: 'break-even-analysis-in-power-bi' },
-  { phrase: 'burn rate', slug: 'burn-rate-and-runway-in-power-bi' },
-  { phrase: 'runway', slug: 'burn-rate-and-runway-in-power-bi' },
-  // Cash conversion cycle trio and cost behavior (final finance batch).
-  { phrase: 'cash conversion cycle', slug: 'cash-conversion-cycle-in-power-bi' },
-  { phrase: 'days payable outstanding', slug: 'days-payable-outstanding-in-power-bi' },
-  { phrase: 'days inventory outstanding', slug: 'days-inventory-outstanding-in-power-bi' },
-  { phrase: 'fixed vs variable costs', slug: 'fixed-vs-variable-costs-in-power-bi' },
-  { phrase: 'fixed and variable costs', slug: 'fixed-vs-variable-costs-in-power-bi' },
-  { phrase: 'dpo', slug: 'days-payable-outstanding-in-power-bi' },
-  { phrase: 'dio', slug: 'days-inventory-outstanding-in-power-bi' },
-  // SaaS metric cluster (vertical: subscription finance).
-  { phrase: 'annual recurring revenue', slug: 'arr-annual-recurring-revenue-in-power-bi' },
-  { phrase: 'monthly recurring revenue', slug: 'mrr-monthly-recurring-revenue-in-power-bi' },
-  { phrase: 'net revenue retention', slug: 'net-revenue-retention-in-power-bi' },
-  { phrase: 'rule of 40', slug: 'rule-of-40-in-power-bi' },
-  { phrase: 'saas magic number', slug: 'saas-magic-number-in-power-bi' },
-  { phrase: 'saas metrics', slug: 'saas-metrics-dashboard-in-power-bi' },
-  { phrase: 'arr', slug: 'arr-annual-recurring-revenue-in-power-bi' },
-  { phrase: 'mrr', slug: 'mrr-monthly-recurring-revenue-in-power-bi' },
-  // Manufacturing metric cluster (vertical: operations).
-  { phrase: 'overall equipment effectiveness', slug: 'oee-overall-equipment-effectiveness-in-power-bi' },
-  { phrase: 'cost of goods manufactured', slug: 'cost-of-goods-manufactured-in-power-bi' },
-  { phrase: 'manufacturing kpis', slug: 'manufacturing-kpis-dashboard-in-power-bi' },
-  { phrase: 'oee', slug: 'oee-overall-equipment-effectiveness-in-power-bi' },
-  // Retail metric cluster (vertical: retail & ecommerce).
-  { phrase: 'sell-through rate', slug: 'sell-through-rate-in-power-bi' },
-  { phrase: 'sell through rate', slug: 'sell-through-rate-in-power-bi' },
-  { phrase: 'gmroi', slug: 'gmroi-in-power-bi' },
-  { phrase: 'retail kpis', slug: 'retail-kpis-dashboard-in-power-bi' },
-  { phrase: 'same-store sales', slug: 'retail-kpis-dashboard-in-power-bi' },
-  { phrase: 'same store sales', slug: 'retail-kpis-dashboard-in-power-bi' },
-  // Inventory/distribution, professional services, supply chain (verticals).
-  { phrase: 'fill rate', slug: 'fill-rate-in-power-bi' },
-  { phrase: 'utilization rate', slug: 'utilization-rate-in-power-bi' },
-  { phrase: 'realization rate', slug: 'utilization-rate-in-power-bi' },
-  { phrase: 'supply chain kpis', slug: 'supply-chain-kpis-in-power-bi' },
-  { phrase: 'procurement kpis', slug: 'supply-chain-kpis-in-power-bi' },
-  // Financial statements cluster (Track A, F1).
-  { phrase: 'three financial statements', slug: 'the-three-financial-statements-in-power-bi' },
-  { phrase: 'financial statement analysis', slug: 'financial-statement-analysis-in-power-bi' },
-  { phrase: 'pro forma financial statements', slug: 'pro-forma-financial-statements-in-power-bi' },
-  { phrase: 'financial modeling', slug: 'financial-modeling-in-power-bi' },
-  { phrase: 'income statement', slug: 'income-statement-in-power-bi' },
-  { phrase: 'balance sheet', slug: 'balance-sheet-in-power-bi' },
-  // Finance gaps and data concepts (Track A, F2).
-  { phrase: 'zero-based budgeting', slug: 'zero-based-budgeting-in-power-bi' },
-  { phrase: 'zero based budgeting', slug: 'zero-based-budgeting-in-power-bi' },
-  { phrase: 'capital budgeting', slug: 'capital-budgeting-in-power-bi' },
-  { phrase: 'revenue recognition', slug: 'revenue-recognition-in-power-bi' },
-  { phrase: 'treasury management', slug: 'treasury-management-in-power-bi' },
-  { phrase: 'data lake vs data warehouse', slug: 'data-lake-vs-data-warehouse' },
-  { phrase: 'data lake', slug: 'what-is-a-data-lake' },
-  { phrase: 'power bi for mac', slug: 'power-bi-for-mac' },
-];
+const PILLAR_LINKS: { phrase: string; slug: string }[] = [];
 
 const PILLARS = [...PILLAR_LINKS]
   .map((p) => ({ phrase: p.phrase.toLowerCase(), slug: p.slug }))
@@ -385,11 +242,11 @@ function normalizedTags(tags: string[]): Set<string> {
 /**
  * Pick the most topically related posts for internal linking.
  *
- * Relevance is scored, not just "same category by date". With ~180 posts split
- * across a couple of large categories, same-category ordering is effectively
+ * Relevance is scored, not just "same category by date". When many posts share
+ * a couple of large categories, same-category ordering is effectively
  * arbitrary. Instead we weight shared tags by inverse document frequency, so a
- * ubiquitous tag like "Power BI" (on nearly every post) counts for almost
- * nothing while a rare, specific tag ("retail", "DAX", "occupancy") dominates,
+ * ubiquitous tag like "custom software" (on nearly every post) counts for almost
+ * nothing while a rare, specific tag ("CRM", "migration", "pricing") dominates,
  * and we add shared title/keyword tokens plus a light same-category tiebreaker.
  * A genuinely related post therefore links to its real neighbours, which is
  * what concentrates internal link equity usefully. We still guarantee the block
