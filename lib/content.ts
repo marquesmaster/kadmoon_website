@@ -65,8 +65,9 @@ export const method = [
  */
 export const readySystems = [
   { group: 'CRM and ERP', items: ['CRM: pipeline, accounts, proposals', 'ERP: finance, inventory, purchasing, invoicing'] },
-  { group: 'Operations', items: ['Work orders and field service', 'Logistics and dispatch', 'Orders and quotes'] },
+  { group: 'Operations', items: ['Work orders and field service', 'Logistics and dispatch', 'Orders and quotes', 'Purchasing and supply', 'Assets and maintenance'] },
   { group: 'Management and portals', items: ['Projects, approvals and workflow', 'Client portal', 'Dashboards and reports'] },
+  { group: 'Back office', items: ['Finance', 'Operational HR', 'Contracts and documents', 'Service desk'] },
 ];
 
 /** What is done for each client on top of a ready system. */

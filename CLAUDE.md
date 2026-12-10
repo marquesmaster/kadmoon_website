@@ -57,8 +57,10 @@ deployed via Docker on a Hostinger VPS.
 
 - **The method rests on ready systems** (owner's decision): Kadmoon already
   has complete systems built (CRM and ERP; operations: work orders, field
-  service, logistics, orders, quotes; management and portals: projects,
-  approvals, client portal, dashboards). A project starts from the closest
+  service, logistics, orders, quotes, purchasing and supply, assets and
+  maintenance; management and portals: projects, approvals, client portal,
+  dashboards; back office: finance, operational HR, contracts and documents,
+  service desk). A project starts from the closest
   one and the team builds what is specific to the client. `readySystems` in
   `lib/content.ts` holds the owner-confirmed list; do not add to it without
   the owner. The site presents this as the reason for the short schedule

@@ -185,7 +185,7 @@ export function ReadySystems() {
     <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr]">
       <Card className="bg-base">
         <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">Ready systems</p>
-        <div className="mt-6 grid gap-8 sm:grid-cols-3">
+        <div className="mt-6 grid gap-8 sm:grid-cols-2">
           {readySystems.map((g) => (
             <div key={g.group}>
               <h3 className="text-xl font-normal text-white">{g.group}</h3>
