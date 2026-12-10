@@ -28,5 +28,8 @@ export const serviceScreens: Record<string, { Screen: ComponentType; caption: st
   'transportation-management': { Screen: core.logistics, caption: 'Shipments on the map, with status and arrival times.' },
   'order-management': { Screen: Orders, caption: 'Orders from every channel through allocation, picking and shipping.' },
   'work-order-management': { Screen: WorkOrders, caption: 'Maintenance work orders with assets, parts and preventive plans.' },
+  'service-desk': { Screen: core.management, caption: 'Requests in a shared queue, with owners, approvals and team workload.' },
+  'asset-management': { Screen: WorkOrders, caption: 'Asset health and history next to the maintenance work on each asset.' },
+  'finance-software': { Screen: core.erp, caption: 'Revenue, receivables, payables and invoices in one view.' },
   'estimating-and-quoting': { Screen: Quote, caption: 'A quote builder with line items, margin and approval.' },
 };

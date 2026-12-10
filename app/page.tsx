@@ -244,7 +244,7 @@ export default function HomePage() {
         <div className="mt-10 space-y-6" data-testid="home-solutions">
           {[
             { title: 'Solutions', links: nav.solutions },
-            { title: 'Systems for operations', links: nav.systems },
+            { title: 'Systems', links: nav.systems },
           ].map((g) => (
             <div key={g.title}>
               <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-dim">{g.title}</p>

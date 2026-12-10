@@ -103,7 +103,7 @@ deployed via Docker on a Hostinger VPS.
   `app/services/[slug]`.
 - `public/brand/`: logo pack (SVG and PNG) generated from the site logo by
   `node internal/brand/build.mjs`. Do not edit the files by hand.
-- `lib/solutions.ts`: twelve more service pages rendered by the same template
+- `lib/solutions.ts`: eighteen more service pages rendered by the same template
   (`group: 'solution'`: AI development, software modernization, SaaS and MVP,
   workflow automation, system integration, client portals; `group: 'system'`:
   field service, inventory, transportation, order, work order, estimating and

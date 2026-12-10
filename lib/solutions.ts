@@ -467,4 +467,232 @@ export const solutions: Service[] = [
     metaDescription:
       'Custom estimating software and quoting software built on your price lists, labor rates, and margin rules, with approvals and e-signature. Fixed scope, you own the code.',
   },
+  {
+    group: 'system',
+    slug: 'procurement-software',
+    name: 'Procurement and purchasing',
+    short: 'Requisitions, purchase orders, vendors and approvals',
+    headline: 'Procurement software',
+    emphasis: 'for requisitions, purchase orders and vendors.',
+    lead: 'Purchase requests, approvals, purchase orders, receiving, and vendor records in one system, matched to how your company buys.',
+    problem:
+      'Purchases start in email and spreadsheets, approvals depend on who is in the office, and nobody can say what has been committed until the invoice arrives. We build procurement software around your approval rules and your vendors, so every purchase has a request, an approver, an order, and a receipt that finance can match.',
+    includes: [
+      'Purchase requisitions with approval paths by amount, department, or category',
+      'Purchase orders generated from approved requests',
+      'Vendor register with documents, terms, and performance history',
+      'Receiving against the order, with partial deliveries',
+      'Three-way match of order, receipt, and invoice',
+      'Spend reports by vendor, category, and cost center',
+    ],
+    integrations:
+      'Your ERP and accounting system, inventory, vendor portals, email and chat notifications, and single sign-on.',
+    faqs: [
+      {
+        q: 'What is procurement software?',
+        a: 'Procurement software manages how a company buys goods and services: purchase requests, approvals, purchase orders, receiving, and the vendor records behind them. It gives finance a record of what was committed before the invoice arrives.',
+      },
+      {
+        q: 'What is the difference between procurement and purchasing?',
+        a: 'Purchasing is the transaction: issuing the order, receiving the goods, and paying the invoice. Procurement is the wider process around it, including vendor selection, negotiation, contracts, and approval policy.',
+      },
+      {
+        q: 'What is a three-way match?',
+        a: 'A three-way match compares the purchase order, the receiving record, and the vendor invoice before payment is released. If quantities or prices differ, the invoice is held for review.',
+      },
+    ],
+    metaTitle: 'Custom Procurement and Purchase Order Software',
+    metaDescription:
+      'Custom procurement software: requisitions, approvals, purchase orders, receiving, and vendor management in one system. Fixed scope, you own the code.',
+  },
+  {
+    group: 'system',
+    slug: 'service-desk',
+    name: 'Service desk',
+    short: 'Tickets, queues, service levels and a knowledge base',
+    headline: 'Service desk and help desk software',
+    emphasis: 'for IT, facilities and customer support.',
+    lead: 'Requests by email, form, or portal become tickets with an owner, a priority, and a deadline, for internal teams or for your customers.',
+    problem:
+      'Requests arrive by email, chat, and hallway conversation, and the same question is answered many times. Without a queue, nobody sees what is open, what is late, or which problems keep coming back. We build a service desk around your teams and your service levels, so every request is recorded, routed, and measured.',
+    includes: [
+      'Ticket intake by email, web form, and portal',
+      'Queues, categories, and routing rules by team',
+      'Priorities and service level targets with escalation',
+      'Knowledge base for agents and for the people asking',
+      'Asset and user records linked to each ticket',
+      'Reports on volume, response time, and recurring issues',
+    ],
+    integrations:
+      'Email, Microsoft Teams and chat tools, your user directory and single sign-on, asset records, and monitoring alerts.',
+    faqs: [
+      {
+        q: 'What is the difference between a help desk and a service desk?',
+        a: 'A help desk handles incoming issues and fixes them, usually one ticket at a time. A service desk covers that and also service requests, changes, and the catalog of what a team offers. In practice many companies use the two terms for the same tool.',
+      },
+      {
+        q: 'What is a ticketing system?',
+        a: 'A ticketing system turns each request into a record with a requester, an owner, a status, and a history. It lets a team work from a shared queue instead of personal inboxes.',
+      },
+      {
+        q: 'What is an SLA in a service desk?',
+        a: 'A service level agreement sets the time allowed to respond to and resolve a request, usually by priority. The service desk tracks each ticket against those targets and escalates the ones at risk.',
+      },
+    ],
+    metaTitle: 'Custom Service Desk and Help Desk Software',
+    metaDescription:
+      'Custom service desk software: ticket intake, queues, service levels, knowledge base, and reports for internal teams or customers. Fixed scope, you own the code.',
+  },
+  {
+    group: 'system',
+    slug: 'asset-management',
+    name: 'Asset management',
+    short: 'Asset register, assignments, lifecycle and audits',
+    headline: 'Asset management software',
+    emphasis: 'for equipment, IT and facilities.',
+    lead: 'One register of what the company owns, where it is, who holds it, and what it has cost, from purchase to disposal.',
+    problem:
+      'Assets live in separate spreadsheets for IT, facilities, and finance, and the lists never agree. Equipment goes missing, warranties expire unnoticed, and audits take weeks. We build asset management software around your asset types and locations, so each item has one record with its assignment, documents, and history.',
+    includes: [
+      'Asset register with categories, locations, and custom fields',
+      'Check-out, assignment, and transfer between people and sites',
+      'Barcode or QR labels and mobile scanning',
+      'Warranty, contract, and license dates with alerts',
+      'Maintenance history and cost by asset',
+      'Audit counts, depreciation data, and disposal records',
+    ],
+    integrations:
+      'Your ERP and accounting system, purchasing, work order and maintenance tools, device management, and single sign-on.',
+    faqs: [
+      {
+        q: 'What is asset management software?',
+        a: 'Asset management software keeps one record for each physical or digital asset a company owns: what it is, where it is, who holds it, its documents, and its cost over time. It replaces separate lists kept by different departments.',
+      },
+      {
+        q: 'What is the difference between asset management and inventory management?',
+        a: 'Inventory is what a company buys to sell or consume, counted in quantities. Assets are items the company keeps and uses, such as equipment, vehicles, and computers, each tracked individually through its life.',
+      },
+      {
+        q: 'What is enterprise asset management?',
+        a: 'Enterprise asset management, or EAM, covers the full life of physical assets across sites: acquisition, operation, maintenance, and disposal. It combines the asset register with maintenance planning and cost tracking.',
+      },
+    ],
+    metaTitle: 'Custom Asset Management Software',
+    metaDescription:
+      'Custom asset management software: asset register, assignments, barcode scanning, warranties, maintenance history, and audits. Fixed scope, you own the code.',
+  },
+  {
+    group: 'system',
+    slug: 'hr-software',
+    name: 'HR and workforce',
+    short: 'Employee records, time off, schedules and onboarding',
+    headline: 'HR software',
+    emphasis: 'for records, time off, schedules and onboarding.',
+    lead: 'Employee records, time off, shift schedules, onboarding, and documents in one system, with self-service for staff and approvals for managers.',
+    problem:
+      'Employee data sits in spreadsheets, time-off requests arrive by message, and schedules are rebuilt by hand every week. Managers approve without seeing the calendar, and HR re-enters the same data in several places. We build HR software around your policies and your locations, so routine requests are handled in the system and the records stay consistent.',
+    includes: [
+      'Employee records with documents, roles, and history',
+      'Time-off requests, balances, and approval by manager',
+      'Shift scheduling by location, role, and availability',
+      'Time and attendance records ready for payroll export',
+      'Onboarding and offboarding checklists with tasks by owner',
+      'Employee self-service portal and reports for HR',
+    ],
+    integrations:
+      'Your payroll provider, accounting system, time clocks, Microsoft 365 or Google Workspace directory, and single sign-on.',
+    faqs: [
+      {
+        q: 'What is an HRIS?',
+        a: 'HRIS stands for human resources information system. It is the system that holds employee records and the routine HR processes around them, such as time off, attendance, and onboarding.',
+      },
+      {
+        q: 'What is the difference between HRIS and payroll software?',
+        a: 'An HRIS holds employee data and HR processes. Payroll software calculates pay, taxes, and deductions. Many companies run both and connect them, so approved hours and time off flow from the HRIS into payroll.',
+      },
+      {
+        q: 'What does employee self-service mean?',
+        a: 'Employee self-service lets staff view their own records, request time off, see schedules, and update personal details without going through HR. Managers approve in the same system.',
+      },
+    ],
+    metaTitle: 'Custom HR Software for Records, Time Off and Scheduling',
+    metaDescription:
+      'Custom HR software: employee records, time off, shift scheduling, attendance, and onboarding, with self-service and approvals. Fixed scope, you own the code.',
+  },
+  {
+    group: 'system',
+    slug: 'contract-and-document-management',
+    name: 'Contracts and documents',
+    short: 'Repository, versions, approvals and renewal alerts',
+    headline: 'Contract and document management software',
+    emphasis: 'with versions, approvals and renewal dates.',
+    lead: 'Contracts and controlled documents in one repository, with templates, approval flows, signatures, and alerts before each renewal or expiry.',
+    problem:
+      'Contracts and documents are spread across shared drives and inboxes. Nobody is sure which version is final, renewals pass unnoticed, and finding a clause means opening files one by one. We build contract and document management around your document types and approval rules, so each file has an owner, a status, and its key dates.',
+    includes: [
+      'Central repository with metadata, search, and access by role',
+      'Version control with a full history of changes',
+      'Templates and clause libraries for standard contracts',
+      'Review and approval flows with electronic signature',
+      'Alerts for renewals, expirations, and obligations',
+      'Audit trail and retention rules by document type',
+    ],
+    integrations:
+      'Microsoft 365 and SharePoint, e-signature services, your CRM and ERP, email, and single sign-on.',
+    faqs: [
+      {
+        q: 'What is contract lifecycle management?',
+        a: 'Contract lifecycle management, or CLM, covers a contract from request and drafting through negotiation, approval, signature, and renewal or termination. CLM software keeps each stage, version, and date in one record.',
+      },
+      {
+        q: 'What is a document management system?',
+        a: 'A document management system stores documents with metadata, versions, permissions, and an audit trail. It lets a company control who can see and change each document and find it later by its content or attributes.',
+      },
+      {
+        q: 'What is the difference between contract management and document management?',
+        a: 'Document management controls files of any kind. Contract management adds what is specific to agreements: parties, values, obligations, key dates, approval, and signature. A contract system is usually built on a document repository.',
+      },
+    ],
+    metaTitle: 'Custom Contract and Document Management Software',
+    metaDescription:
+      'Custom contract and document management software: repository, versions, templates, approvals, signatures, and renewal alerts. Fixed scope, you own the code.',
+  },
+  {
+    group: 'system',
+    slug: 'finance-software',
+    name: 'Finance and billing',
+    short: 'Payables, receivables, invoicing and cash flow',
+    headline: 'Finance software',
+    emphasis: 'for payables, receivables and invoicing.',
+    lead: 'Invoices issued and received, approvals, collections, expenses, and cash flow in one system, connected to your accounting.',
+    problem:
+      'Invoices are typed by hand, approvals happen over email, and the cash position is a spreadsheet that is out of date by the time it is shared. The accounting package records what happened but does not run the process. We build finance software around your billing rules and approval limits, so the team works from one queue and the numbers come from the transactions.',
+    includes: [
+      'Customer invoicing with recurring and milestone billing',
+      'Accounts receivable with aging, reminders, and collections',
+      'Accounts payable with invoice capture and approval limits',
+      'Expense reports with receipts and policy checks',
+      'Cash flow forecast from open receivables and payables',
+      'Budgets by cost center with actual against plan',
+    ],
+    integrations:
+      'Your accounting system and ERP, banks and payment processors, CRM, procurement, and single sign-on.',
+    faqs: [
+      {
+        q: 'What is the difference between accounts payable and accounts receivable?',
+        a: 'Accounts payable is what a company owes its vendors. Accounts receivable is what customers owe the company. Software for each side tracks the invoices, due dates, approvals, and payments.',
+      },
+      {
+        q: 'What is AP automation?',
+        a: 'AP automation captures vendor invoices, routes them for approval according to rules, matches them to purchase orders, and schedules payment. It replaces manual entry and approval by email.',
+      },
+      {
+        q: 'Does custom finance software replace accounting software?',
+        a: 'Usually not. The accounting system remains the ledger of record. Custom finance software runs the processes around it, such as billing, approvals, and collections, and posts the results to accounting.',
+      },
+    ],
+    metaTitle: 'Custom Finance, Invoicing and Accounts Payable Software',
+    metaDescription:
+      'Custom finance software: invoicing, receivables, payables approvals, expenses, and cash flow, connected to your accounting. Fixed scope, you own the code.',
+  },
 ];
