@@ -129,7 +129,7 @@ export function JsonLd() {
   const softwareFaq = [
     { q: 'What does Kadmoon build?', a: 'Custom software on demand: CRM, ERP, management and internal tools, project and delivery platforms, and websites and web apps, each built from a proven base and tailored to how your business works.' },
     { q: 'How fast do you deliver?', a: 'Complete, production-grade systems in up to two months, built by a senior team with advanced AI as part of the daily work.' },
-    { q: 'How much does it cost?', a: 'Fixed scope and fixed price, from $20,000 to $100,000, agreed before we start.' },
+    { q: 'How much does it cost?', a: 'Fixed scope and fixed price, from $15,000 to $100,000, agreed before we start.' },
     { q: 'Do we own the code?', a: 'Yes. Everything is launched in your own environment, documented and handed over, with no lock-in.' },
   ];
   const faqPage = {

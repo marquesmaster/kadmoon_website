@@ -11,7 +11,7 @@ const proof = [
 
 const chips = [
   '2-month typical delivery',
-  '$20k–$100k, fixed scope',
+  '$15k–$100k, fixed scope',
   'AI-accelerated engineering',
   'You own the code',
 ];

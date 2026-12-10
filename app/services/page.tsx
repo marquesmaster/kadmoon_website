@@ -84,7 +84,7 @@ const faqs = [
   },
   {
     q: 'How much does it cost?',
-    a: 'Fixed scope and fixed price, from $20,000 to $100,000 depending on the system. You get a clear number and a clear deliverable before we start, with no open-ended billing.',
+    a: 'Fixed scope and fixed price, from $15,000 to $100,000 depending on the system. You get a clear number and a clear deliverable before we start, with no open-ended billing.',
   },
   {
     q: 'Do we own the code?',
@@ -172,7 +172,7 @@ export default function ServicesPage() {
                 One clear way to work.
               </h2>
               <p className="mt-4 text-[15px] leading-relaxed text-ink-2">
-                Fixed scope, fixed price, from $20,000 to $100,000, delivered in up
+                Fixed scope, fixed price, from $15,000 to $100,000, delivered in up
                 to two months. A senior team scopes it, ships it, and hands it over,
                 and you own the code.
               </p>
