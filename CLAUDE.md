@@ -135,7 +135,9 @@ a Network secret on the environment for host `api.dataforseo.com`; call it with
   class plus `components/Reveal.tsx`), card lift (`lift`), button lift and
   sheen (`btn`, `btn-sheen`), breathing glow. All of it is disabled under
   `prefers-reduced-motion`.
-- The home showcase (`components/Showcase.tsx`, `components/screens.tsx`) shows
+- The home hero (`components/HeroScreens.tsx`) and the home showcase
+  (`components/Showcase.tsx`, both on `components/ScreenDeck.tsx` and
+  `components/screens.tsx`) show
   example system screens (full application layouts built at 1440 x 900 and
   scaled to fit), one at a time in an application window.
   All names, companies and figures in them are fictional sample data: never a

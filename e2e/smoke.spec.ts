@@ -93,6 +93,11 @@ test('home showcase switches between system screens', async ({ page }) => {
   await expect(stage).toHaveAttribute('data-active', 'logistics');
 });
 
+test('home hero shows a system window', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByTestId('hero-screens')).toBeVisible();
+});
+
 test('overview PDF is served', async ({ request }) => {
   const res = await request.get('/kadmoon-overview.pdf');
   expect(res.status()).toBe(200);

@@ -1,7 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
+import { ScreenDeck, useRotation } from './ScreenDeck';
 import { screens } from './screens';
 
 const INTERVAL = 4200;
@@ -12,28 +13,8 @@ const INTERVAL = 4200;
  * Hover or focus pauses it.
  */
 export function Showcase() {
-  const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
-
-  useEffect(() => {
-    if (paused) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const id = window.setInterval(() => setActive((i) => (i + 1) % screens.length), INTERVAL);
-    return () => window.clearInterval(id);
-  }, [paused]);
-
-  // Screens are laid out at 1440 x 900 and scaled to the stage width.
-  const stage = useRef<HTMLDivElement>(null);
-  const [scale, setScale] = useState(0);
-  useEffect(() => {
-    const el = stage.current;
-    if (!el) return;
-    const fit = () => setScale(el.clientWidth / 1440);
-    fit();
-    const ro = new ResizeObserver(fit);
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
+  const [active, setActive] = useRotation(screens.length, INTERVAL, paused);
 
   const current = screens[active];
 
@@ -89,23 +70,7 @@ export function Showcase() {
       >
         <div className="glow-top pointer-events-none absolute -inset-x-10 -top-16 bottom-0" aria-hidden />
         <div className="relative overflow-hidden rounded-2xl sm:overflow-visible">
-          <div ref={stage} className="relative aspect-[1440/900] w-[190%] sm:w-full" aria-hidden>
-            {screens.map(({ key, Screen }, i) => (
-              <div
-                key={key}
-                className={`sc-screen absolute inset-0 overflow-hidden rounded-2xl border border-white/10 bg-surface shadow-[0_50px_140px_-30px_rgba(225,29,72,0.5)] ${
-                  i === active ? 'is-active' : ''
-                }`}
-              >
-                <div
-                  className="origin-top-left"
-                  style={{ width: 1440, height: 900, transform: `scale(${scale})`, visibility: scale ? 'visible' : 'hidden' }}
-                >
-                  <Screen />
-                </div>
-              </div>
-            ))}
-          </div>
+          <ScreenDeck active={active} className="w-[190%] sm:w-full" />
         </div>
       </div>
 
