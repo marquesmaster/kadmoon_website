@@ -147,6 +147,12 @@ test('footer links to the solution and system pages', async ({ page }) => {
   await expect(page.locator('footer a[href^="/services/"]')).toHaveCount(18);
 });
 
+test('home links to solutions, systems and articles', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByTestId('home-solutions').locator('a')).toHaveCount(12);
+  await expect(page.getByTestId('home-articles').locator('a')).toHaveCount(3);
+});
+
 test('overview PDF is served', async ({ request }) => {
   const res = await request.get('/kadmoon-overview.pdf');
   expect(res.status()).toBe(200);

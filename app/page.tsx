@@ -1,5 +1,8 @@
 import Link from 'next/link';
-import { cta, faqs, since } from '@/lib/content';
+import { cta, faqs, nav, since } from '@/lib/content';
+import { featuredSlugs } from '@/lib/hubs';
+import { getAllPostMeta } from '@/lib/blog';
+import { PostCard } from '@/components/BlogExplorer';
 import { Ld } from '@/components/JsonLd';
 import { Button, Card, Container, Eyebrow, Heading, Lead, Panel, Section } from '@/components/ui';
 import { HeroScreens } from '@/components/HeroScreens';
@@ -27,6 +30,8 @@ const pillars = [
 const microsoft = ['SharePoint', 'Power Apps', 'Power Automate', 'Microsoft 365', 'Microsoft Teams'];
 
 export default function HomePage() {
+  const posts = getAllPostMeta();
+  const featured = featuredSlugs.slice(0, 3).flatMap((slug) => posts.filter((p) => p.slug === slug));
   return (
     <>
       <Ld
@@ -236,6 +241,27 @@ export default function HomePage() {
         <div className="mt-14">
           <ServiceGrid />
         </div>
+        <div className="mt-10 space-y-6" data-testid="home-solutions">
+          {[
+            { title: 'Solutions', links: nav.solutions },
+            { title: 'Systems for operations', links: nav.systems },
+          ].map((g) => (
+            <div key={g.title}>
+              <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-dim">{g.title}</p>
+              <div className="mt-3 flex flex-wrap gap-2.5">
+                {g.links.map((l) => (
+                  <Link
+                    key={l.href}
+                    href={l.href}
+                    className="rounded-full border border-white/20 px-4 py-2 text-[15px] text-white transition-colors hover:border-accent-soft hover:text-accent-soft"
+                  >
+                    {l.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
         <Link href="/services" className="mt-10 inline-block text-[17px] text-accent-soft underline underline-offset-4">
           See every system and solution we build →
         </Link>
@@ -276,8 +302,27 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* FAQ */}
       <Section tone="surface">
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <Eyebrow>From the blog</Eyebrow>
+            <Heading size="md" emphasis="before choosing a system." className="mt-5">
+              Guides buyers read
+            </Heading>
+          </div>
+          <Link href="/blog" className="text-[17px] text-accent-soft underline underline-offset-4">
+            All articles →
+          </Link>
+        </div>
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" data-testid="home-articles">
+          {featured.map((p) => (
+            <PostCard key={p.slug} post={p} />
+          ))}
+        </div>
+      </Section>
+
+      {/* FAQ */}
+      <Section>
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <Eyebrow>Questions</Eyebrow>
