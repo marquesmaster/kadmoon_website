@@ -103,9 +103,11 @@ Articles live in `content/blog/*.md`. Each needs frontmatter: `title`,
 (list of `{q, a}`), then the markdown body. Categories map to internal-link hubs
 in `lib/hubs.ts` (`CRM`, `ERP`, `Internal Tools`, `Websites`, `Project
 Platforms`, `AI in Development`, `Custom Software`). Link each article to the
-relevant `/services/<slug>`, `/pricing`, `/process` and `/contact` pages. After
-adding articles, add them to `app/search-index.json/route.ts` (the sitemap picks
-them up automatically) and keep the `e2e/smoke.spec.ts` assertions in sync.
+relevant `/services/<slug>`, `/pricing`, `/process` and `/contact` pages. The search
+index (`app/search-index.json/route.ts`) and the sitemap pick new articles up
+automatically from `content/blog`, so no manual entry is needed. The
+`e2e/smoke.spec.ts` suite asserts a sample of article routes; keep those in sync
+if a sampled article is renamed or removed.
 
 **Keyword research is mandatory and uses the DataForSEO API.** Before writing an
 article, research its keywords with DataForSEO and choose the primary keyword
@@ -118,7 +120,7 @@ a fresh session picks it up (a long-running session may not). Call it with `curl
 competition for a list of keywords); the DataForSEO Labs endpoints
 `/v3/dataforseo_labs/google/keyword_ideas/live`, `/keyword_suggestions/live` and
 `/bulk_keyword_difficulty/live` for related keywords and difficulty. Record the
-chosen primary keyword in the frontmatter. The ~10 existing articles were written
+chosen primary keyword in the frontmatter. The 10 oldest articles were written
 before this rule; revisit their keywords with DataForSEO when convenient.
 
 ## Design
