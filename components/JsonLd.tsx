@@ -1,5 +1,4 @@
 import { siteConfig } from '@/lib/site';
-import { faq } from '@/lib/content';
 
 /** Organization + FAQPage structured data for search engines. */
 export function JsonLd() {
@@ -63,13 +62,13 @@ export function JsonLd() {
       name: siteConfig.country,
     },
     knowsAbout: [
-      'Power BI',
-      'Power BI consulting',
-      'Power BI for finance',
-      'Microsoft Fabric',
-      'Azure data engineering',
-      'Financial reporting',
-      'FP&A analytics',
+      'Custom software development',
+      'CRM development',
+      'ERP development',
+      'Internal tools',
+      'Web application development',
+      'AI software development',
+      'Product engineering',
     ],
     contactPoint: {
       '@type': 'ContactPoint',
@@ -127,10 +126,16 @@ export function JsonLd() {
     },
   };
 
+  const softwareFaq = [
+    { q: 'What does Kadmoon build?', a: 'Custom software on demand: CRM, ERP, management and internal tools, project and delivery platforms, and websites and web apps, each built from a proven base and tailored to how your business works.' },
+    { q: 'How fast do you deliver?', a: 'Complete, production-grade systems in up to two months, built by a senior team with advanced AI as part of the daily work.' },
+    { q: 'How much does it cost?', a: 'Fixed scope and fixed price, from $20,000 to $100,000, agreed before we start.' },
+    { q: 'Do we own the code?', a: 'Yes. Everything is launched in your own environment, documented and handed over, with no lock-in.' },
+  ];
   const faqPage = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: faq.items.map((item) => ({
+    mainEntity: softwareFaq.map((item) => ({
       '@type': 'Question',
       name: item.q,
       acceptedAnswer: { '@type': 'Answer', text: item.a },

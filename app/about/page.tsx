@@ -5,37 +5,34 @@ import { Eyebrow } from '@/components/Eyebrow';
 import { Button } from '@/components/Button';
 import { Reveal } from '@/components/Reveal';
 import { PageHero } from '@/components/sections/PageHero';
-import { groupExperience } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'About Kadmoon',
   description:
-    'Kadmoon, Inc. is a US consultancy that builds Power BI and Microsoft Fabric for finance and operations teams. A senior team working US business hours, through our affiliate Fynx, builds dashboards, semantic models, and the Fabric and Azure data they sit on, all in your own Microsoft tenant.',
+    'Kadmoon, Inc. is a US custom-software company. A senior team of specialists with 10+ years in IT ships complete CRM, ERP, operations and web systems in weeks, with advanced AI as part of the daily work.',
   alternates: { canonical: `${siteConfig.url}/about` },
   openGraph: { url: `${siteConfig.url}/about`, type: 'website', images: ['/opengraph-image'] },
 };
 
-const principles = [
-  { n: '01', t: 'Power BI is the lead', d: 'Dashboards, governed semantic models, and migrations are the core of the work. The rest of the Microsoft stack is built around them.' },
-  { n: '02', t: 'A senior team, US business hours', d: 'The people who scope your reports build and support them. No rotating subcontractors.' },
-  { n: '03', t: 'One definition per KPI', d: 'Each measure means one thing across every report, governed with row-level security and documented lineage.' },
-  { n: '04', t: 'You own it', d: 'Your reports, your semantic model, your data, in your own Microsoft tenant, documented and handed over. No lock-in.' },
+const proof = [
+  { value: '20,000+', label: 'hours of software delivered' },
+  { value: '$100M+', label: 'in projects shipped' },
+  { value: '70+', label: 'clients across industries' },
 ];
 
-const steps = [
-  { n: '1', t: 'Discover', d: 'A call to understand the decisions your leaders need to make, the questions behind them, and where the numbers live.', last: false },
-  { n: '2', t: 'Scope & plan', d: 'A short assessment that produces a scope and an architecture plan you can act on, with first Power BI dashboards in about two weeks.', last: false },
-  { n: '3', t: 'Foundation', d: 'We connect your source systems in your tenant and build the governed semantic model that gives one definition per KPI.', last: false },
-  { n: '4', t: 'Build', d: 'Delivery in short cycles, each one a report validated with the team that uses it.', last: false },
-  { n: '5', t: 'Sustain', d: 'Training, support, and Power BI governance kept current as your data and your business grow.', last: true },
+const principles = [
+  { n: '01', t: 'A senior team, not a bench', d: 'Specialists with 10+ years in IT. The people who scope your build are the people who ship it, start to finish.' },
+  { n: '02', t: 'Advanced AI, human-reviewed', d: 'AI does the heavy lifting on a proven base, and a senior engineer reviews every step. Speed without losing quality.' },
+  { n: '03', t: 'Fixed scope, fixed price', d: 'A clear build and a clear number, agreed before we start. Delivered in up to two months, with no open-ended billing.' },
+  { n: '04', t: 'You own it', d: 'Launched in your environment, documented and handed over. You own the code and the system, with no lock-in.' },
 ];
 
 const team = [
-  { mono: 'BI', role: 'Power BI & Analytics Lead', desc: 'Owns the reports and semantic models, and keeps every measure coherent across the business.' },
-  { mono: 'DE', role: 'Data Engineering Lead', desc: 'Builds the lakehouse and pipelines on Fabric and Azure that feed Power BI from clean, governed data.' },
-  { mono: 'FA', role: 'Finance & Operations Analytics Lead', desc: 'Translates the close, budget versus actual, margin, and cash into the measures the model is built on.' },
-  { mono: 'EL', role: 'Engagement & Delivery Lead', desc: 'Runs scoping and delivery, and keeps each cycle aligned with the decisions you need to make.' },
+  { mono: 'EN', role: 'Engineering Lead', desc: 'Owns the architecture and the build, and keeps the system clean, fast and maintainable.' },
+  { mono: 'PD', role: 'Product & Design Lead', desc: 'Shapes the system around how your business actually works, from flows to interface.' },
+  { mono: 'AI', role: 'AI & Automation Lead', desc: 'Puts advanced AI to work across the build so a small senior team ships complete systems in weeks.' },
+  { mono: 'DL', role: 'Delivery Lead', desc: 'Runs scoping and delivery, and keeps every step on scope, on price and on time.' },
 ];
 
 export default function AboutPage() {
@@ -43,12 +40,11 @@ export default function AboutPage() {
     <>
       <Nav />
       <main>
-        {/* Hero */}
-        <PageHero eyebrow="About Kadmoon" title="Power BI and Microsoft Fabric for finance and operations teams.">
+        <PageHero eyebrow="About Kadmoon" title="A senior US software team.">
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-2">
-            We turn the data US businesses already run on into Power BI dashboards they can act on.
-            Kadmoon, Inc. is a US company; the delivery team is based in Brazil and works US business
-            hours, through our affiliate Fynx.
+            Kadmoon, Inc. is a US custom-software company. We build complete,
+            production-grade systems, CRM, ERP, operations and web, and ship them
+            in weeks, with advanced AI as part of how we work every day.
           </p>
         </PageHero>
 
@@ -58,34 +54,34 @@ export default function AboutPage() {
             <div>
               <Eyebrow>Why we exist</Eyebrow>
               <h2 className="mt-4 font-display text-display-sm font-semibold text-ink">
-                Power BI, built by people who build on it every day.
+                Software that used to take quarters, shipped in weeks.
               </h2>
             </div>
             <div className="space-y-5 md:col-span-2">
               <p className="text-lg leading-relaxed text-ink-2">
-                Most businesses read their numbers off scattered spreadsheets and aging reports, so
-                every team walks into the meeting with a different figure and no one is sure which
-                one is right.
+                Most custom software is slow, uncertain and oversized: a long
+                project, a big team, and a bill that keeps moving. Companies that
+                need a real system end up waiting months to find out whether it
+                works.
               </p>
               <p className="text-lg leading-relaxed text-ink-2">
-                Kadmoon is a new US company, not a new team. The delivery team, based in Brazil and
-                working US business hours through our affiliate Fynx, has built data platforms and
-                Power BI analytics on the Microsoft stack for six years, across a range of sectors. We
-                know how to pull messy data together in one tenant and turn it into numbers people
-                trust.
+                Kadmoon is built the other way. A senior team starts from proven
+                foundations, uses advanced AI to do the heavy lifting, and reviews
+                every step, so a complete system ships in weeks at a fixed price.
+                You know the scope, the number and the date before we begin.
               </p>
               <p className="text-lg leading-relaxed text-ink-2">
-                We lead with Power BI: dashboards, governed semantic models, and migrations from
-                legacy BI and spreadsheets. Under that we build the data foundation on Microsoft
-                Fabric and Azure, with Copilot-ready models on the same governed data. It all runs in
-                your own Microsoft tenant, documented and handed over so you own it.
+                We build the systems a business runs on, CRM, ERP, operations and
+                internal tools, project platforms, and websites and web apps, each
+                tailored to how your team actually works, and handed over for you to
+                own.
               </p>
             </div>
           </div>
         </section>
 
-        {/* Track record of the team/group behind Kadmoon */}
-        <section className="relative overflow-hidden bg-ink text-paper">
+        {/* Track record */}
+        <section className="relative overflow-hidden bg-navy text-paper">
           <div className="pointer-events-none absolute inset-0 bg-grid-dark opacity-50" aria-hidden />
           <div
             className="pointer-events-none absolute inset-0"
@@ -95,16 +91,19 @@ export default function AboutPage() {
           <div className="relative mx-auto max-w-shell px-6 py-16 md:py-24">
             <div className="max-w-2xl">
               <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#A78BFA]">
-                {groupExperience.eyebrow}
+                Track record
               </span>
               <h2 className="mt-4 font-display text-display-sm font-semibold text-white">
-                A proven team behind a focused firm.
+                Specialists who have delivered at scale.
               </h2>
-              <p className="mt-4 text-lg leading-relaxed text-white/70">{groupExperience.line}</p>
+              <p className="mt-4 text-lg leading-relaxed text-white/70">
+                Our specialists have delivered software for companies across many
+                industries, over thousands of hours of real, shipped work.
+              </p>
             </div>
 
             <dl className="mt-11 grid gap-6 sm:grid-cols-3">
-              {groupExperience.stats.map((s) => (
+              {proof.map((s) => (
                 <div key={s.label} className="rounded-2xl border border-white/12 bg-white/5 p-7">
                   <dt className="sr-only">{s.label}</dt>
                   <dd>
@@ -116,20 +115,6 @@ export default function AboutPage() {
                 </div>
               ))}
             </dl>
-
-            <ul className="mt-11 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/10 pt-9">
-              {groupExperience.orgs.map((org) => (
-                <li
-                  key={org}
-                  className="font-display text-[15px] font-semibold tracking-[-0.01em] text-white/45"
-                >
-                  {org}
-                </li>
-              ))}
-            </ul>
-            <p className="mt-6 font-mono text-[11px] uppercase tracking-[0.1em] text-white/40">
-              {groupExperience.note}
-            </p>
           </div>
         </section>
 
@@ -159,38 +144,8 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* How we work timeline */}
-        <section className="bg-paper py-16 md:py-24">
-          <div className="mx-auto max-w-3xl px-6">
-            <div className="mb-12 max-w-2xl">
-              <Eyebrow>How we work</Eyebrow>
-              <h2 className="mt-4 font-display text-display-sm font-semibold text-ink">
-                From first call to live dashboards.
-              </h2>
-            </div>
-            <div className="relative">
-              <div aria-hidden className="absolute bottom-8 left-[19px] top-2 w-0.5 bg-ink/15" />
-              {steps.map((s) => (
-                <div key={s.n} className={`relative flex gap-6 ${s.last ? '' : 'pb-9'}`}>
-                  <div
-                    className={`z-10 flex h-10 w-10 flex-none items-center justify-center rounded-full font-sans text-[15px] font-semibold ${
-                      s.last ? 'bg-accent text-white' : 'bg-ink text-accent'
-                    }`}
-                  >
-                    {s.n}
-                  </div>
-                  <div>
-                    <h3 className="mt-1.5 font-display text-xl font-semibold text-ink">{s.t}</h3>
-                    <p className="mt-2 text-[15px] leading-relaxed text-ink-2">{s.d}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* Team */}
-        <section className="border-t border-line bg-mist py-16 md:py-24">
+        <section className="bg-paper py-16 md:py-24">
           <div className="mx-auto max-w-shell px-6">
             <div className="max-w-2xl">
               <Eyebrow>The team you get</Eyebrow>
@@ -201,7 +156,10 @@ export default function AboutPage() {
             <div className="mt-11 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {team.map((m) => (
                 <div key={m.mono} className="rounded-2xl border border-line bg-white p-7 shadow-card">
-                  <div className="flex h-13 w-13 items-center justify-center rounded-2xl border border-accent/25 bg-accent/10 font-sans text-base font-bold tracking-[0.04em] text-accent" style={{ height: 52, width: 52 }}>
+                  <div
+                    className="flex items-center justify-center rounded-2xl border border-accent/25 bg-accent/10 font-sans text-base font-bold tracking-[0.04em] text-accent"
+                    style={{ height: 52, width: 52 }}
+                  >
                     {m.mono}
                   </div>
                   <h3 className="mt-4 font-display text-lg font-semibold text-ink">{m.role}</h3>
@@ -210,22 +168,23 @@ export default function AboutPage() {
               ))}
             </div>
             <p className="mt-6 text-[13px] text-ink-3">
-              Roles shown reflect the team you work with on an engagement. We introduce the named
-              specialists during scoping.
+              Roles shown reflect the team you work with on a project. We introduce
+              the named specialists during scoping.
             </p>
           </div>
         </section>
 
         {/* Dark CTA */}
-        <section className="relative overflow-hidden bg-ink text-paper">
+        <section className="relative overflow-hidden bg-navy text-paper">
           <div className="pointer-events-none absolute inset-0 bg-grid-dark opacity-50" aria-hidden />
           <div className="pointer-events-none absolute inset-0" aria-hidden style={{ backgroundImage: 'radial-gradient(900px 500px at 50% 120%, rgba(139,92,246,.28), transparent 60%)' }} />
           <div className="relative mx-auto max-w-2xl px-6 py-20 text-center md:py-28">
             <h2 className="font-display text-display-md font-semibold text-white">
-              Let us talk about your Power BI.
+              Let us build it with you.
             </h2>
             <p className="mx-auto mt-5 max-w-lg text-lg leading-relaxed text-white/65">
-              A short call is a simple way to see whether we are a fit and where to start.
+              A short call is the simplest way to scope your system and see whether
+              we are a fit.
             </p>
             <div className="mt-9 flex flex-wrap justify-center gap-3.5">
               <Button href={siteConfig.bookingUrl} size="lg">
@@ -235,7 +194,7 @@ export default function AboutPage() {
                 href="/services"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/20 px-6 py-4 text-[15px] font-semibold text-paper transition-colors hover:border-white/50 hover:bg-white/5"
               >
-                See our services
+                See what we build
               </a>
             </div>
           </div>

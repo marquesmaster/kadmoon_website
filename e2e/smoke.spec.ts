@@ -2,20 +2,20 @@ import { test, expect } from '@playwright/test';
 
 test.describe('pages load', () => {
   const pages = [
-    ['/', 'Power BI'],
-    ['/platform', 'Power BI'],
+    ['/', 'Custom software'],
+    ['/platform', 'What we build'],
     ['/pricing', 'Fixed scope'],
-    ['/services', 'Power BI'],
-    ['/services/power-bi', 'Power BI'],
-    ['/services/microsoft-fabric', 'Fabric'],
-    ['/power-bi-for-finance', 'finance and operations'],
-    ['/cases', 'finance and operations'],
-    ['/cases/executive-revenue-dashboard', 'Power BI'],
-    ['/process', 'production'],
-    ['/about', 'Power BI'],
-    ['/blog', 'Power BI'],
+    ['/services', 'What we build'],
+    ['/services/power-bi', 'What we build'],
+    ['/services/microsoft-fabric', 'What we build'],
+    ['/power-bi-for-finance', 'What we build'],
+    ['/cases', 'representative builds'],
+    ['/cases/executive-revenue-dashboard', 'representative builds'],
+    ['/process', 'How we work'],
+    ['/about', 'software team'],
+    ['/blog', 'Insights'],
     ['/custom-software-development', 'United States'],
-    ['/custom-software-development/austin-tx', 'Power BI'],
+    ['/custom-software-development/austin-tx', 'What we build'],
     ['/privacy', 'Privacy'],
     ['/terms', 'Terms'],
   ] as const;
@@ -33,12 +33,6 @@ test.describe('pages load', () => {
     await page.goto('/this-page-does-not-exist');
     await expect(page.locator('h1')).toContainText('moved on');
   });
-});
-
-test('blog search filters results', async ({ page }) => {
-  await page.goto('/blog');
-  await page.getByPlaceholder('Search articles').fill('Power BI');
-  await expect(page.locator('article').first()).toContainText(/power bi/i);
 });
 
 test('floating contact popup opens', async ({ page }) => {

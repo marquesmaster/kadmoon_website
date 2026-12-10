@@ -130,21 +130,21 @@ export async function sendProspectAutoReply(lead: Lead): Promise<boolean> {
   const deckUrl = `${siteConfig.url}/kadmoon-overview.pdf`;
   const contactUrl = `${siteConfig.url}/contact`;
   const first = lead.name.split(' ')[0] || 'there';
-  const subject = 'Power BI for your business, Kadmoon';
+  const subject = 'Your custom software project, Kadmoon';
 
   const text = [
     `Hi ${first},`,
     ``,
-    `Thanks for reaching out to Kadmoon. We are a US Microsoft data and`,
-    `analytics firm led by Power BI: governed dashboards and semantic models,`,
-    `Power Platform automation, Fabric data engineering, and Copilot and AI,`,
-    `delivered in your own tenant.`,
+    `Thanks for reaching out to Kadmoon. We are a US custom-software company.`,
+    `A senior team ships complete, production-grade systems in weeks, with`,
+    `advanced AI as part of the work: CRM, ERP, operations, internal tools`,
+    `and web, built around how your business runs.`,
     ``,
     `Overview: ${deckUrl}`,
     `Book a 30-minute call: ${contactUrl}`,
     ``,
-    `Tell us where ${lead.company}'s data lives and what your team needs to see,`,
-    `and we will come back with a clear next step and a quote.`,
+    `Tell us what ${lead.company} needs built and how your team works today,`,
+    `and we will come back with a clear next step and a fixed quote.`,
     ``,
     `Talk soon,`,
     `The Kadmoon team`,
@@ -153,13 +153,13 @@ export async function sendProspectAutoReply(lead: Lead): Promise<boolean> {
 
   const html = `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#241640;max-width:560px;line-height:1.55">
     <p>Hi ${first},</p>
-    <p>Thanks for reaching out to Kadmoon. We are a US Microsoft data and analytics firm led by Power BI: governed dashboards and semantic models, Power Platform automation, Fabric data engineering, and Copilot and AI, delivered in your own tenant.</p>
+    <p>Thanks for reaching out to Kadmoon. We are a US custom-software company. A senior team ships complete, production-grade systems in weeks, with advanced AI as part of the work: CRM, ERP, operations, internal tools and web, built around how your business runs.</p>
     <p style="margin:26px 0">
       <a href="${contactUrl}" style="background:#6D28D9;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;display:inline-block">Book a 30-minute call &rarr;</a>
       &nbsp;&nbsp;
       <a href="${deckUrl}" style="color:#241640;font-weight:600">View the overview (PDF)</a>
     </p>
-    <p>Tell us where ${lead.company}'s data lives and what your team needs to see, and we will come back with a clear next step and a quote.</p>
+    <p>Tell us what ${lead.company} needs built and how your team works today, and we will come back with a clear next step and a fixed quote.</p>
     <p style="margin-top:24px">Talk soon,<br/>The Kadmoon team<br/><a href="${siteConfig.url}" style="color:#5B6470">${siteConfig.url.replace('https://', '')}</a></p>
   </div>`;
 
