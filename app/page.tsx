@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { cta, faqs, since } from '@/lib/content';
 import { Ld } from '@/components/JsonLd';
 import { Button, Card, Container, Eyebrow, Heading, Lead, Panel, Section } from '@/components/ui';
+import { Showcase } from '@/components/Showcase';
 import { CtaBand, Faq, MethodSteps, ServiceGrid, StatsBand, WorkedWith } from '@/components/sections';
 
 const pillars = [
@@ -93,6 +94,19 @@ export default function HomePage() {
       </section>
 
       <WorkedWith />
+
+      {/* Systems showcase */}
+      <section className="overflow-hidden border-b border-line py-20 md:py-28">
+        <Container className="reveal">
+          <Eyebrow>Systems we build</Eyebrow>
+          <Heading size="lg" emphasis="each built around one business." className="mt-5 max-w-4xl">
+            CRM, ERP, management, logistics,
+          </Heading>
+        </Container>
+        <div className="mt-12">
+          <Showcase />
+        </div>
+      </section>
 
       {/* The offer */}
       <Section>

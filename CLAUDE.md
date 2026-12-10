@@ -135,6 +135,11 @@ a Network secret on the environment for host `api.dataforseo.com`; call it with
   class plus `components/Reveal.tsx`), card lift (`lift`), button lift and
   sheen (`btn`, `btn-sheen`), breathing glow. All of it is disabled under
   `prefers-reduced-motion`.
+- The home showcase (`components/Showcase.tsx`, `components/screens.tsx`) shows
+  illustrative system screens drawn in SVG with sample data. No client names
+  and no real figures in them.
+- `public/kadmoon-overview.pdf` is generated from `internal/overview/deck.html`
+  with `node internal/overview/build.mjs`. No prices in the deck.
 - Large light-weight headings (`text-display-*`, `font-light`), rounded panels
   with a dotted grid and an accent glow (`bg-dots`, `glow-*` in
   `app/globals.css`), pill buttons, bordered cards.

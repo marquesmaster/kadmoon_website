@@ -85,6 +85,20 @@ test('blog search filters the list', async ({ page }) => {
   await expect(page.locator('a[href^="/blog/"]').first()).toBeVisible();
 });
 
+test('home showcase switches between system screens', async ({ page }) => {
+  await page.goto('/');
+  const stage = page.getByTestId('showcase-stage');
+  await expect(stage).toHaveAttribute('data-active', 'crm');
+  await page.getByRole('tab', { name: 'Logistics' }).click();
+  await expect(stage).toHaveAttribute('data-active', 'logistics');
+});
+
+test('overview PDF is served', async ({ request }) => {
+  const res = await request.get('/kadmoon-overview.pdf');
+  expect(res.status()).toBe(200);
+  expect(res.headers()['content-type']).toContain('pdf');
+});
+
 test('security headers are present', async ({ request }) => {
   const res = await request.get('/');
   const h = res.headers();

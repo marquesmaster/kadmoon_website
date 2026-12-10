@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kadmoon overview</title>
+<style>
+@font-face { font-family: Outfit; src: url('../../app/fonts/outfit-variable.woff2') format('woff2'); font-weight: 100 900; }
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #0A0E1D; }
+body { font-family: Outfit, sans-serif; color: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide { position: relative; width: 1280px; height: 720px; overflow: hidden; background: #0A0E1D; padding: 64px 72px 0; page-break-after: always; break-after: page; }
+.slide:last-child { page-break-after: auto; break-after: auto; }
+.dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.09) 1px, transparent 1px); background-size: 28px 28px; opacity: .6; }
+.glow { position: absolute; inset: 0; }
+.glow.hero { background: radial-gradient(900px 520px at 80% 40%, rgba(225,29,72,.30), transparent 62%), radial-gradient(700px 420px at 10% 0%, rgba(64,78,160,.22), transparent 60%); }
+.glow.top { background: radial-gradient(760px 340px at 85% -12%, rgba(225,29,72,.20), transparent 62%); }
+.glow.bottom { background: radial-gradient(820px 400px at 62% 110%, rgba(225,29,72,.42), transparent 62%); }
+.in { position: relative; height: 100%; }
+.eyebrow { font-size: 13px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: #FF5C7A; }
+h1 { font-size: 68px; font-weight: 300; line-height: 1.04; letter-spacing: -.035em; }
+h2 { margin-top: 14px; font-size: 42px; font-weight: 300; line-height: 1.08; letter-spacing: -.03em; max-width: 980px; }
+.soft { color: #FF5C7A; }
+.lead { margin-top: 26px; max-width: 720px; font-size: 21px; font-weight: 300; line-height: 1.5; color: #A7AEC6; }
+.grid { display: grid; gap: 20px; margin-top: 44px; }
+.g3 { grid-template-columns: repeat(3, 1fr); }
+.g4 { grid-template-columns: repeat(4, 1fr); }
+.g2 { grid-template-columns: repeat(2, 1fr); }
+.card { border: 1px solid rgba(255,255,255,.10); border-radius: 16px; background: #10152A; padding: 28px 28px; }
+.card h3 { font-size: 22px; font-weight: 500; letter-spacing: -.01em; }
+.card p { margin-top: 10px; font-size: 16.5px; line-height: 1.5; color: #A7AEC6; }
+.card .num { margin-top: 0; font-size: 14px; font-weight: 500; letter-spacing: .12em; color: #FF5C7A; margin-bottom: 14px; }
+.card .gate { margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.10); font-size: 14.5px; color: #fff; }
+.card .stat { margin-top: 0; color: #fff; font-size: 50px; font-weight: 300; letter-spacing: -.03em; line-height: 1; }
+.stat + h3 { margin-top: 12px; font-size: 16px; font-weight: 500; }
+.names { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px; }
+.names span { border: 1px solid rgba(255,255,255,.14); border-radius: 999px; padding: 6px 14px; font-size: 14px; color: #A7AEC6; }
+.label { margin-top: 30px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #7A829D; }
+.checks { margin-top: 48px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px 48px; max-width: 1136px; }
+.checks div { display: flex; gap: 14px; font-size: 21px; font-weight: 300; line-height: 1.4; color: #fff; }
+.checks i { flex: none; width: 22px; height: 22px; margin-top: 2px; border-radius: 50%; background: #E11D48; position: relative; }
+.checks i::after { content: ''; position: absolute; left: 7.5px; top: 4.5px; width: 5px; height: 9px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.note { margin-top: 40px; max-width: 980px; font-size: 17px; line-height: 1.5; color: #A7AEC6; }
+.foot { position: absolute; left: 0; right: 0; bottom: 30px; display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: #7A829D; }
+.logo { display: inline-flex; align-items: center; gap: 10px; }
+.logo svg { width: 28px; height: 28px; }
+.logo b { font-size: 22px; font-weight: 400; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
+.logo.sm svg { width: 18px; height: 18px; } .logo.sm b { font-size: 14px; }
+.btn { display: inline-block; margin-top: 36px; border-radius: 999px; background: #E11D48; color: #fff; text-decoration: none; padding: 16px 30px; font-size: 18px; font-weight: 500; }
+a { color: inherit; }
+.contact { margin-top: 22px; font-size: 17px; color: #A7AEC6; }
+.contact a { color: #fff; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="k" viewBox="3.5 2 42 44">
+<path d="M20.12 23 27.66 15.8 41.5 42H30.6Z" fill="#E11D48"/><path d="M17 15.6 27.4 6h12.2L17 27.6Z" fill="#FF5C7A"/><rect x="7.5" y="6" width="9.5" height="36" rx="2.2" fill="#FFFFFF"/>
+</symbol></defs></svg>
+
+<!-- 01 -->
+<section class="slide"><div class="dots"></div><div class="glow hero"></div><div class="in">
+  <span class="logo"><svg><use href="#k"/></svg><b>Kadmoon</b></span>
+  <p class="eyebrow" style="margin-top:92px">Since 2018, delivering the best professional IT consulting and services.</p>
+  <h1 style="margin-top:22px;max-width:1000px">Custom software, built to run your business,<br><span class="soft">delivered in up to two months.</span></h1>
+  <p class="lead">A senior team ships complete CRM, ERP, internal tools and web systems. Advanced AI does the heavy lifting and a senior engineer reviews every step. You own the code.</p>
+  <div class="foot"><span>kadmoon.com</span><span>01</span></div>
+</div></section>
+
+<!-- 02 -->
+<section class="slide"><div class="glow top"></div><div class="in">
+  <p class="eyebrow">What we build</p>
+  <h2>The systems a business runs on, <span class="soft">built around how you work.</span></h2>
+  <div class="grid g3">
+    <div class="card"><h3>CRM</h3><p>Pipelines, accounts, and automation shaped to your sales motion, with quotes, approvals, and forecasts.</p></div>
+    <div class="card"><h3>ERP</h3><p>Finance, inventory, and operations in one governed system, with roles, permissions, and an audit trail.</p></div>
+    <div class="card"><h3>Internal tools</h3><p>Admin panels, dashboards, and workflow tools that replace spreadsheets and manual steps.</p></div>
+    <div class="card"><h3>Project platforms</h3><p>Projects, tasks, timelines, and client access in one platform, shaped to how your team delivers.</p></div>
+    <div class="card"><h3>Websites and web apps</h3><p>Marketing sites, portals, and customer dashboards, fast by default and built to convert.</p></div>
+    <div class="card"><h3>Microsoft solutions</h3><p>SharePoint, Power Apps, Power Automate, and Microsoft 365, built in your own tenant.</p></div>
+  </div>
+  <div class="foot"><span class="logo sm"><svg><use href="#k"/></svg><b>Kadmoon</b></span><span>02</span></div>
+</div></section>
+
+<!-- 03 -->
+<section class="slide"><div class="glow top"></div><div class="in">
+  <p class="eyebrow">Method</p>
+  <h2>Four stages, <span class="soft">with your approval at each one.</span></h2>
+  <div class="grid g4">
+    <div class="card"><p class="num">01</p><h3>Scope</h3><p>We map the system you need, and agree the full scope. You get a clear deliverable before anything is built.</p><p class="gate">You approve the scope.</p></div>
+    <div class="card"><p class="num">02</p><h3>Design</h3><p>We design the architecture and the interface around how your business works, starting from a proven base.</p><p class="gate">You approve the design.</p></div>
+    <div class="card"><p class="num">03</p><h3>Build</h3><p>Senior specialists build the system. Advanced AI does the heavy lifting and an engineer reviews every step.</p><p class="gate">You review a working version each week.</p></div>
+    <div class="card"><p class="num">04</p><h3>Launch</h3><p>We launch in your environment, hand over the code and the documentation, and support you through go-live.</p><p class="gate">You accept the system in production.</p></div>
+  </div>
+  <div class="foot"><span class="logo sm"><svg><use href="#k"/></svg><b>Kadmoon</b></span><span>03</span></div>
+</div></section>
+
+<!-- 04 -->
+<section class="slide"><div class="glow top"></div><div class="in">
+  <p class="eyebrow">Every project</p>
+  <h2>A fixed scope, a complete system, <span class="soft">and the code in your hands.</span></h2>
+  <div class="checks">
+    <div><i></i><span>The scope is agreed in writing before any work starts</span></div>
+    <div><i></i><span>A complete, production-grade system, not a prototype or a demo</span></div>
+    <div><i></i><span>Senior specialists and advanced AI, shipped in up to two months</span></div>
+    <div><i></i><span>Built from a proven base, roughly half already built, and tailored to your business</span></div>
+    <div><i></i><span>Launched in your environment, with the code and documentation handed over</span></div>
+    <div><i></i><span>You own everything, with no lock-in and no required subscription</span></div>
+  </div>
+  <p class="note">A change outside the agreed scope is handled as a separate decision. We describe it, you decide whether to include it, and the agreed scope continues unchanged in the meantime.</p>
+  <div class="foot"><span class="logo sm"><svg><use href="#k"/></svg><b>Kadmoon</b></span><span>04</span></div>
+</div></section>
+
+<!-- 05 -->
+<section class="slide"><div class="glow top"></div><div class="in">
+  <p class="eyebrow">Microsoft solutions</p>
+  <h2>Business software on the <span class="soft">Microsoft stack you already run.</span></h2>
+  <div class="grid g2">
+    <div class="card"><h3>SharePoint</h3><p>Intranets, document management with versioning and permissions, and lists that hold structured data for apps and flows.</p></div>
+    <div class="card"><h3>Power Apps</h3><p>Forms and apps for desktop and mobile that replace paper, email, and spreadsheets in day-to-day processes.</p></div>
+    <div class="card"><h3>Power Automate</h3><p>Approval chains, reminders, document generation, and data movement between Microsoft 365 and your other systems.</p></div>
+    <div class="card"><h3>Microsoft 365 and Teams</h3><p>The process shows up where the team already works: a Teams tab, an Outlook notification, an Excel export.</p></div>
+  </div>
+  <p class="note">Everything is built in your Microsoft 365 tenant. Where SharePoint and the Power Platform reach their limit, we write custom code and connect it to them.</p>
+  <div class="foot"><span class="logo sm"><svg><use href="#k"/></svg><b>Kadmoon</b></span><span>05</span></div>
+</div></section>
+
+<!-- 06 -->
+<section class="slide"><div class="glow top"></div><div class="in">
+  <p class="eyebrow">The team</p>
+  <h2>Senior specialists, <span class="soft">accountable for every build.</span></h2>
+  <div class="grid g4">
+    <div class="card"><p class="stat">20,000+</p><h3>hours of software delivered</h3><p>Delivered by the specialists on the team.</p></div>
+    <div class="card"><p class="stat">$100M+</p><h3>in projects shipped</h3><p>Total value of the projects delivered.</p></div>
+    <div class="card"><p class="stat">70+</p><h3>clients served</h3><p>Companies the specialists have built for.</p></div>
+    <div class="card"><p class="stat">10+</p><h3>years in IT per specialist</h3><p>The people who scope the build ship it.</p></div>
+  </div>
+  <p class="label">Organizations our specialists have delivered software for</p>
+  <div class="names" style="margin-top:14px">
+    <span>Santos FC</span><span>Sky HDTV</span><span>Tecnisa</span><span>ESPM</span><span>APAS</span><span>Ministério da Educação</span><span>Xertica</span><span>Brasoftware</span><span>CREA-SP</span><span>Finep</span><span>LCO Invest</span><span>Paraná Educação</span><span>Philipeia</span><span>Boom</span><span>LHH</span><span>Autodoc</span><span>Pilotís Brasília</span><span>Fivedev</span><span>RHC Solutions</span><span>4One</span>
+  </div>
+  <div class="foot"><span class="logo sm"><svg><use href="#k"/></svg><b>Kadmoon</b></span><span>06</span></div>
+</div></section>
+
+<!-- 07 -->
+<section class="slide"><div class="dots"></div><div class="glow bottom"></div><div class="in">
+  <span class="logo"><svg><use href="#k"/></svg><b>Kadmoon</b></span>
+  <p class="eyebrow" style="margin-top:110px">Next step</p>
+  <h1 style="margin-top:20px;max-width:980px">Tell us what you need built. <span class="soft">You get a scoped plan within one business day.</span></h1>
+  <a class="btn" href="https://kadmoon.com/contact">Book a 30-minute call</a>
+  <p class="contact"><a href="mailto:commercial@kadmoon.com">commercial@kadmoon.com</a> · <a href="https://kadmoon.com">kadmoon.com</a></p>
+  <div class="foot"><span>kadmoon.com</span><span>07</span></div>
+</div></section>
+
+</body>
+</html>
