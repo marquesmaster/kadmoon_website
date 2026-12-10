@@ -417,6 +417,12 @@ const nextConfig = {
       { source: '/platform', destination: '/services', permanent: true },
       // Case detail pages are retired; /cases shows representative builds.
       { source: '/cases/:slug', destination: '/cases', permanent: true },
+      // Retired Power BI / Fabric pages -> the custom-software equivalents.
+      { source: '/power-bi-for-finance', destination: '/services', permanent: true },
+      { source: '/services/:slug', destination: '/services', permanent: true },
+      { source: '/pricing/:tier', destination: '/pricing', permanent: true },
+      { source: '/docs', destination: '/services', permanent: true },
+      { source: '/docs/:slug', destination: '/services', permanent: true },
 
       // Old retired Power BI industry slugs -> new trade industries.
       // Retired foreign-trade industry pages -> the industries index (the new
