@@ -14,51 +14,25 @@ export default function OpengraphImage() {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          background: '#1B0E33',
+          background: 'linear-gradient(120deg, #0A0E1D 55%, #4A0F25 100%)',
           padding: '72px',
           fontFamily: 'sans-serif',
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-          <span style={{ fontSize: 40, fontWeight: 700, color: '#FFFFFF', letterSpacing: '-0.03em' }}>
-            Kadmoon
-          </span>
-          <span style={{ fontSize: 16, fontWeight: 600, color: '#A78BFA', letterSpacing: '0.14em', textTransform: 'uppercase' }}>
-            Custom Software
-          </span>
-        </div>
-
+        <div style={{ display: 'flex', fontSize: 34, color: '#FFFFFF', letterSpacing: '0.16em' }}>KADMOON</div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div
-            style={{
-              fontSize: 24,
-              color: '#A78BFA',
-              letterSpacing: '0.12em',
-              textTransform: 'uppercase',
-              marginBottom: 20,
-            }}
-          >
-            Custom Software · United States
+          <div style={{ display: 'flex', fontSize: 76, color: '#FFFFFF', letterSpacing: '-0.04em', lineHeight: 1.05 }}>
+            Custom software, built to run your business,
           </div>
-          <div
-            style={{
-              fontSize: 62,
-              fontWeight: 600,
-              color: '#FFFFFF',
-              lineHeight: 1.08,
-              letterSpacing: '-0.03em',
-              maxWidth: 980,
-            }}
-          >
-            Custom software, built to run your business.
+          <div style={{ display: 'flex', fontSize: 44, color: '#FF5C7A', letterSpacing: '-0.03em', marginTop: 18 }}>
+            delivered in up to two months at a fixed price.
           </div>
         </div>
-
-        <div style={{ fontSize: 22, color: 'rgba(255,255,255,0.65)' }}>
-          CRM · ERP · Operations · Web
+        <div style={{ display: 'flex', fontSize: 24, color: '#A7AEC6' }}>
+          20,000+ hours delivered · $100M+ in projects shipped · 70+ clients
         </div>
       </div>
     ),
-    { ...size },
+    size,
   );
 }

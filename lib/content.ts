@@ -1,190 +1,160 @@
 /**
- * Shared site copy for Kadmoon, Inc.: the navigation, footer, and contact-form
- * content, plus the "worked with" organization list. Page-specific copy lives
- * in each page or section component, not here. See CLAUDE.md for the
- * positioning and content rules.
+ * Shared site data: navigation, proof figures, delivery method, pricing
+ * packages, FAQ and the "worked with" list. See CLAUDE.md for content rules.
  */
-
 import { siteConfig } from './site';
+import { services } from './services';
 
-export type NavLink = { label: string; href: string; desc?: string };
-export type NavGroup = { title: string; items: NavLink[] };
-export type NavFeatured = {
-  eyebrow: string;
-  title: string;
-  body: string;
-  href: string;
-  cta: string;
-};
-export type NavItem =
-  | { label: string; href: string }
-  | { label: string; panel: { groups: NavGroup[]; featured?: NavFeatured } };
-
-// Mega-menu navigation (full-width panels on desktop, accordion on mobile).
-// Every href points to a page that exists, so the menu never dead-ends.
-export const navMenu: NavItem[] = [
-  {
-    label: 'What we build',
-    panel: {
-      groups: [
-        {
-          title: 'Systems',
-          items: [
-            { label: 'CRM', href: '/services/crm', desc: 'Sales pipelines and customer operations' },
-            { label: 'ERP', href: '/services/erp', desc: 'Finance, inventory and operations in one' },
-            { label: 'Management & internal tools', href: '/services/management-tools', desc: 'Replace spreadsheets and manual work' },
-          ],
-        },
-        {
-          title: 'More',
-          items: [
-            { label: 'Project & delivery platforms', href: '/services/project-platforms', desc: 'The workflows your team runs on' },
-            { label: 'Websites & web apps', href: '/services/websites', desc: 'High-end, fast, built to convert' },
-            { label: 'All we build', href: '/services', desc: 'How we scope and ship' },
-          ],
-        },
-      ],
-      featured: {
-        eyebrow: 'Start here',
-        title: 'Scope your build',
-        body: 'A 30-minute call to scope the system, fix the price, and map exactly what you will have in two months.',
-        href: siteConfig.bookingUrl,
-        cta: 'Book a 30-minute call',
-      },
-    },
-  },
-  { label: 'How we work', href: '/process' },
-  { label: 'Work', href: '/cases' },
-  { label: 'Pricing', href: '/pricing' },
-  {
-    label: 'Company',
-    panel: {
-      groups: [
-        {
-          title: 'Company',
-          items: [
-            { label: 'About', href: '/about', desc: 'A senior US software team' },
-            { label: 'How we work', href: '/process', desc: 'From first call to shipped' },
-          ],
-        },
-        {
-          title: 'Resources',
-          items: [
-            { label: 'Insights', href: '/blog', desc: 'Notes on building software with AI' },
-            { label: 'Contact', href: '/contact', desc: 'Book a 30-minute call' },
-          ],
-        },
-      ],
-    },
-  },
-];
+export const cta = { label: 'Book a 30-minute call', href: siteConfig.bookingUrl };
 
 export const nav = {
-  wordmark: 'Kadmoon',
-  suffix: 'Custom Software',
-  menu: navMenu,
-  // No "Client sign-in" for now: there is no platform at launch, so the top bar
-  // carries only the primary CTA. Existing clients use /contact.
-  cta: { label: 'Book a 30-minute call', href: siteConfig.bookingUrl },
+  services: services.map((s) => ({ label: s.name, href: `/services/${s.slug}`, desc: s.short })),
+  links: [
+    { label: 'Method', href: '/method' },
+    { label: 'Pricing', href: '/pricing' },
+    { label: 'About', href: '/about' },
+    { label: 'Contact', href: '/contact' },
+  ],
 };
 
-// Intentionally empty: the site lists no group companies. Kept so the footer
-// group band and any group listing render nothing.
-export const groupCompanies: string[] = [];
+/** Owner-attested figures. Do not change, round up or add to them. */
+export const stats = [
+  { value: '20,000+', label: 'hours of software delivered', note: 'Delivered by the specialists on the team.' },
+  { value: '$100M+', label: 'in projects shipped', note: 'Total value of the projects delivered.' },
+  { value: '70+', label: 'clients served', note: 'Companies the specialists have built for.' },
+  { value: '10+', label: 'years in IT per specialist', note: 'The people who scope the build ship it.' },
+];
 
-export const contact = {
-  eyebrow: 'Book a 30-minute call',
-  title: 'Tell us what you need built. Get a quote.',
-  sub: 'Share the system you need and how your team works today. Within one business day you get a response with a clear path forward and a quote, no obligation.',
-  needOptions: [
+export const method = [
+  {
+    n: '01',
+    name: 'Scope',
+    body: 'We map the system you need, agree the full scope, and fix the price. You get a clear deliverable and a clear number before anything is built.',
+    gate: 'You approve the scope and the fixed price.',
+  },
+  {
+    n: '02',
+    name: 'Design',
+    body: 'We design the architecture and the interface around how your business works, starting from a proven base. You see the design before we build.',
+    gate: 'You approve the design.',
+  },
+  {
+    n: '03',
+    name: 'Build',
+    body: 'Senior specialists build the system. Advanced AI does the heavy lifting on the proven base and an engineer reviews every step. You see working software every week.',
+    gate: 'You review a working version each week.',
+  },
+  {
+    n: '04',
+    name: 'Launch',
+    body: 'We launch in your environment, hand over the code and the documentation, and support you through go-live. You own the system end to end.',
+    gate: 'You accept the system in production.',
+  },
+];
+
+export const packages = [
+  {
+    name: 'Website',
+    price: '$15,000',
+    summary: 'A complete marketing website, launched.',
+    includes: [
+      'A complete marketing website on a proven base',
+      'Custom design, fast and built to convert',
+      'SEO-ready, accessible, and easy to run',
+      'Launched in your environment, the code is yours',
+    ],
+  },
+  {
+    name: 'Single system',
+    price: '$20,000',
+    summary: 'One system, tool, or app, built and launched.',
+    includes: [
+      'One system or tool, built from a proven base',
+      'The core screens and workflows your team uses every day',
+      'User accounts and the access rules you need',
+      'Launched in your environment, the code handed to you',
+    ],
+  },
+  {
+    name: 'Complete system',
+    price: '$45,000',
+    featured: true,
+    summary: 'A complete system that runs a core part of the business.',
+    includes: [
+      'A full system with roles, permissions, and reporting',
+      'Integrations with the tools you already run',
+      'Your data migrated from the old system',
+      'Custom design, launched, documented, and handed over',
+    ],
+  },
+  {
+    name: 'Connected platform',
+    price: '$75,000',
+    summary: 'Several connected systems, or one larger build.',
+    includes: [
+      'Multiple connected modules in one platform',
+      'Deeper integrations and automation across your tools',
+      'Fully custom design and workflows',
+      'A dedicated senior team, full handover and support',
+    ],
+  },
+];
+
+export const alwaysIncluded = [
+  'A fixed price, agreed before we start, with no open-ended billing',
+  'A complete, production-grade system, not a prototype or a demo',
+  'Senior specialists and advanced AI, shipped in up to two months',
+  'Launched in your environment, with the code and documentation handed over',
+  'You own everything, with no lock-in and no required subscription',
+];
+
+export const faqs = [
+  {
+    q: 'How much will my project cost?',
+    a: 'We price by the size of the build, in four packages that start at $15,000 for a complete website, then $20,000, $45,000 and $75,000 for systems, up to $100,000 for the largest builds. We agree the scope and the number before any work starts.',
+  },
+  {
+    q: 'Is the price really fixed?',
+    a: 'Yes. We agree the full scope and the price up front. If you later want something outside that scope, it is a separately priced change that you decide on.',
+  },
+  {
+    q: 'How fast can you deliver?',
+    a: 'Complete, production-grade systems in up to two months. We start from a proven base, roughly half already built, and tailor it to how your business works.',
+  },
+  {
+    q: 'Do we own the code?',
+    a: 'Yes. Everything is launched in your own environment, documented, and handed over. You own the code and the system, with no lock-in and no required subscription.',
+  },
+  {
+    q: 'How does AI fit in without hurting quality?',
+    a: 'Advanced AI does the heavy lifting on the proven base, and a senior specialist with 10+ years in IT reviews every step and is accountable for it.',
+  },
+  {
+    q: 'Do you build on Microsoft 365, SharePoint and the Power Platform?',
+    a: 'Yes. When your company already runs on Microsoft 365, we build on SharePoint, Power Apps and Power Automate, and we write custom code where those tools reach their limit.',
+  },
+  {
+    q: 'What if I am not sure what I need yet?',
+    a: 'Book a 30-minute call and we help you shape it. Within one business day you get a scoped plan and a fixed quote, with no obligation.',
+  },
+];
+
+/** Organizations the specialists have worked with (owner-approved list). */
+export const workedWith = [
+  'Santos FC', 'Sky HDTV', 'Tecnisa', 'ESPM', 'APAS', 'Ministério da Educação', 'Xertica',
+  'Brasoftware', 'CREA-SP', 'Finep', 'LCO Invest', 'Paraná Educação', 'Philipeia', 'Boom',
+  'LHH', 'Autodoc', 'Pilotís Brasília', 'Fivedev', 'RHC Solutions', '4One',
+];
+
+export const contactOptions = {
+  size: ['1-50 employees', '51-200 employees', '201-1,000 employees', '1,000+ employees'],
+  need: [
     'CRM',
     'ERP',
-    'Management or internal tool',
-    'Project or delivery platform',
+    'Internal tools',
+    'Project platform',
     'Website or web app',
+    'Microsoft 365, SharePoint or Power Platform',
     'Not sure yet',
-    'Other',
-  ],
-  sizeOptions: [
-    '1-50 employees',
-    '51-200 employees',
-    '201-1,000 employees',
-    '1,000+ employees',
   ],
 };
-
-export const footer = {
-  tagline:
-    'A US custom-software company. Senior specialists ship complete, production-grade systems in weeks, with advanced AI as part of the daily work. CRM, ERP, operations, and web, built around how your business runs.',
-  columns: [
-    {
-      heading: 'Company',
-      links: [
-        { label: 'What we build', href: '/services' },
-        { label: 'How we work', href: '/process' },
-        { label: 'Work', href: '/cases' },
-        { label: 'Pricing', href: '/pricing' },
-        { label: 'About', href: '/about' },
-        { label: 'Insights', href: '/blog' },
-        { label: 'Contact', href: '/contact' },
-      ],
-    },
-    {
-      heading: 'What we build',
-      links: [
-        { label: 'CRM', href: '/services/crm' },
-        { label: 'ERP', href: '/services/erp' },
-        { label: 'Management tools', href: '/services/management-tools' },
-        { label: 'Project platforms', href: '/services/project-platforms' },
-        { label: 'Websites & web apps', href: '/services/websites' },
-      ],
-    },
-    {
-      heading: 'Get started',
-      links: [
-        { label: 'Pricing', href: '/pricing' },
-        { label: 'How we work', href: '/process' },
-        { label: 'About', href: '/about' },
-        { label: 'Start a project', href: '/contact' },
-      ],
-    },
-  ],
-};
-
-export type Testimonial = {
-  quote: string;
-  name: string;
-  role: string;
-  company: string;
-};
-
-export const testimonials: Testimonial[] = [];
-
-// Organizations the team has worked with (real, owner-approved, a mix of
-// clients and partners), kept as a deliberate exception and framed as "worked
-// with", not "clients". Entries with a `logo` render as an image (files in
-// public/logos); the rest render as wordmarks. `darkBg` marks a light logo
-// that needs a dark chip to be visible.
-export type ClientLogo = { name: string; logo?: string; darkBg?: boolean };
-export const clientLogos: ClientLogo[] = [
-  { name: 'Santos FC', logo: '/logos/santos.png' },
-  { name: 'Sky HDTV', logo: '/logos/sky.png' },
-  { name: 'Tecnisa', logo: '/logos/tecnisa.png', darkBg: true },
-  { name: 'ESPM', logo: '/logos/espm.png' },
-  { name: 'APAS', logo: '/logos/apas.png' },
-  { name: 'Ministério da Educação', logo: '/logos/ministerio.png' },
-  { name: 'Xertica', logo: '/logos/xertica.png' },
-  { name: 'Brasoftware', logo: '/logos/brasoftware.png' },
-  { name: 'CREA-SP' },
-  { name: 'Finep' },
-  { name: 'LCO Invest' },
-  { name: 'Paraná Educação' },
-  { name: 'Philipeia' },
-  { name: 'Boom' },
-  { name: 'LHH' },
-  { name: 'Autodoc' },
-  { name: 'Pilotís Brasília' },
-  { name: 'Fivedev' },
-  { name: 'RHC Solutions' },
-  { name: '4One' },
-];

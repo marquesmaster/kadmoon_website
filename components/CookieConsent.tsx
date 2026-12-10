@@ -62,12 +62,12 @@ export function CookieConsent() {
     <div
       role="dialog"
       aria-label="Cookie consent"
-      className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-xl rounded-2xl border border-line bg-paper p-5 shadow-card-hover md:inset-x-auto md:left-6 md:bottom-6"
+      className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-xl rounded-3xl border border-line bg-raised p-6 shadow-2xl md:inset-x-auto md:bottom-6 md:left-6"
     >
-      <p className="text-[14px] leading-relaxed text-ink-2">
+      <p className="text-[15px] font-light leading-relaxed text-muted">
         We use cookies to understand traffic and improve the site. You can accept analytics cookies
-        or continue with only what’s essential. See our{' '}
-        <a href="/privacy" className="font-medium text-navy underline decoration-accent decoration-2 underline-offset-2">
+        or continue with only what is essential. See our{' '}
+        <a href="/privacy" className="text-accent-soft underline underline-offset-4">
           Privacy Policy
         </a>
         .
@@ -76,14 +76,14 @@ export function CookieConsent() {
         <button
           type="button"
           onClick={() => choose(true)}
-          className="rounded-full bg-navy px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-navy/90"
+          className="rounded-full bg-accent px-5 py-2.5 text-[15px] font-medium text-white transition-colors hover:bg-accent-hover"
         >
           Accept
         </button>
         <button
           type="button"
           onClick={() => choose(false)}
-          className="rounded-full border border-line bg-paper px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:border-ink-3/50"
+          className="rounded-full border border-white/20 px-5 py-2.5 text-[15px] font-medium text-white transition-colors hover:border-white/50"
         >
           Essential only
         </button>
