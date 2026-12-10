@@ -6,6 +6,8 @@ import { siteConfig } from '@/lib/site';
 import { Ld } from '@/components/JsonLd';
 import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/components/ui';
 import { CtaBand, Faq, MethodSteps, PageHero } from '@/components/sections';
+import { ScaledScreen } from '@/components/ScaledScreen';
+import { serviceScreens } from '@/components/serviceScreens';
 
 export function generateStaticParams() {
   return allServices.map((s) => ({ slug: s.slug }));
@@ -26,6 +28,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 export default function ServicePage({ params }: { params: { slug: string } }) {
   const s = getService(params.slug);
   if (!s) notFound();
+  const shot = serviceScreens[s.slug];
 
   return (
     <>
@@ -47,6 +50,25 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           See pricing
         </Button>
       </PageHero>
+
+      {shot ? (
+        <section className="relative overflow-hidden border-b border-line pb-16 pt-12 md:pb-24 md:pt-16" data-testid="service-screen">
+          <div className="mx-auto w-full max-w-site px-6 md:px-10">
+            <div className="relative">
+              <div className="glow-top pointer-events-none absolute -inset-x-10 -top-16 bottom-0" aria-hidden />
+              <div className="relative overflow-x-auto rounded-2xl sm:overflow-visible">
+                <ScaledScreen className="w-[190%] sm:w-full">
+                  <shot.Screen />
+                </ScaledScreen>
+              </div>
+            </div>
+            <p className="mt-6 text-center text-[15px] font-light text-dim">
+              {shot.caption} Example screen with sample data. Each system is designed around the client&apos;s own
+              process.
+            </p>
+          </div>
+        </section>
+      ) : null}
 
       <Section>
         <div className="grid gap-12 lg:grid-cols-2">

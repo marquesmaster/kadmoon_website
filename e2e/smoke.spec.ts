@@ -104,6 +104,24 @@ test('home hero shows a system window', async ({ page }) => {
   await expect(page.getByTestId('hero-screens')).toBeVisible();
 });
 
+test('service page shows its system screen', async ({ page }) => {
+  await page.goto('/services/field-service-management');
+  await expect(page.getByTestId('service-screen')).toBeVisible();
+  await expect(page.getByTestId('service-screen').getByText('Dispatch board').first()).toBeAttached();
+});
+
+test('method page lists the ready systems', async ({ page }) => {
+  await page.goto('/method');
+  await expect(page.getByTestId('method-timeline')).toBeVisible();
+  await expect(page.locator('#ready-systems')).toContainText('Ready systems');
+});
+
+test('article shows its table of contents on desktop', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/blog/netsuite-alternatives');
+  await expect(page.getByTestId('article-toc')).toBeVisible();
+});
+
 test('overview PDF is served', async ({ request }) => {
   const res = await request.get('/kadmoon-overview.pdf');
   expect(res.status()).toBe(200);

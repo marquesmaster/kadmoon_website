@@ -51,6 +51,9 @@ export function MobileMenu() {
               </li>
             ))}
           </ul>
+          <Link href="/services" className="mt-4 inline-block text-[17px] text-accent-soft">
+            All services →
+          </Link>
           <ul className="mt-6">
             {nav.links.map((l) => (
               <li key={l.href}>

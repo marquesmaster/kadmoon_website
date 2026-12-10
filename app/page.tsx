@@ -15,7 +15,7 @@ const pillars = [
   {
     figure: '2 months',
     label: 'Maximum delivery time',
-    body: 'Every build starts from a proven base, roughly half already built, and is tailored to how your business works. That is how a complete system ships in up to two months.',
+    body: 'Every build starts from one of our ready systems, roughly half of the work already done, and is tailored to how your business works. That is how a complete system ships in up to two months.',
   },
   {
     figure: '100%',
@@ -131,8 +131,8 @@ export default function HomePage() {
                 A complete, production-grade system,
               </Heading>
               <p className="mt-6 max-w-xl text-[18px] font-light leading-relaxed text-muted">
-                We agree the scope first. Then a senior team builds the system on a
-                proven base, shows you working software every week, and launches it in your
+                We agree the scope first. Then a senior team starts from one of our ready
+                systems, shows you working software every week, and launches it in your
                 environment.
               </p>
               <dl className="mt-9 grid gap-6 border-t border-line pt-7 sm:grid-cols-3">
@@ -149,19 +149,19 @@ export default function HomePage() {
               </dl>
             </div>
 
-            {/* How a build is composed: proven base plus tailoring. */}
+            {/* How a build is composed: ready system plus tailoring. */}
             <div className="float-y rounded-3xl border border-line bg-base/70 p-7">
               <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-dim">
                 How a build is composed
               </p>
               <div className="mt-6 flex h-14 overflow-hidden rounded-xl text-[14px]">
-                <div className="flex w-1/2 items-center bg-white/10 px-4 text-white">Proven base</div>
+                <div className="flex w-1/2 items-center bg-white/10 px-4 text-white">Ready system</div>
                 <div className="flex w-1/2 items-center bg-accent px-4 text-white">Tailored to you</div>
               </div>
               <ul className="mt-6 space-y-4 text-[16px] font-light leading-snug text-muted">
                 <li>
-                  <span className="text-white">Proven base, roughly half of the build.</span> The
-                  foundations a business system needs, already built.
+                  <span className="text-white">Ready system, roughly half of the build.</span> A CRM,
+                  ERP, operations or management system we have already built.
                 </li>
                 <li>
                   <span className="text-white">Tailored work.</span> Your processes, screens,
@@ -233,6 +233,9 @@ export default function HomePage() {
         <div className="mt-14">
           <ServiceGrid />
         </div>
+        <Link href="/services" className="mt-10 inline-block text-[17px] text-accent-soft underline underline-offset-4">
+          See every system and solution we build →
+        </Link>
       </Section>
 
       {/* Microsoft */}
