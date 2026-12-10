@@ -122,6 +122,11 @@ test('article shows its table of contents on desktop', async ({ page }) => {
   await expect(page.getByTestId('article-toc')).toBeVisible();
 });
 
+test('blog index shows the most searched topics', async ({ page }) => {
+  await page.goto('/blog');
+  await expect(page.getByTestId('blog-featured').locator('a')).toHaveCount(6);
+});
+
 test('overview PDF is served', async ({ request }) => {
   const res = await request.get('/kadmoon-overview.pdf');
   expect(res.status()).toBe(200);

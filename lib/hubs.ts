@@ -27,6 +27,19 @@ const byCategory: Record<string, HubLink[]> = {
   ],
 };
 
+/**
+ * Articles shown first on /blog: the highest search volume topic of six
+ * categories (DataForSEO, US). Slugs that no longer exist are skipped.
+ */
+export const featuredSlugs = [
+  'cloud-based-erp-system',
+  'field-service-management-software',
+  'crm-software-for-small-business',
+  'ai-automation',
+  'what-is-sharepoint',
+  'computerized-maintenance-management-software',
+];
+
 export function hubsForCategory(category: string): HubLink[] {
   return byCategory[category] ?? [SERVICES, PRICING, METHOD];
 }

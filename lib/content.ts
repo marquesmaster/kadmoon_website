@@ -95,7 +95,7 @@ export const packages = [
     price: '$20,000',
     summary: 'One system, tool, or app, built and launched.',
     includes: [
-      'One system or tool, built from a proven base',
+      'One system or tool, built from a ready system',
       'The core screens and workflows your team uses every day',
       'User accounts and the access rules you need',
       'Launched in your environment, the code handed to you',

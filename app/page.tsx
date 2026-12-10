@@ -168,6 +168,9 @@ export default function HomePage() {
                   integrations, data migration, and design.
                 </li>
               </ul>
+              <Link href="/method#ready-systems" className="mt-6 inline-block text-[15px] text-accent-soft hover:text-white">
+                See the ready systems →
+              </Link>
             </div>
           </div>
         </Panel>

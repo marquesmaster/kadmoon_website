@@ -29,7 +29,7 @@ export const services: Service[] = [
     short: 'Sales pipelines and customer operations',
     headline: 'A CRM built around',
     emphasis: 'how you actually sell.',
-    lead: 'Pipelines, accounts, and automation shaped to your sales motion. Built from a proven base, tailored to your team, and launched in your environment.',
+    lead: 'Pipelines, accounts, and automation shaped to your sales motion. Built from our ready CRM, tailored to your team, and launched in your environment.',
     problem:
       'Most teams outgrow the CRM they bought. The stages do not match how deals move, required fields stay empty, and part of the work ends up in spreadsheets outside the CRM. We build a CRM around your actual sales motion, so the pipeline reflects reality and your team works inside one system.',
     includes: [
