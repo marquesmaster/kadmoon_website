@@ -3,7 +3,7 @@ import { Eyebrow } from '../Eyebrow';
 import { Reveal } from '../Reveal';
 
 // Home sections for the custom-software positioning. Self-contained copy so the
-// home does not depend on the older Power BI content model.
+// home does not depend on any legacy content model.
 
 const stats = [
   { n: '20,000+', l: 'hours of software delivered' },
