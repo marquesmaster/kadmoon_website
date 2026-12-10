@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState, type FormEvent } from 'react';
-import { contactOptions } from '@/lib/content';
+import { contactOptions, needBySlug } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
@@ -14,8 +14,12 @@ export function ContactForm() {
   const [status, setStatus] = useState<Status>('idle');
   const [error, setError] = useState('');
   const startedRef = useRef<number>(0);
+  const [need, setNeed] = useState('');
   useEffect(() => {
     startedRef.current = Date.now();
+    // /contact?service=<slug> preselects the matching option.
+    const slug = new URLSearchParams(window.location.search).get('service');
+    if (slug && needBySlug[slug]) setNeed(needBySlug[slug]);
   }, []);
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -45,6 +49,7 @@ export function ContactForm() {
       if (!res.ok) throw new Error('Request failed');
       setStatus('sent');
       form.reset();
+      setNeed('');
     } catch {
       setError(`Something went wrong. Email us directly at ${siteConfig.email}.`);
       setStatus('error');
@@ -98,7 +103,7 @@ export function ContactForm() {
       </div>
       <div>
         <label htmlFor="f-need" className={label}>What you need</label>
-        <select id="f-need" name="need" className={field} defaultValue="">
+        <select id="f-need" name="need" className={field} value={need} onChange={(e) => setNeed(e.target.value)}>
           <option value="" disabled>Select</option>
           {contactOptions.need.map((o) => (
             <option key={o} value={o} className="bg-raised">{o}</option>

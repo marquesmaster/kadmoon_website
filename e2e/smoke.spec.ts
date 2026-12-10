@@ -137,6 +137,16 @@ test('pricing page lists the price drivers', async ({ page }) => {
   await expect(page.getByTestId('price-drivers').locator('h3')).toHaveCount(4);
 });
 
+test('contact form preselects the service from the URL', async ({ page }) => {
+  await page.goto('/contact?service=inventory-management');
+  await expect(page.locator('#f-need')).toHaveValue('Inventory management');
+});
+
+test('footer links to the solution and system pages', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('footer a[href^="/services/"]')).toHaveCount(18);
+});
+
 test('overview PDF is served', async ({ request }) => {
   const res = await request.get('/kadmoon-overview.pdf');
   expect(res.status()).toBe(200);

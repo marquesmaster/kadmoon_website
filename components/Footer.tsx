@@ -8,8 +8,8 @@ export function Footer() {
   return (
     <footer className="border-t border-line bg-base pb-10 pt-16">
       <Container>
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
-          <div>
+        <div className="grid grid-cols-2 gap-x-8 gap-y-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]">
+          <div className="col-span-2 lg:col-span-1">
             <Logo />
             <p className="mt-5 max-w-sm text-[16px] font-light leading-relaxed text-muted">
               A US custom-software company. Senior specialists ship complete, production-grade
@@ -21,21 +21,26 @@ export function Footer() {
             </a>
           </div>
           <FooterCol title="Services" links={nav.services} />
+          <FooterCol title="Solutions" links={nav.solutions} />
+          <FooterCol title="Systems" links={nav.systems} />
           <FooterCol
             title="Company"
             links={[{ label: 'All services', href: '/services' }, ...nav.links]}
           />
-          <FooterCol
-            title="Legal"
-            links={[
-              { label: 'Privacy Policy', href: '/privacy' },
-              { label: 'Terms of Use', href: '/terms' },
-            ]}
-          />
         </div>
-        <p className="mt-14 border-t border-line pt-6 text-[14px] font-light text-dim">
-          © {new Date().getFullYear()} {siteConfig.legalName} All rights reserved.
-        </p>
+        <div className="mt-14 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-t border-line pt-6 text-[14px] font-light text-dim">
+          <p>
+            © {new Date().getFullYear()} {siteConfig.legalName} All rights reserved.
+          </p>
+          <div className="flex gap-6">
+            <Link href="/privacy" className="transition-colors hover:text-white">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="transition-colors hover:text-white">
+              Terms of Use
+            </Link>
+          </div>
+        </div>
       </Container>
     </footer>
   );
