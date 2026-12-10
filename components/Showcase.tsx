@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { screens } from './screens';
 
 const INTERVAL = 4200;
@@ -21,6 +21,19 @@ export function Showcase() {
     const id = window.setInterval(() => setActive((i) => (i + 1) % screens.length), INTERVAL);
     return () => window.clearInterval(id);
   }, [paused]);
+
+  // Screens are laid out at 1440 x 900 and scaled to the stage width.
+  const stage = useRef<HTMLDivElement>(null);
+  const [scale, setScale] = useState(0);
+  useEffect(() => {
+    const el = stage.current;
+    if (!el) return;
+    const fit = () => setScale(el.clientWidth / 1440);
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
 
   const current = screens[active];
 
@@ -75,17 +88,21 @@ export function Showcase() {
         className="relative mt-12 [perspective:1800px]"
       >
         <div className="glow-top pointer-events-none absolute -inset-x-10 -top-16 bottom-0" aria-hidden />
-        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-2xl sm:overflow-visible">
-          <div className="relative aspect-[1120/700] w-[175%] sm:w-full">
+        <div className="relative overflow-hidden rounded-2xl sm:overflow-visible">
+          <div ref={stage} className="relative aspect-[1440/900] w-[190%] sm:w-full" aria-hidden>
             {screens.map(({ key, Screen }, i) => (
               <div
                 key={key}
-                aria-hidden={i !== active}
-                className={`sc-screen absolute inset-0 overflow-hidden rounded-2xl border border-white/10 shadow-[0_50px_140px_-30px_rgba(225,29,72,0.5)] ${
+                className={`sc-screen absolute inset-0 overflow-hidden rounded-2xl border border-white/10 bg-surface shadow-[0_50px_140px_-30px_rgba(225,29,72,0.5)] ${
                   i === active ? 'is-active' : ''
                 }`}
               >
-                <Screen />
+                <div
+                  className="origin-top-left"
+                  style={{ width: 1440, height: 900, transform: `scale(${scale})`, visibility: scale ? 'visible' : 'hidden' }}
+                >
+                  <Screen />
+                </div>
               </div>
             ))}
           </div>

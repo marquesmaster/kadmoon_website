@@ -136,7 +136,8 @@ a Network secret on the environment for host `api.dataforseo.com`; call it with
   sheen (`btn`, `btn-sheen`), breathing glow. All of it is disabled under
   `prefers-reduced-motion`.
 - The home showcase (`components/Showcase.tsx`, `components/screens.tsx`) shows
-  example system screens drawn in SVG, one at a time in an application window.
+  example system screens (full application layouts built at 1440 x 900 and
+  scaled to fit), one at a time in an application window.
   All names, companies and figures in them are fictional sample data: never a
   real client, never Kadmoon's own prices or results.
 - `public/kadmoon-overview.pdf` is generated from `internal/overview/deck.html`
