@@ -7,7 +7,7 @@ import { Ld } from '@/components/JsonLd';
 import { Button, Card, Container, Eyebrow, Heading, Lead, Panel, Section } from '@/components/ui';
 import { HeroScreens } from '@/components/HeroScreens';
 import { Showcase } from '@/components/Showcase';
-import { CtaBand, Faq, MethodSteps, ServiceGrid, StatsBand, WorkedWith } from '@/components/sections';
+import { Clouds, CtaBand, Faq, MethodSteps, ServiceGrid, StatsBand, WorkedWith } from '@/components/sections';
 
 const pillars = [
   {
@@ -190,6 +190,8 @@ export default function HomePage() {
           ))}
         </div>
       </Section>
+
+      <Clouds tone="base" />
 
       {/* Numbers */}
       <Section tone="surface">

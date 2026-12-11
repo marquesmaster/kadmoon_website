@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import { builtForYou, cta, faqs as defaultFaqs, method, readySystems, stats, workedWith } from '@/lib/content';
+import { builtForYou, clouds, cta, faqs as defaultFaqs, method, readySystems, stats, workedWith } from '@/lib/content';
 import { services, type Service } from '@/lib/services';
 import { Button, Card, Check, Container, Eyebrow, Heading, Lead, Panel, Section } from './ui';
 
@@ -50,6 +50,32 @@ export function StatsBand() {
         </div>
       ))}
     </div>
+  );
+}
+
+/** The cloud platforms a system can be launched on. Names only, no logos. */
+export function Clouds({ tone = 'surface' }: { tone?: 'base' | 'surface' }) {
+  return (
+    <Section tone={tone} className={tone === 'base' ? '!pt-0' : ''}>
+      <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center" data-testid="clouds">
+        <div>
+          <Eyebrow>Where it runs</Eyebrow>
+          <Heading size="md" emphasis="in an account you own." className="mt-5">
+            Launched in the cloud you already use,
+          </Heading>
+          <Lead className="mt-5">
+            The system is deployed in your own account, so the code, the data and the access stay with you.
+          </Lead>
+        </div>
+        <ul className="flex flex-wrap gap-3">
+          {clouds.map((c) => (
+            <li key={c} className="rounded-full border border-line bg-raised px-5 py-3 text-[17px] font-light text-white">
+              {c}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </Section>
   );
 }
 

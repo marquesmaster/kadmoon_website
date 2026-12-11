@@ -127,6 +127,67 @@ export const packages = [
   },
 ];
 
+/** Cloud platforms the team deploys to (owner-confirmed list). */
+export const clouds = [
+  'Microsoft Azure',
+  'Amazon Web Services (AWS)',
+  'Google Cloud',
+  'Oracle Cloud',
+  'DigitalOcean',
+  'Your own servers',
+];
+
+/** Shown only on /pricing: what the fixed price of every package covers. */
+export const packageScope = [
+  {
+    title: 'Scope and design',
+    items: [
+      'The scope in writing before work starts: modules, screens, roles, integrations and data',
+      'The design of the screens and flows, for your approval before the build',
+      'One senior point of contact from the first call to the launch',
+    ],
+  },
+  {
+    title: 'Build',
+    items: [
+      'Every module, screen and workflow listed in the scope',
+      'Sign-in, user roles and permissions',
+      'An admin area for your own team',
+      'A working version for you to review every week',
+      'Testing of everything in the scope before launch',
+    ],
+  },
+  {
+    title: 'Integrations and data',
+    items: [
+      'Each integration listed in the scope, with its error handling',
+      'Migration of the data listed in the scope, validated with you before the switch',
+    ],
+  },
+  {
+    title: 'Launch and handover',
+    items: [
+      'Deployment in your own environment: Azure, AWS, Google Cloud, Oracle Cloud, DigitalOcean or your own servers',
+      'The full source code, owned by you',
+      'Documentation of the system',
+      'A walkthrough for your team on how the system runs',
+    ],
+  },
+  {
+    title: 'After launch',
+    items: ['A warranty period on what was delivered, with its length set in the contract'],
+  },
+];
+
+/** Shown only on /pricing: what the fixed price does not cover. */
+export const notIncluded = [
+  'Hosting and cloud costs of your environment, paid by you to the provider',
+  'Licenses and subscriptions of third-party products, such as Microsoft 365, payment providers and app store accounts',
+  'Anything outside the written scope, which is described and priced as a separate change',
+  'Support and retainer arrangements after the warranty period',
+  'Modernizing a legacy system or integrating systems already in place, which are scoped after an assessment',
+];
+
 export const alwaysIncluded = [
   'A fixed price, agreed before we start, with no open-ended billing',
   'A complete, production-grade system, not a prototype or a demo',
@@ -144,6 +205,10 @@ export const faqs = [
   {
     q: 'Do we own the code?',
     a: 'Yes. Everything is launched in your own environment, documented, and handed over. You own the code and the system, with no lock-in and no required subscription.',
+  },
+  {
+    q: 'Which cloud do you deploy to?',
+    a: 'The one you already use. We deploy on Microsoft Azure, Amazon Web Services, Google Cloud, Oracle Cloud and DigitalOcean, and on your own servers. The account is yours, so the system and its data stay under your control.',
   },
   {
     q: 'How does AI fit in without hurting quality?',
@@ -176,6 +241,10 @@ export const pricingFaqs = [
   {
     q: 'What is not covered by the fixed price?',
     a: 'The fixed price applies to new systems, including a new system that replaces an old one and migrates its data. Modernizing a legacy system, integrating systems already in place and support after launch are not fixed price. That work is scoped and priced after an assessment, and the two-month delivery time does not apply to modernization.',
+  },
+  {
+    q: 'What exactly is included in the fixed price?',
+    a: 'The written scope, the design, the build of every module and screen in that scope, sign-in and roles, an admin area, the integrations and data migration listed in the scope, testing, deployment in your environment, the source code, the documentation, a walkthrough for your team and a warranty period. Hosting, third-party licenses and support after the warranty are not included.',
   },
   {
     q: 'What affects the price?',
