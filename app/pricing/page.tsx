@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { alwaysIncluded, cta, notIncluded, packageScope, packages, pricingFaqs } from '@/lib/content';
+import { alwaysIncluded, cta, monthlyPlans, notIncluded, packageScope, packages, pricingFaqs } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/components/ui';
 import { CtaBand, Faq, PageHero } from '@/components/sections';
@@ -23,7 +23,7 @@ const support = [
   },
   {
     title: 'After launch',
-    body: 'A warranty period on what we delivered, set in the contract. Support and retainer arrangements are available, optional and priced separately.',
+    body: 'A warranty period on what we delivered, set in the contract. Monthly plans for hosting and support are available, optional and quoted separately.',
   },
 ];
 
@@ -166,13 +166,39 @@ export default function PricingPage() {
       </Section>
 
       <Section>
+        <Eyebrow>After launch</Eyebrow>
+        <Heading size="md" emphasis="both optional." className="mt-5">
+          Two monthly plans,
+        </Heading>
+        <Lead className="mt-5 max-w-3xl">
+          The system is yours and runs without a subscription in your own cloud account. If you
+          prefer that we run it or keep improving it, these plans are billed monthly and quoted for
+          your system.
+        </Lead>
+        <div className="mt-10 grid gap-4 md:grid-cols-2" data-testid="monthly-plans">
+          {monthlyPlans.map((p) => (
+            <Card key={p.title}>
+              <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-dim">Optional, billed monthly</p>
+              <h3 className="mt-3 text-xl font-normal text-white">{p.title}</h3>
+              <p className="mt-3 text-[17px] font-light leading-relaxed text-muted">{p.body}</p>
+              <ul className="mt-5 space-y-3">
+                {p.items.map((i) => (
+                  <Check key={i}>{i}</Check>
+                ))}
+              </ul>
+            </Card>
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="surface">
         <Eyebrow>What sets the price</Eyebrow>
         <Heading size="md" emphasis="in the written scope." className="mt-5">
           Four factors, each one
         </Heading>
         <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4" data-testid="price-drivers">
           {drivers.map((d) => (
-            <Card key={d.title}>
+            <Card key={d.title} className="bg-base">
               <h3 className="text-xl font-normal text-white">{d.title}</h3>
               <p className="mt-2 text-[17px] font-light leading-relaxed text-muted">{d.body}</p>
             </Card>
@@ -180,14 +206,14 @@ export default function PricingPage() {
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <Eyebrow>How the quote works</Eyebrow>
         <Heading size="md" emphasis="in one business day." className="mt-5">
           From the first call to a fixed quote
         </Heading>
         <ol className="mt-10 grid gap-4 md:grid-cols-3">
           {quoteSteps.map((q, i) => (
-            <li key={q.title} className="rounded-3xl border border-line bg-base p-7">
+            <li key={q.title} className="rounded-3xl border border-line bg-surface p-7">
               <p className="text-[13px] uppercase tracking-[0.14em] text-accent-soft">Step {i + 1}</p>
               <h3 className="mt-3 text-xl font-normal text-white">{q.title}</h3>
               <p className="mt-2 text-[17px] font-light leading-relaxed text-muted">{q.body}</p>
@@ -196,7 +222,7 @@ export default function PricingPage() {
         </ol>
       </Section>
 
-      <Section>
+      <Section tone="surface">
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <Eyebrow>Always included</Eyebrow>
@@ -211,7 +237,7 @@ export default function PricingPage() {
           </div>
           <div className="space-y-4">
             {support.map((s) => (
-              <Card key={s.title}>
+              <Card key={s.title} className="bg-base">
                 <h3 className="text-xl font-normal text-white">{s.title}</h3>
                 <p className="mt-2 text-[17px] font-light leading-relaxed text-muted">{s.body}</p>
               </Card>
@@ -220,7 +246,7 @@ export default function PricingPage() {
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <Eyebrow>Pricing questions</Eyebrow>
