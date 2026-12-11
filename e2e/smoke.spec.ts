@@ -205,3 +205,12 @@ test('sitemap lists the service pages', async ({ request }) => {
   expect(res.status()).toBe(200);
   expect(await res.text()).toContain('/services/microsoft-solutions');
 });
+
+test('blog feed and llms.txt are served', async ({ request }) => {
+  const feed = await request.get('/blog/feed.xml');
+  expect(feed.ok()).toBeTruthy();
+  expect(await feed.text()).toContain('<rss version="2.0"');
+  const llms = await request.get('/llms.txt');
+  expect(llms.ok()).toBeTruthy();
+  expect(await llms.text()).toContain('/services/crm');
+});
