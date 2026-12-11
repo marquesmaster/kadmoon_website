@@ -293,8 +293,8 @@ export const pricingFaqs = [
 
 /** Organizations the specialists have worked with (owner-approved list). */
 export const workedWith = [
-  'Santos FC', 'Sky HDTV', 'Tecnisa', 'ESPM', 'APAS', 'Ministério da Educação', 'Xertica',
-  'Brasoftware', 'CREA-SP', 'Finep', 'LCO Invest', 'Paraná Educação', 'Philipeia', 'Boom',
+  'Santos FC', 'Sky HDTV', 'Tecnisa', 'ESPM', 'APAS', 'Ministry of Education', 'Xertica',
+  'Brasoftware', 'CREA-SP', 'Finep', 'LCO Invest', 'Paraná Education', 'Philipeia', 'Boom',
   'LHH', 'Autodoc', 'Pilotís Brasília', 'Fivedev', 'RHC Solutions', '4One',
 ];
 
