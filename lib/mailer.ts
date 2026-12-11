@@ -35,6 +35,32 @@ function bodyText(lead: Lead): string {
   ].join('\n');
 }
 
+async function sendViaWeb3Forms(web3Key: string, subject: string, lead: Lead): Promise<void> {
+  const res = await mailFetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({
+      access_key: web3Key,
+      subject,
+      from_name: 'Kadmoon Website',
+      // Web3Forms uses `email` as the reply-to, so a reply reaches the lead.
+      ...(lead.email ? { email: lead.email, replyto: lead.email } : {}),
+      name: lead.name,
+      company: lead.company,
+      size: lead.size || '(not provided)',
+      need: lead.need || '(not provided)',
+      message: lead.message,
+    }),
+  });
+  if (!res.ok) throw new Error(`web3forms_http_${res.status}`);
+  // Web3Forms reports rejections in the JSON body, and an edge block can
+  // answer with an HTML page, so a 2xx status alone does not prove delivery.
+  const result = (await res.json().catch(() => null)) as { success?: boolean } | null;
+  if (!result || result.success !== true) {
+    throw new Error(result ? 'web3forms_rejected' : 'web3forms_non_json_response');
+  }
+}
+
 /**
  * Sends the lead notification. Prefers Resend (RESEND_API_KEY) over SMTP.
  * If neither is configured it is a no-op that returns false, so the lead is
@@ -53,31 +79,23 @@ export async function sendLeadEmail(lead: Lead): Promise<boolean> {
   // exposed to the browser; Web3Forms emails the recipient tied to the key.
   const web3Key = process.env.WEB3FORMS_ACCESS_KEY;
   if (web3Key) {
-    const res = await mailFetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        access_key: web3Key,
-        subject,
-        from_name: 'Kadmoon Website',
-        // Web3Forms uses `email` as the reply-to, so a reply reaches the lead.
-        ...(lead.email ? { email: lead.email, replyto: lead.email } : {}),
-        name: lead.name,
-        company: lead.company,
-        size: lead.size || '(not provided)',
-        need: lead.need || '(not provided)',
-        message: lead.message,
-      }),
-    });
-    if (!res.ok) throw new Error(`web3forms_http_${res.status}`);
-    // Web3Forms reports rejections in the JSON body, and an edge block can
-    // answer with an HTML page, so a 2xx status alone does not prove delivery.
-    const result = (await res.json().catch(() => null)) as { success?: boolean } | null;
-    if (!result || result.success !== true) {
-      throw new Error(result ? 'web3forms_rejected' : 'web3forms_non_json_response');
+    try {
+      await sendViaWeb3Forms(web3Key, subject, lead);
+      console.info('[mailer] lead email accepted by web3forms');
+      return true;
+    } catch (err) {
+      // Web3Forms can refuse calls made from a server (HTTP 403). Do not lose
+      // the notification: log the coded reason and fall through to the next
+      // configured provider. Rethrow only when there is no other provider.
+      const hasFallback =
+        Boolean(process.env.RESEND_API_KEY) ||
+        Boolean(process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS);
+      if (!hasFallback) throw err;
+      console.error(
+        '[mailer] web3forms failed, trying next provider:',
+        err instanceof Error ? err.message : 'unknown',
+      );
     }
-    console.info('[mailer] lead email accepted by web3forms');
-    return true;
   }
 
   // 2) Resend.
