@@ -101,7 +101,7 @@ export default function PricingPage() {
                   </span>
                 ) : null}
               </div>
-              <p className="mt-6 text-[13px] uppercase tracking-[0.14em] text-dim">Starting at</p>
+              <p className="mt-6 text-[13px] uppercase tracking-[0.14em] text-dim">Fixed price</p>
               <p className="mt-1 text-5xl font-extralight tracking-[-0.04em] text-white">{p.price}</p>
               <p className="mt-4 text-[16px] font-light leading-snug text-muted">{p.summary}</p>
               <ul className="mt-6 space-y-3 border-t border-line pt-6">
@@ -116,15 +116,15 @@ export default function PricingPage() {
           <div>
             <h2 className="text-xl font-normal text-white">Custom</h2>
             <p className="mt-2 max-w-2xl text-[16px] font-light leading-snug text-muted">
-              For a build larger than the Connected platform package: more modules, more integrations or
-              several business units. Scoped and quoted individually.
+              For a scope larger than the $100,000 package: more modules, more integrations or several
+              business units. Scoped and quoted individually.
             </p>
           </div>
           <Button href={cta.href}>{cta.label}</Button>
         </div>
         <p className="mt-6 text-[16px] font-light text-muted">
-          Starting prices. Your exact fixed quote is set when we scope the build, before any work
-          starts. Fixed prices apply to new systems,
+          Each package has its own scope and its own price. The package your build falls in is set
+          when we scope it, before any work starts. Fixed prices apply to new systems,
           including a new system that replaces an old one and migrates its data. Modernizing a legacy
           system, integrating systems already in place and support after launch are scoped and priced
           separately.

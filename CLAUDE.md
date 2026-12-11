@@ -34,7 +34,8 @@ deployed via Docker on a Hostinger VPS.
   company that needs a real system built and does not want a long, uncertain
   project.
 - **The offer:** fixed scope and fixed price, **$15k to $100k** (packages at $15k,
-  $30k, $50k and $100k; larger builds are a Custom quote), delivered in up
+  $30k, $50k and $100k; each package has its own scope and price; a scope larger than the
+  $100k package is a Custom quote), delivered in up
   to **two months**, complete and production-grade, in the client's environment,
   client owns the code.
 - **Fixed price applies to new systems only** (owner's decision). A new system
