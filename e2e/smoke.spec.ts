@@ -16,7 +16,7 @@ test.describe('pages load', () => {
     ['/services/estimating-and-quoting', 'Questions people ask'],
     ['/blog/low-code-workflow-automation-tools', 'Key takeaways'],
     ['/method', 'Gate'],
-    ['/pricing', '$45,000'],
+    ['/pricing', '$50,000'],
     ['/about', 'US custom-software company'],
     ['/contact', 'Project brief'],
     ['/blog', 'Search articles'],
