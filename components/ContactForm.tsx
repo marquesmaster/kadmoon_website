@@ -49,6 +49,29 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
         return;
       }
       if (!res.ok) throw new Error('Request failed');
+      // The lead is stored. Web3Forms only accepts submissions from a browser,
+      // so the notification email is sent from here with the key the API
+      // returned. Best-effort: a failure here never changes what the visitor sees.
+      const body = (await res.json().catch(() => null)) as { web3forms?: string } | null;
+      if (body?.web3forms) {
+        await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: body.web3forms,
+            subject: `New lead: ${data.company} (${data.need || 'inquiry'})`,
+            from_name: 'Kadmoon Website',
+            name: data.name,
+            email: data.email,
+            replyto: data.email,
+            company: data.company,
+            size: data.size || '(not provided)',
+            need: data.need || '(not provided)',
+            message: data.message,
+          }),
+          signal: AbortSignal.timeout(10_000),
+        }).catch(() => {});
+      }
       setStatus('sent');
       form.reset();
       setNeed('');

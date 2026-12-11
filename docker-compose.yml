@@ -38,7 +38,7 @@ services:
       - DATABASE_URL=postgresql://kadmoon:${POSTGRES_PASSWORD}@db:5432/kadmoon?schema=public
       # Salt for hashing lead IPs (set a random value in .env).
       - LEAD_IP_SALT=${LEAD_IP_SALT:-change-me}
-      # Email provider (first one set wins): Web3Forms, then Resend, then SMTP.
+      # Email: Web3Forms is sent from the browser with this key; Resend or SMTP, if set, also send from the server.
       - WEB3FORMS_ACCESS_KEY=${WEB3FORMS_ACCESS_KEY:-}
       - RESEND_API_KEY=${RESEND_API_KEY:-}
       - SMTP_HOST=${SMTP_HOST:-}
