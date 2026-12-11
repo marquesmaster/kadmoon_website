@@ -133,7 +133,9 @@ export const clouds = [
   'Amazon Web Services (AWS)',
   'Google Cloud',
   'Oracle Cloud',
+  'IBM Cloud',
   'DigitalOcean',
+  'Cloudflare',
   'Your own servers',
 ];
 
@@ -167,7 +169,7 @@ export const packageScope = [
   {
     title: 'Launch and handover',
     items: [
-      'Deployment in your own environment: Azure, AWS, Google Cloud, Oracle Cloud, DigitalOcean or your own servers',
+      'Deployment in your own environment: Azure, AWS, Google Cloud, Oracle Cloud, IBM Cloud, DigitalOcean, Cloudflare or your own servers',
       'The full source code, owned by you',
       'Documentation of the system',
       'A walkthrough for your team on how the system runs',
@@ -208,7 +210,7 @@ export const faqs = [
   },
   {
     q: 'Which cloud do you deploy to?',
-    a: 'The one you already use. We deploy on Microsoft Azure, Amazon Web Services, Google Cloud, Oracle Cloud and DigitalOcean, and on your own servers. The account is yours, so the system and its data stay under your control.',
+    a: 'The one you already use. We deploy on Microsoft Azure, Amazon Web Services, Google Cloud, Oracle Cloud, IBM Cloud, DigitalOcean and Cloudflare, and on your own servers. The account is yours, so the system and its data stay under your control.',
   },
   {
     q: 'How does AI fit in without hurting quality?',

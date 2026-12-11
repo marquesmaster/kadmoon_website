@@ -44,7 +44,7 @@ deployed via Docker on a Hostinger VPS.
   Never promise a fixed price or the pricing
   packages for modernization work.
 - **Clouds** (owner-confirmed list in `clouds`, `lib/content.ts`): Microsoft
-  Azure, AWS, Google Cloud, Oracle Cloud, DigitalOcean and the client's own
+  Azure, AWS, Google Cloud, Oracle Cloud, IBM Cloud, DigitalOcean, Cloudflare and the client's own
   servers. Names only: no provider logos and no partner or certification claim.
 - **The edge:** senior specialists with **10+ years in IT** in a dedicated team
   (the people who scope the build ship it), **advanced AI as part of the daily
