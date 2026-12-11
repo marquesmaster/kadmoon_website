@@ -10,7 +10,8 @@
     "lint": "next lint",
     "test:e2e": "playwright test",
     "postinstall": "prisma generate",
-    "db:push": "prisma db push"
+    "db:push": "prisma db push",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@prisma/client": "^5.22.0",

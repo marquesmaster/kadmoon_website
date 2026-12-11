@@ -41,6 +41,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: siteConfig.url,
     languages: { 'en-US': siteConfig.url, 'x-default': siteConfig.url },
+    types: { 'application/rss+xml': `${siteConfig.url}/blog/feed.xml` },
   },
   openGraph: {
     type: 'website',
