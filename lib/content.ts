@@ -183,11 +183,40 @@ export const packageScope = [
 
 /** Shown only on /pricing: what the fixed price does not cover. */
 export const notIncluded = [
-  'Hosting and cloud costs of your environment, paid by you to the provider',
+  'Hosting and cloud costs of your environment, paid by you to the provider, unless you choose the optional managed hosting plan',
   'Licenses and subscriptions of third-party products, such as Microsoft 365, payment providers and app store accounts',
   'Anything outside the written scope, which is described and priced as a separate change',
-  'Support and retainer arrangements after the warranty period',
+  'Support after the warranty period, available as an optional monthly plan',
   'Modernizing a legacy system or integrating systems already in place, which are scoped after an assessment',
+];
+
+/**
+ * Shown only on /pricing: optional monthly plans after launch. Owner decision:
+ * they are optional, the client can always run the system in its own account
+ * with no subscription. No price is published; each plan is quoted per system.
+ */
+export const monthlyPlans = [
+  {
+    title: 'Managed hosting',
+    body: 'We run the system for you, and one monthly invoice covers the cloud and the work to keep it running.',
+    items: [
+      'Cloud infrastructure for the system, billed by us',
+      'Monitoring and response when something stops',
+      'Backups and tested restores',
+      'Security updates of the servers and dependencies',
+      'A move to your own cloud account whenever you ask, with the same code and data',
+    ],
+  },
+  {
+    title: 'Support and evolution',
+    body: 'A monthly plan for the system after the warranty period, in your environment or in ours.',
+    items: [
+      'A named contact and agreed response times',
+      'Fixes and small adjustments',
+      'A set number of hours each month for new features',
+      'A monthly report of what was done',
+    ],
+  },
 ];
 
 export const alwaysIncluded = [
@@ -254,7 +283,7 @@ export const pricingFaqs = [
   },
   {
     q: 'Do we own it, and is there an ongoing cost?',
-    a: 'You own the code and the system, in your own environment. There is no required subscription. Support and retainer arrangements after launch are optional and priced separately.',
+    a: 'You own the code and the system. There is no required subscription: you can run it in your own cloud account and pay the provider directly. Two monthly plans are optional, managed hosting and support and evolution, each quoted for your system.',
   },
   {
     q: 'What if I am not sure what I need yet?',

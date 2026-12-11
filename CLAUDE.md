@@ -45,6 +45,12 @@ deployed via Docker on a Hostinger VPS.
   assessment. The two-month delivery time does not apply to modernization.
   Never promise a fixed price or the pricing
   packages for modernization work.
+- **Monthly plans** (owner's decision, `monthlyPlans` in `lib/content.ts`):
+  managed hosting and support and evolution are sold as monthly plans, shown
+  only on `/pricing`. They are always optional: never remove "no required
+  subscription" or the option to run in the client's own cloud account. No
+  price is published for them; never claim reseller or partner status with a
+  cloud provider.
 - **Clouds** (owner-confirmed list in `clouds`, `lib/content.ts`): Microsoft
   Azure, AWS, Google Cloud, Oracle Cloud, IBM Cloud, DigitalOcean, Cloudflare and the client's own
   servers. Names only: no provider logos and no partner or certification claim.
