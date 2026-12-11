@@ -11,6 +11,24 @@ function mailFetch(url: string, init: RequestInit): Promise<Response> {
   return fetch(url, { ...init, signal: AbortSignal.timeout(MAIL_TIMEOUT_MS) });
 }
 
+// Outbound mail may only leave from an address on the company domain. If the
+// SMTP account or the From address is on any other domain (for example a
+// personal mailbox left in .env), the send is skipped: a prospect must never
+// receive mail from a non-company address. The address itself is not logged.
+const COMPANY_DOMAIN = siteConfig.email.split('@')[1].toLowerCase();
+
+function onCompanyDomain(address: string): boolean {
+  const m = address.match(/<([^>]+)>/);
+  const bare = (m ? m[1] : address).trim().toLowerCase();
+  return bare.endsWith(`@${COMPANY_DOMAIN}`);
+}
+
+function senderAllowed(channel: string, ...addresses: string[]): boolean {
+  if (addresses.every(onCompanyDomain)) return true;
+  console.warn(`[mailer] ${channel} skipped: sender is not on ${COMPANY_DOMAIN}. Fix SMTP_USER / CONTACT_FROM.`);
+  return false;
+}
+
 type Lead = {
   name: string;
   email?: string;
@@ -49,41 +67,15 @@ export async function sendLeadEmail(lead: Lead): Promise<boolean> {
   const subject = `New lead: ${lead.company} (${lead.need || 'inquiry'})`;
   const text = bodyText(lead);
 
-  // 1) Web3Forms (preferred). The access key stays server-side and is never
-  // exposed to the browser; Web3Forms emails the recipient tied to the key.
-  const web3Key = process.env.WEB3FORMS_ACCESS_KEY;
-  if (web3Key) {
-    const res = await mailFetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        access_key: web3Key,
-        subject,
-        from_name: 'Kadmoon Website',
-        // Web3Forms uses `email` as the reply-to, so a reply reaches the lead.
-        ...(lead.email ? { email: lead.email, replyto: lead.email } : {}),
-        name: lead.name,
-        company: lead.company,
-        size: lead.size || '(not provided)',
-        need: lead.need || '(not provided)',
-        message: lead.message,
-      }),
-    });
-    if (!res.ok) throw new Error(`web3forms_http_${res.status}`);
-    // Web3Forms reports rejections in the JSON body, and an edge block can
-    // answer with an HTML page, so a 2xx status alone does not prove delivery.
-    const result = (await res.json().catch(() => null)) as { success?: boolean } | null;
-    if (!result || result.success !== true) {
-      throw new Error(result ? 'web3forms_rejected' : 'web3forms_non_json_response');
-    }
-    console.info('[mailer] lead email accepted by web3forms');
-    return true;
-  }
+  // Web3Forms is not called from here: it refuses server-side calls (HTTP 403).
+  // The browser submits to it after /api/contact accepts the lead (see
+  // components/ContactForm.tsx). Resend and SMTP below are independent channels.
 
-  // 2) Resend.
+  // 1) Resend.
   const resendKey = process.env.RESEND_API_KEY;
   if (resendKey) {
     const from = process.env.CONTACT_FROM || 'Kadmoon Website <commercial@kadmoon.com>';
+    if (!senderAllowed('lead email (resend)', from)) return false;
     const res = await mailFetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: {
@@ -106,7 +98,7 @@ export async function sendLeadEmail(lead: Lead): Promise<boolean> {
     return true;
   }
 
-  // 3) SMTP fallback.
+  // 2) SMTP fallback.
   const host = process.env.SMTP_HOST;
   const user = process.env.SMTP_USER;
   const pass = process.env.SMTP_PASS;
@@ -114,6 +106,7 @@ export async function sendLeadEmail(lead: Lead): Promise<boolean> {
     const port = Number(process.env.SMTP_PORT || 587);
     const secure = (process.env.SMTP_SECURE || (port === 465 ? 'true' : 'false')) === 'true';
     const from = process.env.CONTACT_FROM || `Kadmoon Website <${user}>`;
+    if (!senderAllowed('lead email (smtp)', from, user)) return false;
     const transporter = nodemailer.createTransport({ host, port, secure, auth: { user, pass }, ...SMTP_TIMEOUTS });
     await transporter.sendMail({ from, to, subject, text, replyTo: lead.email || undefined });
     console.info('[mailer] lead email accepted by smtp');
@@ -176,6 +169,7 @@ export async function sendProspectAutoReply(lead: Lead): Promise<boolean> {
   const resendKey = process.env.RESEND_API_KEY;
   if (resendKey) {
     const from = process.env.CONTACT_FROM || 'Kadmoon <commercial@kadmoon.com>';
+    if (!senderAllowed('auto-reply (resend)', from)) return false;
     const res = await mailFetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${resendKey}`, 'Content-Type': 'application/json' },
@@ -193,6 +187,7 @@ export async function sendProspectAutoReply(lead: Lead): Promise<boolean> {
     const port = Number(process.env.SMTP_PORT || 587);
     const secure = (process.env.SMTP_SECURE || (port === 465 ? 'true' : 'false')) === 'true';
     const from = process.env.CONTACT_FROM || `Kadmoon <${user}>`;
+    if (!senderAllowed('auto-reply (smtp)', from, user)) return false;
     const transporter = nodemailer.createTransport({ host, port, secure, auth: { user, pass }, ...SMTP_TIMEOUTS });
     await transporter.sendMail({ from, to: lead.email, subject, text, html });
     return true;

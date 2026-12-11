@@ -40,6 +40,15 @@ function hashIp(ip: string): string {
 // Generic success so probing tells an attacker nothing.
 const ok = () => NextResponse.json({ ok: true });
 
+// Success for an accepted lead. Carries the Web3Forms access key so the browser
+// can deliver the notification email itself: Web3Forms refuses server-side
+// calls, and its access key is public by design (it only allows submitting to
+// the inbox tied to it). Honeypot and timing-trap hits never receive it.
+const accepted = () => {
+  const web3forms = process.env.WEB3FORMS_ACCESS_KEY;
+  return NextResponse.json(web3forms ? { ok: true, web3forms } : { ok: true });
+};
+
 export async function POST(req: Request) {
   // Only accept JSON.
   const ctype = req.headers.get('content-type') || '';
@@ -118,7 +127,7 @@ export async function POST(req: Request) {
   // This is what keeps the form fast: the submit never waits on email.
   if (persisted) {
     void dispatchNotifications(lead, suiteLead);
-    return ok();
+    return accepted();
   }
 
   // The database was unavailable. Fall back to email as the capture channel and
@@ -135,11 +144,13 @@ export async function POST(req: Request) {
     console.error('[contact] auto-reply failed:', mailErr(err));
   });
 
-  // Nothing captured the lead: tell the client so it shows the fallback email.
-  if (!emailed) {
+  // Nothing captured the lead on the server. If Web3Forms is configured the
+  // browser can still deliver it; otherwise tell the client so it shows the
+  // fallback email.
+  if (!emailed && !process.env.WEB3FORMS_ACCESS_KEY) {
     return NextResponse.json({ ok: false, error: 'server' }, { status: 500 });
   }
-  return ok();
+  return accepted();
 }
 
 // Deliver a lead that is already stored to every outbound channel. Each is
@@ -154,7 +165,7 @@ async function dispatchNotifications(
   try {
     await sendLeadEmail(lead);
   } catch (err) {
-    // The mailer only throws its own coded messages (e.g. "web3forms_http_401")
+    // The mailer only throws its own coded messages (e.g. "resend_http_401")
     // or a transport error, never credentials or submitted data, so logging the
     // message is safe and makes provider failures diagnosable.
     console.error('[contact] lead email failed:', mailErr(err));

@@ -50,10 +50,12 @@ nano .env
 verify Search Console with the HTML-tag method (step 7a), and it requires a
 rebuild once set. DNS verification needs nothing here.
 
-Email provider (first one set wins): **Web3Forms**, then Resend, then SMTP.
-The recommended path is Web3Forms: create an access key at web3forms.com tied
-to the inbox that should receive leads, and set `WEB3FORMS_ACCESS_KEY`. The key
-stays server-side and is never exposed to the browser. Leads are also stored in
+Email: the recommended path is Web3Forms. Create an access key at
+web3forms.com tied to the inbox that should receive leads, and set
+`WEB3FORMS_ACCESS_KEY`. Web3Forms refuses server-side calls (HTTP 403), so the
+API returns the key to the form after it accepts a lead and the browser submits
+to Web3Forms; the key is public by design. Resend or SMTP, if set, also send
+from the server. Leads are also stored in
 Postgres; if every email provider is empty the lead is still saved, just not
 emailed.
 
