@@ -93,7 +93,7 @@ export const packages = [
   },
   {
     name: 'Single system',
-    price: '$20,000',
+    price: '$30,000',
     summary: 'One system, tool, or app, built and launched.',
     includes: [
       'One system or tool, built from a ready system',
@@ -104,7 +104,7 @@ export const packages = [
   },
   {
     name: 'Complete system',
-    price: '$45,000',
+    price: '$50,000',
     featured: true,
     summary: 'A complete system that runs a core part of the business.',
     includes: [
@@ -116,7 +116,7 @@ export const packages = [
   },
   {
     name: 'Connected platform',
-    price: '$75,000',
+    price: '$100,000',
     summary: 'Several connected systems, or one larger build.',
     includes: [
       'Multiple connected modules in one platform',
@@ -234,7 +234,7 @@ export const faqs = [
 export const pricingFaqs = [
   {
     q: 'How much will my project cost?',
-    a: 'We price by the size of the build, in four packages that start at $15,000 for a complete website, then $20,000, $45,000 and $75,000 for systems, up to $100,000 for the largest builds. We agree the scope and the number before any work starts.',
+    a: 'We price by the size of the build, in four packages: $15,000 for a complete website, then $30,000, $50,000 and $100,000 for systems. A build larger than the largest package is quoted individually. We agree the scope and the number before any work starts.',
   },
   {
     q: 'Is the price really fixed?',
