@@ -70,6 +70,13 @@ export async function sendLeadEmail(lead: Lead): Promise<boolean> {
       }),
     });
     if (!res.ok) throw new Error(`web3forms_http_${res.status}`);
+    // Web3Forms reports rejections in the JSON body, and an edge block can
+    // answer with an HTML page, so a 2xx status alone does not prove delivery.
+    const result = (await res.json().catch(() => null)) as { success?: boolean } | null;
+    if (!result || result.success !== true) {
+      throw new Error(result ? 'web3forms_rejected' : 'web3forms_non_json_response');
+    }
+    console.info('[mailer] lead email accepted by web3forms');
     return true;
   }
 
@@ -95,6 +102,7 @@ export async function sendLeadEmail(lead: Lead): Promise<boolean> {
       // Surface only the HTTP status, never the key or response body.
       throw new Error(`resend_http_${res.status}`);
     }
+    console.info('[mailer] lead email accepted by resend');
     return true;
   }
 
@@ -108,6 +116,7 @@ export async function sendLeadEmail(lead: Lead): Promise<boolean> {
     const from = process.env.CONTACT_FROM || `Kadmoon Website <${user}>`;
     const transporter = nodemailer.createTransport({ host, port, secure, auth: { user, pass }, ...SMTP_TIMEOUTS });
     await transporter.sendMail({ from, to, subject, text, replyTo: lead.email || undefined });
+    console.info('[mailer] lead email accepted by smtp');
     return true;
   }
 
