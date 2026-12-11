@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { cta, method } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { Button, Card, Eyebrow, Heading, Lead, Section } from '@/components/ui';
-import { CtaBand, PageHero, ReadySystems } from '@/components/sections';
+import { Clouds, CtaBand, PageHero, ReadySystems } from '@/components/sections';
 
 export const metadata: Metadata = {
   title: 'Method',
@@ -143,6 +143,8 @@ export default function MethodPage() {
           ))}
         </div>
       </Section>
+
+      <Clouds />
 
       <CtaBand title="Ready to scope your build?" />
     </>

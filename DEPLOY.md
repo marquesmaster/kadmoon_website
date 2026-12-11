@@ -188,6 +188,23 @@ docker compose up -d --build
 docker image prune -f
 ```
 
+After the new version is live, notify Bing, Yandex and the other IndexNow
+engines of every URL in the sitemap (Google does not use IndexNow):
+
+```bash
+npm run indexnow
+```
+
+The script needs Node 18 or later. If the server has an older Node, run it in a
+container instead:
+
+```bash
+docker run --rm -v "$PWD":/app -w /app node:20-alpine node scripts/indexnow.mjs
+```
+
+It stops with an error if the key file is not yet served by the live site,
+which means the new version is not deployed.
+
 ## Reading captured leads
 
 ```bash
