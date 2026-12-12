@@ -50,6 +50,18 @@ export function JsonLd() {
       availableLanguage: 'English',
     },
     ...(sameAs.length ? { sameAs } : {}),
+    // Bradata is the parent company; the other entries are companies of the
+    // same group. They are separate entities, so they are not in sameAs.
+    parentOrganization: {
+      '@type': 'Organization',
+      name: 'Bradata',
+      url: 'https://bradata.com.br',
+      subOrganization: [
+        { '@type': 'Organization', name: 'Cyberwalk', url: 'https://cyberwalk.com.br' },
+        { '@type': 'Organization', name: 'Key4T', url: 'https://key4t.com.br' },
+        { '@type': 'Organization', name: siteConfig.shortName, url: siteConfig.url },
+      ],
+    },
   };
 
   const business = {

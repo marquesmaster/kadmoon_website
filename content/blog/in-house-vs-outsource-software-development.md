@@ -84,7 +84,7 @@ These point toward outsourcing:
 - There is no technical management in the company.
 - The work needs skills that would be used once, such as a data migration or a specific integration.
 
-A useful test is to describe the work after launch. If the answer is a steady stream of new features, a team is needed, internal or dedicated. If the answer is occasional changes and maintenance, a permanent internal team would be underused.
+A useful test is to describe the work after launch. If the answer is a steady stream of new features, a team is needed, internal or dedicated. For a dedicated team, [Cyberwalk, the IT staffing company of the same group as Kadmoon, provides dedicated squads](https://cyberwalk.com.br/squad-dedicado). If the answer is occasional changes and maintenance, a permanent internal team would be underused.
 
 ## The combined approach
 

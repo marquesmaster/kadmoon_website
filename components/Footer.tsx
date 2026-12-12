@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { nav, since } from '@/lib/content';
-import { siteConfig } from '@/lib/site';
+import { groupAnchor, groupCompanies, siteConfig } from '@/lib/site';
 import { Logo } from './Logo';
 import { Container } from './ui';
 
@@ -28,7 +28,19 @@ export function Footer() {
             links={[{ label: 'All services', href: '/services' }, ...nav.links]}
           />
         </div>
-        <div className="mt-14 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-t border-line pt-6 text-[14px] font-light text-dim">
+        <div className="mt-14 border-t border-line pt-6" data-testid="group-companies">
+          <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-dim">Bradata group companies</p>
+          <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-2.5">
+            {groupCompanies.map((c) => (
+              <li key={c.url}>
+                <a href={c.url} className="text-[16px] font-light text-muted transition-colors hover:text-white">
+                  {groupAnchor(c)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-t border-line pt-6 text-[14px] font-light text-dim">
           <p>
             © {new Date().getFullYear()} {siteConfig.legalName} All rights reserved.
           </p>
