@@ -79,7 +79,7 @@ Web app security testing uses several complementary techniques, and none of them
 - **Dependency scanning.** Tools compare the libraries in use against published vulnerability records.
 - **Dynamic scanning.** Tools probe the running application from outside, as an attacker would.
 - **Permission tests.** Automated tests sign in as each role and confirm that forbidden actions are refused. These catch access control regressions that scanners often miss.
-- **Penetration testing.** A specialist attempts to break in manually, combining weaknesses in ways that tools do not.
+- **Penetration testing.** A specialist attempts to break in manually, combining weaknesses in ways that tools do not. For security specialists, [Cyberwalk, the IT staffing company of the same group as Kadmoon, has a cybersecurity practice](https://cyberwalk.com.br/outsourcing-de-ti/ciberseguranca).
 
 A web app security test performed once before launch gives a picture of that moment. Applications change, new flaws are published in existing libraries, and the automated checks therefore need to run continuously.
 

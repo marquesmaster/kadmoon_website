@@ -71,3 +71,19 @@ export const siteConfig = {
 };
 
 export type SiteConfig = typeof siteConfig;
+
+/**
+ * Companies of the Bradata group (owner-provided names, descriptions and
+ * canonical URLs). Bradata is the parent company. Used in the footer, on
+ * /about and in the Organization JSON-LD. Kadmoon itself is not listed.
+ * Key4T has no description on purpose: none was provided.
+ */
+export const groupCompanies = [
+  { name: 'Bradata', description: 'custom software development', url: 'https://bradata.ai', parent: true },
+  { name: 'Cyberwalk', description: 'IT staffing in every area', url: 'https://cyberwalk.com.br', parent: false },
+  { name: 'Key4T', description: '', url: 'https://key4t.com.br', parent: false },
+];
+
+export function groupAnchor(c: { name: string; description: string }): string {
+  return c.description ? `${c.name}, ${c.description}` : c.name;
+}

@@ -25,7 +25,7 @@ Companies outsource software development when they need a system built and do no
 
 The word outsourcing covers arrangements that work very differently.
 
-**Staff augmentation.** The vendor supplies individual developers who join your team and take direction from your managers. You pay for their time. You hold the management effort and the delivery risk. This fits companies that already have technical leadership and need more hands.
+**Staff augmentation.** The vendor supplies individual developers who join your team and take direction from your managers. You pay for their time. You hold the management effort and the delivery risk. This fits companies that already have technical leadership and need more hands. For that model, [Cyberwalk, the IT staffing company of the same group as Kadmoon, offers staff augmentation](https://cyberwalk.com.br/staff-augmentation).
 
 **Dedicated team.** The vendor supplies a complete team, often with its own lead, that works only on your product for a monthly fee. You set priorities and the team organizes its own work. This fits a product with a long roadmap and changing priorities.
 

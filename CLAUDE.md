@@ -86,6 +86,14 @@ deployed via Docker on a Hostinger VPS.
 
 ## Hard content rules
 
+- **Group links (owner's decision, overrides "no affiliate or group" below for
+  these items only):** the site links to the companies of the Bradata group
+  (`groupCompanies` in `lib/site.ts`): Bradata (parent), Cyberwalk and Key4T.
+  They appear in the footer block "Bradata group companies", in one paragraph
+  on `/about`, in `parentOrganization` of the Organization JSON-LD, and in one
+  contextual sentence in three blog posts. Plain `<a href>`, no `nofollow`, no
+  `sponsored`. Do not add other group mentions, and still never mention Brazil,
+  Fynx, nearshore or cost.
 - **Premium American brand, no delivery-location or cost talk.** Never put Brazil,
   Fynx, an affiliate group, nearshore, or "cheap/low cost" on the site. Price is
   US-market; the site never competes on being cheap. Saying Kadmoon is a US
