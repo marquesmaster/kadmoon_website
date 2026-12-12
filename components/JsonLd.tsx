@@ -55,7 +55,7 @@ export function JsonLd() {
     parentOrganization: {
       '@type': 'Organization',
       name: 'Bradata',
-      url: 'https://bradata.ai',
+      url: 'https://bradata.com.br',
       subOrganization: [
         { '@type': 'Organization', name: 'Cyberwalk', url: 'https://cyberwalk.com.br' },
         { '@type': 'Organization', name: 'Key4T', url: 'https://key4t.com.br' },

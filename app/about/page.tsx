@@ -112,7 +112,7 @@ export default function AboutPage() {
         <Eyebrow>The group</Eyebrow>
         <p className="mt-5 max-w-3xl text-[17px] font-light leading-relaxed text-muted" data-testid="group-paragraph">
           Kadmoon is part of the Bradata group. The other companies of the group are{' '}
-          <a href="https://bradata.ai" className="text-white underline decoration-accent underline-offset-4">Bradata, custom software development</a>,{' '}
+          <a href="https://bradata.com.br" className="text-white underline decoration-accent underline-offset-4">Bradata, custom software development</a>,{' '}
           <a href="https://cyberwalk.com.br" className="text-white underline decoration-accent underline-offset-4">Cyberwalk, IT staffing in every area</a>, and{' '}
           <a href="https://key4t.com.br" className="text-white underline decoration-accent underline-offset-4">Key4T</a>.
         </p>

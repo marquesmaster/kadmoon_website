@@ -79,7 +79,7 @@ export type SiteConfig = typeof siteConfig;
  * Key4T has no description on purpose: none was provided.
  */
 export const groupCompanies = [
-  { name: 'Bradata', description: 'custom software development', url: 'https://bradata.ai', parent: true },
+  { name: 'Bradata', description: 'custom software development', url: 'https://bradata.com.br', parent: true },
   { name: 'Cyberwalk', description: 'IT staffing in every area', url: 'https://cyberwalk.com.br', parent: false },
   { name: 'Key4T', description: '', url: 'https://key4t.com.br', parent: false },
 ];
