@@ -1,4 +1,5 @@
 import { getCategories } from '@/lib/blog';
+import { products } from '@/lib/products';
 import { allServices } from '@/lib/services';
 import { siteConfig } from '@/lib/site';
 
@@ -21,6 +22,13 @@ export function GET() {
     '',
     '## Services',
     ...allServices.map((s) => `- [${s.name}](${u}/services/${s.slug}): ${s.short}`),
+    '',
+    '## Products',
+    ...products.flatMap((p) => [
+      `- [${p.name}](${u}/products/${p.slug}): ${p.short}`,
+      ...p.pages.map((pg) => `- [${p.name}: ${pg.name}](${u}/products/${p.slug}/${pg.slug}): ${pg.short}`),
+      `- [${p.name} pricing](${u}/products/${p.slug}/pricing): plans and price per seat`,
+    ]),
     '',
     '## Blog',
     `- [All articles](${u}/blog)`,

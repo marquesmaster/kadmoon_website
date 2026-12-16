@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { cta } from '@/lib/content';
+import { products } from '@/lib/products';
 import { allServices, getService } from '@/lib/services';
 import { siteConfig } from '@/lib/site';
 import { Ld } from '@/components/JsonLd';
@@ -35,6 +36,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
   const shot = serviceScreens[s.slug];
   const posts = getAllPostMeta();
   const articles = (serviceArticles[s.slug] ?? []).flatMap((slug) => posts.filter((p) => p.slug === slug));
+  const ownProducts = products.filter((p) => p.services.includes(s.slug));
   const related = (relatedServices[s.slug] ?? []).flatMap((slug) => allServices.filter((x) => x.slug === slug));
 
   return (
@@ -217,6 +219,29 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
               </ul>
             </div>
           ) : null}
+        </Section>
+      ) : null}
+
+      {ownProducts.length ? (
+        <Section>
+          <div data-testid="service-products">
+            <Eyebrow>Ready-made product</Eyebrow>
+            <Heading size="md" emphasis="there is a product for it." className="mt-5">
+              If a standard process fits,
+            </Heading>
+            <ul className="mt-8 flex flex-wrap gap-3">
+              {ownProducts.map((p) => (
+                <li key={p.slug}>
+                  <Link
+                    href={`/products/${p.slug}`}
+                    className="inline-block rounded-full border border-white/20 px-5 py-2.5 text-[16px] text-white transition-colors hover:border-accent"
+                  >
+                    {p.name}: {p.category.toLowerCase()}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </Section>
       ) : null}
 
