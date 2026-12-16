@@ -10,6 +10,11 @@ import { Ld } from '@/components/JsonLd';
 import { PostCard } from '@/components/BlogExplorer';
 import { Button, Container, Heading, Lead, Section } from '@/components/ui';
 import { Faq } from '@/components/sections';
+import { PostScreen } from '@/components/PostScreen';
+import { postScreens } from '@/components/postScreens';
+
+/** Splits the article HTML at `[[screen:key]]` paragraphs. Odd items are screen keys. */
+const SCREEN_MARK = /<p>\[\[screen:([a-z0-9-]+)\]\]<\/p>/;
 
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
@@ -141,7 +146,21 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
           </details>
         ) : null}
 
-        <article className="prose-article mt-12" dangerouslySetInnerHTML={{ __html: post.html }} />
+        <article className="mt-12">
+          {post.html.split(SCREEN_MARK).map((part, i) => {
+            if (i % 2 === 0) {
+              return part.trim() ? (
+                <div key={i} className="prose-article" dangerouslySetInnerHTML={{ __html: part }} />
+              ) : null;
+            }
+            const shot = postScreens[part];
+            return shot ? (
+              <PostScreen key={i} caption={shot.caption}>
+                <shot.Screen />
+              </PostScreen>
+            ) : null;
+          })}
+        </article>
 
         <div className="mt-14 rounded-3xl border border-line bg-surface p-7 md:p-9">
           <h2 className="text-[12px] font-medium uppercase tracking-[0.14em] text-dim">Related pages</h2>

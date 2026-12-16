@@ -16,8 +16,8 @@ export type Service = {
   /** Extra blocks, used by the Microsoft line. */
   blocks?: { name: string; body: string }[];
   notes?: string[];
-  /** core: the six service lines. solution: a kind of engagement. system: a kind of system. */
-  group?: 'core' | 'solution' | 'system';
+  /** core: the six service lines. solution: a kind of engagement. system: a kind of system. industry: a system for one industry. */
+  group?: 'core' | 'solution' | 'system' | 'industry';
   /** Questions people search for, answered. Rendered with FAQ structured data. */
   faqs?: { q: string; a: string }[];
 };
