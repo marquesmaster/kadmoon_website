@@ -16,6 +16,7 @@ export const nav = {
   solutions: solutions.filter((s) => s.group === 'solution').map((s) => ({ label: s.name, href: `/services/${s.slug}` })),
   systems: solutions.filter((s) => s.group === 'system').map((s) => ({ label: s.name, href: `/services/${s.slug}` })),
   links: [
+    { label: 'Products', href: '/products' },
     { label: 'Method', href: '/method' },
     { label: 'Pricing', href: '/pricing' },
     { label: 'Blog', href: '/blog' },

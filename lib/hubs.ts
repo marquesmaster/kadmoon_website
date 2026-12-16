@@ -58,6 +58,14 @@ export const categoryIntro: Record<string, string> = {
  * page of its category.
  */
 const bySlugWord: [RegExp, HubLink][] = [
+  [
+    /estimat|takeoff|(^|-)bid(-|$)|change-order/,
+    { label: 'Kadmoon Estimating', href: '/products/construction-estimating-software' },
+  ],
+  [
+    /cmms|maintenance|work-order|(^|-)(mttr|mtbf)(-|$)/,
+    { label: 'Kadmoon CMMS', href: '/products/cmms-software' },
+  ],
   [/field-service/, { label: 'Field service management', href: '/services/field-service-management' }],
   [/inventory|warehouse/, { label: 'Inventory management', href: '/services/inventory-management' }],
   [/dispatch|transportation|fleet|freight|trucking/, { label: 'Transportation and dispatch', href: '/services/transportation-management' }],

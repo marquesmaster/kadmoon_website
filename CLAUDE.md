@@ -69,6 +69,18 @@ deployed via Docker on a Hostinger VPS.
   articles** (owner's decision). No dollar amounts, "fixed price" or "quote"
   wording on the home, services, method, about or contact pages, in the footer
   or in metadata. Those pages speak of fixed scope, delivery time and ownership.
+- **Products section** (owner's decision): `/products` presents Kadmoon's own
+  subscription products, Kadmoon Estimating (construction estimating software)
+  and Kadmoon CMMS. Content is in `lib/products.ts`; routes are `/products`,
+  `/products/<product>`, `/products/<product>/<feature>` and
+  `/products/<product>/pricing`. **Per-seat prices of the products appear only
+  on the two `/products/<product>/pricing` pages** (and their metadata), an
+  exception to the price rule above. The other product pages name the plans
+  without amounts. Plans, limits and prices come from the product
+  specifications: do not change them without the owner. The products are in
+  early access: no customer counts, results, reviews or ratings, and no
+  "sign up" or "start free trial" button. The CTA is the 30-minute call. Each
+  page targets one keyword from DataForSEO, kept in its `keyword` field.
 - Primary CTA everywhere is **"Book a 30-minute call"**, pointing to
   `siteConfig.bookingUrl` (the owner's Microsoft Bookings URL), not `/contact`.
   `/contact` is the secondary route.
@@ -140,7 +152,7 @@ deployed via Docker on a Hostinger VPS.
 - `components/ui.tsx`: primitives (Container, Section, Heading, Button, Card,
   Panel). `components/sections.tsx`: shared sections (PageHero, StatsBand,
   MethodSteps, ServiceGrid, WorkedWith, Faq, CtaBand).
-- Pages: `/`, `/services`, `/services/<slug>`, `/method`, `/pricing`, `/about`,
+- Pages: `/`, `/services`, `/services/<slug>`, `/products` (see above), `/method`, `/pricing`, `/about`,
   `/contact`, `/privacy`, `/terms`. The header and footer live in
   `app/layout.tsx`. `app/sitemap.ts` lists the routes.
 - Backend kept from the previous site: `app/api/contact`, `lib/mailer.ts`,
