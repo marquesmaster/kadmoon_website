@@ -47,6 +47,8 @@ export type ProductPricing = {
   emphasis: string;
   lead: string;
   plans: ProductPlan[];
+  /** Plan comparison rows: one value per plan, in the order of `plans`. */
+  compare?: { label: string; values: string[] }[];
   notes: string[];
   faqs: ProductFaq[];
 };
@@ -73,6 +75,8 @@ export type Product = {
   articles: string[];
   /** Custom-build service pages on the same subject. */
   services: string[];
+  /** Key of the example screen in `serviceScreens`. */
+  screen: string;
   /** schema.org applicationSubCategory. */
   schemaCategory: string;
 };
@@ -147,6 +151,7 @@ const estimating: Product = {
   ],
   articles: ['software-for-construction-estimating', 'how-to-estimate-construction-costs', 'construction-estimate-template'],
   services: ['estimating-and-quoting', 'project-platforms', 'field-service-management'],
+  screen: 'estimating-and-quoting',
   schemaCategory: 'Construction estimating software',
   pages: [
     {
@@ -554,7 +559,7 @@ const cmms: Product = {
     'CMMS software with work orders, preventive maintenance schedules, assets with QR codes, spare parts inventory, purchasing and a mobile app for technicians.',
   headline: 'CMMS software',
   emphasis: 'for teams that maintain equipment and buildings.',
-  lead: 'Kadmoon CMMS records every asset, request, work order and part in one system. Technicians work from their phones, and the history of each machine is there when you need it.',
+  lead: 'Kadmoon CMMS is maintenance management software that records every asset, request, work order and part in one system. Technicians work from their phones, and the history of each machine is there when you need it.',
   problem:
     'Maintenance runs on a whiteboard, a spreadsheet and text messages. Preventive tasks are skipped because nobody is reminded, parts run out without notice, and when a machine fails there is no record of what was done to it before.',
   includes: [
@@ -611,8 +616,9 @@ const cmms: Product = {
       a: 'Kadmoon also builds custom maintenance and asset systems. If a standard product does not fit, the same team can scope a build around your operation.',
     },
   ],
-  articles: ['what-is-a-cmms', 'computerized-maintenance-management-software', 'cmms-vs-eam'],
+  articles: ['what-is-a-cmms', 'best-cmms-software', 'preventive-maintenance'],
   services: ['work-order-management', 'asset-management', 'field-service-management'],
+  screen: 'work-order-management',
   schemaCategory: 'Maintenance management software',
   pages: [
     {
@@ -925,9 +931,9 @@ const cmms: Product = {
       name: 'Mobile app',
       short: 'Technicians receive work orders, scan QR codes, fill checklists and log time on the phone, online or offline.',
       keyword: 'cmms app',
-      metaTitle: 'Mobile CMMS App for Technicians',
+      metaTitle: 'Mobile CMMS and Work Order App for Technicians',
       metaDescription:
-        'A mobile CMMS app for technicians: work orders on the phone, QR code scanning, checklists, photos, time and parts, with offline use and later sync.',
+        'A mobile CMMS and work order app for technicians: work orders on the phone, QR scanning, checklists, photos, time and parts, with offline use.',
       headline: 'A mobile CMMS app',
       emphasis: 'for the technician on the floor.',
       lead: 'Technicians see their work for the day, open an asset by scanning its code and complete the work order where the job is, with or without a connection.',
@@ -962,6 +968,10 @@ const cmms: Product = {
         },
       ],
       faqs: [
+        {
+          q: 'What is a work order app?',
+          a: 'It is a mobile app where technicians receive, update and close work orders. It replaces the paper work order and sends what was done to the maintenance system from the job itself.',
+        },
         {
           q: 'Does the app work on iPhone and Android?',
           a: 'Yes. It runs in the browser of both systems and can be added to the home screen of either.',
@@ -1103,6 +1113,250 @@ const cmms: Product = {
       ],
       articles: ['mttr', 'mtbf', 'predictive-vs-preventive-maintenance'],
     },
+    {
+      slug: 'cloud-based-cmms',
+      name: 'Cloud-based CMMS',
+      short: 'Runs in the browser and on the phone, with nothing to install or host and updates included.',
+      keyword: 'cloud based cmms',
+      metaTitle: 'Cloud-Based CMMS Software, Nothing to Install',
+      metaDescription:
+        'A cloud-based CMMS that runs in the browser and on the phone: no server to host, automatic updates, roles and permissions, data export and an API.',
+      headline: 'A cloud-based CMMS',
+      emphasis: 'with nothing to install.',
+      lead: 'Kadmoon CMMS runs in the browser and on the technician\'s phone. There is no server to buy, no version to upgrade and no VPN to reach it from another site.',
+      problem:
+        'An on-premise maintenance system depends on a server in the building and on someone to patch it. It cannot be reached from the plant floor or from a second site, so the data is entered at a desk at the end of the shift, if at all.',
+      includes: [
+        'Access from any current browser, on a computer, tablet or phone',
+        'Each customer account isolated from the others',
+        'Roles and permissions per member',
+        'Two-factor authentication, which Business accounts can require',
+        'Audit log of who changed what',
+        'Import from CSV or Excel and export of your data at any time',
+        'Public API and webhooks on the paid plans',
+        'New versions released without downtime for an upgrade',
+      ],
+      how: [
+        {
+          title: 'Open an account',
+          body: 'On the call we create the account and the first users. Each one signs in with email and password, with a second factor if you turn it on.',
+        },
+        {
+          title: 'Load your data',
+          body: 'Import locations, assets, parts and preventive plans from spreadsheets. The import previews the rows and flags errors before saving.',
+        },
+        {
+          title: 'Give each person a role',
+          body: 'Managers plan and approve, technicians execute, requesters report problems and viewers read. The Business plan adds roles you define.',
+        },
+        {
+          title: 'Work from anywhere',
+          body: 'Every site uses the same account. A manager sees all locations, and the mobile app keeps a technician working where there is no signal.',
+        },
+      ],
+      faqs: [
+        {
+          q: 'What is a cloud-based CMMS?',
+          a: 'It is a CMMS hosted by the vendor and used through the internet. The customer does not install or maintain servers. Users reach it from a browser or a mobile app.',
+        },
+        {
+          q: 'What is the difference between cloud and on-premise CMMS?',
+          a: 'An on-premise CMMS is installed on servers the customer owns and maintains, usually under a license paid up front. A cloud CMMS is a subscription: the vendor runs the servers, applies updates and handles backups.',
+        },
+        {
+          q: 'Can I get my data out?',
+          a: 'Yes. Lists and reports export to CSV, and the paid plans include an API. Your data remains yours if you leave.',
+        },
+        {
+          q: 'What happens when the internet is down?',
+          a: 'The technician app keeps the assigned work orders on the phone and records checklists, time and photos offline. It syncs when the connection returns. The web application needs a connection.',
+        },
+      ],
+      articles: ['what-is-a-cmms', 'best-cmms-software', 'cmms-vs-eam'],
+    },
+    {
+      slug: 'asset-tracking-software',
+      name: 'Asset tracking',
+      short: 'Know what you own, where it is and what condition it is in, with a QR code on every asset.',
+      keyword: 'asset tracking software',
+      metaTitle: 'Asset Tracking Software with QR Codes',
+      metaDescription:
+        'Asset tracking software with QR code labels: a register of equipment by location, with status, documents, warranty dates and maintenance history.',
+      headline: 'Asset tracking software',
+      emphasis: 'with a QR code on every asset.',
+      lead: 'Register each asset once, label it and scan the label to see where it belongs, what state it is in and everything done to it.',
+      problem:
+        'The asset list is a spreadsheet that was accurate the day it was made. Equipment is moved or retired without the list changing, and an audit turns into weeks of walking around with a clipboard.',
+      includes: [
+        'Asset register with category, manufacturer, model and serial number',
+        'Location tree by site, building, floor and area',
+        'QR code labels, generated and printed in batches',
+        'Scan with the phone camera to open the asset record',
+        'Status: operating, down, in storage, retired',
+        'Move of an asset between locations, with the history kept',
+        'Purchase date, cost and warranty end date',
+        'Import of an existing asset list from CSV or Excel',
+      ],
+      how: [
+        {
+          title: 'Import the list',
+          body: 'Bring in the spreadsheet you have. Each asset receives a number in sequence and its place in the location tree.',
+        },
+        {
+          title: 'Print and apply labels',
+          body: 'Generate the QR labels for a location or a category, print them and fix them to the equipment.',
+        },
+        {
+          title: 'Scan to find and update',
+          body: 'A scan opens the asset on the phone. From there a technician changes its status, moves it, adds a photo or opens a work order.',
+        },
+        {
+          title: 'Audit by location',
+          body: 'Filter the register by location and walk the area scanning what is there. Differences are corrected on the spot.',
+        },
+      ],
+      faqs: [
+        {
+          q: 'What is asset tracking software?',
+          a: 'It is software that records the physical assets of an organization, such as equipment, tools and vehicles, with their location, status and history. Labels with QR codes or barcodes link each physical item to its record.',
+        },
+        {
+          q: 'Does it track location by GPS?',
+          a: 'No. Location is the place assigned to the asset in the location tree, updated when the asset is moved. It is not a real-time GPS or RFID tracking system.',
+        },
+        {
+          q: 'How is it different from a CMMS?',
+          a: 'Asset tracking answers what you have and where it is. A CMMS adds the maintenance done on those assets. In Kadmoon CMMS the asset register is the base that work orders and preventive plans use.',
+        },
+        {
+          q: 'Do I need special scanners or printers?',
+          a: 'No. Labels print on a regular label printer or on label sheets, and the phone camera reads them.',
+        },
+      ],
+      articles: ['asset-lifecycle-management', 'asset-management-inventory-system', 'cmms-vs-eam'],
+    },
+    {
+      slug: 'property-maintenance-software',
+      name: 'For property management',
+      short: 'Tenant requests, unit turns, recurring inspections and vendor work across a portfolio of properties.',
+      keyword: 'property maintenance software',
+      metaTitle: 'Property Maintenance Software for Managers',
+      metaDescription:
+        'Property maintenance software for property managers: tenant requests by link or QR code, work orders by unit, recurring inspections and vendor costs.',
+      headline: 'Property maintenance software',
+      emphasis: 'for a portfolio of buildings.',
+      lead: 'Property managers use Kadmoon CMMS to receive tenant requests, dispatch them to staff or vendors and keep each property on its inspection schedule.',
+      problem:
+        'Tenants call, text and email about the same leak. The manager forwards it to a vendor and loses track of it. At the end of the month nobody can show an owner what was spent on each property and why.',
+      includes: [
+        'Properties, buildings and units as locations',
+        'Request portal per property, opened by link or QR code',
+        'Photos and description from the tenant, with status updates by email',
+        'Work orders by unit, assigned to staff or to a vendor',
+        'Checklists for move-out and unit turn',
+        'Recurring inspections and seasonal tasks',
+        'Appliances and building systems registered as assets',
+        'Maintenance cost by property and by unit',
+      ],
+      how: [
+        {
+          title: 'Set up the portfolio',
+          body: 'Create each property with its buildings and units, and register the equipment that needs service, such as HVAC units and water heaters.',
+        },
+        {
+          title: 'Give tenants one channel',
+          body: 'Share the portal link in the lease packet or post a QR code in the lobby. Tenants send requests without creating an account.',
+        },
+        {
+          title: 'Dispatch and follow up',
+          body: 'Approve the request, assign it and set a due date. The tenant is told when work starts and when it is done.',
+        },
+        {
+          title: 'Report to owners',
+          body: 'Export completed work and cost for a property and a period, with the detail of each work order behind the totals.',
+        },
+      ],
+      faqs: [
+        {
+          q: 'What is property maintenance software?',
+          a: 'It is software that manages maintenance for rental or managed properties: requests from tenants, the work orders that result, recurring inspections and the cost of the work.',
+        },
+        {
+          q: 'Is it a full property management system?',
+          a: 'No. Kadmoon CMMS covers maintenance. It does not handle leases, rent collection or accounting. Maintenance data can be sent to other systems through the API on the paid plans.',
+        },
+        {
+          q: 'Do tenants need an app or an account?',
+          a: 'No. They open the portal link or scan the QR code, describe the problem and attach a photo.',
+        },
+        {
+          q: 'Can vendors be assigned work?',
+          a: 'Yes. A work order can be assigned to a vendor from your vendor list. The vendor contact receives it by email, and the cost is recorded on the work order.',
+        },
+      ],
+      articles: ['building-maintenance-checklist', 'maintenance-request-form', 'what-is-a-work-order'],
+    },
+    {
+      slug: 'heavy-equipment-maintenance-software',
+      name: 'For fleets and heavy equipment',
+      short: 'Service by engine hours or mileage, inspections on the phone and cost per unit for vehicles and machines.',
+      keyword: 'heavy equipment maintenance software',
+      metaTitle: 'Heavy Equipment Maintenance Software by Meter',
+      metaDescription:
+        'Heavy equipment maintenance software: service intervals by engine hours or mileage, inspections on the phone, parts used and cost per machine or vehicle.',
+      headline: 'Heavy equipment maintenance software',
+      emphasis: 'driven by hours and miles.',
+      lead: 'Contractors, rental yards and fleet owners use Kadmoon CMMS to service each machine at the right interval and to know what every unit costs to keep running.',
+      problem:
+        'Service intervals are written on a sticker in the cab. Hours are read when someone remembers, an oil change is missed, and a machine fails on a job site with a crew waiting around it.',
+      includes: [
+        'Units registered with make, model, year and serial or VIN',
+        'Meters for engine hours and mileage',
+        'Service plans by hours, miles or calendar, whichever comes first',
+        'Inspection checklists completed on the phone, with photos',
+        'Defects found in an inspection turned into work orders',
+        'Parts and fluids issued from the storeroom to the unit',
+        'Units grouped by yard, job site or department',
+        'Cost per unit and per hour of use',
+      ],
+      how: [
+        {
+          title: 'Register the units',
+          body: 'Import the equipment list and give each unit its meters. Print QR labels so operators and mechanics open the right record.',
+        },
+        {
+          title: 'Enter readings',
+          body: 'Operators or mechanics record hours and miles from the phone. Readings can also arrive through the API from a telematics system on the paid plans.',
+        },
+        {
+          title: 'Service at the interval',
+          body: 'When a reading reaches the interval, the work order is created with the service procedure and the usual parts.',
+        },
+        {
+          title: 'Review cost per unit',
+          body: 'Each unit shows labor, parts and downtime over time, which supports the decision to repair, rebuild or replace it.',
+        },
+      ],
+      faqs: [
+        {
+          q: 'What is heavy equipment maintenance software?',
+          a: 'It is software that schedules and records maintenance on machines such as excavators, loaders, cranes and trucks. Service is usually triggered by engine hours or mileage, and each unit keeps its own history and cost.',
+        },
+        {
+          q: 'Does it read hours from telematics automatically?',
+          a: 'Not out of the box. Readings are entered by people or sent through the public API available on the paid plans. A direct telematics integration is scoped as a custom build.',
+        },
+        {
+          q: 'Can it be used for a vehicle fleet?',
+          a: 'Yes. Vehicles are assets with a mileage meter, service plans by miles or months and inspection checklists.',
+        },
+        {
+          q: 'Which plan includes maintenance by meter?',
+          a: 'Meters and usage-based plans are part of the Pro and Business plans.',
+        },
+      ],
+      articles: ['fleet-maintenance-software', 'vehicle-maintenance-checklist', 'preventive-maintenance-program'],
+    },
   ],
   pricing: {
     keyword: 'cmms pricing',
@@ -1160,6 +1414,28 @@ const cmms: Product = {
           '250 GB of file storage',
         ],
       },
+    ],
+    compare: [
+      { label: 'Seats', values: ['2', 'Unlimited', 'Unlimited'] },
+      { label: 'Requesters and viewers', values: ['Free', 'Free', 'Free'] },
+      { label: 'Assets', values: ['25', 'Unlimited', 'Unlimited'] },
+      { label: 'Work orders per month', values: ['50', 'Unlimited', 'Unlimited'] },
+      { label: 'Preventive maintenance plans', values: ['5', 'Unlimited', 'Unlimited'] },
+      { label: 'Maintenance by meter reading', values: ['No', 'Yes', 'Yes'] },
+      { label: 'Storerooms', values: ['1', '3', 'Unlimited'] },
+      { label: 'Request portals', values: ['1', '5', 'Unlimited'] },
+      { label: 'Purchase orders', values: ['No', 'Yes', 'Yes'] },
+      { label: 'Failure codes', values: ['No', 'Yes', 'Yes'] },
+      { label: 'Signature on completion', values: ['No', 'Yes', 'Yes'] },
+      { label: 'Custom fields', values: ['No', 'Yes', 'Yes'] },
+      { label: 'Public API and webhooks', values: ['No', 'Yes', 'Yes'] },
+      { label: 'Response and resolution targets', values: ['No', 'No', 'Yes'] },
+      { label: 'Advanced and scheduled reports', values: ['No', 'No', 'Yes'] },
+      { label: 'Custom roles', values: ['No', 'No', 'Yes'] },
+      { label: 'Required two-factor authentication', values: ['No', 'No', 'Yes'] },
+      { label: 'Audit log export', values: ['No', 'No', 'Yes'] },
+      { label: 'File storage', values: ['1 GB', '50 GB', '250 GB'] },
+      { label: 'Largest file', values: ['10 MB', '50 MB', '100 MB'] },
     ],
     notes: [
       'Prices are in US dollars, per seat, per month.',

@@ -4,7 +4,7 @@ import { cta } from '@/lib/content';
 import { getProduct, products } from '@/lib/products';
 import { siteConfig } from '@/lib/site';
 import { Ld } from '@/components/JsonLd';
-import { Button, Check, Section } from '@/components/ui';
+import { Button, Check, Eyebrow, Heading, Section } from '@/components/ui';
 import { CtaBand, PageHero } from '@/components/sections';
 import { Breadcrumbs, FaqSection, ProductNav, productCta } from '@/components/productParts';
 
@@ -96,9 +96,48 @@ export default function ProductPricingPage({ params }: { params: { product: stri
         </ul>
       </Section>
 
-      <FaqSection faqs={pr.faqs} tone="surface" />
+      {pr.compare ? (
+        <Section tone="surface">
+          <Eyebrow>Compare plans</Eyebrow>
+          <Heading size="md" emphasis="side by side." className="mt-5">
+            Limits and modules,
+          </Heading>
+          <div className="mt-10 overflow-x-auto rounded-3xl border border-line" data-testid="plan-compare">
+            <table className="w-full min-w-[640px] text-left text-[16px] font-light">
+              <thead>
+                <tr className="border-b border-line bg-raised text-white">
+                  <th scope="col" className="px-6 py-4 font-normal">
+                    Feature
+                  </th>
+                  {pr.plans.map((plan) => (
+                    <th key={plan.name} scope="col" className="px-6 py-4 font-normal">
+                      {plan.name}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {pr.compare.map((row) => (
+                  <tr key={row.label} className="border-b border-line last:border-0">
+                    <th scope="row" className="px-6 py-3.5 font-light text-white">
+                      {row.label}
+                    </th>
+                    {row.values.map((v, i) => (
+                      <td key={i} className={`px-6 py-3.5 ${v === 'No' ? 'text-dim' : 'text-muted'}`}>
+                        {v}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Section>
+      ) : null}
 
-      <Section>
+      <FaqSection faqs={pr.faqs} tone={pr.compare ? 'base' : 'surface'} />
+
+      <Section tone={pr.compare ? 'surface' : 'base'}>
         <ProductNav product={p} current="pricing" />
       </Section>
 

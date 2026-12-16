@@ -7,6 +7,8 @@ import { siteConfig } from '@/lib/site';
 import { Ld } from '@/components/JsonLd';
 import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/components/ui';
 import { CtaBand, PageHero } from '@/components/sections';
+import { ScaledScreen } from '@/components/ScaledScreen';
+import { serviceScreens } from '@/components/serviceScreens';
 import {
   Breadcrumbs,
   CustomBuildLinks,
@@ -35,6 +37,7 @@ export default function ProductPage({ params }: { params: { product: string } })
   const p = getProduct(params.product);
   if (!p) notFound();
   const url = `${siteConfig.url}/products/${p.slug}`;
+  const shot = serviceScreens[p.screen];
 
   return (
     <>
@@ -71,6 +74,24 @@ export default function ProductPage({ params }: { params: { product: string } })
           See plans
         </Button>
       </PageHero>
+
+      {shot ? (
+        <section className="relative overflow-hidden border-b border-line pb-16 pt-12 md:pb-24 md:pt-16" data-testid="product-screen">
+          <div className="mx-auto w-full max-w-site px-6 md:px-10">
+            <div className="relative">
+              <div className="glow-top pointer-events-none absolute -inset-x-10 -top-16 bottom-0" aria-hidden />
+              <div className="relative overflow-x-auto rounded-2xl sm:overflow-visible">
+                <ScaledScreen className="w-[190%] sm:w-full">
+                  <shot.Screen />
+                </ScaledScreen>
+              </div>
+            </div>
+            <p className="mt-6 text-center text-[15px] font-light text-dim">
+              Illustrative screen with sample data.
+            </p>
+          </div>
+        </section>
+      ) : null}
 
       <Section>
         <div className="grid gap-12 lg:grid-cols-2">
