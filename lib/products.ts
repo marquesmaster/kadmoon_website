@@ -680,7 +680,7 @@ const cmms: Product = {
           a: 'The Free plan allows 50 new work orders a month. The paid plans have no limit.',
         },
       ],
-      articles: ['work-order-template', 'work-order-management-software', 'maintenance-kpis'],
+      articles: ['what-is-a-work-order', 'work-order-template', 'work-order-management-software'],
     },
     {
       slug: 'preventive-maintenance-scheduling-software',
@@ -741,7 +741,7 @@ const cmms: Product = {
           a: 'It is the number of preventive work orders completed by their due date divided by the number that were scheduled in the period.',
         },
       ],
-      articles: ['preventive-maintenance-schedule', 'preventive-maintenance-checklist', 'preventive-maintenance-software'],
+      articles: ['preventive-maintenance', 'preventive-maintenance-schedule', 'preventive-maintenance-program'],
     },
     {
       slug: 'equipment-maintenance-software',
@@ -802,7 +802,7 @@ const cmms: Product = {
           a: 'The Free plan allows 25 active assets. The paid plans have no limit.',
         },
       ],
-      articles: ['asset-management-inventory-system', 'mtbf', 'fleet-maintenance-software'],
+      articles: ['maintenance-log', 'asset-lifecycle-management', 'mtbf'],
     },
     {
       slug: 'spare-parts-inventory-management-software',
@@ -863,7 +863,7 @@ const cmms: Product = {
           a: 'By moving average. Each receipt recalculates the average cost of the part, and that cost is applied when the part is issued to a work order.',
         },
       ],
-      articles: ['asset-management-inventory-system', 'maintenance-kpis', 'computerized-maintenance-management-software'],
+      articles: ['mro-inventory', 'asset-management-inventory-system', 'maintenance-kpis'],
     },
     {
       slug: 'maintenance-request-software',
@@ -924,7 +924,7 @@ const cmms: Product = {
           a: 'One on the Free plan and five on Pro. The Business plan has no limit, which suits organizations with several sites.',
         },
       ],
-      articles: ['work-order-template', 'work-order-management-software', 'what-is-a-cmms'],
+      articles: ['maintenance-request-form', 'what-is-a-work-order', 'work-order-template'],
     },
     {
       slug: 'mobile-cmms-app',
@@ -1050,7 +1050,7 @@ const cmms: Product = {
           a: 'Yes. Completed work orders and their checklists can be exported to PDF or CSV, filtered by building, asset and period.',
         },
       ],
-      articles: ['preventive-maintenance-checklist', 'work-order-template', 'computerized-maintenance-management-software'],
+      articles: ['building-maintenance-checklist', 'preventive-maintenance-checklist', 'maintenance-request-form'],
     },
     {
       slug: 'manufacturing-maintenance-software',
@@ -1111,7 +1111,7 @@ const cmms: Product = {
           a: 'Failure codes are part of the Pro and Business plans. The advanced reports are part of the Business plan.',
         },
       ],
-      articles: ['mttr', 'mtbf', 'predictive-vs-preventive-maintenance'],
+      articles: ['oee', 'total-productive-maintenance', 'mttr'],
     },
     {
       slug: 'cloud-based-cmms',
