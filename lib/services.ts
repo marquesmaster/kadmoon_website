@@ -1,5 +1,6 @@
 /** The service lines. Each one renders a page at /services/<slug>. */
 import { solutions } from './solutions';
+import { industries } from './industries';
 
 export type Service = {
   slug: string;
@@ -16,8 +17,8 @@ export type Service = {
   /** Extra blocks, used by the Microsoft line. */
   blocks?: { name: string; body: string }[];
   notes?: string[];
-  /** core: the six service lines. solution: a kind of engagement. system: a kind of system. */
-  group?: 'core' | 'solution' | 'system';
+  /** core: the six service lines. solution: a kind of engagement. system: a kind of system. industry: a system for one industry. */
+  group?: 'core' | 'solution' | 'system' | 'industry';
   /** Questions people search for, answered. Rendered with FAQ structured data. */
   faqs?: { q: string; a: string }[];
 };
@@ -269,8 +270,8 @@ export const services: Service[] = [
   },
 ];
 
-/** Core lines plus the solution and system pages from lib/solutions.ts. */
-export const allServices: Service[] = [...services, ...solutions];
+/** Core lines, the solution and system pages from lib/solutions.ts and the industry pages from lib/industries.ts. */
+export const allServices: Service[] = [...services, ...solutions, ...industries];
 
 export function getService(slug: string) {
   return allServices.find((s) => s.slug === slug);

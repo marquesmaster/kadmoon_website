@@ -8,6 +8,10 @@ import { FieldService, Orders, Quote, WorkOrders } from './screens-ops';
 import { Assistant, Integrations, Portal, Workflow } from './screens-solutions';
 import { Migration, Requests, SaaS, WebApp } from './screens-platform';
 import { Assets, Contracts, Finance, People, Procurement, ServiceDesk } from './screens-backoffice';
+import { industryScreensA } from './screens-ind-A';
+import { industryScreensB } from './screens-ind-B';
+import { industryScreensC } from './screens-ind-C';
+import { industryScreensD } from './screens-ind-D';
 
 const core = Object.fromEntries(screens.map((s) => [s.key, s.Screen])) as Record<string, ComponentType>;
 
@@ -37,4 +41,8 @@ export const serviceScreens: Record<string, { Screen: ComponentType; caption: st
   'asset-management': { Screen: Assets, caption: 'An asset register with assignments, locations, warranties and cost.' },
   'finance-software': { Screen: Finance, caption: 'Invoices and bills with collections, approvals and a cash flow forecast.' },
   'estimating-and-quoting': { Screen: Quote, caption: 'A quote builder with line items, margin and approval.' },
+  ...industryScreensA,
+  ...industryScreensB,
+  ...industryScreensC,
+  ...industryScreensD,
 };

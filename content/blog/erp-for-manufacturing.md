@@ -90,6 +90,28 @@ The steps the vendor avoids or handles with a workaround show where the gaps are
 - **Ignoring the people on the floor during selection.** They decide whether transactions are reported on time.
 - **Treating the project as an IT purchase.** The decisions are about how the plant will operate.
 
+## What a custom build looks like
+
+The records above are easier to judge on a screen than in a list. The three views below come from a [manufacturing ERP](/services/manufacturing-erp) for a fictional metal fabricator, Tallgrass Precision Manufacturing. The example below uses sample data: the company, the people and the figures are invented.
+
+The first view is the production order list, the screen a production manager or planner keeps open all day. Each row is one order: the order number, the item and its part number, the quantity, the operation it is on now and at which work center, a progress bar, the due date and a status. The statuses are the ones a plant actually uses: planned, released, in progress, waiting material, late and complete. Above the list, four figures summarize the week: 46 open orders with 12 due, on-time completion at 91% over the last 30 days, $284,600 of work in process, and 5 material shortages holding 3 orders. The right side shows which components are short and which purchase order should cover them, the load on each group of work centers (the press brakes are at 77 of 80 hours), and a live feed of what operators have just reported. The decision this screen supports is simple: which order needs attention first, and why.
+
+[[screen:manufacturing-erp]]
+
+The second view opens one order, MO-5127, for 2,400 zinc-plated hinge brackets. The header ties it to the bill of materials revision, the routing revision and the sales order it serves. The routing table lists the six operations from laser cutting to final inspection, each with its work center, standard hours, actual hours, good quantity, scrap and status. Operation 50 is plating at an outside processor, so the order stays visible as work in process while the parts are away. The components table shows what the order requires, what has been issued and what is on hand, and it flags the nylon bushing as short by 1,500.
+
+[[screen:manufacturing-erp-order]]
+
+The cost panel on the right is where the order record pays for itself. The standard cost is $14,560: $9,310 of material, $2,160 of labor, $1,620 of overhead and $1,470 of outside processing. Divided by the 2,400 ordered, that is a standard unit cost of about $6.07. So far $10,643 has been collected against the order. The labor variance box does the same arithmetic for one operation: at 1,519 pieces through the press brake, the standard earns 7.4 hours, the operators reported 7.9, and the note explains that setup ran long on the first bend. A cost accountant sees the variance while the order is still open, not a month after it ships.
+
+The third view is material requirements planning. The planning run takes demand from the 46 open orders and the forecast and projects stock week by week for six weeks. Each row shows the item, whether it is bought or made, the stock on hand, the safety stock, the projected balance for each week and the suggested action. Red cells are shortages and amber cells fall under safety stock.
+
+[[screen:manufacturing-erp-planning]]
+
+The panel on the right explains the first exception in plain numbers, which is what makes planners trust the suggestion. The nylon bushing has 400 on hand and operation 40 of MO-5127 needs 1,500, so the projected balance for the week of September 15 is minus 1,100. Purchase order PO-8841 brings 5,000 on September 26, too late for the operation. The system suggests expediting that order, and it lists the other planned orders the buyer and the planner can release or convert into purchase orders. The steel sheet row shows the softer case: stock stays positive but drops to 126 sheets in the week of October 6, under the safety stock of 150, so the suggestion is to order 500 by September 29.
+
+None of these screens is unusual on its own. What matters in a build is that the statuses, the reason codes, the cost elements and the planning rules are the plant's own, and that the operator's report at the press brake is the same record the planner and the accountant read.
+
 ## When a packaged product fits, and when to build
 
 Packaged ERP systems for manufacturing are the right choice for plants with standard discrete or process production, particularly where the industry has established practices and the company is prepared to adopt them. They also bring planning and costing logic that has been tested in many plants.

@@ -24,6 +24,10 @@ test.describe('pages load', () => {
     ['/products/cmms-software/cloud-based-cmms', 'How it works'],
     ['/products/cmms-software/heavy-equipment-maintenance-software', 'How it works'],
     ['/products/cmms-software/pricing', 'Compare plans'],
+    ['/services/property-management-software', 'What it can include'],
+    ['/services/construction-accounting-software', 'What it can include'],
+    ['/services/ehs-software', 'What it can include'],
+    ['/services/landscaping-business-software', 'What it can include'],
     ['/method', 'Gate'],
     ['/pricing', '$50,000'],
     ['/about', 'US custom-software company'],
@@ -156,9 +160,9 @@ test('contact form preselects the service from the URL', async ({ page }) => {
   await expect(page.locator('#f-need')).toHaveValue('Inventory management');
 });
 
-test('footer links to the solution and system pages', async ({ page }) => {
+test('footer links to the solution, system and industry pages', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('footer a[href^="/services/"]')).toHaveCount(25);
+  await expect(page.locator('footer a[href^="/services/"]')).toHaveCount(37);
 });
 
 test('home links to solutions, systems and articles', async ({ page }) => {
@@ -222,4 +226,15 @@ test('blog feed and llms.txt are served', async ({ request }) => {
   const llms = await request.get('/llms.txt');
   expect(llms.ok()).toBeTruthy();
   expect(await llms.text()).toContain('/services/crm');
+});
+
+test('article shows example system screens', async ({ page }) => {
+  await page.goto('/blog/lease-management-software');
+  await expect(page.getByTestId('post-screen')).toHaveCount(3);
+  await expect(page.locator('body')).not.toContainText('[[screen:');
+});
+
+test('services page lists the industry systems', async ({ page }) => {
+  await page.goto('/services');
+  await expect(page.locator('main a[href="/services/manufacturing-erp"]').first()).toBeVisible();
 });

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { cta } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { solutions } from '@/lib/solutions';
+import { industries } from '@/lib/industries';
 import { Button, Eyebrow, Heading, Lead, Section } from '@/components/ui';
 import { CtaBand, MethodSteps, PageHero, ServiceGrid } from '@/components/sections';
 
@@ -52,6 +53,16 @@ export default function ServicesPage() {
       </Section>
 
       <Section tone="surface">
+        <Eyebrow>By industry</Eyebrow>
+        <Heading size="lg" emphasis="real estate, construction, manufacturing, services." className="mt-5 max-w-4xl">
+          Industries:
+        </Heading>
+        <div className="mt-14">
+          <ServiceGrid items={industries} />
+        </div>
+      </Section>
+
+      <Section>
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div>
             <Eyebrow>How every build is delivered</Eyebrow>
