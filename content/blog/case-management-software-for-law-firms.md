@@ -125,6 +125,6 @@ Kadmoon builds this kind of [legal case management software](/services/legal-cas
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, with roughly half of the system already built, and tailors the rest to the firm's matter types. The firm's stages, required documents, task rules and reports are defined during scoping. Integrations with the firm's accounting, document storage, email and e-signature tools are part of the scope. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The price and scope are fixed before work starts, between $15,000 and $100,000 (see [pricing](/pricing)), and delivery takes up to two months in the firm's environment, following [our process](/method). The firm owns the code, and adding case managers does not add license fees. Whether to build at all follows the reasoning in [build vs buy software](/blog/build-vs-buy-software).
+The price and scope are fixed before work starts, starting at $15,000 (see [pricing](/pricing)), and delivery takes up to two months in the firm's environment, following [our process](/method). The firm owns the code, and adding case managers does not add license fees. Whether to build at all follows the reasoning in [build vs buy software](/blog/build-vs-buy-software).
 
 If your team tracks part of every matter outside your case management software for law firms, [book a 30-minute call](/contact) and we will review the workflow with you.

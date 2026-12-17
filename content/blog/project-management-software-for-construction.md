@@ -16,7 +16,7 @@ faqs:
   - q: "Do subcontractors need a license to use the software?"
     a: "It depends on the product. Some platforms price by the contractor's construction volume and allow unlimited collaborators. Others charge per user. This should be confirmed because every project brings many outside participants."
   - q: "Can a mid-sized contractor build its own system?"
-    a: "Yes, when the scope is focused on the workflows that packaged products handle poorly for that firm. Kadmoon builds are fixed price, from $15,000 to $100,000, and ship in up to two months."
+    a: "Yes, when the scope is focused on the workflows that packaged products handle poorly for that firm. Kadmoon builds are fixed price, from $15,000, and ship in up to two months."
   - q: "What is construction project management software?"
     a: "It is software that manages a building project from award to closeout. It holds the schedule, drawings and specifications, requests for information, submittals, change orders, daily logs and cost against budget, and it shares that information among the office, the field, subcontractors and the owner so that everyone works from the same current documents."
   - q: "Is project management still relevant in 2026?"
@@ -106,6 +106,6 @@ The reasoning follows [build vs buy software](/blog/build-vs-buy-software), and 
 
 ## How Kadmoon builds for contractors
 
-Kadmoon builds [project and delivery platforms](/services/project-platforms) at a fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. Each build starts from a proven base, roughly half already built, with users, companies, roles, documents and workflow components. The tailored part models the firm's own logs, approval chains, cost codes and reports, and integrates with the accounting system that stays in place. Advanced AI does the heavy lifting and senior engineers review every step. The platform runs in the client's environment, the client owns the code, and there is no per-seat license, so subcontractors and owners can be given access without added cost. See [pricing](/pricing) and [process](/method).
+Kadmoon builds [project and delivery platforms](/services/project-platforms) at a fixed scope and fixed price, from $15,000, delivered in up to two months. Each build starts from a proven base, roughly half already built, with users, companies, roles, documents and workflow components. The tailored part models the firm's own logs, approval chains, cost codes and reports, and integrates with the accounting system that stays in place. Advanced AI does the heavy lifting and senior engineers review every step. The platform runs in the client's environment, the client owns the code, and there is no per-seat license, so subcontractors and owners can be given access without added cost. See [pricing](/pricing) and [process](/method).
 
 To go through your project workflow and where your current tools fall short, [book a 30-minute call](/contact). We will say whether an established platform covers it or a focused build is the better option.

@@ -110,6 +110,6 @@ In these cases, a system built around the organization's own model of its consti
 
 Kadmoon builds [custom CRM systems](/services/crm) from a proven base, roughly half already built, and tailors the rest to the organization. A donor system build includes the constituent model with its roles, gift and pledge processing with the organization's coding, acknowledgments, segmentation, reporting, and integrations with the payment processor, email tool and accounting system. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work begins, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months in the organization's environment, following [our process](/method). The organization owns the code, and the cost does not rise with the number of users or records.
+Scope and price are fixed before work begins, from $15,000 (see [pricing](/pricing)), with delivery in up to two months in the organization's environment, following [our process](/method). The organization owns the code, and the cost does not rise with the number of users or records.
 
 If packaged donor management software for nonprofits cannot represent how your constituents relate to you, [book a 30-minute call](/contact). If a packaged product fits, we will tell you that.

@@ -103,6 +103,6 @@ The platform is enough for an internal desk where requests come from employees, 
 
 Custom code is the better choice when tickets are part of a larger operation: a service ticket that must reference a customer's contract, equipment and warranty in another system, field visits that need scheduling, billing that depends on the work done, or a customer portal. At that point ticketing is one module of an operational system, and a database with server-side rules handles it more reliably than lists and flows.
 
-Kadmoon builds both. Through our [Microsoft solutions](/services/microsoft-solutions) service we build in the client's own tenant with Power Apps, Power Automate, SharePoint and Teams, and add custom code where the platform reaches its limit. The scope and the [price](/pricing) are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months, and the client owns everything delivered. Microsoft licensing is separate and depends on the client's plan.
+Kadmoon builds both. Through our [Microsoft solutions](/services/microsoft-solutions) service we build in the client's own tenant with Power Apps, Power Automate, SharePoint and Teams, and add custom code where the platform reaches its limit. The scope and the [price](/pricing) are fixed before work starts, from $15,000, with delivery in up to two months, and the client owns everything delivered. Microsoft licensing is separate and depends on the client's plan.
 
 To review a planned or existing Power Apps help desk, [book a 30-minute call](/contact).

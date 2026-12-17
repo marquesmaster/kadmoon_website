@@ -100,6 +100,6 @@ Each of these connects to the packaged system through its interfaces or data exp
 
 Kadmoon builds [management and internal tools](/services/internal-tools) that sit beside a practice's existing systems. Each build starts from a proven base, roughly half already built, and is tailored to how the practice operates. Advanced AI does the heavy lifting and senior engineers review every step. Before committing, we examine what the practice management vendor's interfaces allow, because that defines the scope. Privacy and security requirements are set with the client's compliance and legal advisers.
 
-Scope and price are fixed in advance, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months in the client's environment, as described in [our process](/method). The client owns the code.
+Scope and price are fixed in advance, from $15,000 (see [pricing](/pricing)), with delivery in up to two months in the client's environment, as described in [our process](/method). The client owns the code.
 
 If your staff are running referrals, authorizations or multi-site reporting in spreadsheets beside the practice system, [book a 30-minute call](/contact). We will tell you which parts can be built and which should stay with your vendor.

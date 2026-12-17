@@ -82,6 +82,6 @@ Building vendor managed inventory software is appropriate in a narrower set of c
 
 Kadmoon builds operational systems of this kind as [custom ERP](/services/erp) work, starting from a proven base, roughly half already built, with items, locations, stock movements, orders, users, permissions and audit logs. The tailored part is the supplier's program: the feed connectors per customer, the mapping tables, the replenishment rules, the planner review screen, the exception alerts, the consignment and invoicing logic, and the integration that creates orders in the existing ERP. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Each project has a fixed scope and a fixed price, from $15,000 to $100,000, and is delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license, which matters when customer contacts and field representatives all need access. See [pricing](/pricing) and [our process](/method).
+Each project has a fixed scope and a fixed price, from $15,000, and is delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license, which matters when customer contacts and field representatives all need access. See [pricing](/pricing) and [our process](/method).
 
 If a customer has asked you for a VMI program, or your current program runs on spreadsheets, [book a 30-minute call](/contact). We will look at your data sources and tell you whether your ERP's own module would be sufficient.

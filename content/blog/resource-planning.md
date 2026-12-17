@@ -100,6 +100,6 @@ Companies that deliver projects with their own roles, estimating units and stage
 
 We build capacity and assignment planning as a module of a [project and delivery platform](/services/project-platforms), and connect it to a [custom ERP](/services/erp) or CRM where the client has one. Each build starts from a proven base, roughly half already built, with projects, users, roles, calendars and reporting. We add the client's roles and skills, capacity rules, soft and hard bookings, conflict views and the integrations for pipeline, leave and time. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license. The steps are in [how we work](/method).
+Scope and price are fixed before work starts, [from $15,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license. The steps are in [how we work](/method).
 
 If your resource plan is a spreadsheet rebuilt every Monday, [book a 30-minute call](/contact). We will look at where its inputs come from and tell you whether a packaged planner or a built module is the better fit.

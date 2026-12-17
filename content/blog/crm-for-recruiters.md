@@ -95,6 +95,6 @@ A [custom CRM](/services/crm) models both pipelines, the submission record and t
 
 We begin with a proven CRM base, roughly half already built, and tailor the remainder to the firm: its stages, its candidate fields, its ownership and commission rules and its integrations. Advanced AI does the heavy lifting in development, and senior engineers review every step under the method on our [process](/method) page. Existing candidate and client data is migrated and checked for duplicates as part of the work.
 
-Scope and price are agreed before the start. Builds range from $15,000 to $100,000 and ship in up to two months, as set out on the [pricing](/pricing) page.
+Scope and price are agreed before the start. Builds range from $15,000 and ship in up to two months, as set out on the [pricing](/pricing) page.
 
 To discuss how your firm recruits and whether a packaged platform or a build is the better fit, [book a 30-minute call](/contact).

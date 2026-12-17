@@ -102,6 +102,6 @@ Most pipeline sales software handles the pipeline view well. The funnel view is 
 
 A build is worth considering when the funnel runs through systems the CRM does not see. A subscription product has steps recorded in the application (trial started, feature used). A services company has a site visit or an application step in an operations tool. A marketplace has two funnels, one for each side. In these cases the report has to combine sources, and a [custom CRM](/services/crm) can hold the complete sequence with the stage history designed for it. How such reports are specified is described in [analytics for CRM](/blog/analytics-for-crm).
 
-Kadmoon builds from a proven base, roughly half already built, with advanced AI doing the heavy lifting and senior engineers reviewing every step. Scope and [price](/pricing) are fixed, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license.
+Kadmoon builds from a proven base, roughly half already built, with advanced AI doing the heavy lifting and senior engineers reviewing every step. Scope and [price](/pricing) are fixed, from $15,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license.
 
 If funnel reports at your company are rebuilt by hand each month, [book a 30-minute call](/contact). We will look at where the data sits and say whether your current CRM can produce both views or a build is needed.

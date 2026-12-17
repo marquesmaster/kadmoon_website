@@ -86,6 +86,6 @@ In that situation the service queue can be built as part of the operational syst
 
 Kadmoon builds [management and internal tools](/services/internal-tools) and [custom CRM systems](/services/crm) from a proven base, with roughly half already built, and tailors the rest to the client's operation. A service build typically includes intake from email and web forms, a queue with the client's own categories and statuses, the customer and order context on the ticket, the approval rules for credits or returns, and reporting. Advanced AI does the heavy lifting during the build and senior engineers review every step.
 
-Scope and price are fixed before work begins, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months in the client's environment. The client owns the code and pays no per-agent license. The steps are described in [how we work](/method).
+Scope and price are fixed before work begins, from $15,000 (see [pricing](/pricing)), with delivery in up to two months in the client's environment. The client owns the code and pays no per-agent license. The steps are described in [how we work](/method).
 
 If you are comparing customer service software for small business and your agents spend more time looking up information than answering customers, [book a 30-minute call](/contact). We will review your request types and say plainly whether a packaged product is enough.

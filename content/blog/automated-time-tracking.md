@@ -85,6 +85,6 @@ Packaged work management products do some of this within their own boundaries. T
 
 We do not build general-purpose time trackers. A packaged product is the right choice for a company that simply needs better timesheets. We build the [project and delivery platform](/services/project-platforms) in which the work itself is managed, and time capture is part of it: every status change is timestamped, the client's rules convert those events into entries, a review screen lets staff correct exceptions, and approved time flows to billing and payroll.
 
-Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license. The steps are in [how we work](/method).
+Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before work starts, [from $15,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license. The steps are in [how we work](/method).
 
 If your people record time in one tool and do the work in another, [book a 30-minute call](/contact). We will look at whether the time can be derived from the work itself.

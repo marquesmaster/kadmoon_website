@@ -6,11 +6,11 @@ primaryKeyword: "custom crm development cost"
 tags: ["custom crm development cost", "custom crm development services", "custom software development cost", "cost of custom software development"]
 takeaways:
   - "The price of a custom CRM is driven by the number of distinct workflows, the integrations, the data migration and the permission model, more than by the number of screens."
-  - "Kadmoon builds are fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months, because each starts from a base that is roughly half already built."
+  - "Kadmoon builds are fixed scope and fixed price, from $15,000, delivered in up to two months, because each starts from a base that is roughly half already built."
   - "A fair comparison with a packaged CRM uses the total over several years and includes hosting and maintenance on the custom side and licenses, add-ons and workarounds on the packaged side."
 faqs:
   - q: "How much does a custom CRM cost?"
-    a: "It depends on scope. Kadmoon builds range from $15,000 to $100,000 at a fixed price agreed before work starts. Where a project falls in that range depends on workflows, integrations, migration and reporting."
+    a: "It depends on scope. Kadmoon builds range from $15,000 at a fixed price agreed before work starts. Where a project falls in that range depends on workflows, integrations, migration and reporting."
   - q: "What ongoing costs come after the build?"
     a: "Hosting in your own environment, any third-party services the system uses such as email sending or telephony, and maintenance for updates and changes. There is no per-seat license on a system you own."
   - q: "Is a custom CRM more expensive than a subscription?"
@@ -91,7 +91,7 @@ For a small team with a standard process, the packaged subscription costs less a
 
 ## How Kadmoon prices a build
 
-Kadmoon's builds are fixed scope and fixed price, from $15,000 to $100,000, and are delivered in up to two months. The range is possible because each system starts from a proven base, roughly half already built, which already includes the parts every CRM needs: authentication, roles, contact and company records, pipelines, activity history, search and reporting foundations. The work for each client is the tailoring: their workflows, records, integrations and migration. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon's builds are fixed scope and fixed price, from $15,000, and are delivered in up to two months. The range is possible because each system starts from a proven base, roughly half already built, which already includes the parts every CRM needs: authentication, roles, contact and company records, pipelines, activity history, search and reporting foundations. The work for each client is the tailoring: their workflows, records, integrations and migration. Advanced AI does the heavy lifting and senior engineers review every step.
 
 In general terms, a build near the lower end of the range covers one main sales process, standard records, email and calendar integration and a straightforward migration. A build near the upper end covers several processes, business-specific records, a number of integrations, a complex migration and external users. The exact price is set after scoping.
 

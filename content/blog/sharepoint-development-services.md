@@ -88,7 +88,7 @@ Also ask how the provider handles requirements that do not fit SharePoint. A fir
 
 Kadmoon is a US custom-software company, and [Microsoft solutions](/services/microsoft-solutions) are one of its service lines. It builds business software on SharePoint, Power Apps, Power Automate and Teams in the client's own tenant, and writes custom code where the platform reaches its limit.
 
-Projects have a fixed scope and a fixed price, from $15,000 to $100,000, and are delivered in up to two months, following the steps described in the [method](/method). The client owns the code and the configuration, and Kadmoon charges no per-seat license of its own. Microsoft licensing is separate and depends on the client's plan. The [pricing](/pricing) page explains how a scope becomes a price.
+Projects have a fixed scope and a fixed price, from $15,000, and are delivered in up to two months, following the steps described in the [method](/method). The client owns the code and the configuration, and Kadmoon charges no per-seat license of its own. Microsoft licensing is separate and depends on the client's plan. The [pricing](/pricing) page explains how a scope becomes a price.
 
 ## When the platform is enough and when custom code is the better choice
 

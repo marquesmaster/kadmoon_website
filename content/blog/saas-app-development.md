@@ -14,7 +14,7 @@ faqs:
   - q: "Which tenancy model should a SaaS product use?"
     a: "A shared database with a tenant identifier on every record suits most products with many small customers. Separate databases per customer suit products sold to fewer, larger customers with strict isolation demands. The choice depends on who buys the product."
   - q: "How much does it cost to build a SaaS app?"
-    a: "It depends on the number of workflows, roles and integrations in the first version. Kadmoon builds are fixed price, from $15,000 to $100,000, with the amount defined after the scope is written."
+    a: "It depends on the number of workflows, roles and integrations in the first version. Kadmoon builds are fixed price, from $15,000, with the amount defined after the scope is written."
   - q: "Who owns the code of a SaaS product built by an outside company?"
     a: "That depends on the contract, so it should be stated explicitly. In Kadmoon builds the client owns the code, which matters for a SaaS business because the product is the company's main asset."
 ---
@@ -80,7 +80,7 @@ For a company whose only need is to use the software, not sell it, buying an exi
 
 ## How Kadmoon builds a SaaS first version
 
-Kadmoon builds [web applications](/services/web-apps) at a fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. Each build starts from a proven base, roughly half already built. For a SaaS product that base covers the shared layer described above: accounts, organizations, roles, administration and deployment. The tailored half is the product's own workflow. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon builds [web applications](/services/web-apps) at a fixed scope and fixed price, from $15,000, delivered in up to two months. Each build starts from a proven base, roughly half already built. For a SaaS product that base covers the shared layer described above: accounts, organizations, roles, administration and deployment. The tailored half is the product's own workflow. Advanced AI does the heavy lifting and senior engineers review every step.
 
 The product is delivered in the client's own cloud environment and the client owns the code. For a SaaS business this is a material point, because investors and acquirers examine who owns the product, and because the company pays no per-seat license to Kadmoon as its customer base grows. The steps are on the [process](/method) page and the price bands on the [pricing](/pricing) page.
 

@@ -93,6 +93,6 @@ The last row applies to fewer companies than vendors suggest. It is the right ch
 
 Kadmoon builds [management and internal tools](/services/internal-tools), CRM and ERP systems for companies in that last row. Each build starts from a proven base, roughly half already built, and is tailored to how the business works. The AI steps (reading documents, drafting, classifying, answering from the company's own records) are built into the system where the work happens, with a person reviewing wherever a mistake would be costly.
 
-Scope and [price](/pricing) are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license. For many companies the right first step in AI automation for small business is packaged tools, and we say so when that is the case. Related reading: [workflow automation for small business](/blog/workflow-automation-for-small-business).
+Scope and [price](/pricing) are fixed before work starts, from $15,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license. For many companies the right first step in AI automation for small business is packaged tools, and we say so when that is the case. Related reading: [workflow automation for small business](/blog/workflow-automation-for-small-business).
 
 To talk through which tasks in your business are worth automating and with what, [book a 30-minute call](/contact).

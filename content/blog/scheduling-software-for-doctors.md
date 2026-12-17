@@ -91,6 +91,6 @@ These are workflow systems. They sit next to the EHR, exchange the minimum data 
 
 We build these as a [project and delivery platform](/services/project-platforms) shaped to the practice's process. The build starts from a proven base, roughly half already built, with users, roles, audit history, task queues and notifications. We add the practice's own stages, rules and screens, and the connections the existing clinical system allows. Security and compliance requirements are set with the client's advisers before scope is fixed. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed in advance, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license. The steps are in [how we work](/method).
+Scope and price are fixed in advance, [from $15,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license. The steps are in [how we work](/method).
 
 If your practice manages referrals, call or surgery coordination in spreadsheets around the EHR, [book a 30-minute call](/contact). We will tell you what your current system can already do and what would need to be built.

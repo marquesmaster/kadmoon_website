@@ -97,6 +97,6 @@ Building is reasonable in specific situations. A contractor whose accounting sys
 
 We build this as part of a [project and delivery platform](/services/project-platforms) for the contractor. The build starts from a proven base, roughly half already built, with users, roles, mobile access, approvals, audit history and reporting. We add jobs and cost codes synchronized from the accounting system, the crew entry screens with offline support, the pay attributes the client's payroll needs, equipment hours, and the labor productivity reports. Pay rules are supplied and confirmed by the client and its advisers. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license, which is relevant for a field workforce that changes size with the season. The steps are in [how we work](/method).
+Scope and price are fixed before work starts, [from $15,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license, which is relevant for a field workforce that changes size with the season. The steps are in [how we work](/method).
 
 If labor overruns reach you after the work is done, [book a 30-minute call](/contact). We will review how hours travel from the site to your cost report and tell you what would shorten that path.

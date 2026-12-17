@@ -97,7 +97,7 @@ Kadmoon is a US custom-software company of the second type that also builds the 
 
 The method has two parts. Each build starts from a proven base, roughly half already built, which covers the elements every business system needs. The remaining half is tailored to how the client works, with advanced AI doing the heavy lifting and senior engineers reviewing every step. The details are in [AI in custom software delivery](/blog/ai-in-custom-software-delivery) and on the [process](/method) page.
 
-The commercial terms are the ones recommended above: fixed scope and fixed [price](/pricing), from $15,000 to $100,000, delivery in up to two months, deployment in the client's environment, client ownership of the code and no per-seat license. Where a system needs AI features such as document reading or an assistant over company records, they are scoped like any other feature, with a review step and a replaceable model provider.
+The commercial terms are the ones recommended above: fixed scope and fixed [price](/pricing), from $15,000, delivery in up to two months, deployment in the client's environment, client ownership of the code and no per-seat license. Where a system needs AI features such as document reading or an assistant over company records, they are scoped like any other feature, with a review step and a replaceable model provider.
 
 Kadmoon is not the right choice for research on new models or for products whose main asset is a proprietary model. Those need a specialist.
 

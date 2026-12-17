@@ -79,6 +79,6 @@ A custom build becomes the better option when the team maintains side spreadshee
 
 Kadmoon is a US custom-software company that builds [custom CRM systems](/services/crm), along with ERP, internal tools, project platforms and web applications. In the table above we belong to the fourth category. Each CRM starts from a proven base, roughly half already built, that contains accounts, permissions, contact and company records, pipeline, activity history and administration. The rest is tailored to the client's records, stages, rules and integrations. Advanced AI does the heavy lifting, and senior engineers review every step.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license to Kadmoon. The terms are on the [pricing page](/pricing) and the delivery steps in [how we work](/method). Where a packaged CRM fits your process we will say so.
+Scope and price are fixed before work starts, from $15,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license to Kadmoon. The terms are on the [pricing page](/pricing) and the delivery steps in [how we work](/method). Where a packaged CRM fits your process we will say so.
 
 If you are comparing providers for a CRM project, [book a 30-minute call](/contact). We will go through your process and records with you and give you a clear view of what a fixed scope would include.

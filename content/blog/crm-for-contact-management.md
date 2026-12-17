@@ -90,6 +90,6 @@ In those situations a [custom CRM](/services/crm) defines the contact model the 
 
 We start from a proven base, roughly half already built, that includes people, organizations, relationships, activity timelines, duplicate detection and permissions. We tailor the remaining part to the client: additional record types, matching rules, integrations and the import of existing contacts. The import includes deduplication and format cleanup, following the steps in [CRM migration](/blog/crm-migration). Advanced AI does the heavy lifting and senior engineers review every step, under the method on the [process](/method) page.
 
-Builds have a fixed scope and a fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment. Details are on the [pricing](/pricing) page.
+Builds have a fixed scope and a fixed price, from $15,000, delivered in up to two months in the client's environment. Details are on the [pricing](/pricing) page.
 
 To review the state of your contact data and what level of tool it calls for, [book a 30-minute call](/contact).

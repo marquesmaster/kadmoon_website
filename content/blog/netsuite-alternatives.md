@@ -12,7 +12,7 @@ faqs:
   - q: "What are the alternatives to NetSuite?"
     a: "Other ERP platforms such as SAP Business One, Microsoft Dynamics 365 Business Central, Sage Intacct, Acumatica and Odoo. A combination of accounting software with separate inventory and order tools. Or a custom ERP built for your operation, which you own."
   - q: "Is a custom ERP realistic for a small or mid-sized business?"
-    a: "Yes, when it is scoped to the part of operations that matters most and starts from a proven base. Our builds are fixed price, from $15,000 to $100,000, and ship in up to two months, which is within the range of an ERP implementation project."
+    a: "Yes, when it is scoped to the part of operations that matters most and starts from a proven base. Our builds are fixed price, from $15,000, and ship in up to two months, which is within the range of an ERP implementation project."
   - q: "Do we have to replace our accounting system to move off a large ERP?"
     a: "No. Many companies keep a standard accounting package for the general ledger and tax, and build the operational system around it, with an integration that keeps the two in agreement."
   - q: "How is data moved out of NetSuite or SAP?"

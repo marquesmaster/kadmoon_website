@@ -92,6 +92,6 @@ For documents, intranet pages and tracking lists, SharePoint as configured in th
 
 Custom code becomes the better choice when the data model is relational and large, when the rules are too complex for formulas and flows, when external customers need access, or when performance matters at volume. In those cases a system with its own database, connected to Microsoft 365 for sign-in and documents, is a sounder design than forcing lists to behave like tables.
 
-Kadmoon builds both kinds. Our [Microsoft solutions](/services/microsoft-solutions) work is done inside the client's own tenant, with custom code where the platform reaches its limit. Scope and price are fixed before work starts, in a range from $15,000 to $100,000 described on the [pricing](/pricing) page, with delivery in up to two months. Microsoft licensing is separate and depends on your plan. The steps are described in [how we work](/method).
+Kadmoon builds both kinds. Our [Microsoft solutions](/services/microsoft-solutions) work is done inside the client's own tenant, with custom code where the platform reaches its limit. Scope and price are fixed before work starts, in a range from $15,000 described on the [pricing](/pricing) page, with delivery in up to two months. Microsoft licensing is separate and depends on your plan. The steps are described in [how we work](/method).
 
 If you are deciding what to build on SharePoint and what to build outside it, [book a 30-minute call](/contact) and we will go through your case.

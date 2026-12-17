@@ -89,6 +89,6 @@ Some flows do not fit the standard model. Typical examples:
 
 In these cases, companies tend to run the real process in spreadsheets and use the ERP only for accounting. A [custom ERP](/services/erp) can hold the orders, stock, purchasing and allocation rules as the company uses them, and post to the accounting package through an integration.
 
-Kadmoon builds such systems from a proven base, roughly half already built, and tailors the rest. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before work starts, from $15,000 to $100,000 (see [pricing](/pricing)), delivery takes up to two months, and the system runs in the client's environment. The client owns the code and pays no per-seat license. The steps are described on the [process](/method) page.
+Kadmoon builds such systems from a proven base, roughly half already built, and tailors the rest. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before work starts, from $15,000 (see [pricing](/pricing)), delivery takes up to two months, and the system runs in the client's environment. The client owns the code and pays no per-seat license. The steps are described on the [process](/method) page.
 
 If your planners and buyers work mainly in spreadsheets beside the ERP, [book a 30-minute call](/contact). We will look at the flow of goods and the data behind it, and say whether the fix is configuration, a specialized tool or a built system.

@@ -16,7 +16,7 @@ faqs:
   - q: "How do 3PLs bill for storage?"
     a: "Agreements vary. Common bases include pallet positions, bins, cubic or square footage, and unit counts, measured daily, weekly or monthly, sometimes with a minimum charge. The system has to take the snapshot that matches each client's agreement."
   - q: "Can a 3PL use a custom-built system instead of a packaged WMS?"
-    a: "Yes, when the scope is defined around its actual services and billing. Kadmoon builds are fixed price, from $15,000 to $100,000, delivered in up to two months, and the 3PL owns the code."
+    a: "Yes, when the scope is defined around its actual services and billing. Kadmoon builds are fixed price, from $15,000, delivered in up to two months, and the 3PL owns the code."
 ---
 
 A 3PL warehouse management system runs a warehouse where the goods belong to other companies. That single difference changes the requirements compared with a warehouse management system for a company storing its own stock. This article covers what a 3PL warehouse management system has to handle, how billing works inside it, which integrations matter, and how to decide between a packaged product and a system built around your service agreements.
@@ -87,7 +87,7 @@ Where goods are subject to regulatory requirements, such as food or pharmaceutic
 
 We build warehouse and billing systems as a [custom ERP](/services/erp) scoped to the 3PL's services. Each build starts from a proven base, roughly half already built, covering users and roles, multi-tenant data separation, item and location records, and reporting. The tailoring is the client rules, the billing engine for the agreements in use, the portal, and the carrier and accounting integrations. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months. The [pricing](/pricing) page explains the ranges and the [process](/method) page explains the delivery steps. A first build often covers billing and the client portal on top of the existing warehouse operation, since these are the areas where spreadsheets are most common, and extends to floor operations afterward.
+Scope and price are fixed, from $15,000, with delivery in up to two months. The [pricing](/pricing) page explains the ranges and the [process](/method) page explains the delivery steps. A first build often covers billing and the client portal on top of the existing warehouse operation, since these are the areas where spreadsheets are most common, and extends to floor operations afterward.
 
 ## Questions to answer before selecting
 

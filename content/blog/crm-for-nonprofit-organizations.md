@@ -97,6 +97,6 @@ Program records may include sensitive personal information. Access rules and any
 
 We begin with a proven CRM base, roughly half already built, and tailor the rest to the organization: its constituent roles, gift structure, grant calendar, program records and integrations with online giving and accounting. Advanced AI does the heavy lifting and senior engineers review every step, following the method on our [process](/method) page. Data from the current system is cleaned and migrated as part of the work.
 
-The scope and price are fixed in advance, from $15,000 to $100,000, and delivery takes up to two months in the organization's environment. See [pricing](/pricing).
+The scope and price are fixed in advance, from $15,000, and delivery takes up to two months in the organization's environment. See [pricing](/pricing).
 
 To talk through your current system and whether a packaged donor product or a build fits better, [book a 30-minute call](/contact).

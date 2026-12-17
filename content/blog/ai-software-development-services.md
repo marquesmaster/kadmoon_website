@@ -102,6 +102,6 @@ A company should also consider not commissioning software at all. Where the need
 
 Kadmoon's service falls mainly under the second meaning. We build business systems: [CRM](/services/crm), [ERP](/services/erp), [management and internal tools](/services/internal-tools), project and delivery platforms, and websites and web apps. Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting, and senior engineers review every step.
 
-The terms are fixed scope and [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license. The delivery method, with its gate at each step, is described in [how we work](/method).
+The terms are fixed scope and [fixed price](/pricing), from $15,000, delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license. The delivery method, with its gate at each step, is described in [how we work](/method).
 
 If you are comparing proposals or deciding what to ask for, [book a 30-minute call](/contact). We will help you define the scope and tell you whether a packaged product would serve you better.

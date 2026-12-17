@@ -91,7 +91,7 @@ Many shops have spent years refining how they estimate. The method encodes knowl
 
 A packaged module asks for setup time and run time per operation and leaves the calculation of those numbers to the estimator's spreadsheet. The spreadsheet remains the real quoting system and the ERP holds only its results. In that situation a built quoting tool is worth evaluating: it holds the shop's formulas, reads current material costs and rates, produces the customer document and creates the job.
 
-Kadmoon builds quoting as part of a [custom ERP](/services/erp), or as a standalone tool integrated with the shop's existing system. Where the quote is also the start of the sales pipeline, it connects to a [custom CRM](/services/crm) so follow-up and win rates are tracked. Each build starts from a proven base, roughly half already built, and the tailoring is the estimating logic. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months, and the shop owns the code. See [pricing](/pricing) and [process](/method).
+Kadmoon builds quoting as part of a [custom ERP](/services/erp), or as a standalone tool integrated with the shop's existing system. Where the quote is also the start of the sales pipeline, it connects to a [custom CRM](/services/crm) so follow-up and win rates are tracked. Each build starts from a proven base, roughly half already built, and the tailoring is the estimating logic. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000, with delivery in up to two months, and the shop owns the code. See [pricing](/pricing) and [process](/method).
 
 ## How to evaluate a quoting tool
 

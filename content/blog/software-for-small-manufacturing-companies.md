@@ -86,7 +86,7 @@ A build is worth considering when the shop's advantage is in how it works and th
 
 Kadmoon builds these as a [custom ERP](/services/erp) sized to the shop. Each build starts from a proven base, roughly half already built, and is tailored to how the shop quotes, plans and produces. Advanced AI does the heavy lifting and senior engineers review every step. The accounting package stays in place and is connected by integration.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months, in the client's environment. The client owns the code and there is no per-seat license, so adding operators does not change the cost. The [pricing](/pricing) page explains what each range covers, and the [process](/method) page shows the delivery steps.
+Scope and price are fixed before work starts, from $15,000, with delivery in up to two months, in the client's environment. The client owns the code and there is no per-seat license, so adding operators does not change the cost. The [pricing](/pricing) page explains what each range covers, and the [process](/method) page shows the delivery steps.
 
 ## A sensible way to start
 

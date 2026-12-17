@@ -14,7 +14,7 @@ faqs:
   - q: "Do we need a consultant, or can our team build flows?"
     a: "Simple notifications and single-step approvals are within reach of a trained business user. A consultant is useful when the process crosses departments, touches financial or customer data, connects to systems outside Microsoft 365 or has to keep running when its author is away."
   - q: "How are Power Automate consulting engagements priced?"
-    a: "Three models are common: hourly or daily rates, a monthly retainer for a set amount of time, and a fixed price for a defined scope. Kadmoon works with a fixed scope and fixed price, from $15,000 to $100,000 per build, delivered in up to two months."
+    a: "Three models are common: hourly or daily rates, a monthly retainer for a set amount of time, and a fixed price for a defined scope. Kadmoon works with a fixed scope and fixed price, from $15,000 per build, delivered in up to two months."
   - q: "Who owns the flows after the engagement ends?"
     a: "They should be built in your tenant, inside a solution, with your accounts as owners and with documentation. Confirm this in writing before the work starts, along with who holds the connections the flows use."
 ---
@@ -93,7 +93,7 @@ Ask to see a flow they built for a similar process, with client details removed,
 
 Kadmoon is a custom-software company, and business software on [Microsoft 365](/services/microsoft-solutions) is one of its service lines. What we offer is a complete build, in the client's own tenant: the lists or Dataverse tables, the Power Apps screens, the flows, the error handling and the documentation, with custom code where the platform reaches its limit.
 
-Each build has a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, and is delivered in up to two months. It starts from a proven base that is roughly half built and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step, as described in [how we work](/method). The client owns everything delivered, and Kadmoon charges no per-seat license of its own. Microsoft licensing is separate and depends on the client's plan.
+Each build has a fixed scope and a [fixed price](/pricing), from $15,000, and is delivered in up to two months. It starts from a proven base that is roughly half built and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step, as described in [how we work](/method). The client owns everything delivered, and Kadmoon charges no per-seat license of its own. Microsoft licensing is separate and depends on the client's plan.
 
 This model fits a company that wants one process or one system delivered whole. It does not fit a company that needs a few hours of help with a single flow. An independent consultant on an hourly rate is the right choice for that. A wider view of the role across the platform is in [Power Platform consultant](/blog/power-platform-consultant).
 

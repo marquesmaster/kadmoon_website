@@ -10,7 +10,7 @@ takeaways:
   - "Quotes can only be compared when every vendor prices the same written scope, including content, redirects, tracking and post-launch support."
 faqs:
   - q: "How much does a website redesign cost?"
-    a: "It depends on the scope. A visual refresh on the existing platform is a small project. A rebuild with new templates, rewritten content, integrations and migration is a larger one. Kadmoon builds websites and web apps at a fixed price between $15,000 and $100,000, agreed before work starts."
+    a: "It depends on the scope. A visual refresh on the existing platform is a small project. A rebuild with new templates, rewritten content, integrations and migration is a larger one. Kadmoon builds websites and web apps at a fixed price starting at $15,000, agreed before work starts."
   - q: "What is the average cost for a website redesign?"
     a: "Published averages mix very different projects and say little about any one of them. A more reliable method is to write down your scope and ask two or three vendors to price exactly that scope."
   - q: "What costs are often left out of redesign quotes?"
@@ -109,6 +109,6 @@ For a small company with standard needs, a site builder subscription with a good
 
 ## How Kadmoon prices this work
 
-We build [websites and web apps](/services/web-apps) from a proven base, roughly half already built, which covers the common templates, the content management, forms, tracking, redirects and performance work. The base is tailored to the company's brand, content and systems. Because the starting point is known, we can agree on a fixed scope and a [fixed price](/pricing), between $15,000 and $100,000, before the work begins, with delivery in up to two months. The price depends on the factors described above, mainly the number of templates, the functionality and the integrations. The client owns the code, and there is no per-seat license.
+We build [websites and web apps](/services/web-apps) from a proven base, roughly half already built, which covers the common templates, the content management, forms, tracking, redirects and performance work. The base is tailored to the company's brand, content and systems. Because the starting point is known, we can agree on a fixed scope and a [fixed price](/pricing), starting at $15,000, before the work begins, with delivery in up to two months. The price depends on the factors described above, mainly the number of templates, the functionality and the integrations. The client owns the code, and there is no per-seat license.
 
 If you want a price for a specific scope, [book a 30-minute call](/contact). We will go through the templates, features and integrations with you and tell you whether the project fits this model or whether a simpler option would serve you better.

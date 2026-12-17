@@ -87,6 +87,6 @@ A packaged multi-tenant product remains the right choice for a company with stan
 
 Kadmoon builds a [custom ERP](/services/erp) and delivers it in the client's environment, which can be the client's own cloud account. Each build starts from a proven base, with roughly half already built, and is tailored to how the company works. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The scope and the [price are fixed](/pricing) before work starts, from $15,000 to $100,000, and delivery takes up to two months. The client owns the code. There is no per-seat license, so adding users does not change the cost of the software.
+The scope and the [price are fixed](/pricing) before work starts, from $15,000, and delivery takes up to two months. The client owns the code. There is no per-seat license, so adding users does not change the cost of the software.
 
 If you are comparing a cloud based enterprise resource planning system from a vendor with a system of your own, [book a 30-minute call](/contact). We will go through your requirements and say which model fits. The delivery steps are in [how we work](/method).

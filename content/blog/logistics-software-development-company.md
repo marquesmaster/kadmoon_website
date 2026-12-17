@@ -16,7 +16,7 @@ faqs:
   - q: "What does a logistics software development company build?"
     a: "Typical builds are transportation management systems, warehouse and inventory systems, order management, driver and warehouse mobile apps, customer portals with shipment tracking, billing and settlement, and integrations with carriers, marketplaces and accounting."
   - q: "How much does custom logistics software cost?"
-    a: "It depends on the number of workflows, integrations and user roles. Kadmoon builds these systems at a fixed price between $15,000 and $100,000, agreed before work starts, with delivery in up to two months."
+    a: "It depends on the number of workflows, integrations and user roles. Kadmoon builds these systems at a fixed price starting at $15,000, agreed before work starts, with delivery in up to two months."
 ---
 
 A logistics software development company designs and builds the systems that carriers, brokers, third-party logistics providers, distributors and shippers use to move and store goods. Choosing a logistics software development company is different from choosing a general agency, because the work depends on knowing how loads, inventory, documents and charges relate to each other in a real operation. This article explains what such a company does, the systems it typically builds, how to evaluate one, and where Kadmoon fits.
@@ -86,6 +86,6 @@ A built system is justified when the operation has rules the products do not exp
 
 Kadmoon is a US custom-software company. For logistics operators it builds [transportation management](/services/transportation-management) and [inventory management](/services/inventory-management) systems, customer portals, and the [system integration](/services/system-integration) that connects them to carriers and accounting. Each build starts from a proven base, roughly half already built, and is tailored to how the client operates. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The terms are fixed scope and [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code and Kadmoon charges no per-seat license. The delivery steps are described in [how we work](/method).
+The terms are fixed scope and [fixed price](/pricing), from $15,000, delivered in up to two months in the client's environment. The client owns the code and Kadmoon charges no per-seat license. The delivery steps are described in [how we work](/method).
 
 To go through your operation and identify what should be bought and what should be built, [book a 30-minute call](/contact).

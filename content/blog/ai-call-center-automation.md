@@ -77,7 +77,7 @@ They fit less well in three situations. The first is when the answers live in a 
 
 In those situations the useful thing to build is usually not the voice technology. It is the layer around it: a single agent workspace that shows the customer, the orders and the open cases in one screen, the integration services that let automation act on real records, and the rules engine that says what is allowed.
 
-Kadmoon builds this kind of system as a [custom CRM](/services/crm) or an [internal tool](/services/internal-tools). Each build starts from a proven base, roughly half already built, and is tailored to how the call center operates. Speech recognition and language models are used through their providers' APIs, and the system around them belongs to the client. Scope and [price](/pricing) are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months in the client's environment and no per-seat license.
+Kadmoon builds this kind of system as a [custom CRM](/services/crm) or an [internal tool](/services/internal-tools). Each build starts from a proven base, roughly half already built, and is tailored to how the call center operates. Speech recognition and language models are used through their providers' APIs, and the system around them belongs to the client. Scope and [price](/pricing) are fixed before work starts, from $15,000, with delivery in up to two months in the client's environment and no per-seat license.
 
 ## A sensible order of work
 

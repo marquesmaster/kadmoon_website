@@ -87,6 +87,6 @@ The harder case is the mixed contractor. Typical symptoms are a service product 
 
 Kadmoon builds these systems as [project and delivery platforms](/services/project-platforms), starting from a proven base that is roughly half built: jobs, customers, users, roles, scheduling, approvals and reporting. The tailored half is the phase code structure, the mobile time and ticket screens, the rules for flat-rate and contract pricing, the labor report by phase, and the integrations with the estimating tool and the accounting system the contractor keeps. Advanced AI does the heavy lifting during the build and senior engineers review every step.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The contractor owns the code and there is no per-seat license, so every electrician can have a login. See [pricing](/pricing) and [how we work](/method).
+Scope and price are fixed before work starts, from $15,000, with delivery in up to two months in the client's environment. The contractor owns the code and there is no per-seat license, so every electrician can have a login. See [pricing](/pricing) and [how we work](/method).
 
 To review how your service and project sides share data today, [book a 30-minute call](/contact).

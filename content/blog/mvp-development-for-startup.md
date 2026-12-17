@@ -100,7 +100,7 @@ Treat requests that arrive after launch as input for the next scoped version and
 
 ## How Kadmoon works with founders
 
-Kadmoon builds first versions under a fixed scope and a fixed price, from $15,000 to $100,000, delivered in up to two months. A founder knows the total before committing and receives a complete, working product against a written list. Each build starts from a proven base, roughly half already built, covering accounts, roles, permissions and administration. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon builds first versions under a fixed scope and a fixed price, from $15,000, delivered in up to two months. A founder knows the total before committing and receives a complete, working product against a written list. Each build starts from a proven base, roughly half already built, covering accounts, roles, permissions and administration. Advanced AI does the heavy lifting and senior engineers review every step.
 
 The product is delivered in the client's environment, the client owns the code, and there is no per-seat license, which satisfies the ownership points in stage 5. Most founder builds are [web apps](/services/web-apps) or [internal tools](/services/internal-tools) used to run the service behind the product. If no-code tools would answer the founder's question for less effort, we say so.
 

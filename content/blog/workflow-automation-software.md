@@ -99,7 +99,7 @@ A custom-built workflow makes sense when the process is central to how the compa
 
 In these cases the workflow is one part of an application that also holds the records, the screens and the reports. Approval logic of this kind is discussed in [approval workflow](/blog/approval-workflow), and AI-assisted steps such as document reading and classification in [AI workflow automation](/blog/ai-workflow-automation).
 
-Kadmoon builds these as [management and internal tools](/services/internal-tools). Each build starts from a proven base, roughly half already built, which includes roles, task routing, notifications and an audit log. The tailoring is the company's steps, rules, data and integrations. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months, in the client's environment. The client owns the code and pays no per-seat license. See [pricing](/pricing) and [process](/method).
+Kadmoon builds these as [management and internal tools](/services/internal-tools). Each build starts from a proven base, roughly half already built, which includes roles, task routing, notifications and an audit log. The tailoring is the company's steps, rules, data and integrations. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000, with delivery in up to two months, in the client's environment. The client owns the code and pays no per-seat license. See [pricing](/pricing) and [process](/method).
 
 ## A short method for starting
 

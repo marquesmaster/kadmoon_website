@@ -103,6 +103,6 @@ The limits appear when a school has an unusual structure: several campuses with 
 
 Kadmoon builds a [custom CRM](/services/crm) from a proven base, roughly half already built, with contacts, relationships, pipelines, forms, documents and permissions in place. The tailored half is the school's own model: households and applications by entry year, checklists, capacity by grade, re-enrollment, and the integration that creates the student in the student information system. The integration approach is the one described in [system integration](/blog/system-integration). Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work begins, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months following our [process](/method). The system runs in the school's environment, the school owns the code, and there is no per-seat license, so faculty reviewers and front office staff can all have accounts.
+Scope and price are fixed before work begins, from $15,000 (see [pricing](/pricing)), with delivery in up to two months following our [process](/method). The system runs in the school's environment, the school owns the code, and there is no per-seat license, so faculty reviewers and front office staff can all have accounts.
 
 To talk through your admissions process, [book a 30-minute call](/contact). If your current platform's module is sufficient, we will tell you.

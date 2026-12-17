@@ -10,7 +10,7 @@ takeaways:
   - "A firm price needs a written scope: the screens, the roles, the systems to connect and the behavior without a connection."
 faqs:
   - q: "How much does it cost to develop a mobile app?"
-    a: "It depends on the scope. A simple app with a few screens and an existing back end is a small project. An app with its own back end, several user roles, offline use and integrations is a larger one. Kadmoon prices new systems, apps included, between $15,000 and $100,000, with the number agreed before work starts."
+    a: "It depends on the scope. A simple app with a few screens and an existing back end is a small project. An app with its own back end, several user roles, offline use and integrations is a larger one. Kadmoon prices new systems, apps included, starting at $15,000, with the number agreed before work starts."
   - q: "Is it cheaper to build for iOS and Android at the same time?"
     a: "With a cross-platform framework, yes. Most of the code is shared, so the second platform adds a fraction of the effort. With two native apps, most of the work is done twice."
   - q: "What costs continue after the app is published?"
@@ -90,4 +90,4 @@ A fixed price is only as reliable as the scope behind it. A document that lists 
 
 Kadmoon builds a mobile app as part of a system: the app, the back end and the admin area are scoped and delivered together, so the data has one home. Each build starts from a ready system, roughly half already built, which covers sign-in, roles, the admin area and the common integrations. Advanced AI does the heavy lifting and senior engineers review every step.
 
-A new system, with its app, has a fixed scope and a fixed price, from $15,000 to $100,000, agreed before work starts and delivered in up to two months in the client's environment. The client owns the code. The packages are on the [pricing](/pricing) page and the service is described in [mobile app development](/services/mobile-app-development). To get a number for your app, [book a 30-minute call](/contact) and bring the list of screens and the systems it has to connect to.
+A new system, with its app, has a fixed scope and a fixed price, from $15,000, agreed before work starts and delivered in up to two months in the client's environment. The client owns the code. The packages are on the [pricing](/pricing) page and the service is described in [mobile app development](/services/mobile-app-development). To get a number for your app, [book a 30-minute call](/contact) and bring the list of screens and the systems it has to connect to.

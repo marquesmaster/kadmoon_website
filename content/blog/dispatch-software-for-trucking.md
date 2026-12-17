@@ -10,7 +10,7 @@ takeaways:
   - "A carrier with its own pay rules, customer portals or mixed operations often gets a better fit from a system built around its process than from adding workarounds to a packaged product."
 faqs:
   - q: "How much does dispatch software cost?"
-    a: "Packaged products are usually sold as a monthly subscription priced per truck, per user or per tier, sometimes with setup and integration fees on top. A system built for one carrier is a one-time project. Kadmoon builds these at a fixed price between $15,000 and $100,000, with no per-seat license of its own."
+    a: "Packaged products are usually sold as a monthly subscription priced per truck, per user or per tier, sometimes with setup and integration fees on top. A system built for one carrier is a one-time project. Kadmoon builds these at a fixed price starting at $15,000, with no per-seat license of its own."
   - q: "Is there any free truck dispatch software available?"
     a: "Yes. Some vendors offer free plans or free products aimed at owner-operators and very small fleets. They generally cap the number of trucks or users, leave out accounting and tracking integrations, or offer limited support. They are a reasonable starting point for simple operations."
   - q: "What software does dispatch use?"
@@ -73,7 +73,7 @@ A built system has a different cost shape: a one-time project price, then hostin
 
 A packaged product is the right choice for a carrier with standard freight and standard pay, and most small fleets should start there. A system built for the company fits when the operation does not match the vendor's model. Common cases are a carrier that mixes dedicated routes, spot loads and local delivery, a dispatch service that manages loads for many owner-operators with different fee agreements, or a carrier whose customers require a specific portal or reporting format. In these cases dispatchers end up keeping a spreadsheet next to the system, and the spreadsheet becomes the real record.
 
-Kadmoon builds [transportation management systems](/services/transportation-management) for this situation. The build starts from a proven base, roughly half already built, covering loads, dispatch board, driver app, documents and settlements, and is tailored to the carrier's rules. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed, the [price is fixed](/pricing) between $15,000 and $100,000, delivery takes up to two months in the client's environment, and the client owns the code. The steps are described in [how we work](/method).
+Kadmoon builds [transportation management systems](/services/transportation-management) for this situation. The build starts from a proven base, roughly half already built, covering loads, dispatch board, driver app, documents and settlements, and is tailored to the carrier's rules. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed, the [price is fixed](/pricing) starting at $15,000, delivery takes up to two months in the client's environment, and the client owns the code. The steps are described in [how we work](/method).
 
 Related reading: [software for logistics](/blog/software-for-logistics) covers the wider set of systems around the carrier, [fleet maintenance software](/blog/fleet-maintenance-software) covers the shop side, and [HVAC dispatch software](/blog/hvac-dispatch-software) shows how dispatch differs when the unit of work is a service call instead of a load.
 

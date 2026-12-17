@@ -16,7 +16,7 @@ faqs:
   - q: "Is the inventory module in accounting software enough?"
     a: "Often it is, for a business with one location and simple buying and selling. It tends to fall short when there are several locations, lot or serial tracking, assembly, or sales channels that need live stock levels."
   - q: "When should a small business consider custom inventory software?"
-    a: "When the staff spends significant time on workarounds that no packaged product removes, for example unusual units, pricing rules, consignment stock or a process that spans several tools. Kadmoon builds such systems at a fixed price from $15,000 to $100,000."
+    a: "When the staff spends significant time on workarounds that no packaged product removes, for example unusual units, pricing rules, consignment stock or a process that spans several tools. Kadmoon builds such systems at a fixed price from $15,000."
 ---
 
 The best inventory management system for small business owners is the one that fits how their company buys, stores and sells, at a level of complexity the team will actually maintain. Product rankings cannot answer that, because they do not know the business. This article gives a method instead: the categories of product, a requirements checklist, a way to test candidates, and an honest view of when a small business should and should not consider custom software.

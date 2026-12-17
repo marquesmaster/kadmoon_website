@@ -98,6 +98,6 @@ Whether a given case qualifies follows the general reasoning in [build vs buy so
 
 Kadmoon builds [management and internal tools](/services/internal-tools) and [custom CRM systems](/services/crm) from a proven base, roughly half already built, tailored to how the firm works. Advanced AI does the heavy lifting and senior engineers review every step. The built system runs in the firm's environment and connects to the packaged products the firm keeps. The firm owns the code and pays no per-seat license. Confidentiality and ethics requirements are defined by the firm with its own advisers at the start.
 
-Scope and price are fixed before work begins, from $15,000 to $100,000 (see [pricing](/pricing)), and delivery takes up to two months, following the steps in [our process](/method).
+Scope and price are fixed before work begins, from $15,000 (see [pricing](/pricing)), and delivery takes up to two months, following the steps in [our process](/method).
 
 To review how your current systems fit together and where the gaps are, [book a 30-minute call](/contact).

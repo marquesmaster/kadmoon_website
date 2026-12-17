@@ -88,6 +88,6 @@ A list is the right tool when one process has one main record type, a manageable
 
 Custom code becomes the better choice when the data is relational, when rules must be enforced on the server, when volumes are high, when external users need access, or when the process is important enough that silent partial results are not acceptable. At that stage the records belong in a database, with an application built for the people who use it.
 
-Kadmoon builds both. Our [Microsoft solutions](/services/microsoft-solutions) work happens in the client's own tenant, using lists, Power Apps and Power Automate where they fit and custom code where the platform reaches its limit. Each build has a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, and is delivered in up to two months. The client owns the result, and Microsoft licensing stays separate under the client's plan.
+Kadmoon builds both. Our [Microsoft solutions](/services/microsoft-solutions) work happens in the client's own tenant, using lists, Power Apps and Power Automate where they fit and custom code where the platform reaches its limit. Each build has a fixed scope and a [fixed price](/pricing), from $15,000, and is delivered in up to two months. The client owns the result, and Microsoft licensing stays separate under the client's plan.
 
 If you have a process running on SharePoint lists that has become hard to maintain, [book a 30-minute call](/contact). We will look at the structure with you and say whether it needs a cleanup or a different foundation.

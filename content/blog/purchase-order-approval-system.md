@@ -83,7 +83,7 @@ In these cases the packaged tool handles the routing while the real check is don
 
 Kadmoon builds a purchase order approval system as part of a [custom ERP](/services/erp) or as a standalone module connected to the accounting system the company keeps. Each build starts from a proven base, roughly half already built, which already includes users, roles, approval routing, notifications and an audit log. The tailoring is the rule table, the budget and job data the rules use, the vendor and item records, and the [integration with accounting](/blog/erp-integration).
 
-Scope and price are fixed before work begins, from $15,000 to $100,000 depending on scope, with delivery in up to two months. Details are on the [pricing](/pricing) page and the delivery steps are on the [process](/method) page. The system runs in your environment, you own the code, and there is no per-seat license, which matters when occasional approvers across the company need access.
+Scope and price are fixed before work begins, from $15,000 depending on scope, with delivery in up to two months. Details are on the [pricing](/pricing) page and the delivery steps are on the [process](/method) page. The system runs in your environment, you own the code, and there is no per-seat license, which matters when occasional approvers across the company need access.
 
 ## Mistakes to avoid
 

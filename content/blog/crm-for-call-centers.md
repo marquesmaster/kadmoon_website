@@ -88,6 +88,6 @@ A [custom CRM](/services/crm) puts those records on one agent screen, applies th
 
 ## How Kadmoon builds it
 
-Kadmoon starts from a proven CRM base, roughly half already built, and tailors the agent screen, the dispositions, the case and callback logic and the integrations to the operation. Advanced AI does the heavy lifting and senior engineers review every step. The build has a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, and is delivered in up to two months in the client's environment. The client owns the code and there is no per-seat license, which matters for a team whose headcount changes with call volume. The delivery steps are described in [how we work](/method).
+Kadmoon starts from a proven CRM base, roughly half already built, and tailors the agent screen, the dispositions, the case and callback logic and the integrations to the operation. Advanced AI does the heavy lifting and senior engineers review every step. The build has a fixed scope and a [fixed price](/pricing), from $15,000, and is delivered in up to two months in the client's environment. The client owns the code and there is no per-seat license, which matters for a team whose headcount changes with call volume. The delivery steps are described in [how we work](/method).
 
 If your agents work across several windows during a call, [book a 30-minute call](/contact). We will review the call flow and the systems involved and tell you whether a packaged product covers it or whether a build is justified.

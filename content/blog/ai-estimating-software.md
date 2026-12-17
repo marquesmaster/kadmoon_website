@@ -86,7 +86,7 @@ A packaged AI takeoff product is the right choice when the need is faster counti
 
 Building is the better option when the value lies in the company's own data and rules. Examples are an estimating system that prices from the company's cost history, a review step that compares every bid with past jobs, or a quoting flow that follows the company's own pricebook and approval limits. In those cases the AI is one component inside a system that also stores estimates, versions, approvals and the handoff to the job.
 
-Kadmoon builds [estimating and quoting systems](/services/estimating-and-quoting) and adds AI where it has a defined task and a human review step ([AI development](/services/ai-development)). Each build starts from a proven base and is tailored to how the company estimates. Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and its data. The steps are described in [how we work](/method).
+Kadmoon builds [estimating and quoting systems](/services/estimating-and-quoting) and adds AI where it has a defined task and a human review step ([AI development](/services/ai-development)). Each build starts from a proven base and is tailored to how the company estimates. Scope and price are fixed before work starts, [from $15,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and its data. The steps are described in [how we work](/method).
 
 For the general estimating method, see [software for construction estimating](/blog/software-for-construction-estimating). For a trade-specific view, see [estimating software for electricians](/blog/estimating-software-for-electricians).
 

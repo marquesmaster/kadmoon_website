@@ -16,7 +16,7 @@ faqs:
   - q: "Is there any free HVAC software available?"
     a: "Free options exist, mainly spreadsheet templates, basic calculators and free tiers of some quoting products. They can work for a very small shop. They generally lack current price data, connection to accounting and the controls a growing company needs, and the terms of free tiers change, so check what is included today."
   - q: "Can an HVAC estimating tool be built for one contractor?"
-    a: "Yes. Kadmoon builds estimating and quoting systems at a fixed price, from $15,000 to $100,000, delivered in up to two months. The contractor owns the code and pays Kadmoon no per-seat license."
+    a: "Yes. Kadmoon builds estimating and quoting systems at a fixed price, from $15,000, delivered in up to two months. The contractor owns the code and pays Kadmoon no per-seat license."
 ---
 
 HVAC estimating software helps a contractor calculate the cost and the selling price of a job and present it to the customer. The difficulty in choosing HVAC estimating software is that the phrase covers three kinds of work that have little in common: a repair priced at the kitchen table, a system replacement for a homeowner and a bid on a commercial building. This article separates the three, explains what each needs from software, and covers how to evaluate products and when a built tool is the better option.
@@ -91,6 +91,6 @@ Packaged HVAC estimating software is the right choice for a contractor whose wor
 
 A built tool fits when the contractor prices in a way products do not support. Examples are maintenance contracts priced by equipment count, age and visit frequency, design-build proposals that combine engineering hours with installation, multi-site rollouts with customer-specific rate sheets, or a company that wants its historical job costs to adjust labor units automatically. It also fits when the estimate must feed an ERP, a dispatch board or a customer portal the product does not connect to. The dispatch side is described in [HVAC dispatch software](/blog/hvac-dispatch-software).
 
-Kadmoon builds these as [estimating and quoting](/services/estimating-and-quoting) systems. Each build starts from a proven base, roughly half already built, that covers price books, assemblies, options, approvals and proposal output, and is tailored to the contractor's pricing rules and integrations. Advanced AI does the heavy lifting and senior engineers review every step. Scope and [price](/pricing) are fixed before work starts, from $15,000 to $100,000, delivered in up to two months in the client's environment, and the client owns the code. The steps are in [how we work](/method).
+Kadmoon builds these as [estimating and quoting](/services/estimating-and-quoting) systems. Each build starts from a proven base, roughly half already built, that covers price books, assemblies, options, approvals and proposal output, and is tailored to the contractor's pricing rules and integrations. Advanced AI does the heavy lifting and senior engineers review every step. Scope and [price](/pricing) are fixed before work starts, from $15,000, delivered in up to two months in the client's environment, and the client owns the code. The steps are in [how we work](/method).
 
 To review how your estimates are produced today and where they lose time or margin, [book a 30-minute call](/contact).

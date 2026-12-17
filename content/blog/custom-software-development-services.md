@@ -73,7 +73,7 @@ Some custom software development services are sold where they are not needed. A 
 
 Kadmoon sells the full project package, and only that. One fixed scope covers definition, design, build, testing, the integrations and migration listed in the scope, deployment in the client's environment and handover. The systems are CRM, ERP, management and internal tools, project and delivery platforms, and [websites and web apps](/services/web-apps).
 
-Two things make this possible within a fixed price of $15,000 to $100,000 and a delivery time of up to two months. Each build starts from a proven base that is roughly half already built, which removes much of the architecture and development work that a project from zero would repeat. Advanced AI does the heavy lifting in the build, with senior engineers reviewing every step. The client owns the code and pays no per-seat license. The [pricing](/pricing) page shows what moves a project within the range, and the [process](/method) page shows the sequence of steps.
+Two things make this possible within a fixed price starting at $15,000 and a delivery time of up to two months. Each build starts from a proven base that is roughly half already built, which removes much of the architecture and development work that a project from zero would repeat. Advanced AI does the heavy lifting in the build, with senior engineers reviewing every step. The client owns the code and pays no per-seat license. The [pricing](/pricing) page shows what moves a project within the range, and the [process](/method) page shows the sequence of steps.
 
 Kadmoon does not offer staff augmentation or open-ended hourly work. Companies that need those should look for a supplier built around them.
 

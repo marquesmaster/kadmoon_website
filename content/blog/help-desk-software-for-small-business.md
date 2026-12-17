@@ -89,6 +89,6 @@ In such a company the ticket is one stage of an operational process. The same is
 
 Kadmoon builds [management and internal tools](/services/internal-tools) and [custom CRM](/services/crm) systems in which requests are connected to the records they concern. Each build starts from a proven base, roughly half already built, with users, permissions, records, notifications, email handling and audit logs. The tailored part is the company's request types, assignment rules, response targets, the screens that show the customer's orders, contracts or assets beside the ticket, the actions an agent can take directly, and the portal. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Projects are fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code and pays no per-agent license. See [pricing](/pricing) and [our process](/method).
+Projects are fixed scope and fixed price, from $15,000, delivered in up to two months in the client's environment. The client owns the code and pays no per-agent license. See [pricing](/pricing) and [our process](/method).
 
 If you are comparing help desk software for small business and are unsure whether your requests fit a standard tool, [book a 30-minute call](/contact). In many cases our answer will be to subscribe to a packaged product, and we will say so.

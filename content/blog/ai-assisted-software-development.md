@@ -87,6 +87,6 @@ A company hiring a vendor that practices AI assisted software development should
 
 Our method follows the pattern above. Every build starts from a proven base, roughly half already built, which supplies the consistent structure that AI-generated work needs. Advanced AI does the heavy lifting across the phases, and senior engineers review every step, with a gate at the end of each one. The steps are set out in [how we work](/method).
 
-We build [CRM](/services/crm), ERP, [management and internal tools](/services/internal-tools), project platforms and websites this way. Each project has a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, and is delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license.
+We build [CRM](/services/crm), ERP, [management and internal tools](/services/internal-tools), project platforms and websites this way. Each project has a fixed scope and a [fixed price](/pricing), from $15,000, and is delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license.
 
 If you have a system in mind and want to see how the phases would apply to it, [book a 30-minute call](/contact).

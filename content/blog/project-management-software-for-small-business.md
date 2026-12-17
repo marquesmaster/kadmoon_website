@@ -86,6 +86,6 @@ A system built around that process treats the job as one record from quote to pa
 
 We build [project and delivery platforms](/services/project-platforms) for companies in that position. Each build starts from a proven base, roughly half already built, with projects, tasks, users, roles, notifications and reporting. We tailor it to the client's stages, documents and billing points, and connect it to the accounting and communication tools already in use. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), and the system is delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license. The delivery steps are in [how we work](/method).
+The scope and price are fixed before work starts, [from $15,000](/pricing), and the system is delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license. The delivery steps are in [how we work](/method).
 
 If your team copies the same job data between several tools every day, [book a 30-minute call](/contact). We will tell you plainly whether a better configured packaged tool solves it or whether a built platform is justified.

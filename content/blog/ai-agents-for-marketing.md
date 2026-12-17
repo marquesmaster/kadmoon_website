@@ -92,6 +92,6 @@ Packaged marketing agents, including those built into the major marketing platfo
 
 A built solution makes sense when the agent needs records no marketing product holds: order history in an operational system, contract terms, product usage, service cases. In that case the agent is a feature of the system that owns those records. A [custom CRM](/services/crm) designed around the company's own pipeline can expose the necessary tools with the right permissions, keep every agent action in its own log, and provide the review queue where people approve what the agent prepared. The company's [website](/services/web-apps) can be connected to the same records, so form submissions and content performance feed one model.
 
-Kadmoon builds these systems from a proven base, tailored to the client's process, for a fixed scope and [fixed price](/pricing) from $15,000 to $100,000, delivered in up to two months. The client owns the code. The method is described in [how we work](/method).
+Kadmoon builds these systems from a proven base, tailored to the client's process, for a fixed scope and [fixed price](/pricing) from $15,000, delivered in up to two months. The client owns the code. The method is described in [how we work](/method).
 
 If your marketing depends on data spread across systems that do not agree with each other, [book a 30-minute call](/contact) and we will review what an agent would need. Related articles: [marketing automation AI](/blog/marketing-automation-ai) and [AI agents for business](/blog/ai-agents-for-business).

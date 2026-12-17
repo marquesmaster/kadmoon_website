@@ -121,6 +121,6 @@ Together the views connect the coordinator's daily list, the detail of each deal
 
 Kadmoon builds transaction systems as [project and delivery platforms](/services/project-platforms). The proven base, roughly half already built, supplies users, roles, records, tasks, document storage, approvals, notifications and reporting. The tailored part is the deal types and their checklists, the deadline rules the brokerage specifies, the coordinator's cross-file view, the broker review queue, the commission plan logic and the integrations with the CRM, electronic signature and accounting. Advanced AI does the heavy lifting in the build and senior engineers review every step. Record and retention rules are provided by the brokerage and its advisers.
 
-Scope and price are fixed before work begins, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The brokerage owns the code and pays no per-seat license, which suits firms that add agents often. See [pricing](/pricing) and [how we work](/method).
+Scope and price are fixed before work begins, from $15,000, with delivery in up to two months in the client's environment. The brokerage owns the code and pays no per-seat license, which suits firms that add agents often. See [pricing](/pricing) and [how we work](/method).
 
 To review your contract-to-close process and where files get stuck, [book a 30-minute call](/contact).

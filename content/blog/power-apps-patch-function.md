@@ -161,6 +161,6 @@ The Power Apps Patch function is enough for apps where one user saves one record
 
 Custom code is the better choice when a save must update several tables together or not at all, when rules must apply no matter which client writes the data, when batches are large, or when concurrent edits by many users are normal. Those needs call for transactions and validation on the server, which a canvas formula cannot provide.
 
-Kadmoon builds both kinds of solution. In our [Microsoft solutions](/services/microsoft-solutions) work we build Power Apps and Power Automate solutions in the client's own tenant and add custom code where the platform reaches its limit. Scope and [price](/pricing) are fixed before the build, between $15,000 and $100,000, delivery takes up to two months, and the client owns the result. Microsoft licensing is separate and depends on the client's plan.
+Kadmoon builds both kinds of solution. In our [Microsoft solutions](/services/microsoft-solutions) work we build Power Apps and Power Automate solutions in the client's own tenant and add custom code where the platform reaches its limit. Scope and [price](/pricing) are fixed before the build, starting at $15,000, delivery takes up to two months, and the client owns the result. Microsoft licensing is separate and depends on the client's plan.
 
 If an app in your company has grown into long chains of Patch calls that are hard to trust, [book a 30-minute call](/contact) and we will review the design with you.

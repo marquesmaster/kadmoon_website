@@ -20,7 +20,7 @@ faqs:
   - q: "What does MVP mean for a website?"
     a: "MVP stands for minimum viable product. For a website or web product it means the smallest version that lets real users complete the main task, so the team can learn whether the idea works before building more. It leaves out secondary features on purpose, but what it includes has to work correctly."
   - q: "How much does it cost to build an MVP in 2026?"
-    a: "The cost depends on the number of user roles and screens, the integrations, whether the product includes its own AI features, the security and compliance requirements, and who builds it. AI tools have reduced the hours needed for standard parts. As a reference, Kadmoon builds custom software at a fixed price from $15,000 to $100,000."
+    a: "The cost depends on the number of user roles and screens, the integrations, whether the product includes its own AI features, the security and compliance requirements, and who builds it. AI tools have reduced the hours needed for standard parts. As a reference, Kadmoon builds custom software at a fixed price from $15,000."
   - q: "What is MCP vs MVP?"
     a: "They are unrelated terms. MVP is minimum viable product, the first usable version of a product built to test an idea with real users. MCP is the Model Context Protocol, an open standard that lets AI models connect to external tools and data sources. An MVP that includes an AI agent might use MCP."
 ---
@@ -95,7 +95,7 @@ The cost side of these decisions is discussed in [MVP development cost](/blog/mv
 
 Kadmoon builds [websites and web apps](/services/web-apps), platforms and business systems using the third approach in the table. Each build starts from a proven base, roughly half already built, containing accounts, roles, administration, notifications and common integrations. The product-specific half is tailored, with advanced AI doing the heavy lifting and senior engineers reviewing every step, as described in [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
 
-For a founder, the practical consequences are a fixed scope and fixed [price](/pricing), from $15,000 to $100,000, delivery in up to two months in the client's environment and ownership of the code. The first version is a complete, production-grade system, so a successful test does not lead to a rebuild.
+For a founder, the practical consequences are a fixed scope and fixed [price](/pricing), from $15,000, delivery in up to two months in the client's environment and ownership of the code. The first version is a complete, production-grade system, so a successful test does not lead to a rebuild.
 
 This suits products that are business applications: a marketplace, a portal, a vertical tool for an industry, a platform with AI steps in the workflow. It does not suit projects whose main work is training a new model. For those, a machine learning specialist is the right partner.
 

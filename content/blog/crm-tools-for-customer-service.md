@@ -94,6 +94,6 @@ A [custom CRM](/services/crm) can put the case and the operational action on the
 
 We start from a proven base, roughly half already built, that includes customer records, cases, queues, permissions and reporting. We tailor the rest: your categories and response targets, the connections to your order, billing or scheduling systems, and the migration of case history. Advanced AI does the heavy lifting and senior engineers review every step. The method is on the [process](/method) page.
 
-Scope and price are fixed before the work starts, from $15,000 to $100,000, with delivery in up to two months in your environment. You own the code and there is no license per agent. See [pricing](/pricing) for the structure.
+Scope and price are fixed before the work starts, from $15,000, with delivery in up to two months in your environment. You own the code and there is no license per agent. See [pricing](/pricing) for the structure.
 
 To review your service workflow and find out whether a packaged product or a build fits better, [book a 30-minute call](/contact).

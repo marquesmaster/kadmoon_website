@@ -118,6 +118,6 @@ For the publishing patterns in this list (home page, HR hub, policy center, depa
 
 Custom work is the better choice for the transactional patterns: help desk, onboarding automation, project directories fed by other systems and request centers with complex routing. These are applications with their own data, rules and roles.
 
-Kadmoon builds those applications through its [Microsoft solutions](/services/microsoft-solutions) service, in the client's own tenant, using SharePoint, Power Apps and Power Automate and adding custom code where the platform reaches its limit. Each project has a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, with delivery in up to two months, and the client owns what is delivered. Microsoft licensing is separate and depends on the client's plan.
+Kadmoon builds those applications through its [Microsoft solutions](/services/microsoft-solutions) service, in the client's own tenant, using SharePoint, Power Apps and Power Automate and adding custom code where the platform reaches its limit. Each project has a fixed scope and a [fixed price](/pricing), from $15,000, with delivery in up to two months, and the client owns what is delivered. Microsoft licensing is separate and depends on the client's plan.
 
 To discuss which of these SharePoint intranet examples fit your company and which ones require a build, [book a 30-minute call](/contact).

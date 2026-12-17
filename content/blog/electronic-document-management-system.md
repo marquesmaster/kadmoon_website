@@ -93,6 +93,6 @@ In these cases the document is one part of a transaction, and a generic reposito
 
 Kadmoon builds document-centered systems as [internal tools](/services/internal-tools), either as a web application with its own database and file storage or on [Microsoft 365](/services/microsoft-solutions) in the client's own tenant, using SharePoint for storage with custom code where the platform reaches its limit. The scope covers the document types, metadata, permissions, workflows, search, integrations with the systems of record and the migration of existing documents.
 
-Each build starts from a proven base that is roughly half built, has a fixed scope and a [fixed price](/pricing) from $15,000 to $100,000, and is delivered in up to two months. The client owns the code, and Kadmoon charges no per-seat license of its own. The steps are described in [how we work](/method).
+Each build starts from a proven base that is roughly half built, has a fixed scope and a [fixed price](/pricing) from $15,000, and is delivered in up to two months. The client owns the code, and Kadmoon charges no per-seat license of its own. The steps are described in [how we work](/method).
 
 If your documents are tied to records that a generic repository cannot represent, [book a 30-minute call](/contact). We will review your document types and tell you whether a packaged product would serve you well.

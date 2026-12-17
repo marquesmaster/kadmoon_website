@@ -94,6 +94,6 @@ The fourth is data that belongs in the core system. If field results drive billi
 
 Kadmoon builds [management and internal tools](/services/internal-tools) for field work from a proven base, roughly half already built, that provides users, roles, scheduling, records, file storage, notifications and audit logs. The tailored part is the company's operation: its work types, forms, assignment rules, mobile screens with offline support, review steps, required reports and integrations. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Projects are fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code, and there is no per-seat license, so every worker and subcontractor can have an account. See [pricing](/pricing) and [our process](/method).
+Projects are fixed scope and fixed price, from $15,000, delivered in up to two months in the client's environment. The client owns the code, and there is no per-seat license, so every worker and subcontractor can have an account. See [pricing](/pricing) and [our process](/method).
 
 To discuss how your crews work today and what a system would need to cover, [book a 30-minute call](/contact). If a packaged product fits your operation, we will tell you which category to look at.

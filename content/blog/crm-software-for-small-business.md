@@ -84,6 +84,6 @@ A [custom CRM](/services/crm) is designed around the company's own stages, recor
 
 We start from a proven CRM base, roughly half already built: contacts, companies, pipeline, activities, permissions and reporting. The other half is tailored to how the client works, including its stages, its extra records, its integrations and the migration of existing data. Advanced AI does the heavy lifting in development and senior engineers review every step, following the [process](/method) we use on every build.
 
-The scope and the price are fixed before work begins. Builds range from $15,000 to $100,000 and are delivered in up to two months, in the client's environment. Details are on the [pricing](/pricing) page.
+The scope and the price are fixed before work begins. Builds range from $15,000 and are delivered in up to two months, in the client's environment. Details are on the [pricing](/pricing) page.
 
 If you are choosing a CRM and are unsure whether a packaged product will fit, [book a 30-minute call](/contact). We will look at how you sell, tell you plainly if an existing product is the better choice, and if a build makes sense, give you a fixed price and a date.

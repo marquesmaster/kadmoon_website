@@ -107,6 +107,6 @@ Many companies end up with both: low code for departmental processes and custom 
 
 Kadmoon is a US custom-software company that works on both sides of this line. For companies on Microsoft 365, it builds business applications on SharePoint, Power Apps and Power Automate in the client's own tenant, with custom code where the platform reaches its limit, as described under [Microsoft solutions](/services/microsoft-solutions). For systems that do not fit a platform, it builds custom CRM, ERP and [internal tools](/services/internal-tools) from a proven base that is roughly half built, which is how custom work is delivered in up to two months.
 
-In both cases the scope and the price are fixed before work starts, from $15,000 to $100,000, and the client owns the code. Kadmoon charges no per-seat license of its own, and any platform licensing remains separate. See [pricing](/pricing) for how a scope becomes a price.
+In both cases the scope and the price are fixed before work starts, from $15,000, and the client owns the code. Kadmoon charges no per-seat license of its own, and any platform licensing remains separate. See [pricing](/pricing) for how a scope becomes a price.
 
 To discuss an application and whether it belongs on a platform or in custom code, [book a 30-minute call](/contact).
