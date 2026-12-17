@@ -3,6 +3,7 @@ import { nav, since } from '@/lib/content';
 import { groupAnchor, groupCompanies, siteConfig } from '@/lib/site';
 import { Logo } from './Logo';
 import { Container } from './ui';
+import { teamPages } from '@/lib/teams';
 
 export function Footer() {
   return (
@@ -29,7 +30,26 @@ export function Footer() {
             links={[{ label: 'All services', href: '/services' }, ...nav.links]}
           />
         </div>
-        <div className="mt-14 border-t border-line pt-6" data-testid="group-companies">
+        <div className="mt-14 border-t border-line pt-6" data-testid="footer-teams">
+          <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-dim">
+            <Link href="/teams" className="transition-colors hover:text-white">Kadmoon Teams</Link>
+          </p>
+          <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-2.5">
+            {teamPages.map((p) => (
+              <li key={p.slug}>
+                <Link href={`/teams/${p.slug}`} className="text-[16px] font-light text-muted transition-colors hover:text-white">
+                  {p.name}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/teams/pricing" className="text-[16px] font-light text-muted transition-colors hover:text-white">
+                Teams pricing
+              </Link>
+            </li>
+          </ul>
+        </div>
+        <div className="mt-6 border-t border-line pt-6" data-testid="group-companies">
           <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-dim">Bradata group companies</p>
           <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-2.5">
             {groupCompanies.map((c) => (

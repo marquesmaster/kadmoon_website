@@ -4,10 +4,13 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { cta, nav } from '@/lib/content';
+import { teamLines, teamPagesByLine } from '@/lib/teams';
+import { useIsTeams } from './SiteSwitch';
 
 export function MobileMenu() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
+  const teams = useIsTeams();
 
   useEffect(() => setOpen(false), [pathname]);
   useEffect(() => {
@@ -39,30 +42,64 @@ export function MobileMenu() {
       {open ? (
         <div
           id="mobile-menu"
-          className="fixed inset-x-0 bottom-0 top-[72px] z-50 overflow-y-auto border-t border-line bg-base px-6 pb-10 pt-6"
+          className="fixed inset-x-0 bottom-0 top-[108px] z-50 overflow-y-auto border-t border-line bg-base px-6 pb-10 pt-6"
         >
-          <p className="text-[12px] uppercase tracking-[0.16em] text-dim">Services</p>
-          <ul className="mt-3">
-            {nav.services.map((s) => (
-              <li key={s.href}>
-                <Link href={s.href} className="block border-b border-line py-3.5 text-xl font-light text-white">
-                  {s.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <Link href="/services" className="mt-4 inline-block text-[17px] text-accent-soft">
-            All services →
-          </Link>
-          <ul className="mt-6">
-            {nav.links.map((l) => (
-              <li key={l.href}>
-                <Link href={l.href} className="block py-3 text-xl font-light text-white">
-                  {l.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
+          {teams ? (
+            <>
+              {teamLines.map((l) => (
+                <div key={l.key} className="mb-6">
+                  <p className="text-[12px] uppercase tracking-[0.16em] text-dim">{l.name}</p>
+                  <ul className="mt-3">
+                    {teamPagesByLine(l.key).map((p) => (
+                      <li key={p.slug}>
+                        <Link href={`/teams/${p.slug}`} className="block border-b border-line py-3.5 text-xl font-light text-white">
+                          {p.name}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+              <ul>
+                {[
+                  { label: 'Kadmoon Teams', href: '/teams' },
+                  { label: 'Teams pricing', href: '/teams/pricing' },
+                  { label: 'Contact', href: '/contact' },
+                ].map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="block py-3 text-xl font-light text-white">
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </>
+          ) : (
+            <>
+              <p className="text-[12px] uppercase tracking-[0.16em] text-dim">Services</p>
+              <ul className="mt-3">
+                {nav.services.map((s) => (
+                  <li key={s.href}>
+                    <Link href={s.href} className="block border-b border-line py-3.5 text-xl font-light text-white">
+                      {s.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <Link href="/services" className="mt-4 inline-block text-[17px] text-accent-soft">
+                All services →
+              </Link>
+              <ul className="mt-6">
+                {nav.links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="block py-3 text-xl font-light text-white">
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
           <a
             href={cta.href}
             target="_blank"

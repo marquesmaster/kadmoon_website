@@ -6,6 +6,7 @@ import { industriesC } from '@/lib/industries-C';
 import { industriesD } from '@/lib/industries-D';
 import { productPaths } from '@/lib/products';
 import { allServices, services } from '@/lib/services';
+import { teamPages } from '@/lib/teams';
 import { siteConfig } from '@/lib/site';
 import lastmod from '@/lib/lastmod.json';
 
@@ -37,6 +38,9 @@ function sourcesFor(path: string, posts: { slug: string; category: string }[]): 
   if (path.startsWith('/blog/')) return [`content/blog/${path.slice(6)}.md`];
   if (path === '/blog') return posts.map((p) => `content/blog/${p.slug}.md`);
   if (path.startsWith('/products')) return ['lib/products.ts', 'app/products/[product]/page.tsx'];
+  if (path === '/teams') return ['lib/teams.ts', 'app/teams/page.tsx', ...PAGE_FILES];
+  if (path === '/teams/pricing') return ['lib/teams.ts', 'app/teams/pricing/page.tsx'];
+  if (path.startsWith('/teams/')) return ['lib/teams.ts', 'app/teams/[slug]/page.tsx'];
   if (path.startsWith('/services/')) {
     const slug = path.slice(10);
     const file = services.some((s) => s.slug === slug)
@@ -54,6 +58,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services',
     ...allServices.map((s) => `/services/${s.slug}`),
     ...productPaths(),
+    '/teams',
+    ...teamPages.map((p) => `/teams/${p.slug}`),
+    '/teams/pricing',
     '/method',
     '/pricing',
     '/blog',
@@ -69,6 +76,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: newest(sourcesFor(p, posts)),
     changeFrequency: 'monthly',
     priority:
-      p === '' ? 1 : p.startsWith('/services') || p.startsWith('/products') ? 0.8 : p.startsWith('/blog/') ? 0.5 : 0.6,
+      p === '' ? 1 : p.startsWith('/services') || p.startsWith('/products') || p.startsWith('/teams') ? 0.8 : p.startsWith('/blog/') ? 0.5 : 0.6,
   }));
 }

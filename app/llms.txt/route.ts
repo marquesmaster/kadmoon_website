@@ -2,6 +2,7 @@ import { getCategories } from '@/lib/blog';
 import { products } from '@/lib/products';
 import { allServices } from '@/lib/services';
 import { siteConfig } from '@/lib/site';
+import { teamPages } from '@/lib/teams';
 
 export const dynamic = 'force-static';
 
@@ -29,6 +30,11 @@ export function GET() {
       ...p.pages.map((pg) => `- [${p.name}: ${pg.name}](${u}/products/${p.slug}/${pg.slug}): ${pg.short}`),
       `- [${p.name} pricing](${u}/products/${p.slug}/pricing): plans and price per seat`,
     ]),
+    '',
+    '## Kadmoon Teams',
+    `- [Kadmoon Teams](${u}/teams): senior specialists on your team by the month, security and compliance, and managed AI agents`,
+    ...teamPages.map((p) => `- [${p.name}](${u}/teams/${p.slug}): ${p.short}`),
+    `- [Teams pricing](${u}/teams/pricing): starting prices for monthly engagements and projects`,
     '',
     '## Blog',
     `- [All articles](${u}/blog)`,
