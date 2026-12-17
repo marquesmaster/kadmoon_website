@@ -586,7 +586,7 @@ export function CareAuth() {
         <div className="flex gap-3.5">
           <Kpi label="Active authorizations" value="212" delta="+6" t="blue" sub="164 clients · 5 payer types" p={0.8} icon="layers" />
           <Kpi label="Ending in 30 days" value="18" delta="7 not requested" t="amber" sub="Renewal requests to send" p={0.39} icon="cal" />
-          <Kpi label="Over 90% used" value="9" delta="2 exhausted" t="red" sub="Scheduling is blocked at the limit" p={0.22} icon="flag" />
+          <Kpi label="Over 90% used" value="9" delta="2 exhausted" t="red" sub="Coordinator alerted before the limit" p={0.22} icon="flag" />
           <Kpi label="Ready to bill" value="$86.4k" delta="792 visits" sub="Verified, noted and authorized" p={0.97} icon="wallet" />
         </div>
         <Card className="flex-1" pad={false} title="Authorizations" right={<span>1 to 8 of 212</span>}>
@@ -692,7 +692,7 @@ export function LandRoutes() {
         tools={<><Seg items={['Board', 'Map', 'List']} /><Btn icon="filter">All crews</Btn><Btn icon="cal">May 12</Btn></>}>
         <div className="flex gap-3.5">
           <Kpi label="Stops today" value="22" delta="9 done" sub="4 on site · 9 to go" p={0.41} icon="pin" />
-          <Kpi label="Time on site" value="103%" delta="+3 pt" t="amber" sub="792 actual of 770 budgeted minutes" p={0.9} icon="clock" />
+          <Kpi label="Time on site" value="102%" delta="+2 pt" t="amber" sub="792 actual of 775 budgeted minutes" p={0.9} icon="clock" />
           <Kpi label="Crew hours booked" value="91%" delta="12 crew" t="blue" sub="Of 96 paid hours today" p={0.91} icon="users" />
           <Kpi label="Rain make-ups" value="5" delta="Thu at risk" t="red" sub="From May 7 · 3 placed this week" p={0.6} icon="swap" />
         </div>
@@ -857,7 +857,7 @@ export function LandSeason() {
   return (
     <Shell app="Crew Operations" org={landOrg} crumb={['Operations', 'Season plan']} search="Search contracts, services, properties" action="New contract" alerts={4}
       nav={landNav('Season plan')}
-      side={<SidePlan label="Season visits done" value="1,059 of 5,759" p={0.18} note="Week 10 of 36 · 5 visits behind plan" />}>
+      side={<SidePlan label="Season visits done" value="1,059 of 5,459" p={0.18} note="Week 10 of 36 · 5 visits behind plan" />}>
       <Main title="Season plan" sub="2026 season · 148 maintenance contracts · March to November · week 10 of 36"
         tools={<><Seg items={['Services', 'Contracts', 'Crews']} /><Btn icon="filter">All contracts</Btn><Btn icon="cal">2026</Btn></>}>
         <div className="flex gap-3.5">

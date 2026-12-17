@@ -1,5 +1,6 @@
 /** The service lines. Each one renders a page at /services/<slug>. */
 import { solutions } from './solutions';
+import { industries } from './industries';
 
 export type Service = {
   slug: string;
@@ -269,8 +270,8 @@ export const services: Service[] = [
   },
 ];
 
-/** Core lines plus the solution and system pages from lib/solutions.ts. */
-export const allServices: Service[] = [...services, ...solutions];
+/** Core lines, the solution and system pages from lib/solutions.ts and the industry pages from lib/industries.ts. */
+export const allServices: Service[] = [...services, ...solutions, ...industries];
 
 export function getService(slug: string) {
   return allServices.find((s) => s.slug === slug);

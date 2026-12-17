@@ -97,6 +97,30 @@ A built system models those exact stages. It generates the next tasks automatica
 
 For a general practice with varied matters and moderate volume, a packaged suite is the right answer.
 
+## What a custom build looks like
+
+The screens below show a case system built for a mid-size general practice firm. The firm, Ashby Crane & Tolliver LLP, and every matter, person and figure in them are sample data.
+
+The first view is the matter register, the screen a managing partner or practice group lead opens to see the caseload. It lists the firm's 186 open matters with the matter number, the name and client, the lead attorney, the fee arrangement (hourly, flat fee or contingency), the next deadline with what it is, and the stage. Stages differ by practice area: a litigation matter moves through pleadings, discovery and mediation, a probate matter is in administration, a formation is in drafting. The indicators above the list show 23 deadlines in the next seven days, split between 9 court deadlines and 14 internal ones, $84,200 of unbilled time and 9 new intakes, 3 of them still in conflict check. The answer due tomorrow in the Okonkwo lease dispute is marked in red, and the side panel confirms that every deadline has an owner.
+
+[[screen:legal-case-management-software]]
+
+This view answers the questions a supervising attorney asks on Monday morning: what is due this week, who owns it, which practice areas are carrying the load, and which matters have gone quiet. The two cards at the bottom count open matters by practice area and deadlines by week, so a heavy week shows up before it arrives.
+
+The second view is the record of one matter, Halvorsen v. Brightmoor Transit, a personal injury case on a contingency fee in the discovery stage. The deadlines and tasks list shows each item with its date, type (court deadline, deposition, task or event), the person responsible and the source of the date. The source column matters: the expert witness disclosure on October 16 and the close of fact discovery on January 15 come from the scheduling order, the mediation dates from the mediation order, and the response to the second interrogatories from the date they were served. An attorney who opens the matter can see where each date came from and verify it against the court's rules.
+
+[[screen:legal-case-management-software-matter]]
+
+Next to the list are the six parties: the client, the defendant, opposing counsel, the insurer, the expert witness and the court. Below are the latest time entries and documents. Although the matter is not billed by the hour, the firm records time on it (142.6 hours so far) and tracks $6,480 of costs advanced, so it can see the investment in each contingency case. The right rail shows the fee arrangement, client funds held in trust and the date the conflict check was cleared.
+
+The third view is billing, used by the billing coordinator and the partners who approve invoices. Each pre-bill row shows the matter, the client and attorney, the fee type, the hours, the amount and a status: ready for review, partner review, approved, sent, or overdue. The two contingency matters appear with their hours and costs and the status "tracked, not billed", since their fee depends on the outcome.
+
+[[screen:legal-case-management-software-billing]]
+
+The rail opens pre-bill PB-0921 for the Pruitt Machine asset purchase: 38.4 hours of fees for $14,976.00, $212.00 of costs and a write-down of one hour, $390.00, for an invoice total of $14,798.00. The partner reviews the entries listed below it and approves. The bottom cards show unbilled time by timekeeper and receivables by age, which is where a firm sees that $31,200 is more than 60 days old. Trust balances appear on the matter and the ledger, and the rules that govern them are set with the firm, since they vary by state bar.
+
+Kadmoon builds this kind of [legal case management software](/services/legal-case-management-software) around the firm's own practice areas, stages, deadline sources and fee arrangements, so the matter record, the calendar and the invoice come from the same data.
+
 ## How Kadmoon builds a case system
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, with roughly half of the system already built, and tailors the rest to the firm's matter types. The firm's stages, required documents, task rules and reports are defined during scoping. Integrations with the firm's accounting, document storage, email and e-signature tools are part of the scope. Advanced AI does the heavy lifting and senior engineers review every step.

@@ -42,7 +42,7 @@ export function PostScreen({ caption, children }: { caption: string; children: R
           role="dialog"
           aria-modal="true"
           aria-label={caption}
-          className="fixed inset-0 z-[100] flex cursor-zoom-out items-center justify-center bg-base/95 p-3 md:p-8"
+          className="fixed inset-0 z-[100] flex cursor-zoom-out items-center justify-center bg-base/95 p-3 pt-16 md:p-8 md:pt-16"
           onClick={() => setOpen(false)}
         >
           <div className="w-full max-w-[1440px] overflow-x-auto">

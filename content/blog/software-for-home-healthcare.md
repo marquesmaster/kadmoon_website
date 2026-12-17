@@ -87,6 +87,30 @@ A custom tool in this setting should take data from the core product and add wha
 
 Because these tools may handle protected health information, access control, audit logging, encryption and hosting arrangements have to be designed with the agency's compliance officer. Kadmoon does not give regulatory advice and does not claim compliance certifications. It builds to the requirements the agency and its advisers define.
 
+## What a custom build looks like
+
+The screens below show an operations system for a home care agency that also provides some skilled nursing and therapy visits. It sits beside the agency's clinical record and billing product and covers scheduling, matching, visit exceptions and authorizations. The agency, Quillhaven Home Care, and every client, caregiver and figure shown are sample data.
+
+The first view is the visit board that schedulers watch through the day. Each row is a caregiver, with role and region, and each block on the timeline from 7 AM to 5 PM is a visit, colored by service: personal care, companionship, homemaker, skilled nursing, respite or therapy. Finished visits are faded, visits in progress are outlined, and a red line marks the current time, 11:40 AM. The indicators show 46 visits today, 17 done and 7 in progress, 94% of visits started within ten minutes over the last 30 days, and 4 open shifts, one of them from a call-out at 10:52 AM.
+
+[[screen:home-health-software]]
+
+The right rail is where the scheduler covers the call-out. The open visit for Agnes Holloway this afternoon is at the top of the list, and the system proposes Desmond Achebe, a caregiver in the same region who is free from 12:30 PM, is 4.2 miles from the previous visit, has worked with this client 6 times and is at 31 of 40 hours this week. The four match rules the agency set are all met: required skills, credentials current through the visit date, the client's preference for a caregiver who has worked there before, and no overtime. The scheduler offers the shift with one action or looks at the three other candidates. Below that are the day's verification exceptions, such as a check-in recorded away from the client's address, which a coordinator reviews while the details are fresh.
+
+The second view is a client record, for Harold Whitaker, who receives personal care and respite under a state waiver program. The visits list shows each visit with the planned window, the caregiver, the service, the actual check-in and check-out times and a status: scheduled, verified, late start or needs review. The October 8 visit has no check-out recorded and is held from billing until a coordinator approves the caregiver's confirmation.
+
+[[screen:home-health-software-client]]
+
+Next to the visits is the care plan task list for the morning visit, the tasks the caregiver confirms in the mobile app. The indicators show 62 of 80 authorized personal care hours used on day 14 of the 31-day period. The activity feed turns that into a date: at the planned rate, the hours run out on October 27, and the renewal request is due October 24. The care team card shows continuity, with one primary aide who made 71 of the client's visits in the last 90 days.
+
+The third view is the authorization list, used by intake and billing staff. Each row shows the client and payer, the service, hours or visits used against the number approved, the end date and a status: active, renewal due, near limit, exhausted or awaiting payer. The indicators show 212 active authorizations, 18 ending within 30 days and 9 over 90% used.
+
+[[screen:home-health-software-authorizations]]
+
+The rail opens the authorization for Agnes Holloway: 120 hours approved, 115 delivered and verified, and 21 more scheduled, which would put the agency 16 hours over the limit. The coordinator can request more hours from the payer or adjust the schedule before the visits happen, rather than discovering unbillable hours after the fact. At the bottom, the 22 visits held from billing are grouped by reason (unsigned note, missing check-out, outside the planned window, no active authorization), and the visits ready to bill are grouped by payer.
+
+How visit data is exchanged with a state visit verification system and with the clinical record depends on the agency's state and products, and access controls, audit logs and hosting are defined with its compliance counsel. Kadmoon builds this kind of [home health software](/services/home-health-software) around the agency's services, payers and matching rules.
+
 ## How Kadmoon delivers these tools
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, roughly half already built, and tailors the remainder to the agency's workflow. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed in advance, within the range on the [pricing](/pricing) page, and the tool is delivered in up to two months in the agency's own environment. The agency owns the code and pays no per-seat license, which is relevant when a large field workforce needs access. The delivery steps are listed in [how we work](/method).

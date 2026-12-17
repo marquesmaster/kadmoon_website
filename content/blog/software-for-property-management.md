@@ -95,6 +95,28 @@ Custom work is justified around that core, or in place of it for unusual busines
 - **Business models the products do not cover.** Co-living, corporate housing, master-lease operators or mixed portfolios with their own charge rules.
 - **Operators large enough that per-unit licensing is a significant recurring cost** and whose processes are stable enough to own.
 
+## What a custom build looks like
+
+A built system for a property manager covers the same ground as a packaged platform, arranged around the company's own portfolio and reports. The example below uses sample data for a fictional manager, Alderbrook Property Group, with eight residential properties and 244 units in central Ohio. The three screens are views of one system, described in more detail on our [property management software](/services/property-management-software) page.
+
+The first view is the portfolio overview that the owner or director of operations opens each morning. Four figures sit at the top: occupancy (234 of 244 units, 95.9%), rent collected for August ($350,650 of $364,050 billed), the delinquent amount ($13,400 across 9 tenants) and open maintenance requests (17, three of them urgent). The table below lists each property with its units, occupied units, rent billed, rent collected, the delinquent balance and a collection status. Oak Street Flats is highlighted because it is the only property with late notices already sent: $31,050 collected of $35,100 billed, leaving $4,050 open. The panel on the right shows that property's owner, the owner statements for July and whether each has been sent, in review or still a draft. Two smaller charts show leases expiring over the next five months and open maintenance by trade, which tells the manager where renewals and vendor work will concentrate.
+
+[[screen:property-management-software]]
+
+The second view is the rent roll for one property, the record that lenders, buyers and owners ask for. Each row is a unit with its type and size, the tenant, the lease end date, the monthly rent, the amount paid, the balance and a status: Paid, Late 13 days, Late 44 days, Vacant, Leased or Renewal offered. The figures reconcile: Oak Street Flats schedules $35,100 for 26 leases, 24 tenants paid in full, and the two balances ($1,350 for unit 104 and $2,700 for unit 207) make up the $4,050 delinquent. Receivables are grouped by age, and monthly charges are split into base rent, parking, pet rent and utilities billed back to tenants.
+
+When the manager selects unit 207, the panel shows the tenant, the lease term, the deposit held and the tenant ledger line by line: the June payment, then the July and August charges that are still open. Below it are the collection steps the system has taken: an automatic reminder on day five, then a late notice generated from the company's template and waiting for a manager to review it. The rules for when reminders go out and who approves a notice are the company's own, set with its advisers, because notice requirements vary by state.
+
+[[screen:property-management-software-rent-roll]]
+
+The third view is the maintenance board used by the maintenance coordinator. Requests move across four columns: New, Scheduled, In progress and Completed. Each card shows the request number, the problem, the property and unit, the priority, the trade, who is assigned (a staff technician or an outside vendor) and the next time that matters, such as an appointment window or the date a part arrives. The figures at the top track open and urgent requests, the median time to complete and the month's maintenance spend, with the portion billed to owners.
+
+The selected request, an air conditioner not cooling in a unit at Riverside Lofts, shows the tenant's description from the portal, permission to enter, the vendor and appointment, and the owner's approval limit of $500 per repair. The history shows each step: reported through the tenant portal with photos, assigned to the property's preferred HVAC vendor, confirmed with the tenant by text, and the next step, where any estimate above the approval limit goes to the owner before work continues. That last rule is the kind of detail a packaged product may handle only partly, and a built system can follow exactly.
+
+[[screen:property-management-software-maintenance]]
+
+Seen together, the three views answer the questions a manager is asked every day: how the portfolio is performing, who owes what and why, and what is happening on each repair. The same records feed the tenant portal and the owner statements, so the numbers a tenant, an owner and the management team see are always the same.
+
 ## How Kadmoon would build it
 
 Kadmoon builds these systems as [project and delivery platforms](/services/project-platforms). The proven base, roughly half already built, includes users, roles, records, tasks, documents, approvals, portals and reporting. The tailored part depends on the case: the turn and renovation workflow, inspection forms, the owner reporting portal, or a full operating system for a non-standard model, each integrated with the accounting or property platform the company keeps. Trust accounting rules and lease terms are implemented as the client's own advisers define them. Advanced AI does the heavy lifting in the build and senior engineers review every step.

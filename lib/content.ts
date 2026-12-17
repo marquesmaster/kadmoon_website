@@ -5,6 +5,7 @@
 import { siteConfig } from './site';
 import { services } from './services';
 import { solutions } from './solutions';
+import { industries } from './industries';
 
 /** Owner-provided line. Keep the wording. */
 export const since = 'Since 2018, delivering the best professional IT consulting and services.';
@@ -15,6 +16,7 @@ export const nav = {
   services: services.map((s) => ({ label: s.name, href: `/services/${s.slug}`, desc: s.short })),
   solutions: solutions.filter((s) => s.group === 'solution').map((s) => ({ label: s.name, href: `/services/${s.slug}` })),
   systems: solutions.filter((s) => s.group === 'system').map((s) => ({ label: s.name, href: `/services/${s.slug}` })),
+  industries: industries.map((s) => ({ label: s.name, href: `/services/${s.slug}` })),
   links: [
     { label: 'Products', href: '/products' },
     { label: 'Method', href: '/method' },

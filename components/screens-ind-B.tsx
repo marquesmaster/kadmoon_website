@@ -72,7 +72,7 @@ function JobCost() {
       <Main title="Job cost by cost code" sub="24-017 Larkin Medical Office Building · costs posted through Oct 31 · project manager Dana Whitlock"
         tools={<><Seg items={['Cost codes', 'Cost types', 'Vendors']} /><Btn icon="filter">With activity</Btn><Btn icon="file">Export</Btn></>}>
         <div className="flex gap-3.5">
-          <Kpi label="Revised contract" value="$6,692,400" delta="+$212k" t="blue" sub="Original $6,480,000 · 4 approved change orders" p={0.97} icon="file" />
+          <Kpi label="Revised contract" value="$6,692,400" delta="+$212k" t="blue" sub="Original $6,480,000 · 5 approved change orders" p={0.97} icon="file" />
           <Kpi label="Cost to date" value="$3,412,600" delta="57%" sub="Of $5,981,200 projected cost" p={0.57} icon="dollar" />
           <Kpi label="Open commitments" value="$2,094,700" delta="31 open" t="amber" sub="Subcontracts and POs not yet invoiced" p={0.36} icon="wallet" />
           <Kpi label="Projected margin" value="10.6%" delta="-0.4 pt" t="red" sub="$711,200 · budgeted 11.0%" p={0.53} icon="line" />

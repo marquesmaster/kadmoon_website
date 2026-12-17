@@ -8,7 +8,7 @@ export function Footer() {
   return (
     <footer className="border-t border-line bg-base pb-10 pt-16">
       <Container>
-        <div className="grid grid-cols-2 gap-x-8 gap-y-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]">
+        <div className="grid grid-cols-2 gap-x-8 gap-y-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr_1fr]">
           <div className="col-span-2 lg:col-span-1">
             <Logo />
             <p className="mt-5 max-w-sm text-[16px] font-light leading-relaxed text-muted">
@@ -23,6 +23,7 @@ export function Footer() {
           <FooterCol title="Services" links={nav.services} />
           <FooterCol title="Solutions" links={nav.solutions} />
           <FooterCol title="Systems" links={nav.systems} />
+          <FooterCol title="Industries" links={nav.industries} />
           <FooterCol
             title="Company"
             links={[{ label: 'All services', href: '/services' }, ...nav.links]}

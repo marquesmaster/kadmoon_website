@@ -149,6 +149,15 @@ deployed via Docker on a Hostinger VPS.
   descriptions and `faqs` come from DataForSEO keyword and People Also Ask
   data. Service-page FAQs never state a price; cost questions point to
   `/pricing`.
+- `lib/industries.ts` (joins `lib/industries-A.ts` to `-D.ts`): twelve industry
+  system pages (`group: 'industry'`) rendered by the service template, listed in
+  the header, footer and `/services` under "Industries". Each has three example
+  screens in `components/screens-ind-*.tsx` (fictional sample data); the first
+  screen key is the service slug and shows on the service page.
+- Blog articles embed example screens with a paragraph that holds only
+  `[[screen:<key>]]`, where the key is in `components/serviceScreens.tsx`
+  (`components/PostScreen.tsx` renders it, enlarged on click). Describe in the
+  text what the screen shows, and keep figures in the text equal to the screen.
 - `components/ui.tsx`: primitives (Container, Section, Heading, Button, Card,
   Panel). `components/sections.tsx`: shared sections (PageHero, StatsBand,
   MethodSteps, ServiceGrid, WorkedWith, Faq, CtaBand).

@@ -23,8 +23,8 @@ export function Header() {
                 <path d="M1 1l4 4 4-4" stroke="currentColor" strokeWidth="1.4" />
               </svg>
             </Link>
-            <div className="invisible absolute left-0 top-full w-[900px] -translate-x-[18%] opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
-              <div className="grid grid-cols-[1.25fr_1fr_1fr] gap-2 rounded-3xl border border-line bg-raised p-4 shadow-2xl">
+            <div className="invisible absolute left-0 top-full w-[1120px] -translate-x-[22%] opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+              <div className="grid grid-cols-[1.25fr_1fr_1fr_1fr] gap-2 rounded-3xl border border-line bg-raised p-4 shadow-2xl">
                 <div>
                   <p className="px-3 pb-1 pt-2 text-[11px] uppercase tracking-[0.16em] text-dim">Service lines</p>
                   {nav.services.map((s) => (
@@ -37,6 +37,7 @@ export function Header() {
                 {[
                   { title: 'Solutions', items: nav.solutions },
                   { title: 'Systems', items: nav.systems },
+                  { title: 'Industries', items: nav.industries },
                 ].map((col) => (
                   <div key={col.title} className="border-l border-line pl-2">
                     <p className="px-3 pb-1 pt-2 text-[11px] uppercase tracking-[0.16em] text-dim">{col.title}</p>
@@ -53,7 +54,7 @@ export function Header() {
                 ))}
                 <Link
                   href="/services"
-                  className="col-span-3 mt-1 rounded-xl border-t border-line px-3 pb-2 pt-4 text-[15px] text-accent-soft hover:text-white"
+                  className="col-span-4 mt-1 rounded-xl border-t border-line px-3 pb-2 pt-4 text-[15px] text-accent-soft hover:text-white"
                 >
                   All services →
                 </Link>
