@@ -8,7 +8,7 @@ import { Ld } from '@/components/JsonLd';
 export const metadata: Metadata = {
   title: 'Pricing',
   description:
-    'Fixed scope and fixed price for custom software: from $15,000 to $100,000, delivered in up to two months, with the code handed over to you.',
+    'Fixed scope and fixed price for custom software: from $15,000, delivered in up to two months, with the code handed over to you.',
   alternates: { canonical: `${siteConfig.url}/pricing` },
 };
 
@@ -78,7 +78,7 @@ export default function PricingPage() {
       <PageHero
         eyebrow="Pricing"
         title="Fixed scope, fixed price,"
-        emphasis="from $15,000 to $100,000."
+        emphasis="from $15,000."
         lead="Priced by the size of the build, in four packages, with a custom quote for larger builds. You own the result."
       >
         <Button href={cta.href}>{cta.label}</Button>

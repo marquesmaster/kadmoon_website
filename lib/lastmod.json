@@ -15,7 +15,7 @@
  "app/not-found.tsx": "2026-12-10",
  "app/opengraph-image.tsx": "2026-12-10",
  "app/page.tsx": "2026-12-17",
- "app/pricing/page.tsx": "2026-12-11",
+ "app/pricing/page.tsx": "2026-12-17",
  "app/privacy/page.tsx": "2026-12-10",
  "app/products/[product]/[page]/page.tsx": "2026-12-16",
  "app/products/[product]/page.tsx": "2026-12-16",
