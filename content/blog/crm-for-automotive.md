@@ -99,6 +99,6 @@ A [custom CRM](/services/crm) models customers, vehicles, trade-ins and service 
 
 We start from a proven CRM base, roughly half already built, and tailor the rest: the vehicle and trade-in records, lead intake from each source, follow-up plans, service retention lists and the available DMS integration. Advanced AI does the heavy lifting and senior engineers review every step, under the method described on our [process](/method) page.
 
-The scope and price are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months in the client's environment. See [pricing](/pricing) for details.
+The scope and price are fixed before work starts, from $15,000, with delivery in up to two months in the client's environment. See [pricing](/pricing) for details.
 
 To go through your sales and service workflow and your DMS constraints, [book a 30-minute call](/contact). Where a dealership product is the better answer, we will tell you.

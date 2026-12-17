@@ -87,6 +87,6 @@ These organizations often run on spreadsheets beside their clinical system, the 
 
 We build these systems as a [project and delivery platform](/services/project-platforms) fitted to the organization's service model. The build starts from a proven base, roughly half already built, with users, roles, audit history, calendars, notifications and reporting. We add the entities, credential checks, matching rules and screens the client needs, and the integrations its existing systems permit. Security and compliance requirements are defined with the client's advisers before the scope is fixed. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed in advance, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license. The steps are in [how we work](/method).
+Scope and price are fixed in advance, [from $15,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license. The steps are in [how we work](/method).
 
 If your organization coordinates staff, patients and rooms in spreadsheets, [book a 30-minute call](/contact). We will tell you what an existing product can cover and what would have to be built.

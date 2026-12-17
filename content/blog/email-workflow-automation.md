@@ -82,6 +82,6 @@ A system built for the process puts the inbox, the records and the rules in one 
 
 Kadmoon builds [management and internal tools](/services/internal-tools) that include email handling as part of the scope. Each build starts from a proven base, roughly half already built, which covers users, permissions, records, notifications and audit logs. The tailored part is the company's own flows: which mailboxes are read, how messages are classified, which records they create, which templates go out and under which conditions. Advanced AI does the heavy lifting during the build and senior engineers review every step.
 
-The scope and the price are fixed before work begins, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license. Details are on the [pricing](/pricing) page and the delivery steps are described in [our process](/method).
+The scope and the price are fixed before work begins, from $15,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license. Details are on the [pricing](/pricing) page and the delivery steps are described in [our process](/method).
 
 If a shared inbox is absorbing hours of manual sorting and retyping, [book a 30-minute call](/contact). We will review the flows with you and say which ones a standard tool can handle and which ones need to be built.

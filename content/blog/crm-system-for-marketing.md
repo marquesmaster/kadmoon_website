@@ -96,6 +96,6 @@ A [custom CRM](/services/crm) puts the marketing records and the operational dat
 
 We start from a proven CRM base, roughly half already built, and tailor the rest: your lifecycle stages, source and campaign structure, qualification rules, integrations with the website and sending tools, and the migration of existing contacts with their history. Advanced AI does the heavy lifting and senior engineers review every step, as described on the [process](/method) page.
 
-Scope and price are fixed before work begins, from $15,000 to $100,000, with delivery in up to two months in your environment. The [pricing](/pricing) page gives the details.
+Scope and price are fixed before work begins, from $15,000, with delivery in up to two months in your environment. The [pricing](/pricing) page gives the details.
 
 To look at how marketing and sales data connect in your company today, [book a 30-minute call](/contact). If a packaged platform already covers what you need, we will tell you.

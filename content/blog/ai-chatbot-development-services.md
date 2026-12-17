@@ -88,6 +88,6 @@ AI chatbot development services are justified when the chatbot must work inside 
 
 Kadmoon builds chatbots as part of its [AI development](/services/ai-development) work, usually connected to a system the client already runs or one Kadmoon is building, such as a CRM, a client portal or an internal tool. Each build starts from a proven base, roughly half already built, that includes retrieval, conversation logging, an evaluation runner and handoff. It is then tailored to the client's content, systems and rules. Advanced AI does the heavy lifting in the build and senior engineers review every step.
 
-The scope lists the use cases, the knowledge sources, each action with its permission rule and the acceptance tests. The [price](/pricing) is fixed before work starts, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The client owns the code and pays Kadmoon no per-seat license. Model usage fees go directly to the model provider chosen. The steps and gates are in [how we work](/method).
+The scope lists the use cases, the knowledge sources, each action with its permission rule and the acceptance tests. The [price](/pricing) is fixed before work starts, from $15,000, and delivery takes up to two months in the client's environment. The client owns the code and pays Kadmoon no per-seat license. Model usage fees go directly to the model provider chosen. The steps and gates are in [how we work](/method).
 
 To review a chatbot use case and see whether it should be bought or built, [book a 30-minute call](/contact).

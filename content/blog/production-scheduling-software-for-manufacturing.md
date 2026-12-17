@@ -88,6 +88,6 @@ In each case the scope is narrow: read orders and stock, apply the plant's rules
 
 We build production scheduling as part of a [project and delivery platform](/services/project-platforms) or alongside a [custom ERP](/services/erp). The build starts from a proven base, roughly half already built, covering users, roles, audit history, notifications and reporting. The plant-specific part is added on top: work centers and calendars, routings, the sequencing rules confirmed with the planner, the planning board, the operator screens and the integration with the existing ERP. Advanced AI does the heavy lifting in the build, and senior engineers review every step.
 
-The scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code, with no per-seat license. The delivery steps are in [how we work](/method).
+The scope and price are fixed before work starts, [from $15,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code, with no per-seat license. The delivery steps are in [how we work](/method).
 
 If your schedule lives in one planner's spreadsheet, [book a 30-minute call](/contact). We will go through your routings and rules and tell you whether a packaged scheduler fits or a built one is warranted.

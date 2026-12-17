@@ -99,6 +99,6 @@ General AI assistants can now draw charts from an uploaded file and write the co
 
 Kadmoon is a custom software development company, and the dashboards it delivers are part of working systems, not standalone reporting projects. A [custom internal tool](/services/internal-tools) includes the screens where records are created and the dashboards that summarize them, so the numbers come from the same database the team works in. Examples of this approach are described in [dashboard for CRM](/blog/dashboard-for-crm) and in [replacing spreadsheets with internal tools](/blog/replace-spreadsheets-with-internal-tools). Reporting for specific functions is covered in [sales reporting software](/blog/sales-reporting-software).
 
-Each build starts from a proven base and is tailored to the company's process. Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code. The delivery steps are in [how we work](/method).
+Each build starts from a proven base and is tailored to the company's process. Scope and price are fixed before work starts, [from $15,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code. The delivery steps are in [how we work](/method).
 
 If your team assembles its numbers by hand each week, or your dashboards show data that nobody trusts, [book a 30-minute call](/contact). We will review the decisions you need to support and say whether a reporting tool or a built system is the better fit.

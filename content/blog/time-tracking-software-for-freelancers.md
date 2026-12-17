@@ -93,6 +93,6 @@ Some firms at that stage find that packaged products do not match the way they d
 
 Kadmoon does not build time trackers for individuals, and a freelancer should not need one built. We build [project and delivery platforms](/services/project-platforms) for firms whose process has outgrown general tools: the stages of their delivery, time and cost per project, client-facing status, and billing rules, in one system. Each build starts from a proven base, roughly half already built, and is tailored to how the firm works. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), delivered in up to two months in the client's environment. The client owns the code and there is no per-seat license.
+Scope and price are fixed before work starts, [from $15,000](/pricing), delivered in up to two months in the client's environment. The client owns the code and there is no per-seat license.
 
 If your practice has grown into a team and the tools no longer fit the way you deliver, [book a 30-minute call](/contact). If you are working alone, choose a packaged tracker using the criteria above.

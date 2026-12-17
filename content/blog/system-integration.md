@@ -89,7 +89,7 @@ Sometimes the number of applications is the problem. If four tools each hold par
 
 Kadmoon builds the central operational system in the last row of the pattern table: a CRM, an [ERP](/services/erp), an internal tool or a project platform that holds the core records and connects to the applications the client keeps. Each build starts from a proven base, roughly half already built, which includes the components integrations rely on, such as a job queue with retries, a transfer log and alerts. The client-specific work is the data model, the rules and the mappings.
 
-The flows are part of the fixed scope, each defined by source, destination, direction, frequency and failure handling. The price is set before the build starts, between $15,000 and $100,000 (see [pricing](/pricing)), delivery takes up to two months in the client's environment, and the client owns all the code. The steps are on the [process](/method) page.
+The flows are part of the fixed scope, each defined by source, destination, direction, frequency and failure handling. The price is set before the build starts, starting at $15,000 (see [pricing](/pricing)), delivery takes up to two months in the client's environment, and the client owns all the code. The steps are on the [process](/method) page.
 
 Kadmoon is not a system integrator for large enterprise product rollouts. A company whose need is the implementation of a major packaged suite should engage a firm that specializes in that product.
 

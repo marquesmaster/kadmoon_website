@@ -82,6 +82,6 @@ The case for a built system appears when the sales process does not fit a packag
 
 A [custom CRM](/services/crm) models the process as it is, with quotes, orders, approvals and activity in one record. Agent tools are then written against that model, with the company's own rules enforced in the system. The client owns the code and pays no per-seat license, which matters as the team grows. The background is in [custom CRM development](/blog/custom-crm-development) and in the comparison of [HubSpot alternatives and custom CRM](/blog/hubspot-alternatives-custom-crm).
 
-Kadmoon builds these systems from a proven base, tailored to the client's sales process, for a fixed scope and [fixed price](/pricing) from $15,000 to $100,000, delivered in up to two months in the client's environment. The steps are described in [how we work](/method).
+Kadmoon builds these systems from a proven base, tailored to the client's sales process, for a fixed scope and [fixed price](/pricing) from $15,000, delivered in up to two months in the client's environment. The steps are described in [how we work](/method).
 
 If your sales team works around its CRM more than in it, [book a 30-minute call](/contact). We will look at the process and tell you whether the answer is better use of the current product or a system built for the way you sell. For the automation side of the topic, see [AI sales automation](/blog/ai-sales-automation).

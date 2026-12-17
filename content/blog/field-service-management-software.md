@@ -93,7 +93,7 @@ Companies in these situations often keep the packaged product and surround it wi
 
 ## How Kadmoon builds a field service system
 
-Kadmoon builds [project and delivery platforms](/services/project-platforms) at a fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. Each build starts from a proven base, roughly half already built, that includes users, roles, records, scheduling components and administration. The tailored half models the company's own jobs, contracts, equipment and price rules, with a mobile interface for technicians and integrations to the accounting or ERP system in use. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon builds [project and delivery platforms](/services/project-platforms) at a fixed scope and fixed price, from $15,000, delivered in up to two months. Each build starts from a proven base, roughly half already built, that includes users, roles, records, scheduling components and administration. The tailored half models the company's own jobs, contracts, equipment and price rules, with a mobile interface for technicians and integrations to the accounting or ERP system in use. Advanced AI does the heavy lifting and senior engineers review every step.
 
 The system runs in the client's environment, the client owns the code and there is no per-seat license, so adding technicians does not add software cost. Closely related topics are covered in [work order management software](/blog/work-order-management-software). Price bands are on the [pricing](/pricing) page and the delivery steps on [process](/method).
 

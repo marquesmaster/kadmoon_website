@@ -86,7 +86,7 @@ Packaged CRM products are licensed per user and designed around a general pipeli
 
 A [custom CRM](/services/crm) built for the company holds the pipeline, the quoting logic and the operational data in one place, so the AI steps can use all of it. A model that drafts a proposal can read the actual price rules. A deal risk flag can consider delivery capacity. Kadmoon builds these systems from a proven base, roughly half already built, tailored to how the team sells, with advanced AI doing the heavy lifting in the build and senior engineers reviewing every step. The comparison with licensed products is in [HubSpot alternatives](/blog/hubspot-alternatives-custom-crm).
 
-The terms are fixed scope and fixed [price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code, and there is no per-seat license.
+The terms are fixed scope and fixed [price](/pricing), from $15,000, delivered in up to two months in the client's environment. The client owns the code, and there is no per-seat license.
 
 ## Where to begin
 

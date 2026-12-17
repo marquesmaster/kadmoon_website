@@ -82,6 +82,6 @@ A built system deserves consideration in other cases. A company in a specialized
 
 Kadmoon builds [management and internal tools](/services/internal-tools) starting from a proven base, roughly half already built, which supplies user accounts, role-based access, records, document storage, notifications and audit logs. The tailored portion is the department's own model: request types and forms, matter types and fields, invoice review steps, budgets, reports and the integrations with finance and e-signature. Advanced AI does the heavy lifting in development, and senior engineers review every step.
 
-The work is fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the company's environment. The company owns the code and pays no per-seat license, so adding business requesters carries no license fee. The [pricing](/pricing) page and [our process](/method) give the details.
+The work is fixed scope and fixed price, from $15,000, delivered in up to two months in the company's environment. The company owns the code and pays no per-seat license, so adding business requesters carries no license fee. The [pricing](/pricing) page and [our process](/method) give the details.
 
 To review what your department needs, [book a 30-minute call](/contact). If a packaged product is the better fit for your situation, we will say so.

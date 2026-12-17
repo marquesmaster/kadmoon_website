@@ -103,6 +103,6 @@ In those cases, what gets built is usually a work management layer: a system tha
 
 Kadmoon builds this layer as a [management and internal tool](/services/internal-tools). The build starts from a proven base, roughly half already built, with users, roles, queues, audit logs and integration services in place. The queues, rules, document reading and review screens are tailored to the organization. Advanced AI does the heavy lifting in the build, and senior engineers review every step.
 
-The system is delivered in the client's environment, which keeps data location and access under the organization's control, and the client owns the code. Scope and [price](/pricing) are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months. Kadmoon does not provide compliance attestations. The client's compliance and legal advisers define the requirements, and the system is built to them.
+The system is delivered in the client's environment, which keeps data location and access under the organization's control, and the client owns the code. Scope and [price](/pricing) are fixed before work starts, from $15,000, with delivery in up to two months. Kadmoon does not provide compliance attestations. The client's compliance and legal advisers define the requirements, and the system is built to them.
 
 To review an administrative workflow and what your current systems allow, [book a 30-minute call](/contact). Related reading: [CRM for healthcare](/blog/crm-for-healthcare).

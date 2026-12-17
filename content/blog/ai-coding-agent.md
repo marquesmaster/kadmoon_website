@@ -92,6 +92,6 @@ The question of whether agents change the need for engineers is discussed in [wi
 
 ## Agents in Kadmoon's delivery
 
-Kadmoon delivers business systems with advanced AI doing the heavy lifting and senior engineers reviewing every step. The engineers who scope a build write the task briefs, and each build starts from a proven base, roughly half already built, with tests and conventions the agents follow. The result is a [custom CRM](/services/crm), ERP or [internal tool](/services/internal-tools) delivered with a fixed scope and a fixed price, between $15,000 and $100,000, in up to two months, in the client's environment. The client owns the code. The steps and their review gates are on the [process](/method) page, and the ranges are on the [pricing](/pricing) page.
+Kadmoon delivers business systems with advanced AI doing the heavy lifting and senior engineers reviewing every step. The engineers who scope a build write the task briefs, and each build starts from a proven base, roughly half already built, with tests and conventions the agents follow. The result is a [custom CRM](/services/crm), ERP or [internal tool](/services/internal-tools) delivered with a fixed scope and a fixed price, starting at $15,000, in up to two months, in the client's environment. The client owns the code. The steps and their review gates are on the [process](/method) page, and the ranges are on the [pricing](/pricing) page.
 
 If you have a system to build and want to discuss scope, [book a 30-minute call](/contact).

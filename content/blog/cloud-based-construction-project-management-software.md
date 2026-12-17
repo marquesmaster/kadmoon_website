@@ -95,6 +95,6 @@ The contractor takes on responsibility for hosting costs and for maintaining the
 
 We build these systems as a [project and delivery platform](/services/project-platforms) tailored to the contractor. The build starts from a proven base, roughly half already built, with projects, documents, workflows, roles and permissions, mobile access, audit history and reporting. We add the contractor's own stages and forms, the RFI, submittal and change order flows as it runs them, offline entry for the field, external access for subcontractors and design teams, and the integration with the accounting system. It is deployed in the client's cloud environment. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months. The client owns the code and there is no per-seat license. The delivery steps are in [how we work](/method).
+Scope and price are fixed before work starts, [from $15,000](/pricing), with delivery in up to two months. The client owns the code and there is no per-seat license. The delivery steps are in [how we work](/method).
 
 If you are weighing a subscription renewal against owning your system, [book a 30-minute call](/contact). We will go through your process and tell you which option fits.

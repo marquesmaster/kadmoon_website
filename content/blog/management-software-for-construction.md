@@ -16,7 +16,7 @@ faqs:
   - q: "How should a contractor evaluate construction software?"
     a: "Run one completed job through the candidate, from budget to final billing, using real change orders and real invoices. Check that the cost report matches what accounting recorded and that a superintendent can complete a daily log on a phone in a few minutes."
   - q: "Can a contractor build its own management system?"
-    a: "Yes, when the scope is defined around the company's process. Kadmoon builds these systems at a fixed price from $15,000 to $100,000, delivered in up to two months, and the contractor owns the code."
+    a: "Yes, when the scope is defined around the company's process. Kadmoon builds these systems at a fixed price from $15,000, delivered in up to two months, and the contractor owns the code."
   - q: "What are some construction software products?"
     a: "Construction software is usually grouped by function: estimating and takeoff, project management, scheduling, construction accounting and job costing, field reporting, document control and safety. Some products cover one function and others combine several in a suite. Procore and Autodesk Construction Cloud are examples of project management platforms, and Sage and QuickBooks are common on the accounting side."
 ---
@@ -89,6 +89,6 @@ In these cases the contractor can keep its accounting system and build the opera
 
 Kadmoon builds [project and delivery platforms](/services/project-platforms) from a proven base, roughly half already built, covering projects, users, roles, documents, approvals and reporting. For a contractor, the tailored half is the cost code structure, the change order and commitment workflow, the field screens, the billing format and the integration with the accounting system that remains the ledger. Advanced AI does the heavy lifting in the build, and senior engineers review every step.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The contractor owns the code and pays no per-seat license, so every superintendent, foreman and subcontractor can have access. See [pricing](/pricing) and [how we work](/method) for the details.
+Scope and price are fixed before work starts, from $15,000, with delivery in up to two months in the client's environment. The contractor owns the code and pays no per-seat license, so every superintendent, foreman and subcontractor can have access. See [pricing](/pricing) and [how we work](/method) for the details.
 
 To review whether a suite or a built system fits your operation, [book a 30-minute call](/contact). We will go through your job records with you and say which parts a packaged product already handles well.

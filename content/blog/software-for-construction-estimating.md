@@ -94,6 +94,6 @@ A built tool is worth considering in narrower cases:
 
 Kadmoon builds these tools as part of its [project and delivery platforms](/services/project-platforms). The build starts from a proven base, roughly half already built, with users, roles, records, approvals and reporting in place. The tailored part is the contractor's item and assembly library, the calculation rules and markup sequence, the approval step before a price leaves the company, the proposal format, and the handoff of a won estimate to the job budget. Advanced AI does the heavy lifting during the build and senior engineers review every step. Calculation rules are tested against estimates the company has already produced, so the new tool reproduces known results before it is used on a live bid.
 
-Scope and price are fixed in advance, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The contractor owns the code and the cost data, with no per-seat license. See [pricing](/pricing) and [how we work](/method).
+Scope and price are fixed in advance, from $15,000, with delivery in up to two months in the client's environment. The contractor owns the code and the cost data, with no per-seat license. See [pricing](/pricing) and [how we work](/method).
 
 If your estimating method has outgrown the file it lives in, [book a 30-minute call](/contact) and we will review it with you.

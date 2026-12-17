@@ -16,7 +16,7 @@ faqs:
   - q: "Should a startup pay a development company in equity?"
     a: "Some firms accept equity in place of part of their fee. It lowers the cash outlay and gives away ownership, and it ties the company to a supplier as a shareholder. Founders should take legal advice before agreeing to such terms."
   - q: "Does Kadmoon work with startups?"
-    a: "Yes, when the scope can be defined. We build first versions of web products and the internal systems a growing company needs, at a fixed scope and fixed price between $15,000 and $100,000, in up to two months, with the client owning the code."
+    a: "Yes, when the scope can be defined. We build first versions of web products and the internal systems a growing company needs, at a fixed scope and fixed price starting at $15,000, in up to two months, with the client owning the code."
 ---
 
 A startup software development company builds products and systems for young companies that do not yet have an engineering team, or whose team is too small for the work ahead. The choice of a startup software development company carries more risk for a new venture than for an established one: funds are limited, the requirements are partly guesses, and what gets built may become the main asset of the company. This article covers how a startup's needs differ, what to build first, the contract terms that matter, the handover, and the cases where an outside firm is the wrong choice.
@@ -100,7 +100,7 @@ A first technical hire who inherits an orderly codebase can begin adding feature
 
 ## How Kadmoon works with startups
 
-Kadmoon builds web products and business systems at a fixed scope and a fixed price, from $15,000 to $100,000, delivered in up to two months. Each build starts from a proven base that is roughly half already built, covering the parts every system needs, such as accounts, roles, records, administration and reporting. The project budget goes to what is specific to the venture. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon builds web products and business systems at a fixed scope and a fixed price, from $15,000, delivered in up to two months. Each build starts from a proven base that is roughly half already built, covering the parts every system needs, such as accounts, roles, records, administration and reporting. The project budget goes to what is specific to the venture. Advanced AI does the heavy lifting and senior engineers review every step.
 
 The terms match the points above: the system is delivered in the client's environment, the client owns the code, and there is no per-seat license. The work covers [websites and web apps](/services/web-apps) as well as CRM, ERP and internal tools for companies whose operations have outgrown generic products. The model requires a scope that can be written down, so a venture still searching for its first version should define that first. The steps are on the [process](/method) page and the price range on the [pricing](/pricing) page.
 

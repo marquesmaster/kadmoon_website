@@ -91,6 +91,6 @@ A startup's own engineers could build the internal CRM, but that takes them away
 
 Kadmoon builds a [custom CRM](/services/crm) from a proven base, roughly half already built. Contacts, pipeline, activities, permissions and reporting exist on day one. The tailored part is what makes the company different: its account structure, its handoffs, its link to product or billing data. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The scope and price are fixed before work begins, from $15,000 to $100,000 (details on the [pricing](/pricing) page), and delivery takes up to two months. The system is deployed in the company's own environment. The company owns the code and pays no per-seat license, so adding users does not raise the cost.
+The scope and price are fixed before work begins, from $15,000 (details on the [pricing](/pricing) page), and delivery takes up to two months. The system is deployed in the company's own environment. The company owns the code and pays no per-seat license, so adding users does not raise the cost.
 
 If your startup has reached the point where the CRM is the subject of recurring complaints, [book a 30-minute call](/contact). If a packaged plan is still the right answer for your stage, we will say so.

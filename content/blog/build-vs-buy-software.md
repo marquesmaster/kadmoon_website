@@ -71,7 +71,7 @@ The decision also does not need to cover the whole company. The common outcome i
 
 ## What changes the math on building
 
-The traditional objection to building is the timeline: a year of development before anything is usable. That assumes every system starts from an empty repository. We start from a proven base, roughly half already built, and tailor it to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. A complete system ships in up to two months, at a [fixed price between $15,000 and $100,000](/pricing), in your environment, with the code owned by you.
+The traditional objection to building is the timeline: a year of development before anything is usable. That assumes every system starts from an empty repository. We start from a proven base, roughly half already built, and tailor it to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. A complete system ships in up to two months, at a [fixed price starting at $15,000](/pricing), in your environment, with the code owned by you.
 
 That puts the build side of the comparison in the same range of time and cost as the implementation project of a large purchased platform.
 

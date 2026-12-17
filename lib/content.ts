@@ -118,17 +118,6 @@ export const packages = [
       'Custom design, launched, documented, and handed over',
     ],
   },
-  {
-    name: 'Connected platform',
-    price: '$100,000',
-    summary: 'Several connected systems, or one larger build.',
-    includes: [
-      'Multiple connected modules in one platform',
-      'Deeper integrations and automation across your tools',
-      'Fully custom design and workflows',
-      'A dedicated senior team, full handover and support',
-    ],
-  },
 ];
 
 /** Cloud platforms the team deploys to (owner-confirmed list). */
@@ -267,7 +256,7 @@ export const faqs = [
 export const pricingFaqs = [
   {
     q: 'How much will my project cost?',
-    a: 'We price by the size of the build, in four packages: $15,000 for a complete website, then $30,000, $50,000 and $100,000 for systems. A build larger than the largest package is quoted individually. We agree the scope and the number before any work starts.',
+    a: 'We price by the size of the build, starting at $15,000 for a complete website, then $30,000 and $50,000 for systems. A larger build, with more modules, integrations or business units, is scoped and quoted individually. We agree the scope and the number before any work starts.',
   },
   {
     q: 'Is the price really fixed?',

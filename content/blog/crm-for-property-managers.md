@@ -97,6 +97,6 @@ A [custom CRM](/services/crm) holds owners, properties, units, prospects, reside
 
 We start from a proven CRM base, roughly half already built, and tailor the other half: the firm's property and unit records, owner and leasing pipelines, renewal rules, communication channels and the available integration with its accounting system. Advanced AI does the heavy lifting and senior engineers review every step, as described on the [process](/method) page.
 
-The scope and price are fixed in advance, from $15,000 to $100,000, and the system is delivered in up to two months in the client's environment. See [pricing](/pricing).
+The scope and price are fixed in advance, from $15,000, and the system is delivered in up to two months in the client's environment. See [pricing](/pricing).
 
 To review how your firm tracks owners, leads and renewals today, [book a 30-minute call](/contact). If your current software already covers the need, we will tell you.

@@ -87,6 +87,6 @@ Practice management products are mature, include legal workflow automation featu
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, roughly half already built, that provides users, roles, records, documents, notifications and audit logs. The tailored work covers the firm's intake forms, matter templates, deadline rules as defined and verified by the firm, document templates and integrations with accounting and e-signature. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The engagement is fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the firm's environment. The firm owns the code and pays no per-seat license. See [pricing](/pricing) and [our process](/method).
+The engagement is fixed scope and fixed price, from $15,000, delivered in up to two months in the firm's environment. The firm owns the code and pays no per-seat license. See [pricing](/pricing) and [our process](/method).
 
 If a practice area in your firm runs on spreadsheets and reminders, [book a 30-minute call](/contact). We will review the process and say plainly whether a packaged product would serve it.

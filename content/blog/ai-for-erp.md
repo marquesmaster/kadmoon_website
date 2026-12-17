@@ -93,6 +93,6 @@ For a company on a mainstream ERP with a standard need, the vendor feature or an
 
 Kadmoon uses advanced AI in two distinct ways, and it is useful to keep them apart. The first is in delivery: AI does the heavy lifting when the system is built and senior engineers review every step, as explained in [AI in custom software delivery](/blog/ai-in-custom-software-delivery). The second is inside the product: where the scope calls for it, a [custom ERP](/services/erp) can include document capture, matching, forecasting or an assistant over the client's own records, with the review screens and logs described above.
 
-Each build starts from a proven base with roughly half already built and is tailored to how the company works. Scope and [price are fixed](/pricing) before work starts, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The client owns the code, including the AI functions, and there is no per-seat license.
+Each build starts from a proven base with roughly half already built and is tailored to how the company works. Scope and [price are fixed](/pricing) before work starts, from $15,000, and delivery takes up to two months in the client's environment. The client owns the code, including the AI functions, and there is no per-seat license.
 
 If you are assessing AI for ERP and want to know which functions would be dependable with your data, [book a 30-minute call](/contact). We will look at your processes and records and say what we would and would not automate. The delivery steps are in [how we work](/method).

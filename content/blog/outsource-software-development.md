@@ -94,6 +94,6 @@ If software is the product your company sells and will evolve for years, a core 
 
 ## How Kadmoon fits
 
-Kadmoon works under the third model. We deliver a defined system for a fixed scope and a fixed price, from $15,000 to $100,000, in up to two months. Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. The system is delivered in the client's environment, the client owns the code, and there is no per-seat license. The systems we build include [CRM](/services/crm), [ERP](/services/erp), [internal tools](/services/internal-tools) and [project platforms](/services/project-platforms).
+Kadmoon works under the third model. We deliver a defined system for a fixed scope and a fixed price, from $15,000, in up to two months. Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. The system is delivered in the client's environment, the client owns the code, and there is no per-seat license. The systems we build include [CRM](/services/crm), [ERP](/services/erp), [internal tools](/services/internal-tools) and [project platforms](/services/project-platforms).
 
 The ranges are on the [pricing](/pricing) page and the delivery steps are in [how we work](/method). To find out whether your project fits this model, [book a 30-minute call](/contact).

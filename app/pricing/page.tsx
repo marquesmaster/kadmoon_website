@@ -8,7 +8,7 @@ import { Ld } from '@/components/JsonLd';
 export const metadata: Metadata = {
   title: 'Pricing',
   description:
-    'Fixed scope and fixed price for custom software: from $15,000 to $100,000, delivered in up to two months, with the code handed over to you.',
+    'Fixed scope and fixed price for custom software: from $15,000, delivered in up to two months, with the code handed over to you.',
   alternates: { canonical: `${siteConfig.url}/pricing` },
 };
 
@@ -78,14 +78,14 @@ export default function PricingPage() {
       <PageHero
         eyebrow="Pricing"
         title="Fixed scope, fixed price,"
-        emphasis="from $15,000 to $100,000."
-        lead="Priced by the size of the build, in four packages, with a custom quote for larger builds. You own the result."
+        emphasis="from $15,000."
+        lead="Priced by the size of the build, in three packages, with a custom quote for larger builds. You own the result."
       >
         <Button href={cta.href}>{cta.label}</Button>
       </PageHero>
 
       <Section>
-        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <div className="grid gap-4 md:grid-cols-3">
           {packages.map((p) => (
             <div
               key={p.name}
@@ -116,8 +116,8 @@ export default function PricingPage() {
           <div>
             <h2 className="text-xl font-normal text-white">Custom</h2>
             <p className="mt-2 max-w-2xl text-[16px] font-light leading-snug text-muted">
-              For a scope larger than the $100,000 package: more modules, more integrations or several
-              business units. Scoped and quoted individually.
+              For a larger build: several connected modules, deeper integrations and automation, or
+              several business units, with a dedicated senior team. Scoped and quoted individually.
             </p>
           </div>
           <Button href={cta.href}>{cta.label}</Button>
@@ -196,7 +196,7 @@ export default function PricingPage() {
         <Heading size="md" emphasis="in the written scope." className="mt-5">
           Four factors, each one
         </Heading>
-        <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4" data-testid="price-drivers">
+        <div className="mt-10 grid gap-4 md:grid-cols-3" data-testid="price-drivers">
           {drivers.map((d) => (
             <Card key={d.title} className="bg-base">
               <h3 className="text-xl font-normal text-white">{d.title}</h3>

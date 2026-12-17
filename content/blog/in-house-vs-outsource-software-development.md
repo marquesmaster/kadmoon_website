@@ -98,7 +98,7 @@ Both options assume that building is right. If a packaged product covers the pro
 
 ## Where Kadmoon fits
 
-Kadmoon is an option on the outsourcing side for systems that can be scoped: [CRM](/services/crm), [ERP](/services/erp), [internal tools](/services/internal-tools), [project platforms](/services/project-platforms) and web apps. Each build is fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment. It starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon is an option on the outsourcing side for systems that can be scoped: [CRM](/services/crm), [ERP](/services/erp), [internal tools](/services/internal-tools), [project platforms](/services/project-platforms) and web apps. Each build is fixed scope and fixed price, from $15,000, delivered in up to two months in the client's environment. It starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step.
 
 The client owns the code and pays no per-seat license, so an internal team can take the system over at any time. Companies with their own developers also use this model to get a complete system delivered while the internal team stays on its own priorities. We are not the right choice for a company that needs an open-ended team directed day to day, and we say so when that is the case.
 

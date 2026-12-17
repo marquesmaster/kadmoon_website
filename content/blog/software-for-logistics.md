@@ -102,7 +102,7 @@ A custom platform becomes reasonable in specific situations.
 
 We build operational platforms for logistics companies as a [custom ERP](/services/erp) scoped to the service model: orders, dispatch or load management, pricing, proof of delivery, billing and a customer portal. Each build starts from a proven base, roughly half already built, and is tailored to how the company operates. Advanced AI does the heavy lifting and senior engineers review every step. Existing telematics, carrier connections and accounting are integrated, following the patterns in [ERP integration](/blog/erp-integration).
 
-Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months, in the client's environment. The client owns the code and there is no per-seat license, which suits operations with many drivers and dock staff. See [pricing](/pricing) and [process](/method).
+Scope and price are fixed, from $15,000, with delivery in up to two months, in the client's environment. The client owns the code and there is no per-seat license, which suits operations with many drivers and dock staff. See [pricing](/pricing) and [process](/method).
 
 ## Preparing for a decision
 

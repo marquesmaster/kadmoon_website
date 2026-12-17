@@ -92,6 +92,6 @@ These are useful questions to put to any supplier during selection, along with t
 
 Kadmoon uses a fixed scope with incremental delivery and a gate at every step. The difference from a conventional project is the starting point: each build begins from a proven base, roughly half already built, so discovery can be conducted against a working system and not only against documents. The client sees real screens early and the conversation is about what to change.
 
-Advanced AI does the heavy lifting during the build and senior engineers review every step. The price is fixed before development starts, between $15,000 and $100,000, and delivery takes up to two months, in the client's environment, with the client owning the code. The same method applies to a CRM, an ERP, an internal tool or a [project platform](/services/project-platforms). The stages are laid out on the [process](/method) page and the range on the [pricing](/pricing) page.
+Advanced AI does the heavy lifting during the build and senior engineers review every step. The price is fixed before development starts, starting at $15,000, and delivery takes up to two months, in the client's environment, with the client owning the code. The same method applies to a CRM, an ERP, an internal tool or a [project platform](/services/project-platforms). The stages are laid out on the [process](/method) page and the range on the [pricing](/pricing) page.
 
 To go through how this would apply to your project, [book a 30-minute call](/contact).

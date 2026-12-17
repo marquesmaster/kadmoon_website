@@ -91,4 +91,4 @@ Clear answers to these six questions matter more than the name of the framework.
 
 Kadmoon builds [mobile apps](/services/mobile-app-development) for iOS and Android as part of the system they belong to, with the back end and the admin area delivered together. The approach is chosen during scoping, from what the app has to do on the device, and it is written in the scope before the build starts. Each build starts from a ready system, roughly half already built. Advanced AI does the heavy lifting and senior engineers review every step.
 
-A new system with its app has a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment, and the client owns the code. If you are deciding how to build an app, [book a 30-minute call](/contact) and we will go through what it has to do.
+A new system with its app has a fixed scope and a [fixed price](/pricing), from $15,000, delivered in up to two months in the client's environment, and the client owns the code. If you are deciding how to build an app, [book a 30-minute call](/contact) and we will go through what it has to do.

@@ -16,7 +16,7 @@ faqs:
   - q: "What is the difference between an agency and a freelancer?"
     a: "A freelancer is one person with one set of skills and limited availability. An agency supplies several roles, such as design, engineering and testing, and can continue the work if one person leaves. A freelancer suits small, well-defined tasks. A system that runs part of a business usually needs a team."
   - q: "How does Kadmoon work compared with a typical agency?"
-    a: "We deliver complete systems for a fixed scope and fixed price, from $15,000 to $100,000, in up to two months. Each build starts from a proven base and is tailored to the client. The client owns the code and pays no per-seat license."
+    a: "We deliver complete systems for a fixed scope and fixed price, from $15,000, in up to two months. Each build starts from a proven base and is tailored to the client. The client owns the code and pays no per-seat license."
 ---
 
 A software development agency is a company that builds software for other companies. The term covers very different businesses, from a firm that rents out individual programmers to one that delivers a finished system under a single contract, and a buyer who treats them as interchangeable will compare proposals that cannot be compared. This article explains the types of agency, the engagement models, how each is priced, and how to evaluate one before signing.
@@ -78,7 +78,7 @@ Hiring a software development agency is not always the best route. A company who
 
 ## How Kadmoon works
 
-Kadmoon works in the project delivery model, at a fixed scope and fixed price. Each build, whether a [custom CRM](/services/crm), an ERP, an internal tool or a project platform, starts from a proven base that is roughly half already built, and the remaining work is tailoring to how the client operates. Advanced AI does the heavy lifting and senior engineers review every step. Projects are priced between $15,000 and $100,000 and delivered in up to two months, in the client's environment. The client owns the code and there is no per-seat license.
+Kadmoon works in the project delivery model, at a fixed scope and fixed price. Each build, whether a [custom CRM](/services/crm), an ERP, an internal tool or a project platform, starts from a proven base that is roughly half already built, and the remaining work is tailoring to how the client operates. Advanced AI does the heavy lifting and senior engineers review every step. Projects are priced starting at $15,000 and delivered in up to two months, in the client's environment. The client owns the code and there is no per-seat license.
 
 This is a custom software development agency model for companies that can define what they need. If the scope is still open, the first conversation is spent defining it. The stages are on the [process](/method) page and the ranges on the [pricing](/pricing) page.
 

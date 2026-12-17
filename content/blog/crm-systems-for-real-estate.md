@@ -86,6 +86,6 @@ A [custom CRM](/services/crm) holds contacts, properties, transactions and commi
 
 We start from a proven CRM base, roughly half already built, and tailor the other half to the brokerage: its records, routing, transaction steps, commission rules and integrations. Advanced AI does the heavy lifting and senior engineers review every step, following our [process](/method). Existing contacts and transaction history are migrated as part of the build.
 
-The scope and price are fixed in advance, from $15,000 to $100,000, with delivery in up to two months in the client's environment. See [pricing](/pricing) for how this is structured.
+The scope and price are fixed in advance, from $15,000, with delivery in up to two months in the client's environment. See [pricing](/pricing) for how this is structured.
 
 To review how your team or brokerage handles leads and transactions, [book a 30-minute call](/contact). If a packaged real estate product is the better fit, we will say so.

@@ -7,10 +7,10 @@ tags: ["custom software development cost", "software development cost", "softwar
 takeaways:
   - "The price of custom software is set by scope: the number of workflows, user roles, integrations and the amount of existing data to migrate."
   - "The pricing model matters as much as the estimate. Hourly billing leaves the final cost open. A fixed price moves the estimation risk to the team that builds."
-  - "Starting from a proven base instead of an empty repository lowers both cost and time, which is how a complete system fits in a $15,000 to $100,000 range."
+  - "Starting from a proven base instead of an empty repository lowers both cost and time, which is how a complete system starts at $15,000."
 faqs:
   - q: "How much does custom software development cost?"
-    a: "It depends on the scope. Our builds are fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. The position within that range depends on the workflows, roles, integrations and data migration the system needs."
+    a: "It depends on the scope. Our builds are fixed scope and fixed price, from $15,000, delivered in up to two months. The position within that range depends on the workflows, roles, integrations and data migration the system needs."
   - q: "Why do software cost estimates vary so much between vendors?"
     a: "Vendors estimate different scopes from the same brief, start from different bases, and price under different models. An hourly estimate and a fixed price are not the same commitment, even when the number is similar."
   - q: "What costs continue after the software is delivered?"
@@ -53,7 +53,7 @@ We start from a proven base in which roughly half of the system already exists, 
 
 ## What we charge
 
-Our builds are fixed scope and fixed price, [from $15,000 to $100,000](/pricing), delivered in up to two months. A complete website sits at the lower end. A CRM, an ERP module or an operations platform with several roles and integrations sits higher. The price is agreed before work starts and does not change unless the scope does.
+Our builds are fixed scope and fixed price, [from $15,000](/pricing), delivered in up to two months. A complete website sits at the lower end. A CRM, an ERP module or an operations platform with several roles and integrations sits higher. The price is agreed before work starts and does not change unless the scope does.
 
 The system is delivered in your environment and you own the code. There is no per-seat license afterward.
 

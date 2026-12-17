@@ -102,6 +102,6 @@ A CRM for pharma built for the company fits when the commercial model is narrow 
 
 Kadmoon builds a [custom CRM](/services/crm) from a proven base, roughly half already built, including accounts, contacts with affiliations, activities, territories by rule, permissions and audit history. The tailored part implements the company's customer model, call report, approval rules and integrations. Advanced AI does the heavy lifting and senior engineers review every step. Kadmoon implements requirements supplied by the client's compliance function and does not certify regulatory compliance.
 
-The scope and price are fixed before the build, from $15,000 to $100,000 (see [pricing](/pricing)), and delivery takes up to two months through our [process](/method). The system runs in the client's environment, the client owns the code, and there is no per-seat license. The reasoning for owning a system of this kind is set out in [build vs buy software](/blog/build-vs-buy-software).
+The scope and price are fixed before the build, from $15,000 (see [pricing](/pricing)), and delivery takes up to two months through our [process](/method). The system runs in the client's environment, the client owns the code, and there is no per-seat license. The reasoning for owning a system of this kind is set out in [build vs buy software](/blog/build-vs-buy-software).
 
 To review your commercial model and the options, [book a 30-minute call](/contact). If an industry suite is the right answer, we will say so.

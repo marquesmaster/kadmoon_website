@@ -98,7 +98,7 @@ Software for staff is often built with less care than customer-facing software, 
 
 Kadmoon builds [management and internal tools](/services/internal-tools) for companies that have outgrown spreadsheets and small apps. Each build starts from a proven base, roughly half already built, which includes authentication, roles, audit logging, notifications and reporting. The tailoring is the company's process, data and integrations. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work begins, from $15,000 to $100,000, with delivery in up to two months, in the client's environment. The client owns the code and there is no per-seat license, so the tool can be opened to every employee who needs it. The [pricing](/pricing) page describes the ranges and the [process](/method) page the delivery steps.
+Scope and price are fixed before work begins, from $15,000, with delivery in up to two months, in the client's environment. The client owns the code and there is no per-seat license, so the tool can be opened to every employee who needs it. The [pricing](/pricing) page describes the ranges and the [process](/method) page the delivery steps.
 
 For a single simple screen used by three people, a low-code builder or a spreadsheet is the proportionate choice, and we say so when that is the case.
 

@@ -94,7 +94,7 @@ For many internal field apps, a well-built web application is sufficient and avo
 
 ## How Kadmoon builds for mobile use
 
-Kadmoon builds custom [web apps](/services/web-apps) and internal tools designed for the devices people really use, including phones in the field, with offline behavior where the work requires it. Each build starts from a proven base, roughly half already built, and is tailored to the client's process. Advanced AI does the heavy lifting and senior engineers review every step. Scope and [price are fixed](/pricing) before work starts, from $15,000 to $100,000, with delivery in up to two months. The client owns the code and pays no per-seat license to us, which matters when the user group includes seasonal staff or contractors.
+Kadmoon builds custom [web apps](/services/web-apps) and internal tools designed for the devices people really use, including phones in the field, with offline behavior where the work requires it. Each build starts from a proven base, roughly half already built, and is tailored to the client's process. Advanced AI does the heavy lifting and senior engineers review every step. Scope and [price are fixed](/pricing) before work starts, from $15,000, with delivery in up to two months. The client owns the code and pays no per-seat license to us, which matters when the user group includes seasonal staff or contractors.
 
 For companies on Microsoft 365 with a simple internal need, we also build on Power Apps in the client's tenant when that is the better fit, and we say so.
 

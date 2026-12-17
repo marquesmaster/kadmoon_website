@@ -95,6 +95,6 @@ A list created this way is enough for a single process with one main record type
 
 It stops being enough when the process needs several related tables, calculations across records, strict server-side validation, access for people outside the company, or volumes where views and apps start returning partial data. In those cases a database with an application on top is the appropriate structure.
 
-Kadmoon works on both sides of that line. Through our [Microsoft solutions](/services/microsoft-solutions) service we build on lists, Power Apps and Power Automate inside the client's tenant, and add custom code where the platform reaches its limit. Scope and [price](/pricing) are fixed before work starts, between $15,000 and $100,000, with delivery in up to two months, and the client owns what is built. Microsoft licensing remains separate under the client's plan.
+Kadmoon works on both sides of that line. Through our [Microsoft solutions](/services/microsoft-solutions) service we build on lists, Power Apps and Power Automate inside the client's tenant, and add custom code where the platform reaches its limit. Scope and [price](/pricing) are fixed before work starts, starting at $15,000, with delivery in up to two months, and the client owns what is built. Microsoft licensing remains separate under the client's plan.
 
 If you now know how to create a SharePoint list but are unsure whether a list is the right base for your process, [book a 30-minute call](/contact) and we will go through it with you.

@@ -12,7 +12,7 @@ faqs:
   - q: "What does a web app development company do?"
     a: "It turns a business need into a working application that runs in a browser. The work includes defining the scope, designing the interface, building the front end, back end and database, integrating with other systems, testing, deploying to a production environment and supporting the application after launch."
   - q: "How much does it cost to hire a web app development company?"
-    a: "It depends on the number of user roles, screens, business rules and integrations, and on the contract model. Kadmoon works at a fixed price between $15,000 and $100,000, agreed before the build starts."
+    a: "It depends on the number of user roles, screens, business rules and integrations, and on the contract model. Kadmoon works at a fixed price starting at $15,000, agreed before the build starts."
   - q: "How long does it take to build a web app?"
     a: "A focused application with a clear scope can be delivered in weeks. Kadmoon delivers complete builds in up to two months. Projects without a defined scope take longer under any provider, because decisions are made during the build."
   - q: "Who owns the code when a company builds my web app?"
@@ -91,7 +91,7 @@ The quality of the provider's own questions is also evidence. A custom web appli
 
 A packaged product is the right choice when one exists that matches the need, and a provider should say so. A built application fits when the workflow is specific to the business or when the application is the product itself.
 
-Kadmoon is a US custom-software company that builds [websites and web apps](/services/web-apps) along with CRM, ERP and internal tools. Each build starts from a proven base, roughly half already built, with authentication, roles, data management and administration in place, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. The terms are fixed scope and [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code and Kadmoon charges no per-seat license. The delivery steps, with a gate at each one, are in [how we work](/method).
+Kadmoon is a US custom-software company that builds [websites and web apps](/services/web-apps) along with CRM, ERP and internal tools. Each build starts from a proven base, roughly half already built, with authentication, roles, data management and administration in place, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. The terms are fixed scope and [fixed price](/pricing), from $15,000, delivered in up to two months in the client's environment. The client owns the code and Kadmoon charges no per-seat license. The delivery steps, with a gate at each one, are in [how we work](/method).
 
 The factors that move the price of a build are covered in [web application development cost](/blog/web-application-development-cost).
 

@@ -90,6 +90,6 @@ There is also a structural alternative. When a company finds itself connecting f
 
 ## How Kadmoon scopes integration work
 
-Integrations are part of every system we build, whether an [ERP](/services/erp), a [CRM](/services/crm) or an [internal tool](/services/internal-tools). For each flow we document the system that owns the record, the direction, the frequency, the mapping rules and the failure handling, and we check each API before committing. The result is included in a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months, and the client owns the code. The steps are in [how we work](/method).
+Integrations are part of every system we build, whether an [ERP](/services/erp), a [CRM](/services/crm) or an [internal tool](/services/internal-tools). For each flow we document the system that owns the record, the direction, the frequency, the mapping rules and the failure handling, and we check each API before committing. The result is included in a fixed scope and a [fixed price](/pricing), from $15,000, delivered in up to two months, and the client owns the code. The steps are in [how we work](/method).
 
 If you are choosing between a platform and a build, or your current flows fail without anyone noticing, [book a 30-minute call](/contact). We will map the flows with you and say which a platform handles well and which should be built.

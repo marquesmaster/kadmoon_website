@@ -79,6 +79,6 @@ A [project platform](/services/project-platforms) built by Kadmoon starts from a
 
 ## Scope and next step
 
-The scope is written as a list of screens, records, reports and integrations, and the price is fixed before work starts, between $15,000 and $100,000 depending on that scope, with delivery in up to two months. The [pricing](/pricing) page explains what moves a project within that range, and the delivery steps are on the [process](/method) page. Companies comparing this with purchased tools for the holding phase can also read about [real estate software for investors](/blog/real-estate-software-for-investors).
+The scope is written as a list of screens, records, reports and integrations, and the price is fixed before work starts, starting at $15,000 depending on that scope, with delivery in up to two months. The [pricing](/pricing) page explains what moves a project within that range, and the delivery steps are on the [process](/method) page. Companies comparing this with purchased tools for the holding phase can also read about [real estate software for investors](/blog/real-estate-software-for-investors).
 
 To review how your projects are tracked today and which parts a product can cover, [book a 30-minute call](/contact). Bring one recent draw package, since it shows most of what the system needs to do.

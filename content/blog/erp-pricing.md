@@ -16,7 +16,7 @@ faqs:
   - q: "What costs are commonly missed in an ERP budget?"
     a: "Data migration, integrations with other systems, customization, training, the time of internal staff during the project, and price increases at renewal. Additional environments for testing and extra user types are also frequently left out."
   - q: "How does the price of a custom ERP compare?"
-    a: "A custom ERP is a one-time build cost followed by hosting and maintenance, with no per-seat license. Kadmoon builds are fixed price, from $15,000 to $100,000. Whether that is lower or higher than a packaged product over time depends on the number of users and the amount of customization the packaged product would need."
+    a: "A custom ERP is a one-time build cost followed by hosting and maintenance, with no per-seat license. Kadmoon builds are fixed price, from $15,000. Whether that is lower or higher than a packaged product over time depends on the number of users and the amount of customization the packaged product would need."
 ---
 
 Enterprise resource planning pricing is hard to research because few vendors publish figures, and the figures that exist cover only part of the cost. A buyer comparing two quotes is often comparing different things. This article explains how ERP pricing is structured, the cost lines that sit outside the license, how to build a comparison over several years, the questions to put to vendors, and how a fixed-price custom build fits into the same analysis. It does not quote the prices of specific products, since those change and depend on each company's configuration.
@@ -94,7 +94,7 @@ Across models, the same factors raise the total: more users, more modules, more 
 
 For a custom ERP, the cost is concentrated in the build. After delivery the company pays for hosting in its own environment and for maintenance and changes as needed. Adding users has no license effect.
 
-Kadmoon builds [custom ERP systems](/services/erp) at a fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. Each build starts from a proven base, roughly half already built, and the price includes the migration and integrations defined in the scope. The client owns the code. The structure is described on the [pricing](/pricing) page, and the reasoning behind fixed pricing in [fixed scope, fixed price software](/blog/fixed-scope-fixed-price-software).
+Kadmoon builds [custom ERP systems](/services/erp) at a fixed scope and fixed price, from $15,000, delivered in up to two months. Each build starts from a proven base, roughly half already built, and the price includes the migration and integrations defined in the scope. The client owns the code. The structure is described on the [pricing](/pricing) page, and the reasoning behind fixed pricing in [fixed scope, fixed price software](/blog/fixed-scope-fixed-price-software).
 
 The comparison does not always favor a build. A company with few users and standard processes will usually do well with a packaged product and should choose one. The build becomes more attractive as the user count rises, as the list of needed customizations grows, or when the company wants to own the system it depends on. The general factors are discussed in [custom software development cost](/blog/custom-software-development-cost) and [custom ERP vs off-the-shelf](/blog/custom-erp-vs-off-the-shelf).
 

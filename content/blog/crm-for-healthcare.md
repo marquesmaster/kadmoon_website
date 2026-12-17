@@ -102,6 +102,6 @@ A [custom CRM](/services/crm) implements the organization's own referral and int
 
 We begin with a proven CRM base, roughly half already built, and tailor the remainder to the organization: referral and intake stages, records, roles and permissions, reporting and integrations. Advanced AI does the heavy lifting in development and senior engineers review every step, as set out on our [process](/method) page. Security and access requirements supplied by the client's compliance advisers are part of the fixed scope.
 
-Builds cost from $15,000 to $100,000 at a fixed price and are delivered in up to two months. The client owns the code. See [pricing](/pricing).
+Builds cost from $15,000 at a fixed price and are delivered in up to two months. The client owns the code. See [pricing](/pricing).
 
 To discuss your referral or intake workflow and whether a packaged product or a build suits it, [book a 30-minute call](/contact).

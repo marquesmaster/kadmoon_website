@@ -84,6 +84,6 @@ The case for building is narrower and usually sits in one business unit. Some pr
 
 We build [project and delivery platforms](/services/project-platforms) for a defined process, not a company-wide replacement of the corporate tool. Each build starts from a proven base, roughly half already built, with roles and permissions, audit history, workflow, notifications and reporting. We tailor it to the unit's stages and rules and connect it to the corporate identity provider, the finance system and the portfolio reporting the company already uses. Security requirements are agreed with the client's security team before the scope is closed. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work begins, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license, which is relevant where many occasional users need access. The delivery method is described in [how we work](/method).
+Scope and price are fixed before work begins, [from $15,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license, which is relevant where many occasional users need access. The delivery method is described in [how we work](/method).
 
 If one of your core delivery processes is running on a heavily customized general tool, [book a 30-minute call](/contact). We will assess whether it should stay there or move to a platform built for it.

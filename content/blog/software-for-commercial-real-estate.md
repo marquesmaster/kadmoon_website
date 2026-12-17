@@ -94,6 +94,6 @@ Core property accounting for a conventional office, industrial or retail portfol
 
 Kadmoon builds these systems as [project and delivery platforms](/services/project-platforms), and brokerage systems on its [custom CRM](/services/crm) base. Each build starts from a proven base, roughly half already built, with users, roles, records, pipelines, documents, approvals and reporting. The tailored part is the property and space data model, the deal stages and commission rules, the critical date tracking, the reports, and the integrations with the accounting platform and data sources the firm keeps and is licensed to use. Advanced AI does the heavy lifting in the build and senior engineers review every step.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The firm owns the code and its data, and there is no per-seat license. See [pricing](/pricing) and [how we work](/method).
+Scope and price are fixed before work starts, from $15,000, and delivery takes up to two months in the client's environment. The firm owns the code and its data, and there is no per-seat license. See [pricing](/pricing) and [how we work](/method).
 
 To review how your firm's systems share property and lease data, [book a 30-minute call](/contact).

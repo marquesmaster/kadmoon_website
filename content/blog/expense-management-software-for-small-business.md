@@ -83,6 +83,6 @@ This kind of system often starts as a way to [replace spreadsheets with internal
 
 ## How Kadmoon approaches it
 
-Kadmoon builds management and internal tools from a proven base, with roughly half of the system already built and the remainder tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. The scope and price are fixed before work starts, between $15,000 and $100,000 as described on the [pricing](/pricing) page, and delivery takes up to two months in the client's environment. The client owns the code and pays no per-seat license. The delivery steps are described in [how we work](/method).
+Kadmoon builds management and internal tools from a proven base, with roughly half of the system already built and the remainder tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. The scope and price are fixed before work starts, starting at $15,000 as described on the [pricing](/pricing) page, and delivery takes up to two months in the client's environment. The client owns the code and pays no per-seat license. The delivery steps are described in [how we work](/method).
 
 If you are choosing expense management software for small business use and your expenses feed job costing, client billing or grant reporting and your current tool cannot carry that information, [book a 30-minute call](/contact). If a packaged expense product covers your case, we will say so.

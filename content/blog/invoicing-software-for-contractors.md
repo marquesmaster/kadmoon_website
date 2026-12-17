@@ -93,6 +93,6 @@ In these cases the billing rules are encoded once, and invoices are produced fro
 
 Kadmoon builds billing as part of its [project and delivery platforms](/services/project-platforms). The build starts from a proven base, roughly half already built, with jobs, customers, users, approvals and reporting in place. The tailored part is the contract and rate structure, the field capture screens, the invoice and backup formats each customer requires, retainage tracking, and the integration that posts invoices to the accounting system and reads payments back. Advanced AI does the heavy lifting during the build and senior engineers review every step.
 
-Scope and price are fixed before work begins, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The contractor owns the code and pays no per-seat license, which matters when every field employee needs to enter tickets. See [pricing](/pricing) and [how we work](/method).
+Scope and price are fixed before work begins, from $15,000, and delivery takes up to two months in the client's environment. The contractor owns the code and pays no per-seat license, which matters when every field employee needs to enter tickets. See [pricing](/pricing) and [how we work](/method).
 
 If invoices are going out weeks after the work is done, [book a 30-minute call](/contact) and we will trace where the delay comes from.

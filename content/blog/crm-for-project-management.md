@@ -102,6 +102,6 @@ The difference between a general task tool and a system that runs delivery is di
 
 Kadmoon builds both [custom CRM](/services/crm) systems and [project and delivery platforms](/services/project-platforms), and the two can be delivered as one system with a single client record. The build starts from a proven base, roughly half already built, covering accounts, pipeline, projects, tasks, time, permissions and reporting. The tailored half is the company's own model: how a proposal becomes a project, how capacity is checked, how changes are approved and how invoices are triggered. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000 (see [pricing](/pricing)), and delivery takes up to two months following our [process](/method). The system runs in your environment, you own the code, and there is no per-seat license, which suits firms where everyone from partners to contractors needs access.
+Scope and price are fixed before work starts, from $15,000 (see [pricing](/pricing)), and delivery takes up to two months following our [process](/method). The system runs in your environment, you own the code, and there is no per-seat license, which suits firms where everyone from partners to contractors needs access.
 
 To look at your handoff from sale to delivery and decide between integrating and building, [book a 30-minute call](/contact).

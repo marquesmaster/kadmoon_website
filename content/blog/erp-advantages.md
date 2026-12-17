@@ -88,6 +88,6 @@ A fuller comparison is in [custom ERP vs off-the-shelf](/blog/custom-erp-vs-off-
 
 Kadmoon builds [custom ERP systems](/services/erp) for companies whose operation does not fit a template. Each build starts from a proven base, roughly half already built, which contains the shared records, permissions, audit history and reporting that the advantages above depend on. The remaining work tailors orders, stock, purchasing, production or service delivery to how the client works, and connects the accounting package and other tools the client keeps.
 
-The scope and price are fixed before the work starts, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The client owns the code. The terms are on the [pricing](/pricing) page and the method is in [how we work](/method).
+The scope and price are fixed before the work starts, from $15,000, and delivery takes up to two months in the client's environment. The client owns the code. The terms are on the [pricing](/pricing) page and the method is in [how we work](/method).
 
 If you are weighing whether an ERP would solve the problems you see today, [book a 30-minute call](/contact). We will look at where information is being retyped or lost, and say whether a packaged product, a built system or no change is the sensible answer.

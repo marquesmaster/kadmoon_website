@@ -84,7 +84,7 @@ Many business applications need none of it. An approval workflow, an inventory s
 
 ## How Kadmoon applies both meanings
 
-Kadmoon builds [websites and web apps](/services/web-apps) using AI in the first sense on every project. Each build starts from a proven base, roughly half already built. Advanced AI does the heavy lifting on the tailored part, and senior engineers review every step. That combination is how a complete application is delivered in up to two months at a fixed scope and fixed price, from $15,000 to $100,000, in the client's environment, with the client owning the code.
+Kadmoon builds [websites and web apps](/services/web-apps) using AI in the first sense on every project. Each build starts from a proven base, roughly half already built. Advanced AI does the heavy lifting on the tailored part, and senior engineers review every step. That combination is how a complete application is delivered in up to two months at a fixed scope and fixed price, from $15,000, in the client's environment, with the client owning the code.
 
 AI features in the second sense are included when the scope calls for them and they pass the three-part test above. They are specified like any other requirement, with expected behavior, a fallback and a cost estimate. The method is on the [process](/method) page and price bands are on [pricing](/pricing). For the delivery side of the topic, see [AI assisted software development](/blog/ai-assisted-software-development).
 

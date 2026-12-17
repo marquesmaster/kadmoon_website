@@ -83,6 +83,6 @@ Most pipeline sales software can enforce these rules through configuration: requ
 
 A packaged product becomes a constraint in narrower cases. The qualification or approval logic depends on data in other systems, such as credit status or inventory. The company sells through several different processes that do not fit one deal object. Many people outside sales need to see or update deals and per-user licensing makes that expensive. In those cases a [custom CRM](/services/crm) can carry the company's exact rules and integrations.
 
-Kadmoon builds from a proven base, roughly half already built, with advanced AI doing the heavy lifting and senior engineers reviewing every step. The scope and [price](/pricing) are fixed, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The client owns the code and pays no per-seat license. How the work is structured is on the [process](/method) page.
+Kadmoon builds from a proven base, roughly half already built, with advanced AI doing the heavy lifting and senior engineers reviewing every step. The scope and [price](/pricing) are fixed, from $15,000, and delivery takes up to two months in the client's environment. The client owns the code and pays no per-seat license. How the work is structured is on the [process](/method) page.
 
 If the self-audit above shows a pipeline your team does not trust, [book a 30-minute call](/contact). We will review the rules and the system with you and say whether configuration or a build is the appropriate fix.

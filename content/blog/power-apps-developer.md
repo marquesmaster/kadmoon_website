@@ -91,7 +91,7 @@ For a provider, add the questions about ownership: the app must be built in your
 
 **A firm** suits a complete system with a deadline, or a project that needs more than one skill. A related comparison across the whole platform is in [Power Platform developer](/blog/power-platform-developer).
 
-Kadmoon works in the third way. We build business software on [Microsoft 365](/services/microsoft-solutions) in the client's own tenant, with a fixed scope and a [fixed price](/pricing) from $15,000 to $100,000, delivered in up to two months. The client owns what is delivered, and Kadmoon charges no per-seat license of its own. Microsoft licensing is separate and depends on the client's plan.
+Kadmoon works in the third way. We build business software on [Microsoft 365](/services/microsoft-solutions) in the client's own tenant, with a fixed scope and a [fixed price](/pricing) from $15,000, delivered in up to two months. The client owns what is delivered, and Kadmoon charges no per-seat license of its own. Microsoft licensing is separate and depends on the client's plan.
 
 ## When the platform is enough and when custom code is the better choice
 

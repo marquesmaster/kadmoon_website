@@ -89,6 +89,6 @@ A supplier that cannot answer these is using AI to produce volume, which is a di
 
 Kadmoon builds custom CRM, ERP, [management and internal tools](/services/internal-tools), project platforms and web apps. Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting in the writing, and senior engineers review every step. The method is described in [AI in custom software delivery](/blog/ai-in-custom-software-delivery) and on the [process](/method) page.
 
-The commercial terms follow from that method: fixed scope and fixed [price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment, with the client owning the code.
+The commercial terms follow from that method: fixed scope and fixed [price](/pricing), from $15,000, delivered in up to two months in the client's environment, with the client owning the code.
 
 For a company the useful form of "will coding be replaced by AI" is a narrower question: how much faster and more predictable a build becomes when the team uses AI with discipline. If you are deciding whether to build a system and want to understand what AI changes about the timeline, [book a 30-minute call](/contact). We will look at the scope and tell you what is realistic.
