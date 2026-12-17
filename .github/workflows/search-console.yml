@@ -1,0 +1,32 @@
+name: Search Console
+
+# Daily: submits the sitemaps, inspects every URL of the sitemap and lists the
+# pages that are not indexed yet (job summary and the "search-console-report"
+# artifact), and sends recently changed URLs to IndexNow.
+# Needs the repository secret GSC_SERVICE_ACCOUNT_JSON (see CLAUDE.md).
+
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+
+jobs:
+  search-console:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Submit sitemaps, inspect URLs, notify IndexNow
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE: ${{ vars.GSC_SITE || 'sc-domain:kadmoon.com' }}
+        run: node scripts/search-console.mjs
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: search-console-report
+          path: search-console-report/
+          if-no-files-found: ignore

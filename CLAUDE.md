@@ -242,6 +242,18 @@ PW_CHROME=/opt/pw-browsers/chromium npm run test:e2e   # stable symlink; the ver
   had indexed in December 2026, so it recrawls them and sees the redirects.
   Remove it once Search Console no longer shows them as indexed.
 - `www.kadmoon.com` redirects to `kadmoon.com` (`next.config.js`).
+- `.github/workflows/search-console.yml` runs `scripts/search-console.mjs`
+  every day: it submits both sitemaps to Search Console, inspects every URL of
+  the sitemap with the URL Inspection API (read only, 2,000 a day) and writes
+  the pages not indexed yet, in priority order, to the job summary and the
+  `search-console-report` artifact. That list is the queue for "Request
+  indexing", which has no API. Do not use the Google Indexing API: it is only
+  for job postings and livestreams. It needs the repository secret
+  `GSC_SERVICE_ACCOUNT_JSON` (a Google Cloud service account added as a user of
+  the Search Console property; property `sc-domain:kadmoon.com` unless the
+  repository variable `GSC_SITE` says otherwise). The same script sends URLs
+  changed in the last two days to IndexNow (Bing and others); its key file is
+  `public/f9c2d0442dbe04da49b4579e5d87d2f0.txt` and must keep the same name.
 - The build uses a dummy `DATABASE_URL`; the contact route never needs a live DB
   for the smoke tests.
 

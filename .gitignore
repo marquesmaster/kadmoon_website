@@ -36,3 +36,4 @@ lib/blog-topics.json
 /playwright-report
 /blob-report
 /.cache
+search-console-report/
