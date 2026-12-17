@@ -547,10 +547,10 @@ export const teamPricing: {
   {
     line: 'talent',
     items: [
-      { name: 'Senior software engineer', price: '$6,900', unit: 'per month', body: 'Full time, 160 hours a month, in your stack and hours.' },
-      { name: 'Senior AI engineer', price: '$7,900', unit: 'per month', body: 'LLM integration, RAG, agents and evaluation.' },
-      { name: 'Tech lead', price: '$8,900', unit: 'per month', body: 'Architecture, code review and team leadership.' },
-      { name: 'Squad', price: '$18,000', unit: 'per month', body: 'Two engineers with a part-time tech lead and QA.' },
+      { name: 'Senior software engineer', price: '$7,900', unit: 'per month', body: 'Full time, 160 hours a month, in your stack and hours.' },
+      { name: 'Senior AI engineer', price: '$8,900', unit: 'per month', body: 'LLM integration, RAG, agents and evaluation.' },
+      { name: 'Tech lead', price: '$9,900', unit: 'per month', body: 'Architecture, code review and team leadership.' },
+      { name: 'Squad', price: '$21,000', unit: 'per month', body: 'Two engineers with a part-time tech lead and QA.' },
     ],
   },
   {

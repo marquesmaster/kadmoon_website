@@ -10,7 +10,7 @@ import { Breadcrumbs, FaqSection } from '@/components/productParts';
 export const metadata: Metadata = {
   title: 'Kadmoon Teams Pricing: Developers, vCISO and AI Agents',
   description:
-    'Starting prices for Kadmoon Teams: dedicated developers from $6,900 a month, vCISO from $3,500 a month, SOC 2 readiness from $12,000 and AI agent pilots.',
+    'Starting prices for Kadmoon Teams: dedicated developers from $7,900 a month, vCISO from $3,500 a month, SOC 2 readiness from $12,000 and AI agent pilots.',
   alternates: { canonical: `${siteConfig.url}/teams/pricing` },
 };
 

@@ -47,7 +47,7 @@ test.describe('pages load', () => {
     ['/teams/penetration-testing', 'What it includes'],
     ['/teams/ai-agents', 'What it includes'],
     ['/teams/ai-for-law-firms', 'What it includes'],
-    ['/teams/pricing', '$6,900'],
+    ['/teams/pricing', '$7,900'],
     ['/privacy', 'Privacy'],
     ['/terms', 'Terms'],
   ] as const;
@@ -284,7 +284,7 @@ test('Teams hub lists every Teams page and the placements', async ({ page }) => 
 test('Teams prices appear only on the Teams pricing page', async ({ page }) => {
   for (const path of ['/teams', '/teams/dedicated-developers', '/teams/vciso', '/teams/ai-for-law-firms']) {
     await page.goto(path);
-    await expect(page.locator('main')).not.toContainText('$6,900');
+    await expect(page.locator('main')).not.toContainText('$7,900');
     await expect(page.locator('main')).not.toContainText('$3,500');
   }
 });
