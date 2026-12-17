@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Preventive maintenance checklist: how to build one, with examples"
 description: "How to build a preventive maintenance checklist: step types, pass or fail and reading steps, and example checklists for an HVAC unit, a forklift and an air compressor."
 category: "Internal Tools"

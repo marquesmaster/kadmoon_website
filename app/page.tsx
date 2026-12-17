@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { cta, faqs, nav, since } from '@/lib/content';
 import { featuredSlugs } from '@/lib/hubs';
+import { products } from '@/lib/products';
 import { getAllPostMeta } from '@/lib/blog';
 import { PostCard } from '@/components/BlogExplorer';
 import { Ld } from '@/components/JsonLd';
@@ -247,6 +248,7 @@ export default function HomePage() {
           {[
             { title: 'Solutions', links: nav.solutions },
             { title: 'Systems', links: nav.systems },
+            { title: 'Industries', links: nav.industries },
           ].map((g) => (
             <div key={g.title}>
               <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-dim">{g.title}</p>
@@ -269,8 +271,48 @@ export default function HomePage() {
         </Link>
       </Section>
 
-      {/* Microsoft */}
+      {/* Products */}
       <Section>
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <Eyebrow>Products</Eyebrow>
+            <Heading size="lg" emphasis="ready to use, in early access." className="mt-5 max-w-3xl">
+              Kadmoon software
+            </Heading>
+          </div>
+          <Link href="/products" className="text-[17px] text-accent-soft underline underline-offset-4">
+            All products →
+          </Link>
+        </div>
+        <div className="mt-12 grid gap-4 lg:grid-cols-2" data-testid="home-products">
+          {products.map((p) => (
+            <Card key={p.slug}>
+              <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">{p.category}</p>
+              <h3 className="mt-4 text-3xl font-light tracking-tight text-white">
+                <Link href={`/products/${p.slug}`} className="hover:text-accent-soft">
+                  {p.name}
+                </Link>
+              </h3>
+              <p className="mt-4 text-[17px] font-light leading-relaxed text-muted">{p.short}</p>
+              <ul className="mt-6 flex flex-wrap gap-2.5">
+                {p.pages.map((pg) => (
+                  <li key={pg.slug}>
+                    <Link
+                      href={`/products/${p.slug}/${pg.slug}`}
+                      className="inline-block rounded-full border border-white/20 px-4 py-2 text-[15px] text-white transition-colors hover:border-accent-soft hover:text-accent-soft"
+                    >
+                      {pg.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </Card>
+          ))}
+        </div>
+      </Section>
+
+      {/* Microsoft */}
+      <Section tone="surface">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           <div>
             <Eyebrow>Microsoft solutions</Eyebrow>
@@ -304,7 +346,7 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <Section tone="surface">
+      <Section>
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <Eyebrow>From the blog</Eyebrow>
@@ -324,7 +366,7 @@ export default function HomePage() {
       </Section>
 
       {/* FAQ */}
-      <Section>
+      <Section tone="surface">
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <Eyebrow>Questions</Eyebrow>

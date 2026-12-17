@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Lockout tagout (LOTO): what it is and how the procedure works"
 description: "Lockout tagout explained for maintenance teams: what OSHA 29 CFR 1910.147 covers, the energy control program, the usual steps, devices, roles and common gaps."
 category: "Internal Tools"

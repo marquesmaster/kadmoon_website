@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Construction estimate template: what it must contain"
 description: "What a construction estimate template needs: sections, line columns, markup, overhead, profit, contingency, tax, inclusions and exclusions, with a sample layout."
 category: "Project Platforms"

@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "FMEA: failure mode and effects analysis for maintenance teams"
 description: "FMEA explained for maintenance: failure modes, effects and causes, the severity, occurrence and detection ratings, the RPN formula and a worked pump example."
 category: "Internal Tools"

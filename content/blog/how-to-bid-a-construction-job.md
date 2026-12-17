@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "How to bid a construction job: a step-by-step method"
 description: "How to bid a construction job step by step: reviewing documents, the site visit, takeoff, pricing labor, material, equipment and subs, overhead, profit and follow-up."
 category: "Project Platforms"

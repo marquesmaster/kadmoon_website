@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Painting estimating software: takeoff, production rates and bids"
 description: "What painting estimating software has to do: surface takeoff, production rates, coverage and coats, prep work, proposals, and how to compare the types available."
 category: "Project Platforms"

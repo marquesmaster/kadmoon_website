@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Preventive maintenance: definition, types, examples and how to start"
 description: "Preventive maintenance explained: what it is, time-based and usage-based types, examples by equipment, a cost example, its limits and how to start a program."
 category: "Internal Tools"

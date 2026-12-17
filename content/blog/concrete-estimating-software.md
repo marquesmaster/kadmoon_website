@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Concrete estimating software: volume, rebar, formwork and labor"
 description: "What concrete estimating software has to do: volume takeoff, rebar, formwork, waste, pumping and labor, with a worked volume example and how to compare options."
 category: "Project Platforms"

@@ -1,4 +1,5 @@
 ---
+date: "2026-12-17"
 title: "Lease management software: critical dates, rent and records"
 description: "What lease management software does for companies that rent many locations: the lease register, critical dates, rent schedules, clauses and documents."
 category: "Project Platforms"

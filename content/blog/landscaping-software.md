@@ -1,4 +1,5 @@
 ---
+date: "2026-12-17"
 title: "Landscaping software: routes, crews, contracts and the season plan"
 description: "What landscaping software does for a landscaping company: routes and crews, recurring maintenance, jobs and estimates, the season plan, weather and invoicing."
 category: "Internal Tools"

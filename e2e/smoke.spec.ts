@@ -167,7 +167,8 @@ test('footer links to the solution, system and industry pages', async ({ page })
 
 test('home links to solutions, systems and articles', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByTestId('home-solutions').locator('a')).toHaveCount(19);
+  await expect(page.getByTestId('home-solutions').locator('a')).toHaveCount(31);
+  await expect(page.getByTestId('home-products').locator('a[href^="/products/"]')).toHaveCount(19);
   await expect(page.getByTestId('home-articles').locator('a')).toHaveCount(3);
 });
 
@@ -237,4 +238,16 @@ test('article shows example system screens', async ({ page }) => {
 test('services page lists the industry systems', async ({ page }) => {
   await page.goto('/services');
   await expect(page.locator('main a[href="/services/manufacturing-erp"]').first()).toBeVisible();
+});
+
+test('legacy sitemap lists the old URLs', async ({ request }) => {
+  const res = await request.get('/sitemap-legacy.xml');
+  expect(res.status()).toBe(200);
+  expect(await res.text()).toContain('/power-bi/');
+});
+
+test('sitemap uses change dates, not the build time', async ({ request }) => {
+  const xml = await (await request.get('/sitemap.xml')).text();
+  const dates = new Set([...xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1]));
+  expect(dates.size).toBeGreaterThan(1);
 });

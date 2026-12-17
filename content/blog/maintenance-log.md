@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Maintenance log: what to record, with a sample equipment log"
 description: "A maintenance log explained: what to record, a sample equipment maintenance log you can copy, how to keep entries consistent and when a log stops being enough."
 category: "Internal Tools"

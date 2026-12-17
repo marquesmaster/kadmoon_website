@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Root cause analysis in maintenance: methods, steps and an example"
 description: "Root cause analysis for maintenance teams: when to run one, the 5 whys, fishbone diagram, fault tree and Pareto chart, a worked example and the usual mistakes."
 category: "Internal Tools"

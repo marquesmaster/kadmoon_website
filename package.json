@@ -5,6 +5,7 @@
   "description": "Kadmoon, Inc. — Custom software engineering firm | Austin, TX",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/lastmod.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",

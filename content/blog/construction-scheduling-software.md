@@ -1,4 +1,5 @@
 ---
+date: "2026-12-17"
 title: "Construction scheduling software: critical path to daily log"
 description: "How construction scheduling software links the master schedule, the look-ahead and the daily log, with a critical path example and when to build your own."
 category: "Project Platforms"

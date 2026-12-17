@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "MTTF: what mean time to failure is and how to calculate it"
 description: "MTTF explained: the mean time to failure formula, two worked examples, how it differs from MTBF and MTTR, and how to use it for spare parts and replacement plans."
 category: "Internal Tools"

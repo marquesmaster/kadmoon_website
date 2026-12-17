@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Condition based maintenance (CBM): how it works and when to use it"
 description: "Condition based maintenance explained: how CBM works, the P-F interval, monitoring techniques, setting limits and inspection frequency, and steps to start."
 category: "Internal Tools"

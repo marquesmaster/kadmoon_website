@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Corrective maintenance: definition, types, process and examples"
 description: "Corrective maintenance explained: what it is, immediate and deferred types, how it differs from reactive work, the repair process, failure codes and backlog."
 category: "Internal Tools"

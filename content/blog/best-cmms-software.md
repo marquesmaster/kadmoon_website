@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Best CMMS software: how to choose, and a list of products to review"
 description: "A buyer's guide to the best CMMS software for your team: nine selection criteria, an unranked list of well-known CMMS products and how to run a short evaluation."
 category: "Internal Tools"

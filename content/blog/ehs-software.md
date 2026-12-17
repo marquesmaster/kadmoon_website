@@ -1,4 +1,5 @@
 ---
+date: "2026-12-17"
 title: "EHS software: incidents, investigations, training and a custom build"
 description: "What EHS software does: incident and near-miss reporting, investigations, corrective actions, inspections, training and safety data sheets, and how to scope it."
 category: "Internal Tools"

@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "MTTR: what mean time to repair is and how to calculate it"
 description: "MTTR explained: the mean time to repair formula, a worked example, the four meanings of the acronym, how to collect the data from work orders and how to reduce it."
 category: "Internal Tools"

@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "MTBF: mean time between failures, formula and example"
 description: "MTBF explained: the mean time between failures formula, a worked example, MTBF vs MTTF vs MTTR, the availability formula and the limits of the metric."
 category: "Internal Tools"

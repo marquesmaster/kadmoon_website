@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Maintenance planner: what the role does, skills and planning vs scheduling"
 description: "What a maintenance planner does: job plans, parts, estimates and backlog, the difference between planning and scheduling, the skills needed and how to measure it."
 category: "Internal Tools"

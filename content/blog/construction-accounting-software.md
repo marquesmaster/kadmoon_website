@@ -1,4 +1,5 @@
 ---
+date: "2026-12-17"
 title: "Construction accounting software: job cost, billing and WIP"
 description: "How construction accounting software works: job cost by cost code, change orders, progress billing with retainage, the WIP report and when to build your own."
 category: "ERP"

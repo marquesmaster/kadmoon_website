@@ -233,6 +233,27 @@ PW_CHROME=/opt/pw-browsers/chromium npm run test:e2e   # stable symlink; the ver
 - The e2e smoke suite (`e2e/smoke.spec.ts`) asserts specific copy and routes.
   **Update those assertions when you change page copy or add/remove routes**,
   or CI goes red.
+- `npm run build` first runs `scripts/lastmod.mjs` (npm `prebuild`), which
+  writes `lib/lastmod.json`: the last commit date of each content and page
+  file. `app/sitemap.ts` uses it for `<lastmod>`. Commit the updated file with
+  each change; the Docker build has no git history and uses the committed one.
+- New articles carry a real `date` in the frontmatter (the day they ship).
+- `/sitemap-legacy.xml` (`lib/legacyUrls.ts`) lists the old URLs Google still
+  had indexed in December 2026, so it recrawls them and sees the redirects.
+  Remove it once Search Console no longer shows them as indexed.
+- `www.kadmoon.com` redirects to `kadmoon.com` (`next.config.js`).
+- `.github/workflows/search-console.yml` runs `scripts/search-console.mjs`
+  every day: it submits both sitemaps to Search Console, inspects every URL of
+  the sitemap with the URL Inspection API (read only, 2,000 a day) and writes
+  the pages not indexed yet, in priority order, to the job summary and the
+  `search-console-report` artifact. That list is the queue for "Request
+  indexing", which has no API. Do not use the Google Indexing API: it is only
+  for job postings and livestreams. It needs the repository secret
+  `GSC_SERVICE_ACCOUNT_JSON` (a Google Cloud service account added as a user of
+  the Search Console property; property `sc-domain:kadmoon.com` unless the
+  repository variable `GSC_SITE` says otherwise). The same script sends URLs
+  changed in the last two days to IndexNow (Bing and others); its key file is
+  `public/f9c2d0442dbe04da49b4579e5d87d2f0.txt` and must keep the same name.
 - The build uses a dummy `DATABASE_URL`; the contact route never needs a live DB
   for the smoke tests.
 
