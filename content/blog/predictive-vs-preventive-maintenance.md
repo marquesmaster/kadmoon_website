@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Predictive vs preventive maintenance: differences and where each fits"
 description: "Predictive vs preventive maintenance compared: how each works, a side-by-side table, the data each requires, where each fits and how to combine both in one program."
 category: "Internal Tools"

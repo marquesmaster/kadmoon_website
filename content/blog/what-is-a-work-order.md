@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "What is a work order? Definition, types and life cycle"
 description: "What is a work order? A plain definition, how it differs from a work request, the main types, the stages it passes through and what the record is used for."
 category: "Internal Tools"

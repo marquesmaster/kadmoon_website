@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Total productive maintenance (TPM): pillars, losses and how to begin"
 description: "Total productive maintenance explained: what TPM is, where it came from, the eight pillars, the six big losses, autonomous maintenance steps and how to begin."
 category: "Internal Tools"

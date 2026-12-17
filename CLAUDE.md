@@ -233,6 +233,15 @@ PW_CHROME=/opt/pw-browsers/chromium npm run test:e2e   # stable symlink; the ver
 - The e2e smoke suite (`e2e/smoke.spec.ts`) asserts specific copy and routes.
   **Update those assertions when you change page copy or add/remove routes**,
   or CI goes red.
+- `npm run build` first runs `scripts/lastmod.mjs` (npm `prebuild`), which
+  writes `lib/lastmod.json`: the last commit date of each content and page
+  file. `app/sitemap.ts` uses it for `<lastmod>`. Commit the updated file with
+  each change; the Docker build has no git history and uses the committed one.
+- New articles carry a real `date` in the frontmatter (the day they ship).
+- `/sitemap-legacy.xml` (`lib/legacyUrls.ts`) lists the old URLs Google still
+  had indexed in December 2026, so it recrawls them and sees the redirects.
+  Remove it once Search Console no longer shows them as indexed.
+- `www.kadmoon.com` redirects to `kadmoon.com` (`next.config.js`).
 - The build uses a dummy `DATABASE_URL`; the contact route never needs a live DB
   for the smoke tests.
 

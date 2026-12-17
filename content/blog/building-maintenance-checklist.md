@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Building maintenance checklist: by frequency and by system"
 description: "A building maintenance checklist for commercial properties, organized by frequency: daily rounds, weekly, monthly, quarterly, annual and seasonal tasks."
 category: "Internal Tools"

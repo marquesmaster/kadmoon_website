@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "What is a change order in construction? Definition and process"
 description: "What is a change order in construction: the definition, common causes, what the document contains, how it is priced and approved, and its effect on the contract."
 category: "Project Platforms"

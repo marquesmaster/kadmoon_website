@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Reactive maintenance: what it is, what it costs and when it makes sense"
 description: "Reactive maintenance explained: definition, how it differs from run to failure, the real cost of a breakdown, how to measure reactive work and how to reduce it."
 category: "Internal Tools"

@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "How to estimate construction costs: direct costs, markup and margin"
 description: "How to estimate construction costs: direct costs by type, unit costs, assemblies, markup versus margin with a worked example, contingency and sales tax."
 category: "Project Platforms"

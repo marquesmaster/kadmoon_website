@@ -44,6 +44,13 @@ const nextConfig = {
   async redirects() {
     const to = (source, destination) => ({ source, destination, permanent: true });
     return [
+      // One host: www serves the same site, so send it to the canonical domain.
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.kadmoon.com' }],
+        destination: 'https://kadmoon.com/:path*',
+        permanent: true,
+      },
       to('/process', '/method'),
       to('/blog/low-code-workflow-automation-tool', '/blog/low-code-workflow-automation-tools'),
       to('/services/management-tools', '/services/internal-tools'),

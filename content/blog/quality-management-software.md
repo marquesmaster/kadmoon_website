@@ -1,4 +1,5 @@
 ---
+date: "2026-12-17"
 title: "Quality management software: modules, records and a custom build"
 description: "What quality management software does: nonconformances, CAPA, inspections, document control, audits and supplier quality, and how to scope a first version."
 category: "Internal Tools"

@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Wrench time: what it is, how to measure it and how to improve it"
 description: "Wrench time explained: the definition, the formula, a worked work sampling example, the commonly quoted ranges, where the rest of the day goes and how to raise it."
 category: "Internal Tools"

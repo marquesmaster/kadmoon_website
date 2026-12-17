@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "OEE: what it is and how to do the OEE calculation step by step"
 description: "OEE explained: the formula, a full OEE calculation from shift data, availability, performance and quality, the six big losses, benchmarks and common mistakes."
 category: "Internal Tools"

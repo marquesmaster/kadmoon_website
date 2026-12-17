@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "CMMS vs EAM: the difference in scope and when each fits"
 description: "CMMS vs EAM compared: what each system covers, a side-by-side table, where the two overlap, how they relate to ERP and how to decide which one fits your operation."
 category: "Internal Tools"

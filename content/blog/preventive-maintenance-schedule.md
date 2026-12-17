@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Preventive maintenance schedule: how to build one that holds"
 description: "How to build a preventive maintenance schedule: fixed vs floating intervals, calendar vs meter triggers, tolerance windows, workload leveling and PM compliance."
 category: "Internal Tools"

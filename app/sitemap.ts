@@ -1,11 +1,54 @@
 import type { MetadataRoute } from 'next';
 import { getAllPostMeta, getCategories } from '@/lib/blog';
+import { industriesA } from '@/lib/industries-A';
+import { industriesB } from '@/lib/industries-B';
+import { industriesC } from '@/lib/industries-C';
+import { industriesD } from '@/lib/industries-D';
 import { productPaths } from '@/lib/products';
-import { allServices } from '@/lib/services';
+import { allServices, services } from '@/lib/services';
 import { siteConfig } from '@/lib/site';
+import lastmod from '@/lib/lastmod.json';
+
+/** Last change of each source file, from git (scripts/lastmod.mjs). */
+const changed = lastmod as Record<string, string>;
+const newest = (files: string[]) =>
+  files.map((f) => changed[f]).filter(Boolean).sort().pop() ?? '2026-12-01';
+
+const PAGE_FILES = ['app/layout.tsx', 'components/sections.tsx', 'lib/content.ts'];
+const industryFile = (slug: string) => {
+  const groups: [string, { slug: string }[]][] = [
+    ['lib/industries-A.ts', industriesA],
+    ['lib/industries-B.ts', industriesB],
+    ['lib/industries-C.ts', industriesC],
+    ['lib/industries-D.ts', industriesD],
+  ];
+  return groups.find(([, list]) => list.some((s) => s.slug === slug))?.[0];
+};
+
+/** Source files that make up the page at a path. Its lastmod is the newest of them. */
+function sourcesFor(path: string, posts: { slug: string; category: string }[]): string[] {
+  if (path === '') return ['app/page.tsx', ...PAGE_FILES];
+  if (path.startsWith('/blog/category/')) {
+    const cat = path.split('/')[3];
+    return posts
+      .filter((p) => p.category.toLowerCase().replace(/[^a-z0-9]+/g, '-') === cat)
+      .map((p) => `content/blog/${p.slug}.md`);
+  }
+  if (path.startsWith('/blog/')) return [`content/blog/${path.slice(6)}.md`];
+  if (path === '/blog') return posts.map((p) => `content/blog/${p.slug}.md`);
+  if (path.startsWith('/products')) return ['lib/products.ts', 'app/products/[product]/page.tsx'];
+  if (path.startsWith('/services/')) {
+    const slug = path.slice(10);
+    const file = services.some((s) => s.slug === slug)
+      ? 'lib/services.ts'
+      : industryFile(slug) ?? 'lib/solutions.ts';
+    return [file, 'app/services/[slug]/page.tsx', 'components/serviceScreens.tsx'];
+  }
+  return [`app${path}/page.tsx`, ...PAGE_FILES];
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const posts = getAllPostMeta();
   const paths = [
     '',
     '/services',
@@ -15,7 +58,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/pricing',
     '/blog',
     ...getCategories().map((c) => `/blog/category/${c.slug}`),
-    ...getAllPostMeta().map((p) => `/blog/${p.slug}`),
+    ...posts.map((p) => `/blog/${p.slug}`),
     '/about',
     '/contact',
     '/privacy',
@@ -23,8 +66,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   return paths.map((p) => ({
     url: `${siteConfig.url}${p}`,
-    lastModified: now,
+    lastModified: newest(sourcesFor(p, posts)),
     changeFrequency: 'monthly',
-    priority: p === '' ? 1 : p.startsWith('/services') || p.startsWith('/products') ? 0.8 : p.startsWith('/blog/') ? 0.5 : 0.6,
+    priority:
+      p === '' ? 1 : p.startsWith('/services') || p.startsWith('/products') ? 0.8 : p.startsWith('/blog/') ? 0.5 : 0.6,
   }));
 }

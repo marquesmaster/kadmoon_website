@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Preventive maintenance program: how to set one up in ten steps"
 description: "How to set up a preventive maintenance program step by step: asset list, criticality, tasks, frequencies, a preventive maintenance plan, a pilot and measures."
 category: "Internal Tools"

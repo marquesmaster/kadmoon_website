@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Asset lifecycle management: stages, costs and the repair or replace decision"
 description: "Asset lifecycle management explained: the stages from planning to disposal, life cycle cost with a worked example, the repair or replace decision and the data needed."
 category: "Internal Tools"

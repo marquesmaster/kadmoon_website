@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Vehicle maintenance checklist: daily, monthly and by mileage"
 description: "A vehicle maintenance checklist for company cars, vans and light trucks: pre-trip checks, monthly inspection, service by mileage, seasonal items and records."
 category: "Internal Tools"

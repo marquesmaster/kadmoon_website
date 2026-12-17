@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Bid leveling: how to compare subcontractor bids on equal scope"
 description: "What bid leveling is and how to do it: the leveling sheet, inclusions and exclusions, adjustments for scope gaps, and how to award after the bids are comparable."
 category: "Project Platforms"

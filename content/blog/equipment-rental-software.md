@@ -1,4 +1,5 @@
 ---
+date: "2026-12-17"
 title: "Equipment rental software: availability, contracts and utilization"
 description: "How equipment rental software works: availability, reservations, contracts, check-out inspections, rate logic, utilization and when to build your own."
 category: "Internal Tools"

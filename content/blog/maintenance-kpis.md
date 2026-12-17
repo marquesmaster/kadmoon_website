@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Maintenance KPIs: seven measures and how to calculate them"
 description: "Seven maintenance KPIs with formulas and a worked example: MTTR, MTBF, PM compliance, planned vs unplanned work, backlog, downtime and maintenance cost per asset."
 category: "Internal Tools"

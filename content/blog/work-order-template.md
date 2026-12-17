@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Work order template: the fields a maintenance work order needs"
 description: "A maintenance work order template explained: the required fields, a sample layout, priority levels, statuses and where paper and spreadsheets break down."
 category: "Internal Tools"

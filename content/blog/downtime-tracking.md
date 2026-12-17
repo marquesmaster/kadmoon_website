@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Downtime tracking: what to record and how to calculate it"
 description: "Downtime tracking for maintenance teams: what to record for each stop, reason codes, the downtime and availability formulas, a worked example and the cost per hour."
 category: "Internal Tools"

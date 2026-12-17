@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Reliability centered maintenance (RCM): the seven questions and the process"
 description: "Reliability centered maintenance explained: origin, the seven questions of SAE JA1011, failure consequences, task selection, a worked example and when to use it."
 category: "Internal Tools"

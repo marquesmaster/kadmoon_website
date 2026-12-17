@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "What is a CMMS? Definition, modules and when you need one"
 description: "What is a CMMS: what the acronym stands for, the core modules, who uses it, how it compares with a spreadsheet and the signs that a company needs one."
 category: "Internal Tools"

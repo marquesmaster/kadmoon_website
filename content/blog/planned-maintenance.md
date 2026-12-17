@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Planned maintenance: what it includes and how to plan and schedule work"
 description: "Planned maintenance explained: what counts as planned work, planning vs scheduling, what a job plan contains, the weekly cycle and the measures that track it."
 category: "Internal Tools"

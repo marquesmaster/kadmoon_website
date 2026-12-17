@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "Quantity takeoff: how to measure a job from the plans"
 description: "What a quantity takeoff is, the four measurement types, scale and calibration on PDF plans, waste factors, turning quantities into estimate lines and common errors."
 category: "Project Platforms"

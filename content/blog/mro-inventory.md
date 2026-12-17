@@ -1,4 +1,5 @@
 ---
+date: "2026-12-16"
 title: "MRO inventory: what it is and how to control it"
 description: "MRO inventory explained: what it covers, why it behaves differently from production stock, how to set minimums by criticality and which storeroom rules work."
 category: "Internal Tools"
