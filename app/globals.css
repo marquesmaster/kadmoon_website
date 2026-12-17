@@ -78,7 +78,7 @@ body {
 
 @layer components {
   .prose-article h2 {
-    @apply mt-12 scroll-mt-24 text-3xl font-light tracking-tight text-white;
+    @apply mt-12 scroll-mt-32 text-3xl font-light tracking-tight text-white;
   }
   .prose-article h3 {
     @apply mt-8 text-xl font-normal text-white;

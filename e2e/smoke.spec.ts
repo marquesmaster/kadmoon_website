@@ -36,6 +36,18 @@ test.describe('pages load', () => {
     ['/blog/netsuite-alternatives', 'Key takeaways'],
     ['/blog/what-is-sharepoint', 'SharePoint'],
     ['/blog/category/microsoft', 'Microsoft'],
+    ['/teams', 'by the month'],
+    ['/teams/dedicated-developers', 'What it includes'],
+    ['/teams/staff-augmentation', 'What it includes'],
+    ['/teams/ai-engineers', 'What it includes'],
+    ['/teams/vciso', 'What it includes'],
+    ['/teams/soc-2-readiness', 'What it includes'],
+    ['/teams/hipaa-compliance', 'What it includes'],
+    ['/teams/iso-27001', 'What it includes'],
+    ['/teams/penetration-testing', 'What it includes'],
+    ['/teams/ai-agents', 'What it includes'],
+    ['/teams/ai-for-law-firms', 'What it includes'],
+    ['/teams/pricing', '$7,900'],
     ['/privacy', 'Privacy'],
     ['/terms', 'Terms'],
   ] as const;
@@ -250,4 +262,34 @@ test('sitemap uses change dates, not the build time', async ({ request }) => {
   const xml = await (await request.get('/sitemap.xml')).text();
   const dates = new Set([...xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1]));
   expect(dates.size).toBeGreaterThan(1);
+});
+
+test('site switch moves between Software and Teams', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/');
+  const sw = page.getByTestId('site-switch');
+  await expect(sw.getByRole('link', { name: 'Software' })).toHaveAttribute('aria-current', 'page');
+  await sw.getByRole('link', { name: 'Teams' }).click();
+  await expect(page).toHaveURL(/\/teams$/);
+  await expect(page.getByTestId('site-switch').getByRole('link', { name: 'Teams' })).toHaveAttribute('aria-current', 'page');
+  await expect(page.locator('header nav[aria-label="Main"]')).toContainText('vCISO');
+});
+
+test('Teams hub lists every Teams page and the placements', async ({ page }) => {
+  await page.goto('/teams');
+  await expect(page.getByTestId('team-lines').locator('a[href^="/teams/"]')).toHaveCount(10);
+  await expect(page.getByTestId('placements')).toContainText('LHH');
+});
+
+test('Teams prices appear only on the Teams pricing page', async ({ page }) => {
+  for (const path of ['/teams', '/teams/dedicated-developers', '/teams/vciso', '/teams/ai-for-law-firms']) {
+    await page.goto(path);
+    await expect(page.locator('main')).not.toContainText('$7,900');
+    await expect(page.locator('main')).not.toContainText('$3,500');
+  }
+});
+
+test('contact form preselects a Teams service from the URL', async ({ page }) => {
+  await page.goto('/contact?service=vciso');
+  await expect(page.locator('#f-need')).toHaveValue('vCISO');
 });

@@ -6,6 +6,7 @@ import { siteConfig } from './site';
 import { services } from './services';
 import { solutions } from './solutions';
 import { industries } from './industries';
+import { teamPages } from './teams';
 
 /** Owner-provided line. Keep the wording. */
 export const since = 'Since 2018, delivering the best professional IT consulting and services.';
@@ -311,6 +312,7 @@ export const contactOptions = {
     'Website or web app',
     'Microsoft 365, SharePoint or Power Platform',
     ...solutions.map((s) => s.name),
+    ...teamPages.map((p) => p.name),
     'Not sure yet',
   ],
 };
@@ -324,4 +326,5 @@ export const needBySlug: Record<string, string> = {
   'web-apps': 'Website or web app',
   'microsoft-solutions': 'Microsoft 365, SharePoint or Power Platform',
   ...Object.fromEntries(solutions.map((s) => [s.slug, s.name])),
+  ...Object.fromEntries(teamPages.map((p) => [p.slug, p.name])),
 };

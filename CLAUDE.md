@@ -96,6 +96,33 @@ deployed via Docker on a Hostinger VPS.
   the owner. The site presents this as the reason for the short schedule
   only: never as a lower cost, and never as a smaller or reduced scope.
 
+## Kadmoon Teams (second half of the site)
+
+**Owner's decision (Dec 2026):** the site has two halves, switched by the
+"Software | Teams" bar at the top of the header (`components/SiteSwitch.tsx`).
+Software is everything above. **Kadmoon Teams** lives under `/teams` and sells,
+by the month: dedicated developers and IT staff augmentation, AI engineers,
+security and compliance (vCISO, SOC 2 readiness, HIPAA, ISO 27001,
+penetration testing) and managed AI agents (customer service, intake for law
+firms). The header shows the nav of the half the visitor is on (`NavSwitch`).
+
+- Content lives in `lib/teams.ts`; routes are `/teams`, `/teams/<slug>` and
+  `/teams/pricing`. Each page targets one DataForSEO keyword (`keyword` field)
+  and its FAQs come from that keyword's People Also Ask results.
+- The premium American rule applies to Teams too: never mention Brazil,
+  nearshore, offshore, the specialists' location or a cost comparison.
+  "Your business hours, in your time zone" is fine.
+- **Prices of Teams appear only on `/teams/pricing`** (and its metadata), as
+  "Starting at" amounts from `teamPricing`. Other Teams pages, FAQs included,
+  point cost questions to that page. Do not change the amounts without the owner.
+- Owner-attested Teams proof: **100+ senior specialists and experts** available
+  for allocation, and specialists placed at **Xertica, RHC Solutions, Fivedev,
+  Brasoftware and LHH** (`placements`). Names only, no logos or case details
+  without the client's permission.
+- Do not claim partner status with Vanta, Drata, Secureframe, Clio, MyCase or
+  Lawmatics, or security certifications of the team. Kadmoon does not perform
+  SOC 2 audits (CPA firms do) or issue ISO 27001 certificates.
+
 ## Hard content rules
 
 - **Group links (owner's decision, overrides "no affiliate or group" below for
