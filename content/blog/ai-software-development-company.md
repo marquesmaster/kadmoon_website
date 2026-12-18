@@ -7,14 +7,14 @@ tags: ["ai software development company", "development software company", "ai so
 takeaways:
   - "The term covers two different businesses: firms that build software containing AI features, and firms that use AI to build ordinary business software faster."
   - "A supplier's real practice shows in who reviews AI-generated code, how requirements are written and what tests exist, more than in the tools it names."
-  - "Faster delivery through AI should appear in the contract as a shorter timeline and a fixed price, with code ownership assigned to the client."
+  - "Faster delivery through AI should appear in the contract as a shorter timeline and a fixed price, with code and data ownership stated in writing."
 faqs:
   - q: "What does an AI software development company do?"
     a: "Either it builds products that include AI features, such as document reading, assistants or agents, or it uses AI tools in its own engineering work to deliver conventional software faster. Many firms do both, and a buyer should ask which is meant."
   - q: "Is software built with AI lower quality?"
     a: "Quality depends on the process around the tools. AI-generated code reviewed by senior engineers and covered by tests can be as sound as hand-written code. Generated code that is merged without review accumulates defects and is hard to maintain."
   - q: "Who owns code that was written with AI tools?"
-    a: "Ownership between you and your supplier is set by the contract, which should assign the delivered code to you. Questions about the legal status of AI-generated material are still developing, so have your attorney review the intellectual property clauses."
+    a: "Ownership between you and your supplier is set by the contract, which should state who owns the delivered code and who owns the data. Questions about the legal status of AI-generated material are still developing, so have your attorney review the intellectual property clauses."
   - q: "How should a company that uses AI charge for its work?"
     a: "A fixed price for a fixed scope lets the buyer benefit from the supplier's efficiency directly. Under hourly billing, the benefit depends on the supplier reducing its hours, which the buyer cannot easily verify."
 ---
@@ -72,11 +72,11 @@ A supplier with a real practice answers these specifically and without hesitatio
 
 **Scope and price.** If AI makes the supplier faster, a fixed price for a written scope is the form in which the buyer receives the benefit. The reasoning is set out in [fixed scope, fixed price software](/blog/fixed-scope-fixed-price-software).
 
-**Code ownership.** The contract should assign the delivered source code to you, including the base it was built from or a perpetual right to use and modify that base. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+**Code and data ownership.** The contract should state who owns the source code and who owns the data, where the system runs and who operates it, and how you can export your data. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 **Confidentiality and AI tools.** The supplier will send parts of your code and possibly your data to model providers during development. The contract should say which providers are used and under what data terms.
 
-**Running costs.** If the product includes AI features, model usage is a recurring cost billed by the provider. Ask for an estimate method based on your volumes, and for the account to be in your name.
+**Running costs.** If the product includes AI features, model usage is a recurring cost billed by the provider. Ask for an estimate method based on your volumes, and ask who holds the provider account and what the recurring fees cover.
 
 **Acceptance.** A definition of how each part of the scope is checked and accepted.
 
@@ -87,7 +87,7 @@ Have your attorney review intellectual property and data clauses. This article i
 - A demonstration built in days, presented as evidence the full system will take days.
 - No mention of review or testing when describing the method.
 - Hourly billing combined with claims of very large speed gains.
-- Reluctance to hand over the repository or to deploy in your environment.
+- No written statement of who owns the code and the data, or of where the system runs.
 - AI features proposed before the underlying process and data have been examined.
 - Guaranteed business results.
 

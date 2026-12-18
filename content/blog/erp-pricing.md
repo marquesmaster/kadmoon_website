@@ -7,7 +7,7 @@ tags: ["enterprise resource planning pricing", "enterprise resource planning sys
 takeaways:
   - "ERP pricing has two parts that should be evaluated separately: the recurring right to use the software and the one-time work of making it fit the company."
   - "Subscription pricing scales with users, modules and sometimes transaction volume, so the figure to compare is the total over several years at the expected company size."
-  - "A custom ERP moves the cost to a one-time build with ownership of the code, which changes the comparison most for companies with many users or unusual processes."
+  - "A custom ERP moves more of the cost into the build, which changes the comparison most for companies with unusual processes."
 faqs:
   - q: "How is ERP software priced?"
     a: "Most packaged ERP products are priced by subscription, per user per month or per year, with additional charges for modules and sometimes for transaction volume or storage. Some are sold as a perpetual license with annual maintenance. Implementation services are charged separately."
@@ -43,7 +43,7 @@ The second component frequently matches or exceeds the first in the initial year
 
 **Open source editions.** The software license is free for some products. Hosting, implementation, support and any paid edition or modules still cost money.
 
-**Custom build.** The company pays for the system to be built and owns the result. There is no license. Ongoing costs are hosting and maintenance.
+**Custom build.** The company pays for the system to be built for its processes. Ownership of the code, hosting and any recurring fees are set by the contract. Ongoing costs are hosting and maintenance, paid separately or through a subscription to the supplier.
 
 ## Cost lines beyond the license
 

@@ -87,7 +87,6 @@ The fit weakens in situations such as these:
 - Jobs that span days and need crews, subcontractors and progress billing.
 - A work order that must originate in or return to an ERP, with inventory and costing kept there.
 - A customer portal where clients request service and see the status of their sites.
-- A growing field team that makes per-user licensing a significant annual line.
 
 Companies in these situations often keep the packaged product and surround it with spreadsheets. That is the signal to compare a build, using the approach in [build vs buy software](/blog/build-vs-buy-software).
 

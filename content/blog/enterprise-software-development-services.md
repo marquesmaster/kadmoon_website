@@ -81,15 +81,15 @@ Rankings of companies that sell enterprise software development services are of 
 1. **Evidence of similar systems.** Ask what the provider has built with comparable roles, integrations and data volumes, and what went wrong on those projects.
 2. **Who is on the team.** Ask whether the people in the sales meetings are the people who will build.
 3. **How scope is written.** A provider that cannot show a sample specification will have trouble controlling scope.
-4. **Ownership.** Confirm that the client receives the source code, the documentation and control of the hosting accounts, with no dependency on a proprietary framework owned by the provider.
-5. **Environment.** Confirm where the system will run. Many organizations require it to run in their own cloud account or tenant.
+4. **Ownership.** Confirm in writing who owns the source code and who owns the data, what documentation the client receives, and how the data can be exported.
+5. **Environment.** Confirm where the system will run and who operates it, and check that against the organization's own policies on hosting and data location.
 6. **Security practice.** Ask how permissions are tested, how secrets are stored and how dependencies are kept current. Compliance obligations specific to the industry should be confirmed with the client's own advisers.
 7. **Use of AI.** Most providers now use AI coding tools. Ask how output is reviewed and who is accountable for it.
 8. **After delivery.** Ask what support looks like, what it costs, and whether another team could take over the code.
 
 ## Where packaged software is the better answer
 
-Custom development is not the default. For processes that are the same in every company, such as payroll, general ledger or email, a packaged product is faster to adopt and is maintained by its vendor. Custom software is justified where the process is specific to the company, where packaged products would need heavy customization, or where per-user licensing does not match how the system would be used. The reasoning is laid out in [build vs buy software](/blog/build-vs-buy-software).
+Custom development is not the default. For processes that are the same in every company, such as payroll, general ledger or email, a packaged product is faster to adopt and is maintained by its vendor. Custom software is justified where the process is specific to the company, where packaged products would need heavy customization, or where the system has to integrate closely with others the company already runs. The reasoning is laid out in [build vs buy software](/blog/build-vs-buy-software).
 
 ## Where Kadmoon fits
 

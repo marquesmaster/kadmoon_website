@@ -77,9 +77,9 @@ For a process that the operation depends on, code is an alternative that is ofte
 - express complex business rules directly and test them automatically
 - process high volumes without per-task charges
 - retry, log and alert in exactly the way the process requires
-- keep all logic under source control, owned by the company
+- keep all logic under source control
 
-It has no visual designer and needs engineers to build it. In return there is no license per user or per run for the automation itself, and no platform limit decides what the process can do. Hosting costs remain.
+It has no visual designer and needs engineers to build it. In return no platform limit decides what the process can do. Hosting costs remain.
 
 ## How to choose
 
@@ -99,4 +99,4 @@ If the company runs on Microsoft 365, and the processes in question are approval
 
 Power Automate, or one of the visual alternatives above, is enough for automations that connect existing products with simple rules at moderate volume. Custom code is the better choice when the automation is long-running, high-volume, rule-heavy or central enough that a failure stops the business.
 
-In our [Microsoft solutions](/services/microsoft-solutions) line we work on both sides: flows built properly in the client's tenant, and custom services where the platform reaches its limit, with the client owning the code. Scope and [price](/pricing) are fixed before work starts. If you are unsure whether to fix, move or rebuild your automations, [book a 30-minute call](/contact) and we will review them with you.
+In our [Microsoft solutions](/services/microsoft-solutions) line we work on both sides: flows built properly in the client's tenant, and custom services where the platform reaches its limit. Scope and [price](/pricing) are fixed before work starts. If you are unsure whether to fix, move or rebuild your automations, [book a 30-minute call](/contact) and we will review them with you.

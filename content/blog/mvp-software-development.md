@@ -7,7 +7,7 @@ tags: ["mvp software development", "mvp development", "mvp in product developmen
 takeaways:
   - "An MVP is the smallest version of a product that lets real users complete one full workflow, so that the team learns from actual use."
   - "Scope is reduced by cutting whole features and user roles, and never by lowering the quality of security, data handling or the main workflow."
-  - "A first version built on a sound data model and owned code can be extended. One built as a throwaway usually has to be rewritten once it succeeds."
+  - "A first version built on a sound data model can be extended. One built as a throwaway usually has to be rewritten once it succeeds."
 faqs:
   - q: "What is an MVP in software development?"
     a: "MVP stands for minimum viable product. It is the first version of a product that real users can use to complete one complete task. It exists to test whether the product solves the problem before more money is spent on it."
@@ -60,7 +60,7 @@ Some things look optional and are expensive to add later.
 - **Authentication and access control.** Real users mean real accounts and real data. Access rules need to be correct from the first day.
 - **Backups and a deployment process.** Losing the first customers' data ends the test.
 - **Basic logging.** Without a record of what users did, the team cannot learn from the first version, which was the reason for building it.
-- **Ownership of the code and accounts.** The company should hold the repository, the cloud account and the domain from the start. The article on [who owns the code](/blog/who-owns-the-code-and-why-it-matters) explains what to check.
+- **Ownership of the code, data and accounts.** The contract should state from the start who owns the code and the data, who holds the hosting account and the domain, and how the data can be exported. The article on [who owns the code](/blog/who-owns-the-code-and-why-it-matters) explains what to check.
 
 Where the product handles payments, health information or other regulated data, the applicable requirements should be confirmed with compliance or legal advisers before the scope is closed, because they can change what the first version must include.
 

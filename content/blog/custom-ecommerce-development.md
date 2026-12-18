@@ -96,7 +96,7 @@ A general treatment of cost drivers for any build is in [custom software develop
 - **Underestimating administration screens.** Staff use the back office all day. If it is weak, they return to spreadsheets.
 - **Ignoring search engine continuity.** Moving stores changes addresses. Product and category URLs need redirects, as explained in [website redesign SEO](/blog/website-redesign-seo).
 - **No plan for peaks.** A store that works on a normal day and fails during a promotion loses its most valuable hours.
-- **Depending on a builder's proprietary framework.** The company should own the code and be able to hand it to another team.
+- **No written terms on ownership and export.** The contract should state who owns the code and the data, where the store runs, who operates it and how the data can be exported.
 
 ## How Kadmoon approaches ecommerce builds
 

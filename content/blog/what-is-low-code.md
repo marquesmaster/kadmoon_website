@@ -16,9 +16,9 @@ faqs:
   - q: "Is low code suitable for large or critical systems?"
     a: "It can be, for systems that match the patterns the platform supports. For systems with complex transactional logic, very high volume or demanding interfaces, custom development usually gives more control. The decision should follow from the requirements, not from a general preference."
   - q: "Who owns an application built on a low-code platform?"
-    a: "The company owns its data and its configuration, but the application runs only on the vendor's platform and under its license terms. This differs from custom software, where the client can own the source code and host it anywhere."
+    a: "The company owns its data and its configuration, but the application runs only on the vendor's platform and under its license terms. This differs from custom software, where ownership of the source code and hosting are set by the contract with the builder."
   - q: "What is high code and low-code?"
-    a: "High code, also called pro code or traditional development, means programmers write the application in a programming language and control every part of it. Low code means most of the application is assembled visually from prebuilt components, with code written only where needed. High code gives more freedom and ownership, and low code gives faster delivery for standard applications."
+    a: "High code, also called pro code or traditional development, means programmers write the application in a programming language and control every part of it. Low code means most of the application is assembled visually from prebuilt components, with code written only where needed. High code gives more freedom, and low code gives faster delivery for standard applications."
 ---
 
 The question of what is low code comes up as soon as a company looks for a faster way to build an internal application. Low code is an approach to software development in which most of an application is assembled visually from prebuilt components, and traditional code is written only where needed. This article explains how low-code platforms work, what they build well, where their limits and costs are, and how to decide between low code and custom development.
@@ -82,10 +82,10 @@ An explanation of what is low code is incomplete without its constraints.
 |---|---|---|
 | Speed for standard patterns | High | Moderate, higher when starting from a prebuilt base |
 | Flexibility | Bounded by the platform | Unrestricted |
-| Ongoing cost | Platform licenses, usually per user | Hosting and maintenance |
-| Ownership | Configuration on the vendor's platform | Source code owned by the client, if the contract says so |
+| Ongoing cost | Platform licenses, usually per user | Recurring fees for hosting and maintenance, set by the contract |
+| Ownership | Configuration on the vendor's platform | Set by the contract with the builder |
 | Skills needed | Platform knowledge | Software engineering |
-| External users at scale | Often costly or restricted | No per-user constraint from the tooling |
+| External users at scale | Often costly or restricted | Supported, on terms set by the contract |
 | Fit for complex logic | Limited | Strong |
 
 Neither column is better in general. The right choice depends on the application.

@@ -124,7 +124,7 @@ Content should be underway before design is final. Designs built around placehol
 - Links to the site in email signatures, printed materials, directory listings and advertising campaigns.
 - PDFs and downloadable files with their own inbound links.
 - Paid campaign destinations that point to addresses about to change.
-- Ownership: the client should hold the domain, the hosting account, the analytics property, the design files and the code. The reasons are set out in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+- Ownership: the client should hold the domain and the analytics property, and the contract should state who owns the design files and the code, who hosts the site and how the content can be exported. The arrangements are set out in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How Kadmoon runs a redesign
 

@@ -25,7 +25,7 @@ faqs:
     a: "Google Workspace has two tools that are used for this. AppSheet builds apps and automations on top of Sheets and other data without code, and Apps Script lets a developer automate Gmail, Sheets, Docs and Calendar with JavaScript. Neither is a full business process management suite, so larger workflows often use a dedicated product."
 ---
 
-Workflow automation software moves work through a sequence of steps without a person having to push it along: it assigns tasks, applies rules, sends notifications and passes data between systems. The category is large and the products in it are not interchangeable. This article describes the types of workflow automation software, what a workflow consists of, how to evaluate products, and the cases where a workflow should be built into a system the company owns.
+Workflow automation software moves work through a sequence of steps without a person having to push it along: it assigns tasks, applies rules, sends notifications and passes data between systems. The category is large and the products in it are not interchangeable. This article describes the types of workflow automation software, what a workflow consists of, how to evaluate products, and the cases where a workflow should be built into a custom system.
 
 ## The parts of a workflow
 

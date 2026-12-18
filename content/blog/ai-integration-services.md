@@ -76,8 +76,8 @@ The scope should also state volumes, because they determine running cost, and re
 
 ## Contract points to settle
 
-- **Ownership.** Code, prompts, evaluation sets and configuration should belong to the client. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
-- **Model provider account.** The account with the model provider should be in the client's name, so the integration does not stop if the relationship with the service provider ends.
+- **Ownership.** The contract should state who owns the code, prompts, evaluation sets and configuration, who owns the data and how it can be exported. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+- **Model provider account.** The contract should state whose account with the model provider is used and what happens to the integration if the relationship with the service provider ends.
 - **Data handling.** Which data is sent to the model provider, under which terms, and whether any of it must be masked first. Where regulated data is involved, the requirements must be confirmed with the company's compliance or legal advisers.
 - **Maintenance.** Model versions are retired over time. The contract should say who tests and updates the integration when that happens.
 - **Pricing structure.** A fixed price for a defined scope gives the client a known cost. Time-and-materials contracts are common in this field and shift the risk of overruns to the buyer.

@@ -7,7 +7,7 @@ tags: ["insurance software development company", "custom software development co
 takeaways:
   - "Insurance operations run on a core system of record, and custom development is most useful in the workflows around it, such as submission intake, renewals, commissions and client portals."
   - "Integration with carriers, rating sources and the agency management system usually determines the scope of an insurance project more than the screens do."
-  - "A provider should be evaluated on its understanding of policy data, its approach to security and auditability, and whether the client owns the code and the data at the end."
+  - "A provider should be evaluated on its understanding of policy data, its approach to security and auditability, and whether the contract states who owns the code and the data and how the data can be exported."
 faqs:
   - q: "What is the best software for underwriting insurance?"
     a: "It depends on the line of business and the size of the book. Carriers and MGAs usually run underwriting inside a policy administration system or a dedicated underwriting workbench. A custom workbench is justified when the rules, the data sources or the referral process are specific to a program."
@@ -86,7 +86,7 @@ Ranking lists show names. These points show whether an insurance software develo
 2. **Integration method.** Ask how it will connect to your management or policy system, and what it will do if the system does not allow it.
 3. **Auditability.** Ask how the system records changes and decisions.
 4. **AI use.** If the proposal includes AI, as it would from an AI development company, ask which steps are automated, which require a person, and how errors are caught.
-5. **Ownership.** Confirm that you own the code and the data and that the system runs in an environment you control.
+5. **Ownership.** Confirm in writing who owns the code, that you own the data and can export it, where the system runs and who operates it, and what the recurring fees cover.
 6. **Contract model.** Compare hourly proposals with fixed-price proposals on what each includes.
 
 General guidance on selection is in our article on choosing a [custom software development company](/blog/custom-software-development-company).

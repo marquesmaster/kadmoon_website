@@ -86,6 +86,6 @@ Typical cases are case and request handling, account and contact management, ass
 
 A model-driven app is enough, and often the fastest route, when the company already has or accepts Dataverse licensing and the process is internal, record-based and well served by standard forms and views. Configuration replaces most of what would otherwise be programmed.
 
-Custom code is the better choice when the per-user licensing does not make sense for the number or type of users, when customers or partners must use the system, when the interface has to be designed for a specific task, or when the logic and integrations are heavy enough that most of the work would be code anyway. A custom application built on its own database can reproduce the record, view and role structure without a per-seat platform license.
+Custom code is the better choice when customers or partners must use the system, when the interface has to be designed for a specific task, or when the logic and integrations are heavy enough that most of the work would be code anyway. A custom application built on its own database can reproduce the record, view and role structure.
 
 We build on both paths in our [Microsoft solutions](/services/microsoft-solutions) line, inside the client's tenant, for a fixed scope. The commercial model is explained on the [pricing](/pricing) page. The steps we follow are in [how we work](/method). If you are deciding between app types for a process, [book a 30-minute call](/contact) and we will compare them against your requirements.

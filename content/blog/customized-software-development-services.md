@@ -34,8 +34,8 @@ The terms custom, customized and bespoke are used almost interchangeably by prov
 | Configuration | Settings, fields and workflows inside a packaged product | The vendor owns the product, you own the data | Your process is close to standard |
 | Extension | Add-ons, scripts or integrations around a packaged product | Mixed. Extensions may be yours, the core is not | A few gaps in an otherwise good fit |
 | Low-code build | An application assembled on a platform | You own the app, within the platform license | Forms, lists and approvals for internal users |
-| Tailored build from a base | A provider's tested foundation adapted to your process | You, if the contract transfers the full code | The process is specific and time matters |
-| Fully bespoke | Everything written from an empty repository | You | Unusual requirements with no usable precedent |
+| Tailored build from a base | A provider's tested foundation adapted to your process | Set by the contract | The process is specific and time matters |
+| Fully bespoke | Everything written from an empty repository | Set by the contract | Unusual requirements with no usable precedent |
 
 Moving down the table increases fit and control. It also increases the responsibility for defining what the software must do. The comparison between the first and the last rows is covered in [build vs buy software](/blog/build-vs-buy-software).
 
@@ -75,8 +75,8 @@ No model is correct for every case. A fixed price is appropriate when the system
 A list of companies ranked by a directory does not show how each one works. These questions do.
 
 1. Can you show a system similar in type to mine, and explain what was difficult in it?
-2. Who owns the source code, and when is it transferred? The reasons are explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
-3. Is there any license fee payable to you after delivery?
+2. Who owns the source code, and who owns the data? The arrangements are explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+3. What recurring fees apply after delivery, and what do they cover?
 4. Where will the system run, and who holds the administrator access?
 5. What exactly is included in the price, and how is a change handled?
 6. What do you need from my team, and how many hours per week?
@@ -86,7 +86,7 @@ A provider that answers these in writing is easier to hold to account than one t
 
 ## When a packaged product is the better choice
 
-If the process is standard, such as general ledger accounting, payroll or email marketing, a packaged product is the right choice. It is already built and maintained by the vendor. Customized software development services are justified when the process is specific to the company, when several products would have to be connected to cover it, or when per-user license fees grow with headcount for functions the company barely uses.
+If the process is standard, such as general ledger accounting, payroll or email marketing, a packaged product is the right choice. It is already built and maintained by the vendor. Customized software development services are justified when the process is specific to the company or when several products would have to be connected to cover it.
 
 ## Where Kadmoon fits
 

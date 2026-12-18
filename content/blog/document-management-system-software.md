@@ -62,7 +62,7 @@ Document management system software is sold in five main models.
 | On-premises | Installed on the company's servers | Policy or regulation requires local control |
 | Suite-based | Built on the document features of an office suite the company already licenses | Most users already work in that suite |
 | Open source | Free license, operated and supported by the company or a contractor | In-house technical capacity exists |
-| Custom-built | Developed for the company, which owns the code | Document handling is tied to a specific business process |
+| Custom-built | Developed for the company, with ownership and hosting set by the contract | Document handling is tied to a specific business process |
 
 The pricing structure deserves attention, since per-user licensing behaves differently when hundreds of occasional readers need access. Ask how read-only users, external users and storage are charged. The trade-offs of hosted products are covered in [cloud-based document management system](/blog/cloud-based-document-management-system).
 

@@ -62,7 +62,7 @@ Two areas need care beyond the technical work. Call recording and outbound diali
 | Option | Fits when | Limit |
 | --- | --- | --- |
 | Contact center suite with a built-in CRM | Standard support or sales queues, few other systems involved | The customer record is simple, and data from other systems is hard to bring onto the agent screen |
-| General CRM with a telephony connector | The company already runs the CRM for sales and adds a phone team | The agent screen was designed for account managers, and per-user licensing grows with headcount |
+| General CRM with a telephony connector | The company already runs the CRM for sales and adds a phone team | The agent screen was designed for account managers |
 | Help desk product with a phone channel | Support work organized around tickets | Weak for outbound sales and for anything that is not a ticket |
 | Custom CRM integrated with the phone platform | The call depends on the company's own data and rules | Requires a build, so it only makes sense when the gap is real |
 

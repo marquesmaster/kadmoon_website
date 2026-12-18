@@ -99,7 +99,6 @@ Building is the better route when:
 
 - customers need a single view combining data from several systems, such as orders from the ERP, tickets from support and documents from a project system
 - the process is specific to the business, such as multi-step approvals, configured quotes or regulated document exchange
-- the per-user pricing of packaged products becomes disproportionate for a large customer base
 - the portal is part of the service the company sells and has to carry its brand and its logic
 - there is no API-ready product behind it, and the portal is being built together with the internal system it reads from
 

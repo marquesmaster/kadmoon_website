@@ -83,7 +83,7 @@ A third is treating a score as a fact. A lead score is an estimate based on past
 
 ## AI in a custom CRM
 
-In a system built for the company, AI features are designed with the data model instead of being added on top. The fields the model extracts are the fields the business uses. The actions an agent can take are specific functions with their own permissions, such as creating a quote draft or reassigning an account, and each call is logged. The company chooses the model provider and can change it later, because the code belongs to the company.
+In a system built for the company, AI features are designed with the data model instead of being added on top. The fields the model extracts are the fields the business uses. The actions an agent can take are specific functions with their own permissions, such as creating a quote draft or reassigning an account, and each call is logged. The model provider is treated as a replaceable component, so it can be changed later.
 
 Kadmoon builds [custom CRM systems](/services/crm) from a proven base, roughly half already built, tailored to how the client works. AI features are scoped as part of the build like any other function, with a defined input, output and review step. This is separate from how we use AI ourselves in development, where advanced AI does the heavy lifting and senior engineers review every step, as described in [AI in custom software delivery](/blog/ai-in-custom-software-delivery) and on the [process](/method) page.
 

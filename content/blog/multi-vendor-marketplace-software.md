@@ -78,7 +78,7 @@ Multi vendor marketplace software is available in four forms.
 
 **Open source marketplace frameworks.** Code that a development team installs and adapts. They offer control and require engineering capacity for setup, hosting, updates and security.
 
-**A custom build.** Software written for the marketplace's specific model, owned by the operator.
+**A custom build.** Software written for the marketplace's specific model. Ownership of the code and hosting are set by the contract with the builder.
 
 For a first test of whether buyers and sellers will come, a hosted platform is usually the right call. Marketplaces fail more often for lack of supply and demand than for lack of features, and a hosted product lets the operator find that out with little investment in technology.
 
@@ -92,7 +92,7 @@ For a first test of whether buyers and sellers will come, a hosted platform is u
 
 ## When a marketplace built for the business fits
 
-A tailored build becomes the better option when the marketplace has proven demand and the model does not fit standard products. Typical signs are a commission structure with rules by category and seller agreement, a booking or quoting process specific to the industry, required integrations with sellers' own systems, or platform fees that scale with volume to a level worth comparing with ownership. The comparison is the one described in [build vs buy software](/blog/build-vs-buy-software), and related considerations for stores are in [custom ecommerce development](/blog/custom-ecommerce-development) and [B2B ecommerce website](/blog/b2b-ecommerce-website).
+A tailored build becomes the better option when the marketplace has proven demand and the model does not fit standard products. Typical signs are a commission structure with rules by category and seller agreement, a booking or quoting process specific to the industry, required integrations with sellers' own systems, or platform fees that scale with volume to a level worth comparing with a tailored build. The comparison is the one described in [build vs buy software](/blog/build-vs-buy-software), and related considerations for stores are in [custom ecommerce development](/blog/custom-ecommerce-development) and [B2B ecommerce website](/blog/b2b-ecommerce-website).
 
 Kadmoon builds [websites and web apps](/services/web-apps), marketplaces included, at a fixed scope, delivered in up to two months. Each build starts from a proven base, roughly half already built, covering accounts, roles, administration and deployment. The tailored part is the transaction model: listings, order splitting, commission and the integration with a payment provider that supports marketplace payouts. Advanced AI does the heavy lifting and senior engineers review every step. Kadmoon hosts the platform for an implementation fee and then a monthly subscription, and the client owns its data. See [pricing](/pricing) and [process](/method) for details.
 

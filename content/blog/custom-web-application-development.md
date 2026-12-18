@@ -16,7 +16,7 @@ faqs:
   - q: "How much does it cost?"
     a: "The cost follows the number of workflows, user roles, integrations and the amount of data to migrate. Kadmoon charges an implementation fee and then a monthly subscription, with the amounts set in the proposal after the scope is agreed."
   - q: "Who owns a custom web application?"
-    a: "That depends on the contract. The client should own the source code, the data and the hosting accounts, and should receive the repository and documentation. Confirm this in writing before signing."
+    a: "That depends on the contract. The contract should state who owns the source code, who owns the data, where the application runs, who operates it and how the data can be exported. The client should own its data in any arrangement. Confirm this in writing before signing."
 ---
 
 Custom web application development is the building of browser-based software for the specific processes of one organization. Companies consider custom web application development when the packaged products they have tried do not fit how they work, or when they are running an important process on spreadsheets and email. This article explains when a custom build is the right decision, what has to be decided before any code is written, how a build proceeds, and how to evaluate the people who will do it.
@@ -42,9 +42,8 @@ A custom build is justified when most of the following are true:
 
 - The process is specific to the company and is part of how it competes or operates.
 - Packaged products have been tried, and the team works around them with spreadsheets and manual steps.
-- The per-user license cost grows with headcount while much of the product goes unused.
 - Several systems have to be connected by rules that connector tools cannot express.
-- The company wants to own the system and change it on its own schedule.
+- The company needs screens and reports in its own terms, and changes on its own schedule.
 
 The comparison is set out in full in [build vs buy software](/blog/build-vs-buy-software). A fair analysis includes the cost of the workarounds, which is usually missing from the comparison because it is paid in staff time.
 
@@ -64,7 +63,7 @@ Most of what determines the outcome is decided in the first weeks.
 
 **Non-functional requirements.** Expected number of users, response times, availability, audit logging, backup and retention, and any regulatory requirements, which should be confirmed with the company's compliance or legal advisers.
 
-**Hosting and ownership.** Where the application runs and who holds the cloud account, the domain and the repository.
+**Hosting and ownership.** Where the application runs, who operates it, who owns the code and the data, and how the data can be exported.
 
 These decisions are written into a scope document. It is the basis for the price and the reference for acceptance.
 
@@ -109,7 +108,7 @@ Questions to ask any web application development service: who will do the work a
 - **Building the wrong thing.** Reduced by prototypes and regular demonstrations to the people who will use it.
 - **Integration surprises.** Reduced by checking each external system's API before the price is set.
 - **Low adoption.** Reduced by involving users from discovery onward and training them before launch.
-- **Dependence on the builder.** Reduced by code ownership, documentation and standard technology, as discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+- **Dependence on the builder.** Reduced by written terms on data ownership and export, documentation and standard technology, as discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How Kadmoon builds web applications
 

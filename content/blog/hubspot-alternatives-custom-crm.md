@@ -5,7 +5,7 @@ category: "CRM"
 primaryKeyword: "hubspot alternatives"
 tags: ["hubspot alternatives", "salesforce alternatives", "custom crm", "build your own crm", "CRM"]
 takeaways:
-  - "Switching from one packaged CRM to another keeps the same structure: per-seat pricing, feature tiers and a data model designed for the average company."
+  - "Switching from one packaged CRM to another keeps the same structure: feature tiers and a data model designed for the average company."
   - "A custom CRM is an alternative worth evaluating when your pipeline has stages, objects or rules the packaged products cannot represent without workarounds."
   - "If a packaged CRM fits your process and your team is small, staying on it is the right decision. The case for custom depends on fit, not on preference."
 faqs:
@@ -63,7 +63,7 @@ Three questions settle most cases.
 
 **Is the way you sell an advantage?** If your process is part of why customers choose you, software that enforces a generic process works against it.
 
-A small team with a simple pipeline should stay on a packaged product. A team with a specific process, a growing seat count and reporting that lives in spreadsheets has a real case for building. The signs are covered in more detail in [custom CRM development](/blog/custom-crm-development).
+A small team with a simple pipeline should stay on a packaged product. A team with a specific process and reporting that lives in spreadsheets has a real case for building. The signs are covered in more detail in [custom CRM development](/blog/custom-crm-development).
 
 ## What the move involves
 

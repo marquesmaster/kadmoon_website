@@ -16,7 +16,7 @@ faqs:
   - q: "How long does custom website development take?"
     a: "It depends on the number of page types, the amount of content and the integrations. Client-side content preparation is often the longest part. Kadmoon delivers fixed-scope sites in up to two months."
   - q: "Who owns a custom website after it is built?"
-    a: "That depends on the contract, so it should be stated in writing. The client should own the code, the designs, the content and the hosting and domain accounts. With Kadmoon, the site is hosted by Kadmoon under a monthly subscription, the code belongs to Kadmoon, and the client owns its content and data."
+    a: "That depends on the contract, so it should be stated in writing. The contract should say who owns the code and the designs, who holds the hosting and domain accounts, and that the content and data belong to the client and can be exported. With Kadmoon, the site is hosted by Kadmoon under a monthly subscription, the code belongs to Kadmoon, and the client owns its content and data."
 ---
 
 A custom website development service plans, designs and programs a website for one company instead of fitting that company's content into a ready-made theme. Buyers often compare a custom website development service with templates on appearance alone, which misses most of what the service provides. This article explains what is included, how custom work compares with the alternatives, how to read a proposal, and how to tell whether a company needs custom work at all.
@@ -56,7 +56,7 @@ A full custom website development engagement has seven parts. A proposal should 
 
 **Quality and launch.** Testing across browsers and devices, accessibility checks, performance measurement, redirects from the old site, and search configuration.
 
-**Handover.** Editor training, documentation, and transfer of code and accounts.
+**Handover.** Editor training, documentation, and access to the accounts the client will use.
 
 Content writing and photography are frequently excluded and frequently underestimated. A site cannot launch without them, so the proposal should be explicit about who produces them and by when.
 
@@ -88,7 +88,7 @@ A proposal that lists deliverables precisely is a sign of a builder that has don
 
 ## Questions on technology
 
-Buyers do not need to choose the technology, but three questions are worth asking. First, whether staff can edit content without a developer, and which parts. Second, whether the site depends on licensed components with recurring fees. Third, whether another competent team could take over the code. A site built with widely used tools and documented clearly is an asset. A site that only its original builder can maintain is a dependency.
+Buyers do not need to choose the technology, but three questions are worth asking. First, whether staff can edit content without a developer, and which parts. Second, what recurring fees the site carries and what they cover. Third, how the content and data can be exported if the company moves to another provider. A site built with widely used tools and documented clearly is easier to maintain and to move.
 
 ## How Kadmoon delivers custom websites
 

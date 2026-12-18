@@ -58,19 +58,19 @@ A sales conversation will always go well. These questions produce more useful an
 - **What is the first thing I will see, and when?** A credible agency names a concrete deliverable in the first weeks, such as a working screen with real data.
 - **How do you handle a change?** There should be a written procedure: the change is described, priced and approved before work starts on it.
 - **How do you use AI in development?** Most agencies now use AI tools. The useful answer explains what the tools produce and how engineers review it. See [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
-- **Where does the code live during the project?** The client should have access to the repository from the start, not only at the end.
+- **Where does the code live during the project?** Ask who holds the repository and how the client can follow progress from the start, not only at the end.
 - **What happens after launch?** Clarify the warranty period, what counts as a defect and the terms for later changes.
 
 ## Contract terms to read closely
 
 Four clauses deserve attention before signing.
 
-1. **Intellectual property.** The contract should assign the code written for the project to the client on payment, and list any third-party or agency components with their license terms.
+1. **Intellectual property.** The contract should state who owns the code written for the project and who owns the data, and list any third-party or agency components with their license terms.
 2. **Acceptance.** There should be defined criteria and a period for the client to test each delivery.
-3. **Termination.** If the engagement ends early, the client should receive everything produced and paid for up to that date.
-4. **Dependencies.** Check whether the system depends on a platform or hosting account that only the agency controls.
+3. **Termination.** The contract should say what the client receives if the engagement ends early, including an export of its data.
+4. **Dependencies.** Check where the system runs, who controls the hosting account, and how the data can be exported.
 
-These points decide whether the client can continue with another team later. The reasoning is explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+These points decide what the client keeps if it later moves to another team. The reasoning is explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## When an agency is the wrong choice
 

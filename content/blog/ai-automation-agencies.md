@@ -14,7 +14,7 @@ faqs:
   - q: "How do these agencies charge?"
     a: "The common structures are a one-time project fee for the build, a monthly retainer for maintenance and changes, or both. The client usually also pays the platform subscriptions and the model usage directly or through the agency."
   - q: "Who owns the automations an agency builds?"
-    a: "It depends on the contract and on whose accounts the flows are built in. The safest arrangement is for the flows, prompts and credentials to live in accounts that belong to the client, with documentation delivered at the end."
+    a: "It depends on the contract and on whose accounts the flows are built in. The contract should state whose accounts hold the flows, prompts and credentials, who operates them, and what the client receives if the engagement ends, including its data and the documentation."
   - q: "Can a company do this without an agency?"
     a: "Yes, for simple flows. Workflow platforms are designed for non-developers, and an operations person with time can build and maintain basic automations. Outside help becomes useful when the flow involves several systems, error handling and accuracy requirements."
 ---
@@ -51,7 +51,7 @@ The fourth phase deserves attention before signing. Automations built on several
 | --- | --- |
 | How will you measure whether it works? | A test set of real cases, an accuracy target agreed with the client, and a review after launch |
 | What happens when the model is wrong? | Validation rules, a human review queue, and a defined fallback |
-| Whose accounts will the flows run in? | The client's, with the agency given access |
+| Whose accounts will the flows run in? | A written statement of whose accounts they are, who operates them, and what the client keeps if the engagement ends |
 | What will we be paying monthly afterward? | A list of every subscription and usage-based charge, with who is billed |
 | What data leaves our systems? | A description of what is sent to which provider, and under which terms |
 | Who does the work? | Named people with integration or engineering experience |
@@ -64,7 +64,7 @@ These questions apply to AI automation agencies of any size. A firm that begins 
 
 - Guaranteed outcomes expressed as hours saved or revenue gained, before the process has been examined.
 - A demonstration that works only on prepared inputs.
-- Flows built in the agency's own accounts, so that leaving the agency means rebuilding.
+- No written statement of whose accounts hold the flows and what the client keeps if the engagement ends.
 - No mention of error handling or monitoring in the proposal.
 - No discussion of data privacy. Where personal, health or payment data is involved, the requirements must be confirmed with the company's compliance or legal advisers before anything is built.
 - A retainer whose scope is undefined.
@@ -88,7 +88,7 @@ For a contained process, these limits are acceptable. For a process at the cente
 
 **Hire a consultant for the plan only.** An independent assessment of where AI automation applies, without a commitment to a build. See [AI automation consulting](/blog/ai-automation-consulting).
 
-**Build the automation into a system the company owns.** When the process depends on the company's core records and rules, the AI step can be written as part of the CRM, ERP or internal tool itself. The logic lives in code that is versioned and tested, the data stays in the company's environment, and there is one system to monitor. The general reasoning for each route is in [AI automation](/blog/ai-automation), and the technical side is in [AI integration services](/blog/ai-integration-services).
+**Build the automation into the company's core system.** When the process depends on the company's core records and rules, the AI step can be written as part of the CRM, ERP or internal tool itself. The logic lives in code that is versioned and tested, the data stays with the records it belongs to, and there is one system to monitor. The general reasoning for each route is in [AI automation](/blog/ai-automation), and the technical side is in [AI integration services](/blog/ai-integration-services).
 
 ## Which route fits
 

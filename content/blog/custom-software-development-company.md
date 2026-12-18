@@ -47,7 +47,7 @@ Filter candidates on facts that can be checked:
 - **Type of work.** A firm that builds consumer mobile apps works differently from one that builds business systems such as CRM, ERP and internal tools. Look for a match with the kind of system needed.
 - **Project size.** A supplier whose usual project is far larger or far smaller than yours will be a poor fit in either direction.
 - **Commercial model.** Decide whether hourly billing, a dedicated team or a fixed price suits the situation, and exclude suppliers that do not offer it.
-- **Ownership terms.** Exclude any supplier that will not assign the code to the client.
+- **Ownership terms.** Ask each supplier to state in writing who owns the code and the data, where the system runs and how the data can be exported, and exclude any that will not.
 
 ## Step 3: compare proposals on the same terms
 
@@ -86,21 +86,21 @@ The proposal describes intentions. These checks test whether a custom software d
 
 The contract should cover, at minimum:
 
-1. assignment of the code and related rights to the client on payment;
+1. who owns the code and who owns the data, where the system runs and who operates it, and how the client can export its data;
 2. acceptance criteria and the review period for each delivery;
 3. the change procedure;
 4. the warranty: its length and what it covers;
 5. confidentiality and the handling of the client's data;
 6. what the client receives if the engagement ends early.
 
-Have the company's lawyer review it. Ownership and exit terms decide whether the system remains under the client's control, as discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+Have the company's lawyer review it. Ownership and exit terms decide what the client keeps if the relationship ends, as discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## Warning signs
 
 - A price given before any questions were asked.
 - No written exclusions.
-- Reluctance to give repository access during the project.
-- A system that can only run on the supplier's own platform.
+- No written statement of who owns the code and the data.
+- No defined way for the client to export its data.
 - Payment schedule tied to dates and not to deliveries.
 - A different team in each meeting.
 

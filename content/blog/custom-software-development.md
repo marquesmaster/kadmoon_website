@@ -35,7 +35,7 @@ Software falls along a range.
 - **Configured platforms** are products adapted through configuration, add-ons and scripts. Many CRM and ERP implementations are of this kind.
 - **Custom systems** are designed around the company's own process, with the data model, screens and rules defined for it.
 
-Custom does not mean every line is written from nothing. Any serious build uses existing frameworks, libraries, cloud services and, in some methods, a base of prepared modules. What makes it custom is that the behavior of the system is decided by the company that will use it, and that the company owns the result.
+Custom does not mean every line is written from nothing. Any serious build uses existing frameworks, libraries, cloud services and, in some methods, a base of prepared modules. What makes it custom is that the behavior of the system is decided by the company that will use it.
 
 ## The systems companies commonly build
 
@@ -55,7 +55,7 @@ Four conditions point toward a build.
 
 1. **The process is a source of advantage.** If the way the company quotes, schedules or serves customers is what wins business, forcing it into a generic product gives that up.
 2. **Adaptation of a product has become the main cost.** When a purchased system needs heavy customization, the company pays for the license and for a custom project at once, and each product upgrade puts the customizations at risk.
-3. **License cost grows with headcount.** Products licensed per user become expensive when many occasional users need access. An owned system has no per-seat fee.
+3. **Several products have to be connected.** When the process spans systems that do not exchange data, staff retype information between them and the records diverge.
 4. **Work happens outside the system.** If staff export to spreadsheets to do their real work, the system is not supporting the process.
 
 ## When it is not
@@ -94,7 +94,7 @@ The technology stack has less influence than buyers expect. Clarity of scope has
 
 - **Scope growth.** Controlled by a written scope and a change procedure.
 - **Late discovery of problems.** Controlled by frequent demonstrations of working software.
-- **Dependence on the supplier.** Controlled by owning the code, the accounts and the documentation.
+- **Dependence on the supplier.** Controlled by a contract that states who owns the code and the data, who hosts and operates the system and how the data can be exported.
 - **Low adoption.** Controlled by involving real users in design and testing.
 - **Unclear accountability.** Controlled by a contract that ties payment to accepted deliveries.
 

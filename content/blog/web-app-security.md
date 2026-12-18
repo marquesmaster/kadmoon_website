@@ -97,9 +97,9 @@ A buyer can learn a great deal from a few direct questions.
 - How are third-party libraries kept up to date after launch?
 - What is logged, and how long are logs kept?
 - How are backups taken, and when was a restore last tested?
-- Who owns the code and the hosting accounts at the end of the project?
+- Who owns the code and the data, where does the system run, and who operates it?
 
-The last question matters for security as well as for commercial reasons. A company that does not control its own code and infrastructure cannot have it independently reviewed or move it when needed. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+The last question matters for security as well as for commercial reasons. The contract should state who owns the code and the data, who has access to production, and how the data can be exported. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How Kadmoon handles security in a build
 

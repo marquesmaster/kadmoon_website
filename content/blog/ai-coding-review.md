@@ -98,7 +98,7 @@ A company that commissions software cannot review code itself, but it can ask ho
 - What automated checks run before approval?
 - Who are the reviewers, and how much experience do they have?
 - Are tests delivered with the system?
-- Does the client receive the full repository, including its history?
+- Who owns the code, and can the client see the review history?
 
 The last question connects to ownership, discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 

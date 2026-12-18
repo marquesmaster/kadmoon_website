@@ -72,9 +72,9 @@ Business customers ask questions before they put their data in a new product: wh
 ## Ways to get it built
 
 - **An in-house team.** The right long-term structure for a company whose product is software. Hiring takes time, and the first version waits for it.
-- **A no-code or app builder platform.** Fast for validating an idea with simple logic. Limits appear with complex rules, performance and ownership, since the product lives on someone else's platform.
+- **A no-code or app builder platform.** Fast for validating an idea with simple logic. Limits appear with complex rules and performance, since the product is bound to what the platform allows.
 - **Freelancers.** Flexible, with quality and continuity depending on the individuals.
-- **A saas app development company with a fixed scope.** Suited to getting a production-grade first version live by a known date, after which an internal team can take over.
+- **A saas app development company with a fixed scope.** Suited to getting a production-grade first version live by a known date.
 
 For a company whose only need is to use the software, not sell it, buying an existing SaaS product is usually better than building one. The reasoning is in [build vs buy software](/blog/build-vs-buy-software).
 

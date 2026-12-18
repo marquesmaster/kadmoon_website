@@ -7,7 +7,7 @@ tags: ["saas development services", "saas development", "saas product developmen
 takeaways:
   - "A SaaS product is a web application plus the machinery for serving many customers from one system: tenant separation, subscription billing, self-service onboarding and continuous operation."
   - "The tenancy model is the earliest and most consequential technical decision, because it determines how customer data is separated and how the product scales."
-  - "A founder should own the code, the cloud accounts and the customer data from the first day, and should confirm this in the contract before work starts."
+  - "A founder should own the customer data from the first day, and should confirm in the contract who owns the code and who holds the cloud accounts before work starts."
 faqs:
   - q: "What do SaaS development services include?"
     a: "Product definition, interface design, development of the application and its multi-tenant foundation, subscription billing integration, onboarding flows, an internal admin console, deployment, and usually support after launch."
@@ -16,7 +16,7 @@ faqs:
   - q: "How long does it take to build a SaaS product?"
     a: "A focused first version takes less time than a broad one, and scope is the main factor. Kadmoon delivers fixed-scope builds in up to two months, which suits a first release that does a defined set of things completely."
   - q: "Should a startup hire developers or use a SaaS development company?"
-    a: "A company can reach a first release sooner with an experienced outside team and avoid hiring before the product is proven. Once the product has customers and continuous development is needed, an internal team usually becomes necessary. Owning the code makes that transition possible."
+    a: "A company can reach a first release sooner with an experienced outside team and avoid hiring before the product is proven. Once the product has customers and continuous development is needed, an internal team usually becomes necessary. The contract should say what happens to the code and the data in that transition."
 ---
 
 SaaS development services are offered by companies that design and build software sold by subscription and delivered through the browser. Buyers of SaaS development services are usually founders with a product idea, or established companies that want to turn an internal system or a body of expertise into a product. This article explains what distinguishes a SaaS build from other web development, the decisions that must be made early, what a provider's scope should contain, and how to assess whether a provider is suited to the work.
@@ -83,7 +83,7 @@ SaaS product development services are sold under several commercial models, incl
 - What support is provided after launch and on what terms.
 - How changes to scope are handled.
 
-Ownership deserves particular care. The product is the company's main asset. If the code sits in the provider's repository and the application runs in the provider's cloud account, the founder does not fully control the business. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+Ownership deserves particular care. The product is the company's main asset. The contract should state who owns the code, who owns the customer data, where the application runs and who operates it, and how the data can be exported. If the provider keeps the code and hosts the application, the data ownership and export terms are what protect the founder. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## Assessing a provider
 
@@ -104,6 +104,6 @@ Some ideas presented as SaaS are better delivered differently. If there will be 
 
 Kadmoon builds [websites and web apps](/services/web-apps), including subscription products, from a proven base, roughly half already built. The tailored half is the product's own features and rules. Advanced AI does the heavy lifting in development and senior engineers review every step, and the people who scope the build are the people who ship it.
 
-The engagement has a fixed scope and is delivered in up to two months. That format suits a first release or a defined major version. Kadmoon's commercial model differs from the ownership arrangement described above, and a founder should weigh that: each system has an implementation fee and then a monthly subscription, Kadmoon hosts and operates it and owns the source code, and the client owns its data and can export it whenever it asks, as explained on the [pricing](/pricing) page. The delivery gates are described in [how we work](/method), and a related overview is in [SaaS app development](/blog/saas-app-development).
+The engagement has a fixed scope and is delivered in up to two months. That format suits a first release or a defined major version. Kadmoon's commercial model is a hosted one, and a founder should weigh that: each system has an implementation fee and then a monthly subscription, Kadmoon hosts and operates it and owns the source code, and the client owns its data and can export it whenever it asks, as explained on the [pricing](/pricing) page. The delivery gates are described in [how we work](/method), and a related overview is in [SaaS app development](/blog/saas-app-development).
 
 If you have a SaaS product to scope, [book a 30-minute call](/contact). We will discuss the customer, the first release and the tenancy model, and tell you what can be delivered within a fixed scope.

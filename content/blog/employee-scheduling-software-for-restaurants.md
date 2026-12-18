@@ -16,7 +16,7 @@ faqs:
   - q: "Can software handle predictive scheduling laws?"
     a: "Software can apply rules it is configured with, such as advance notice periods and rest between shifts. Which rules apply to a given restaurant depends on its location and must be confirmed with legal or HR advisers."
   - q: "When does a restaurant group need custom scheduling software?"
-    a: "When it runs a labor model that packaged tools cannot represent, shares staff across locations or concepts with specific rules, or wants scheduling tied to its own forecasting, catering and event systems without a license for every employee."
+    a: "When it runs a labor model that packaged tools cannot represent, shares staff across locations or concepts with specific rules, or wants scheduling tied to its own forecasting, catering and event systems."
   - q: "What is restaurant POS software?"
     a: "POS stands for point of sale. Restaurant POS software records orders by table or ticket, sends them to the kitchen, takes payment, and reports sales by item, hour and employee. Many products also handle menus, tips and basic inventory. Its sales data by hour is what scheduling software uses to forecast how many staff a shift needs."
   - q: "How much does scheduling software cost?"

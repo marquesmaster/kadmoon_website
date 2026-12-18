@@ -14,7 +14,7 @@ faqs:
   - q: "What are the hidden costs of an in-house development team?"
     a: "Beyond salaries, there are recruiting, benefits, equipment, tools, management time, the period before a new hire is productive, turnover, and the cost of keeping a team occupied between projects."
   - q: "Can a company outsource the build and maintain the software in house afterward?"
-    a: "Yes, and it is a common arrangement. It requires that the company owns the code, that the system is documented, and that the technology used is one the future maintainers can work with."
+    a: "Yes, and it is a common arrangement. It requires that the contract gives the company the right to maintain the code, that the system is documented, and that the technology used is one the future maintainers can work with."
   - q: "How many people does an in-house team need?"
     a: "It depends on the system. As a practical matter, a single developer creates dependence on one person. A system the business relies on needs at least enough people to cover design, development, testing and absence."
 ---
@@ -64,7 +64,7 @@ The commitments on this side are different.
 
 - **The scope has to be written.** A vendor builds what the document says. Requirements that exist only in people's heads are not delivered.
 - **Business knowledge must be transferred.** The client needs to make a knowledgeable person available for questions and reviews.
-- **Dependence has to be managed.** The client should own the code, the repository and the hosting accounts, and receive documentation, so that it can change vendor or bring the work inside.
+- **Dependence has to be managed.** The contract should state who owns the code and the data, where the system runs and who operates it, and how the data can be exported, so that the client knows its position if it changes vendor or brings the work inside.
 - **Quality needs checking.** Regular demonstrations of working software and acceptance against written criteria replace the daily visibility of an internal team.
 
 ## How to decide
@@ -88,9 +88,9 @@ A useful test is to describe the work after launch. If the answer is a steady st
 
 ## The combined approach
 
-Many mid-sized companies settle on a mix. A small internal function, sometimes one person, owns the systems: sets priorities, knows the business rules, manages vendors and holds the accounts. Defined builds are contracted to an outside company. After delivery, changes are handled either by the same company under a support arrangement or by internal staff, since the code belongs to the client.
+Many mid-sized companies settle on a mix. A small internal function, sometimes one person, owns the systems: sets priorities, knows the business rules, manages vendors and holds the accounts. Defined builds are contracted to an outside company. After delivery, changes are handled by the same company under a support arrangement or subscription, or by internal staff where the contract gives the client the code.
 
-This arrangement keeps the knowledge and the control inside and buys construction capacity only when it is needed. It works when the company owns the code without conditions, a point covered in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+This arrangement keeps the knowledge and the control inside and buys construction capacity only when it is needed. It works when the contract is clear about who owns the code and the data, a point covered in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## Before either: check whether to build at all
 

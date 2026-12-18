@@ -60,7 +60,7 @@ A generated prototype can look finished. The differences from a product that can
 - **Secrets and payments.** Whether keys are exposed, and whether payment handling follows the provider's requirements.
 - **Error handling.** What happens when an external service is down.
 - **Deployment and backups.** Where it runs, who can restore it, and who is alerted when it stops.
-- **Ownership.** Whether the code can be exported and run elsewhere.
+- **Ownership.** Who owns the code and the data, and how the data can be exported.
 
 A prototype is the right tool for learning whether anyone cares. Once the answer is yes, these points have to be addressed before customers depend on the product.
 

@@ -27,7 +27,7 @@ The name covers two different services.
 
 **Customizing a packaged platform.** The firm takes a product such as Salesforce, HubSpot or Microsoft Dynamics 365 and configures it: custom fields and objects, automation, reports, integrations and sometimes custom code inside the platform. The client continues to pay the platform's license, which is charged per user in most cases.
 
-**Building a custom CRM.** The firm writes a CRM for the client, with a data model and screens designed around the client's process. The client hosts and owns it.
+**Building a custom CRM.** The firm writes a CRM for the client, with a data model and screens designed around the client's process. Who hosts it and who owns the code are set by the contract.
 
 In both cases the work includes the same components: understanding the sales or service process, defining the records and their relations, migrating existing data, connecting email, telephony, quoting and accounting, setting permissions, and training users. A firm that discusses only screens and features and does not ask about data and process will run into trouble during the project.
 
@@ -61,7 +61,7 @@ Many of these firms also present themselves as a custom software development com
 - **Ask about migration.** Request the plan for cleaning, deduplicating and loading your current data, and who validates the result. The subject has its own article in [CRM migration](/blog/crm-migration).
 - **Ask about integrations by name.** Email, calendar, phone system, accounting, quoting, website forms. For each, who owns the record and which direction the data moves.
 - **Read the pricing structure.** Hourly billing puts the risk of overrun on the client. A fixed price for a fixed scope puts it on the provider, and requires the scope to be written precisely.
-- **Confirm ownership.** Establish who owns the code, where it is hosted, and whether you could continue with another team.
+- **Confirm ownership.** Establish who owns the code and who owns the data, where the system is hosted, and how the data can be exported.
 - **Ask who does the work.** The people who scope the project should be the people who build it, or at least remain accountable for it.
 - **Ask what happens after launch.** Support terms, response times and the cost of changes.
 
@@ -73,7 +73,7 @@ A company with a conventional sales process (leads, opportunities, quotes, a pip
 
 A spreadsheet is also a legitimate starting point. A CRM can be built in Excel for a list of a few hundred contacts handled by one or two people. It stops being adequate when several people edit at the same time, when the history of each interaction must be kept, when reminders and permissions are needed, or when customer data must reach quoting and billing without retyping. Those are the signs to move on, first to a packaged product and to a custom one only if the fit is poor. [CRM software for small business](/blog/crm-software-for-small-business) covers that first step.
 
-A custom build becomes the better option when the team maintains side spreadsheets because the CRM cannot hold what they need, when per-user licensing grows with a large number of occasional users, or when the CRM has to be part of a larger operational system. The cost side is examined in [custom CRM development cost](/blog/custom-crm-development-cost).
+A custom build becomes the better option when the team maintains side spreadsheets because the CRM cannot hold what they need, when the reports management needs cannot be produced in the product, or when the CRM has to be part of a larger operational system. The cost side is examined in [custom CRM development cost](/blog/custom-crm-development-cost).
 
 ## Where Kadmoon fits
 

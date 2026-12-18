@@ -72,7 +72,7 @@ The build is one part of the total. The following items recur and should be on t
 - Support for users, if the vendor provides it.
 - New features, which are new projects with their own scope.
 
-Ownership affects these numbers. If you own the code and it runs in your own cloud account, you pay the cloud provider directly and can change vendors. If the application runs on the vendor's platform under a subscription, the recurring fee is part of the deal for as long as you use it. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+Who operates the application affects these numbers. If you own the code and it runs in your own cloud account, you pay the cloud provider directly and carry the operation yourself or through a contractor. If the vendor hosts and operates the application under a subscription, the recurring fee covers some of the items above, and the contract should say which ones, who owns the data and how it can be exported. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How to get a quote you can rely on
 

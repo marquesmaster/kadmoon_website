@@ -87,7 +87,7 @@ Ask every vendor whether the following are included, and get the answer in writi
 - Support and fixes after launch, and for how long
 - Ownership of the design files and the code
 
-The last point affects future cost. If the vendor keeps the code or builds on a proprietary system, moving away later means paying for another rebuild. The reasoning is in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+The last point affects future cost. If the vendor keeps the code or hosts the site, the proposal should say how the content and data can be exported and what the recurring fees cover, because those terms decide what moving away later would involve. The reasoning is in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How to build a budget
 

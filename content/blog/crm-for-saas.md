@@ -87,7 +87,7 @@ To act on that, the CRM needs a scheduled or event-based feed from the product, 
 
 For most companies, the right CRM for SaaS is a packaged product with integrations to billing and product data, especially early. The products are capable, the integrations for common billing systems exist, and the team's time is better spent on the product.
 
-The limits appear later and in specific forms. Pricing becomes usage-based or hybrid, and quotes and forecasts no longer fit a quantity multiplied by a price. The account hierarchy is complex, with resellers, partners or multi-entity customers. Customer success, support and finance each add a tool, and the account view fragments. The number of people who need access grows beyond sales, and per-user licensing grows with it. The evaluation of that trade-off follows [build vs buy software](/blog/build-vs-buy-software).
+The limits appear later and in specific forms. Pricing becomes usage-based or hybrid, and quotes and forecasts no longer fit a quantity multiplied by a price. The account hierarchy is complex, with resellers, partners or multi-entity customers. Customer success, support and finance each add a tool, and the account view fragments. People outside sales need access, each with a different view of the account. The evaluation of that trade-off follows [build vs buy software](/blog/build-vs-buy-software).
 
 A [custom CRM](/services/crm) for a SaaS company models accounts, workspaces, subscriptions and usage as the business defines them, reads billing and product data directly, and gives sales, success and finance one account view with reports built on shared definitions. How those reports are designed is covered in [dashboard for CRM](/blog/dashboard-for-crm).
 

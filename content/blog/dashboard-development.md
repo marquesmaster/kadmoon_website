@@ -88,7 +88,7 @@ Dashboard development does not always mean writing code. There are three ways to
 | Option | Fits when | Limits |
 | --- | --- | --- |
 | Reports inside an existing product | The data lives in one system and its built-in reports cover the need | Cannot combine other sources, limited layout |
-| A reporting and analytics tool | Data is already consolidated and clean, and the need is analysis by people who explore | Per-user licensing in many products, read-only, separate from the daily workflow |
+| A reporting and analytics tool | Data is already consolidated and clean, and the need is analysis by people who explore | Read-only, separate from the daily workflow |
 | A dashboard built into a custom system | The screen is part of how work is done, users act on what they see, or external users need access | Has to be scoped and built |
 
 A reporting tool is the right choice for analytical use over data that is already in good shape. A built dashboard is the better choice for operational use, where the screen shows live records and the user approves, assigns or updates from the same place. It is also the usual choice when customers or suppliers need a view of their own data under the company's own login and branding.

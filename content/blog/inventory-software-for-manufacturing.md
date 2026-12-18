@@ -18,7 +18,7 @@ faqs:
   - q: "Can inventory software be separate from accounting?"
     a: "Yes. Many manufacturers keep a standard accounting package for the ledger and run inventory and production in a separate system, with an integration that posts inventory value and cost of goods."
   - q: "How much is inventory software?"
-    a: "The price depends on the number of users and locations, the functions needed, such as bills of materials, lot tracking and scanning, the integrations with accounting and sales channels, and the delivery model. Subscription products charge recurring fees per user or by tier. A custom system has a one-time build cost plus hosting and maintenance."
+    a: "The price depends on the number of users and locations, the functions needed, such as bills of materials, lot tracking and scanning, the integrations with accounting and sales channels, and the delivery model. Subscription products charge recurring fees per user or by tier. A custom system has a build or implementation cost plus recurring fees for hosting and maintenance, as set by the contract."
   - q: "What is FIFO, LIFO, and JIT?"
     a: "FIFO, first in first out, and LIFO, last in first out, are methods for deciding which purchase cost is assigned to the units consumed or sold, and FIFO also describes picking the oldest stock first. JIT, just in time, is a production approach that brings in materials only as they are needed. Which costing method a company may use should be confirmed with its accountant."
   - q: "What is ERP in inventory management?"

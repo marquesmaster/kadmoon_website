@@ -7,7 +7,7 @@ tags: ["cloud warehouse management system", "warehouse management system", "syst
 takeaways:
   - "A cloud WMS removes the on-site server and makes multi-site visibility simple, and it makes the warehouse dependent on network quality between the floor and the hosted system."
   - "The decisive technical checks are response time on handheld devices, behavior during a connection loss, label printing from the cloud and integration with on-site equipment."
-  - "Hosted does not have to mean rented: a warehouse system can run in the company's own cloud account with the same access from every site."
+  - "Cloud delivery and the commercial terms are separate questions: the contract should state who hosts and operates the system, who owns the data and how it can be exported."
 faqs:
   - q: "What is a cloud warehouse management system?"
     a: "It is warehouse management software hosted by a vendor or a cloud provider and used through browsers and mobile devices, with no application server in the warehouse building."
@@ -77,11 +77,11 @@ A hosted product suits companies with several sites, companies without IT staff 
 
 More care is needed for sites with unreliable internet service, operations with heavy automation that require tight real-time control, and companies whose processes depart far from the standard and need deep changes to the software.
 
-## Hosted in your own account
+## Who hosts and operates the system
 
-Cloud delivery and vendor subscription are often treated as the same thing. They are separate decisions. A warehouse system can run in a cloud account that belongs to the company. Workers and offices reach it through the internet exactly as they would a vendor's product. The company controls the database, the timing of every change and the connections to other systems, and it is free to place a small local component in the warehouse for printing or for buffering scans during a connection loss.
+Cloud delivery and vendor subscription are often treated as the same thing. They are separate decisions. A warehouse system can be a packaged product on the vendor's platform, a custom system hosted and operated by the company that built it, or a system in a cloud account that belongs to the company using it. Workers and offices reach it through the internet in all three cases. The contract should state who owns the code and who owns the data, where the system runs and who operates it, how the data can be exported, and what the recurring fees cover. A small local component can be placed in the warehouse for printing or for buffering scans during a connection loss.
 
-This arrangement is practical for a custom system. A packaged hosted product remains the right choice for a conventional warehouse that wants the vendor to operate everything and whose processes match the standard. The general reasoning is in [build vs buy software](/blog/build-vs-buy-software).
+A custom system is practical when the processes depart from the standard. A packaged hosted product remains the right choice for a conventional warehouse that wants the vendor to operate everything and whose processes match the standard. The general reasoning is in [build vs buy software](/blog/build-vs-buy-software).
 
 ## How Kadmoon builds it
 

@@ -42,8 +42,8 @@ A proposal should make clear which of the four it covers. Many disappointments c
 | Management or process consultancy | Process maps, redesign and a roadmap | Implementation is often a separate contract |
 | Tool implementation partner | Automations configured on a specific platform | The recommendation tends to be the platform it sells |
 | RPA specialist | Software robots that operate existing applications | Suited to legacy systems without APIs, sensitive to screen changes |
-| Managed automation service | Automations built and run for a monthly fee | The logic may remain in the provider's accounts |
-| Custom software company | A system built for the process, owned by the client | Requires a defined scope and an initial investment |
+| Managed automation service | Automations built and run for a monthly fee | Confirm what the monthly fee covers and how the data can be exported |
+| Custom software company | A system built for the process, with ownership and hosting set by the contract | Requires a defined scope and an initial investment |
 
 None of these is wrong in general. The right one depends on the process. A handoff between two cloud products is a job for an implementation partner or an internal builder. A process running on an old system with no API may need RPA. A process that is central to the business and unlike anyone else's is a candidate for built software. An overview of the underlying technologies is in the article on [business process automation](/blog/business-process-automation).
 
@@ -63,7 +63,7 @@ These questions produce more information than a reference list.
 
 1. **What exactly will exist at the end?** Ask for the deliverable in concrete terms: which steps are automated, which systems are connected, which screens and reports exist.
 2. **How will we know it is done?** Acceptance criteria should be written, with real test cases from your operation.
-3. **Who owns the result?** Confirm that accounts, configurations and code are in your name and that you can continue without the provider.
+3. **Who owns the result?** Confirm in writing who owns the code and the data, where the system runs, how the data can be exported and what the recurring fees cover.
 4. **Why this technology?** A provider that offers only one platform will recommend it. Ask what the alternative would have been and why it was rejected.
 5. **What happens when it fails?** Ask to see how failures are detected, who is notified and how a failed case is reprocessed.
 6. **Who will do the work?** The people in the sales meeting are often not the people who build. Ask to meet the team.

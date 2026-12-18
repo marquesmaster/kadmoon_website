@@ -51,7 +51,7 @@ The market offers three broad ways to produce an application with AI involved.
 
 | Approach | What it is | Fits | Limits |
 | --- | --- | --- | --- |
-| AI app builder | A product that generates an app from a text description | Prototypes, simple tools, idea validation | Complex rules, integrations, ownership of the result |
+| AI app builder | A product that generates an app from a text description | Prototypes, simple tools, idea validation | Complex rules, integrations, long-term maintenance |
 | AI powered software development platform | Tooling for engineers: assistants, agents, review and testing | Teams that already have engineers | Requires skilled people to direct and verify it |
 | Engineering team that works with AI | A delivery team using these tools under senior review | Production systems with a deadline | Depends on the team's method and discipline |
 

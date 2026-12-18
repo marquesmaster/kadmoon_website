@@ -6,7 +6,7 @@ primaryKeyword: "startup software development company"
 tags: ["startup software development company", "software development company for startups", "startups software development company", "development software company"]
 takeaways:
   - "A startup buys learning as much as software, so the first version should be the smallest system that tests the business assumption."
-  - "Intellectual property assignment, repository access and a planned handover matter more for a startup than for an established company, because investors will examine them."
+  - "Intellectual property terms, data ownership and a planned handover matter more for a startup than for an established company, because investors will examine them."
   - "An outside company suits the first version and operational systems. A product that is the company's core asset eventually needs engineers of its own."
 faqs:
   - q: "Should a startup hire a development company or build an in-house team?"
@@ -58,9 +58,9 @@ For operational needs, a young company should usually begin with packaged tools.
 
 ## Contract terms that matter to a startup
 
-**Assignment of intellectual property.** The contract must assign the code and related rights to the startup. Investors check this in due diligence, and a gap can delay or reduce a funding round. Any pre-existing components the supplier brings should be listed with a perpetual license. A lawyer should review these clauses.
+**Intellectual property terms.** The contract must state who owns the code and related rights and who owns the data. Investors check this in due diligence, and a gap can delay or reduce a funding round. Any pre-existing components the supplier brings should be listed with their license terms. A lawyer should review these clauses.
 
-**Access from the first day.** The repository, the cloud account and the domain should be in the startup's name, with the supplier given access. The reverse arrangement leaves the company dependent on the supplier's goodwill.
+**Accounts and data.** The contract should state who holds the repository and the cloud account, where the system runs and who operates it. The data should belong to the startup, with a way to export it whenever the startup asks.
 
 **Payment tied to deliveries.** Milestone payments against working software protect a small budget better than monthly invoices for hours.
 
@@ -83,7 +83,7 @@ Beyond the usual checks of any supplier, ask the following.
 
 If the product succeeds, the startup will hire engineers. The transition goes well when it was planned.
 
-1. The code is in the startup's repository throughout.
+1. The contract states what is handed over: the code where it is assigned to the startup, and in every case a full export of the data.
 2. Setup instructions allow a new developer to run the system locally in a short time.
 3. Automated tests cover the main flows.
 4. Architecture and data model are documented briefly and kept current.
@@ -102,6 +102,6 @@ A first technical hire who inherits an orderly codebase can begin adding feature
 
 Kadmoon builds web products and business systems at a fixed scope, delivered in up to two months. Each build starts from a proven base that is roughly half already built, covering the parts every system needs, such as accounts, roles, records, administration and reporting. The project budget goes to what is specific to the venture. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The commercial terms differ from the ownership points above, and a startup should weigh that. Each system has an implementation fee and then a monthly subscription. Kadmoon hosts and operates the system and owns the source code, and the client owns its data and can export it whenever it asks, including when the subscription ends. The work covers [websites and web apps](/services/web-apps) as well as CRM, ERP and internal tools for companies whose operations have outgrown generic products. The model requires a scope that can be written down, so a venture still searching for its first version should define that first. The steps are on the [process](/method) page and the commercial model on the [pricing](/pricing) page.
+Kadmoon's commercial terms are a hosted arrangement, and a startup should weigh that. Each system has an implementation fee and then a monthly subscription. Kadmoon hosts and operates the system and owns the source code, and the client owns its data and can export it whenever it asks, including when the subscription ends. The work covers [websites and web apps](/services/web-apps) as well as CRM, ERP and internal tools for companies whose operations have outgrown generic products. The model requires a scope that can be written down, so a venture still searching for its first version should define that first. The steps are on the [process](/method) page and the commercial model on the [pricing](/pricing) page.
 
 To talk through a first version or an internal system and learn whether it fits a fixed scope, [book a 30-minute call](/contact).

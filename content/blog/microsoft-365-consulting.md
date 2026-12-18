@@ -91,6 +91,6 @@ For applications, we work with a fixed scope, delivered in up to two months, and
 
 Microsoft 365 is enough for internal processes where all users are employees with accounts, the data volume is moderate, and the rules fit into lists, forms and flows. Approvals, requests, registers, document control and team trackers are typical. Using what the subscription already includes is the sensible first option in these cases.
 
-Custom code is the better choice when the process needs relational data at scale, external users, a specific interface, heavy integration with systems outside Microsoft, or when premium licensing for many users would cost more over time than a system the company owns. The two approaches can be combined: collaboration and documents stay in Microsoft 365, and the transactional core is a custom application. Our article on [what is Power Platform](/blog/what-is-power-platform) describes the tools on the platform side of that decision.
+Custom code is the better choice when the process needs relational data at scale, external users, a specific interface, or heavy integration with systems outside Microsoft. The two approaches can be combined: collaboration and documents stay in Microsoft 365, and the transactional core is a custom application. Our article on [what is Power Platform](/blog/what-is-power-platform) describes the tools on the platform side of that decision.
 
 If you have a process in mind and want a direct assessment of whether it belongs on Microsoft 365, [book a 30-minute call](/contact).

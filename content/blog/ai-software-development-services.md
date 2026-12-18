@@ -86,7 +86,7 @@ For AI features, there is an additional recurring cost: usage charges from the m
 3. **Timeline.** A delivery date and intermediate demonstrations.
 4. **Team.** Who does the work, their experience, and whether the people who scope the project also build it.
 5. **Use of AI in delivery.** Which activities it supports and how its output is reviewed.
-6. **Ownership.** Full source code delivered to the client, with the right to modify and host it. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+6. **Ownership.** Who owns the source code, who owns the data and how the data can be exported. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 7. **Environment.** Where the system runs and under whose accounts.
 8. **Running costs.** Hosting, third-party services and model usage.
 9. **Data handling.** Which outside services process the company's data. Regulated data requires confirmation of the applicable requirements with the company's compliance or legal advisers.

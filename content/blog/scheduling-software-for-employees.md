@@ -95,7 +95,6 @@ A system built for the company becomes reasonable in a narrower set of cases:
 - Scheduling depends on data in another system, such as production orders, a project plan or a patient appointment book, and must update when that data changes.
 - Rules come from a labor agreement or an operating model that no product can express without workarounds.
 - Scheduling is one part of a larger operational system the company is already building, and a separate product would split the data.
-- The workforce is large enough that per-employee licensing becomes a significant recurring cost compared with owning the software.
 
 The comparison method is described in [build vs buy software](/blog/build-vs-buy-software).
 

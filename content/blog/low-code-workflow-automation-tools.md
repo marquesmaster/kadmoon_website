@@ -97,13 +97,13 @@ Low code automation tools remove a great deal of routine programming, and they h
 - **Testing is weak.** Few tools support automated tests, so each change is checked by hand.
 - **Data has no home.** Workflows move data but do not replace a database. Processes that need their own records end up storing them in spreadsheets or lists.
 - **Sprawl.** Without an inventory, a company accumulates hundreds of small automations with unknown owners.
-- **Cost growth.** Per-execution and per-user pricing rises with success.
+- **Cost growth.** Per-execution pricing rises with volume.
 
 ## When a built system is the better option
 
 A packaged tool is the right choice for standard approvals, notifications and data synchronization, and for most departmental processes. Building software for these would add effort with no benefit.
 
-The balance changes when a process is central to the business. The signs are a data model of its own, rules that fill pages, several integrations, daily use by many people, and a growing set of workflows that only one person understands. At that point the workflows are an application without the structure of one. A built [internal tool](/services/internal-tools) gives the process a database, screens designed for each role, tested rules and integrations with error handling, in one system the company owns.
+The balance changes when a process is central to the business. The signs are a data model of its own, rules that fill pages, several integrations, daily use by many people, and a growing set of workflows that only one person understands. At that point the workflows are an application without the structure of one. A built [internal tool](/services/internal-tools) gives the process a database, screens designed for each role, tested rules and integrations with error handling, in one system.
 
 Kadmoon builds these systems from a proven base that is tailored to how the client works, with advanced AI doing the heavy lifting and senior engineers reviewing every step. The scope is fixed before the build starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The delivery steps are in [how we work](/method), and the reasoning behind the decision is covered in [build vs buy software](/blog/build-vs-buy-software).
 

@@ -75,7 +75,7 @@ Mark each item as required or optional. Ask vendors to price optional items sepa
 
 ### 6. Technical requirements and constraints
 
-Any required or preferred platform, hosting constraints, single sign-on, browser support, performance targets. If you have no preference, say so and ask the vendor to recommend and justify. State that the company will own the code, the design files and all accounts.
+Any required or preferred platform, hosting constraints, single sign-on, browser support, performance targets. If you have no preference, say so and ask the vendor to recommend and justify. Ask the vendor to state who owns the code, the design files and the content, where the site runs, who operates it and how the content and data can be exported.
 
 ### 7. Budget and timeline
 
