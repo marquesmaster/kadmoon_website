@@ -36,6 +36,9 @@ test.describe('pages load', () => {
     ['/blog/netsuite-alternatives', 'Key takeaways'],
     ['/blog/what-is-sharepoint', 'SharePoint'],
     ['/blog/category/microsoft', 'Microsoft'],
+    ['/blog/soc-2-type-1-vs-type-2', 'Key takeaways'],
+    ['/blog/staff-augmentation', 'Key takeaways'],
+    ['/blog/category/security-and-compliance', 'HIPAA'],
     ['/teams', 'by the month'],
     ['/teams/dedicated-developers', 'What it includes'],
     ['/teams/staff-augmentation', 'What it includes'],
@@ -292,4 +295,19 @@ test('Teams prices appear only on the Teams pricing page', async ({ page }) => {
 test('contact form preselects a Teams service from the URL', async ({ page }) => {
   await page.goto('/contact?service=vciso');
   await expect(page.locator('#f-need')).toHaveValue('vCISO');
+});
+
+test('Teams articles link to their Teams pages', async ({ page }) => {
+  for (const [path, href] of [
+    ['/blog/soc-2-type-1-vs-type-2', '/teams/soc-2-readiness'],
+    ['/blog/iso-27001-certification-cost', '/teams/iso-27001'],
+    ['/blog/hipaa-risk-assessment', '/teams/hipaa-compliance'],
+    ['/blog/staff-augmentation', '/teams/staff-augmentation'],
+    ['/blog/hire-ai-engineers', '/teams/ai-engineers'],
+    ['/blog/ai-receptionist-for-law-firms', '/teams/ai-for-law-firms'],
+  ]) {
+    await page.goto(path);
+    await expect(page.locator(`main a[href="${href}"]`).first()).toBeVisible();
+    await expect(page.locator('main')).not.toContainText('$7,900');
+  }
 });
