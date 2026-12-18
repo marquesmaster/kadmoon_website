@@ -41,7 +41,7 @@ export default function TermsPage() {
       <h2>2. The Site is informational</h2>
       <p>
         Everything on the Site, including service descriptions, delivery timelines, methods,
-        packages, prices, figures, example screens, articles, frequently asked questions and the
+        plans, prices, figures, example screens, articles, frequently asked questions and the
         company presentation, is provided for general information only. It is not an offer capable
         of acceptance, a quote, a commitment, a warranty or a guarantee of any result, schedule or
         price, and it may be changed or withdrawn at any time without notice.
@@ -49,7 +49,7 @@ export default function TermsPage() {
       <ul>
         <li>
           Kadmoon provides services only under a separate written agreement signed by Kadmoon and
-          the client. The scope, price, schedule, acceptance criteria, ownership of deliverables,
+          the client. The scope, price, subscription and license terms, schedule, acceptance criteria, ownership of deliverables,
           warranties and remedies for any project are exclusively those stated in that agreement.
         </li>
         <li>

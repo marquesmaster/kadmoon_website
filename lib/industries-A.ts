@@ -57,7 +57,7 @@ export const industriesA: Service[] = [
     ],
     metaTitle: 'Custom Property Management Software',
     metaDescription:
-      'Custom property management software: units, leases, rent roll, maintenance, owner statements and tenant portals. Fixed scope, you own the code.',
+      'Custom property management software: units, leases, rent roll, maintenance, owner statements and tenant portals. Fixed scope, monthly subscription.',
   },
   {
     group: 'industry',
@@ -109,7 +109,7 @@ export const industriesA: Service[] = [
     ],
     metaTitle: 'Custom Lease Management Software',
     metaDescription:
-      'Custom lease management software: lease register, abstracts, critical dates, rent schedules, escalations and documents. Fixed scope, you own the code.',
+      'Custom lease management software: lease register, abstracts, critical dates, rent schedules, escalations and documents. Fixed scope, monthly subscription.',
   },
   {
     group: 'industry',
@@ -160,6 +160,6 @@ export const industriesA: Service[] = [
     ],
     metaTitle: 'Custom Real Estate Transaction Management Software',
     metaDescription:
-      'Custom real estate transaction management software: deadlines, checklists, broker review and commissions. Fixed scope, you own the code.',
+      'Custom real estate transaction management software: deadlines, checklists, broker review and commissions. Fixed scope, monthly subscription.',
   },
 ];

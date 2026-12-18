@@ -57,7 +57,7 @@ export const industriesB: Service[] = [
     ],
     metaTitle: 'Custom Construction Accounting Software',
     metaDescription:
-      'Custom construction accounting software: job cost by cost code, change orders, progress billing with retainage and WIP. Fixed scope, you own the code.',
+      'Custom construction accounting software: job cost by cost code, change orders, progress billing with retainage and WIP. Fixed scope, monthly subscription.',
   },
   {
     group: 'industry',
@@ -109,7 +109,7 @@ export const industriesB: Service[] = [
     ],
     metaTitle: 'Custom Construction Scheduling Software',
     metaDescription:
-      'Custom construction scheduling software: Gantt with critical path, look-ahead by crew, daily logs and delay tracking. Fixed scope, you own the code.',
+      'Custom construction scheduling software: Gantt with critical path, look-ahead by crew, daily logs and delay tracking. Fixed scope, monthly subscription.',
   },
   {
     group: 'industry',
@@ -161,6 +161,6 @@ export const industriesB: Service[] = [
     ],
     metaTitle: 'Custom Equipment Rental Software',
     metaDescription:
-      'Custom equipment rental software: availability, reservations, contracts, check-out inspections and billing by cycle. Fixed scope, you own the code.',
+      'Custom equipment rental software: availability, reservations, contracts, check-out inspections and billing by cycle. Fixed scope, monthly subscription.',
   },
 ];

@@ -17,7 +17,7 @@ export function GET() {
     '## Company',
     `- [Services](${u}/services): every service and system Kadmoon builds`,
     `- [Method](${u}/method): how a build is scoped, designed, built and launched`,
-    `- [Pricing](${u}/pricing): packages and what the fixed price covers`,
+    `- [Pricing](${u}/pricing): implementation fee and monthly subscription per system and per active user`,
     `- [About](${u}/about): the company and the team`,
     `- [Contact](${u}/contact): send a brief or book a 30-minute call`,
     '',

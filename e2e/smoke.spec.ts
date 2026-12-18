@@ -29,7 +29,7 @@ test.describe('pages load', () => {
     ['/services/ehs-software', 'What it can include'],
     ['/services/landscaping-business-software', 'What it can include'],
     ['/method', 'Gate'],
-    ['/pricing', '$50,000'],
+    ['/pricing', 'Solutions hub'],
     ['/about', 'US custom-software company'],
     ['/contact', 'Project brief'],
     ['/blog', 'Search articles'],

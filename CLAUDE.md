@@ -5,7 +5,7 @@ Kadmoon, Inc. is a **US custom-software company: software on demand**. One-liner
 production-grade systems in weeks, not quarters: CRM, ERP, operations and
 internal tools, project platforms, and websites and web apps, each built from a
 proven, reusable base and tailored to how the client actually works. Fixed scope,
-fixed price, the client owns the code. The market is the **United States**, in
+an implementation fee and a monthly subscription per system. The market is the **United States**, in
 English.
 
 **Positioning principle (the owner's decision):** the brand is **premium and
@@ -33,27 +33,29 @@ deployed via Docker on a Hostinger VPS.
 - **The buyer** is a founder, owner, COO/operations leader, or CTO at a US
   company that needs a real system built and does not want a long, uncertain
   project.
-- **The offer:** fixed scope and fixed price, **$15k to $100k** (packages at $15k,
-  $30k, $50k and $100k; each package has its own scope and price; a scope larger than the
-  $100k package is a Custom quote), delivered in up
-  to **two months**, complete and production-grade, in the client's environment,
-  client owns the code.
-- **Fixed price applies to new systems only** (owner's decision). A new system
-  that replaces an old one, with data migration, is a new system and is fixed
-  price. Modernizing a legacy system, integrating systems already in place and
-  support after launch are not fixed price: they are scoped and priced after an
-  assessment. The two-month delivery time does not apply to modernization.
-  Never promise a fixed price or the pricing
-  packages for modernization work.
-- **Monthly plans** (owner's decision, `monthlyPlans` in `lib/content.ts`):
-  managed hosting and support and evolution are sold as monthly plans, shown
-  only on `/pricing`. They are always optional: never remove "no required
-  subscription" or the option to run in the client's own cloud account. No
-  price is published for them; never claim reseller or partner status with a
-  cloud provider.
+- **The offer (owner's decision, replaces the fixed-price packages):** every
+  system is sold as a **one-time implementation fee plus a monthly
+  subscription**. The monthly fee is a base per system plus an amount per
+  active user, for every system. Fixed scope, delivered in up to **two
+  months**, complete and production-grade. Plans in `subscriptionPlans`
+  (`lib/content.ts`): CRM, ERP, Solutions hub (several connected systems) and
+  SaaS platform (platform fee plus number of users); any other system follows
+  the same model. A system can be sold alone or combined with others.
+- **Kadmoon hosts and licenses** (owner's decision). The system runs on
+  infrastructure Kadmoon operates and the source code belongs to Kadmoon. The
+  client pays for use, owns its data and can export it. Never write that the
+  client owns the code, that the system runs in the client's own cloud account
+  or environment, "no lock-in" or "no required subscription".
+- **No amount is published** (owner's decision): no dollar value for the
+  implementation, the monthly base or the per-user amount anywhere on the
+  site. Values go in the proposal. The old $15k to $100k packages are gone.
+- **Modernizing a legacy system and integrating systems already in place** are
+  scoped and priced after an assessment. The two-month delivery time does not
+  apply to modernization.
 - **Clouds** (owner-confirmed list in `clouds`, `lib/content.ts`): Microsoft
-  Azure, AWS, Google Cloud, Oracle Cloud, IBM Cloud, DigitalOcean, Cloudflare and the client's own
-  servers. Names only: no provider logos and no partner or certification claim.
+  Azure, AWS, Google Cloud, Oracle Cloud, IBM Cloud, DigitalOcean and
+  Cloudflare, as the platforms Kadmoon hosts on. Names only: no provider logos
+  and no partner, reseller or certification claim.
 - **The edge:** senior specialists with **10+ years in IT** in a dedicated team
   (the people who scope the build ship it), **advanced AI as part of the daily
   work** (AI does the heavy lifting, senior engineers review every step), and a
@@ -65,10 +67,12 @@ deployed via Docker on a Hostinger VPS.
   identity. Do not claim a Microsoft partner tier or certification.
 - **No BI positioning.** Do not frame Kadmoon as Power BI, Microsoft Fabric, or a
   finance/FP&A analytics shop.
-- **Price appears only on `/pricing` and, where a topic needs it, in blog
-  articles** (owner's decision). No dollar amounts, "fixed price" or "quote"
-  wording on the home, services, method, about or contact pages, in the footer
-  or in metadata. Those pages speak of fixed scope, delivery time and ownership.
+- **The detail of the price model lives on `/pricing`** (owner's decision).
+  The other pages may say that a system has an implementation and then runs as
+  a monthly subscription, and speak of fixed scope and delivery time. No
+  dollar amounts and no "fixed price" wording on any page or in metadata.
+  Blog articles written under the previous offer still mention fixed prices
+  and code ownership; they are pending the owner's decision.
 - **Products section** (owner's decision): `/products` presents Kadmoon's own
   subscription products, Kadmoon Estimating (construction estimating software)
   and Kadmoon CMMS. Content is in `lib/products.ts`; routes are `/products`,
@@ -168,7 +172,7 @@ firms). The header shows the nav of the half the visitor is on (`NavSwitch`).
 
 - `lib/site.ts`: `siteConfig` (title, description, `bookingUrl`, contact email).
 - `lib/content.ts`: navigation, the owner-attested `stats`, the four `method`
-  phases and their gates, pricing `packages`, `faqs`, the owner-approved
+  phases and their gates, the `subscriptionPlans`, `faqs`, the owner-approved
   `workedWith` list, and the contact form options.
 - `lib/services.ts`: the six service lines (CRM, ERP, internal tools, project
   platforms, websites and web apps, Microsoft solutions), rendered by

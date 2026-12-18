@@ -9,7 +9,7 @@ import { CtaBand, MethodSteps, PageHero, ServiceGrid } from '@/components/sectio
 export const metadata: Metadata = {
   title: 'Custom Software Development Services',
   description:
-    'Custom software development services: CRM, ERP, internal tools, web apps, Microsoft 365, AI, and operations systems. Fixed scope, you own the code.',
+    'Custom software development services: CRM, ERP, internal tools, web apps, Microsoft 365, AI, and operations systems. Fixed scope, monthly subscription.',
   alternates: { canonical: `${siteConfig.url}/services` },
 };
 
@@ -20,7 +20,7 @@ export default function ServicesPage() {
         eyebrow="Services"
         title="What we build:"
         emphasis="business systems, on one delivery method."
-        lead="Each build has a fixed scope, ships in up to two months, and is handed over with the code."
+        lead="Each build has a fixed scope, ships in up to two months, and then runs as a monthly subscription hosted by Kadmoon."
       >
         <Button href={cta.href}>{cta.label}</Button>
         <Button href="/pricing" variant="ghost">

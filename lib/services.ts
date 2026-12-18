@@ -30,7 +30,7 @@ export const services: Service[] = [
     short: 'Sales pipelines and customer operations',
     headline: 'A CRM built around',
     emphasis: 'how you actually sell.',
-    lead: 'Pipelines, accounts, and automation shaped to your sales motion. Built from our ready CRM, tailored to your team, and launched in your environment.',
+    lead: 'Pipelines, accounts, and automation shaped to your sales motion. Built from our ready CRM, tailored to your team, and hosted by Kadmoon as a monthly subscription.',
     problem:
       'Most teams outgrow the CRM they bought. The stages do not match how deals move, required fields stay empty, and part of the work ends up in spreadsheets outside the CRM. We build a CRM around your actual sales motion, so the pipeline reflects reality and your team works inside one system.',
     includes: [
@@ -59,7 +59,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Custom CRM Systems and CRM Development Services',
     metaDescription:
-      'Custom CRM development: a CRM system built around how you sell, with pipelines, accounts, automation, and reporting. Fixed scope, you own the code.',
+      'Custom CRM development: a CRM system built around how you sell, with pipelines, accounts, automation, and reporting. Fixed scope, monthly subscription.',
   },
   {
     slug: 'erp',
@@ -83,11 +83,11 @@ export const services: Service[] = [
     faqs: [
       {
         q: 'What is a custom ERP system?',
-        a: 'A custom ERP is a system built for one company that holds finance, inventory, purchasing, and operations in the same database. It follows your processes and terms, and the company owns the code. A packaged ERP offers standard processes that the company configures and adapts to.',
+        a: 'A custom ERP is a system built for one company that holds finance, inventory, purchasing, and operations in the same database. It follows your processes and terms. A packaged ERP offers standard processes that the company configures and adapts to.',
       },
       {
         q: 'Can you build your own ERP?',
-        a: 'Yes. Companies build their own ERP when packaged products do not fit how they operate or when licences per user become a constraint. The practical path is to start with the modules that hurt most, such as orders, stock, and invoicing, and add others later on the same base.',
+        a: 'Yes. Companies build their own ERP when packaged products do not fit how they operate. The practical path is to start with the modules that hurt most, such as orders, stock, and invoicing, and add others later on the same base.',
       },
       {
         q: 'How much does a custom ERP cost?',
@@ -96,7 +96,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Custom ERP Software and ERP Development',
     metaDescription:
-      'Custom ERP development: an ERP system that runs finance, inventory, and operations in one place, with roles and an audit trail. Fixed scope, you own the code.',
+      'Custom ERP development: an ERP system that runs finance, inventory, and operations in one place, with roles and an audit trail. Fixed scope, monthly subscription.',
   },
   {
     slug: 'internal-tools',
@@ -133,7 +133,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Internal Tools and Business Process Automation',
     metaDescription:
-      'Custom internal tools, dashboards, and admin panels that automate business processes and replace spreadsheets and manual work. Fixed scope, you own the code.',
+      'Custom internal tools, dashboards, and admin panels that automate business processes and replace spreadsheets and manual work. Fixed scope, monthly subscription.',
   },
   {
     slug: 'project-platforms',
@@ -166,7 +166,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Custom Project Management Software Development',
     metaDescription:
-      'Custom project management software built around your workflow: tasks, timelines, approval gates, client portals, and reporting. Fixed scope, you own the code.',
+      'Custom project management software built around your workflow: tasks, timelines, approval gates, client portals, and reporting. Fixed scope, monthly subscription.',
   },
   {
     slug: 'web-apps',
@@ -203,7 +203,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Web Application Development Services and Websites',
     metaDescription:
-      'Web application development services: custom web apps, portals, and marketing websites, fast by default and built to convert. Fixed scope, you own the code.',
+      'Web application development services: custom web apps, portals, and marketing websites, fast by default and built to convert. Fixed scope, monthly subscription.',
   },
   {
     slug: 'microsoft-solutions',

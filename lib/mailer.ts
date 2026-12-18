@@ -140,7 +140,7 @@ export async function sendProspectAutoReply(lead: Lead): Promise<boolean> {
     `Thanks for reaching out to Kadmoon. We are a US custom software company.`,
     `Senior specialists build complete CRM, ERP, operations and web systems`,
     `around how your business runs, in up to two months and with a fixed`,
-    `scope. You own the code.`,
+    `scope. After launch each system runs as a monthly subscription.`,
     ``,
     `Overview: ${deckUrl}`,
     `Book a 30-minute call: ${bookingUrl}`,
@@ -155,7 +155,7 @@ export async function sendProspectAutoReply(lead: Lead): Promise<boolean> {
 
   const html = `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#10152A;max-width:560px;line-height:1.55">
     <p>Hi ${first},</p>
-    <p>Thanks for reaching out to Kadmoon. We are a US custom software company. Senior specialists build complete CRM, ERP, operations and web systems around how your business runs, in up to two months and with a fixed scope. You own the code.</p>
+    <p>Thanks for reaching out to Kadmoon. We are a US custom software company. Senior specialists build complete CRM, ERP, operations and web systems around how your business runs, in up to two months and with a fixed scope. After launch each system runs as a monthly subscription.</p>
     <p style="margin:26px 0">
       <a href="${bookingUrl}" style="background:#E11D48;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;display:inline-block">Book a 30-minute call &rarr;</a>
       &nbsp;&nbsp;

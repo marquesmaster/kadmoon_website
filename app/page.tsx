@@ -22,9 +22,9 @@ const pillars = [
     body: 'Every build starts from one of our ready systems, roughly half of the work already done, and is tailored to how your business works. That is how a complete system ships in up to two months.',
   },
   {
-    figure: '100%',
-    label: 'Of the code is yours',
-    body: 'The system is launched in your own environment, documented, and handed over. No lock-in and no required subscription.',
+    figure: 'Monthly',
+    label: 'Subscription per system',
+    body: 'An implementation fee paid once, then a monthly fee per system and per active user. Hosting, support and updates are part of it.',
   },
 ];
 
@@ -81,7 +81,8 @@ export default function HomePage() {
           </p>
           <Lead className="rise rise-3 mt-8 max-w-2xl">
             A senior team ships complete CRM, ERP, internal tools and web systems. Advanced AI does
-            the heavy lifting and a senior engineer reviews every step. You own the code.
+            the heavy lifting and a senior engineer reviews every step. One implementation, then a
+            monthly subscription.
           </Lead>
 
           <div className="rise rise-4 mt-10 flex flex-wrap gap-4">
@@ -133,19 +134,19 @@ export default function HomePage() {
               <span className="rounded-md bg-accent/25 px-2.5 py-1 text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">
                 The offer
               </span>
-              <Heading size="md" emphasis="launched in your environment." className="mt-6">
+              <Heading size="md" emphasis="hosted and operated by Kadmoon." className="mt-6">
                 A complete, production-grade system,
               </Heading>
               <p className="mt-6 max-w-xl text-[18px] font-light leading-relaxed text-muted">
                 We agree the scope first. Then a senior team starts from one of our ready
-                systems, shows you working software every week, and launches it in your
-                environment.
+                systems, shows you working software every week, and launches it on infrastructure
+                we run. After that it is a monthly subscription.
               </p>
               <dl className="mt-9 grid gap-6 border-t border-line pt-7 sm:grid-cols-3">
                 {[
                   ['Scope', 'agreed and fixed before the build'],
                   ['Team', 'senior specialists from scope to launch'],
-                  ['Ownership', 'code and documentation handed over'],
+                  ['Subscription', 'hosting, support and updates included'],
                 ].map(([k, v]) => (
                   <div key={k}>
                     <dt className="text-[17px] text-white">{k}</dt>

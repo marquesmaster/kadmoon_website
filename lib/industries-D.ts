@@ -58,7 +58,7 @@ export const industriesD: Service[] = [
     ],
     metaTitle: 'Custom Legal Case Management Software for Law Firms',
     metaDescription:
-      'Custom legal case management software: matters, deadlines, documents, time entries and billing for every fee arrangement. Fixed scope, you own the code.',
+      'Custom legal case management software: matters, deadlines, documents, time entries and billing for every fee arrangement. Fixed scope, monthly subscription.',
   },
   {
     group: 'industry',
@@ -111,7 +111,7 @@ export const industriesD: Service[] = [
     ],
     metaTitle: 'Custom Home Health Software for Home Care Agencies',
     metaDescription:
-      'Custom home health software for agencies: visit scheduling, caregiver matching, visit verification, authorizations and billing. Fixed scope, you own the code.',
+      'Custom home health software for agencies: visit scheduling, caregiver matching, visit verification, authorizations and billing. Fixed scope, monthly subscription.',
   },
   {
     group: 'industry',
@@ -163,6 +163,6 @@ export const industriesD: Service[] = [
     ],
     metaTitle: 'Custom Landscaping Software for Landscape Companies',
     metaDescription:
-      'Custom landscaping software: crew routes, recurring maintenance, season plans, rain make-ups, estimates and invoicing. Fixed scope, you own the code.',
+      'Custom landscaping software: crew routes, recurring maintenance, season plans, rain make-ups, estimates and invoicing. Fixed scope, monthly subscription.',
   },
 ];
