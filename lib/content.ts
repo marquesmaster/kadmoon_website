@@ -1,6 +1,6 @@
 /**
- * Shared site data: navigation, proof figures, delivery method, pricing
- * packages, FAQ and the "worked with" list. See CLAUDE.md for content rules.
+ * Shared site data: navigation, proof figures, delivery method, subscription
+ * plans, FAQ and the "worked with" list. See CLAUDE.md for content rules.
  */
 import { siteConfig } from './site';
 import { services } from './services';
@@ -58,7 +58,7 @@ export const method = [
   {
     n: '04',
     name: 'Launch',
-    body: 'We launch in your environment, hand over the code and the documentation, and support you through go-live. You own the system end to end.',
+    body: 'We launch the system on infrastructure Kadmoon runs, walk your team through it, and support you through go-live. From then on the monthly subscription covers hosting, support and updates.',
     gate: 'You accept the system in production.',
   },
 ];
@@ -83,55 +83,80 @@ export const builtForYou = [
   'Your visual identity and access profiles',
 ];
 
-export const packages = [
+/**
+ * Subscription plans (owner's decision): every system is sold as a one-time
+ * implementation fee plus a monthly subscription, charged as a base per system
+ * and an amount per active user. Kadmoon hosts and licenses the system; the
+ * client owns its data. No amount is published: values go in the proposal.
+ */
+export const subscriptionPlans: { name: string; summary: string; billing: string; featured?: boolean; includes: string[] }[] = [
   {
-    name: 'Website',
-    price: '$15,000',
-    summary: 'A complete marketing website, launched.',
+    name: 'CRM',
+    summary: 'Pipeline, accounts, proposals and automation for the sales team.',
+    billing: 'Monthly base for the CRM, plus each active user',
     includes: [
-      'A complete marketing website on a proven base',
-      'Custom design, fast and built to convert',
-      'SEO-ready, accessible, and easy to run',
-      'Launched in your environment, the code is yours',
+      'The ready CRM, tailored to how your team sells',
+      'Your stages, fields, rules and reports',
+      'Integrations and data migration set in the scope',
+      'Hosting, support and updates in the monthly fee',
     ],
   },
   {
-    name: 'Single system',
-    price: '$30,000',
-    summary: 'One system, tool, or app, built and launched.',
+    name: 'ERP',
+    summary: 'Finance, inventory, purchasing and invoicing in one system.',
+    billing: 'Monthly base for the ERP, plus each active user',
     includes: [
-      'One system or tool, built from a ready system',
-      'The core screens and workflows your team uses every day',
-      'User accounts and the access rules you need',
-      'Launched in your environment, the code handed to you',
+      'The ready ERP, tailored to your processes',
+      'Roles, approvals and an audit trail',
+      'Integrations and data migration set in the scope',
+      'Hosting, support and updates in the monthly fee',
     ],
   },
   {
-    name: 'Complete system',
-    price: '$50,000',
+    name: 'Solutions hub',
     featured: true,
-    summary: 'A complete system that runs a core part of the business.',
+    summary: 'Several systems connected in one place, such as CRM, ERP, operations and portals.',
+    billing: 'Monthly base for each system in the hub, plus each active user',
     includes: [
-      'A full system with roles, permissions, and reporting',
-      'Integrations with the tools you already run',
-      'Your data migrated from the old system',
-      'Custom design, launched, documented, and handed over',
+      'The systems you choose, sharing one sign-in and one database',
+      'Data that moves between the systems without re-entry',
+      'A system added later joins the same subscription',
+      'Hosting, support and updates in the monthly fee',
     ],
   },
   {
-    name: 'Connected platform',
-    price: '$100,000',
-    summary: 'Several connected systems, or one larger build.',
+    name: 'SaaS platform',
+    summary: 'A software product your company offers to its own customers.',
+    billing: 'Monthly platform fee, plus the number of users',
     includes: [
-      'Multiple connected modules in one platform',
-      'Deeper integrations and automation across your tools',
-      'Fully custom design and workflows',
-      'A dedicated senior team, full handover and support',
+      'Customer accounts, roles and an admin area',
+      'Billing hooks for your own plans',
+      'The platform operated by Kadmoon as your user base grows',
+      'Hosting, support and updates in the monthly fee',
     ],
   },
 ];
 
-/** Cloud platforms the team deploys to (owner-confirmed list). */
+/** Shown only on /pricing: the three parts of the price. */
+export const priceParts = [
+  {
+    title: 'Implementation',
+    when: 'Paid once',
+    body: 'Covers the scope, the design, the tailoring of the ready system to your processes, the integrations, the data migration and the launch.',
+  },
+  {
+    title: 'Monthly base',
+    when: 'Per system, every month',
+    body: 'Covers the license to use the system, hosting, monitoring, backups, security updates, support and new versions.',
+  },
+  {
+    title: 'Active users',
+    when: 'Per user, every month',
+    body: 'An amount for each active user. The count is reviewed every month, so the invoice follows the size of your team.',
+  },
+];
+
+/** Cloud platforms Kadmoon hosts systems on (owner-confirmed list). */
 export const clouds = [
   'Microsoft Azure',
   'Amazon Web Services (AWS)',
@@ -140,11 +165,10 @@ export const clouds = [
   'IBM Cloud',
   'DigitalOcean',
   'Cloudflare',
-  'Your own servers',
 ];
 
-/** Shown only on /pricing: what the fixed price of every package covers. */
-export const packageScope = [
+/** Shown only on /pricing: what the implementation fee covers. */
+export const implementationScope = [
   {
     title: 'Scope and design',
     items: [
@@ -164,71 +188,59 @@ export const packageScope = [
     ],
   },
   {
-    title: 'Integrations and data',
+    title: 'Integrations, data and launch',
     items: [
       'Each integration listed in the scope, with its error handling',
       'Migration of the data listed in the scope, validated with you before the switch',
-    ],
-  },
-  {
-    title: 'Launch and handover',
-    items: [
-      'Deployment in your own environment: Azure, AWS, Google Cloud, Oracle Cloud, IBM Cloud, DigitalOcean, Cloudflare or your own servers',
-      'The full source code, owned by you',
-      'Documentation of the system',
+      'Launch on infrastructure Kadmoon runs',
       'A walkthrough for your team on how the system runs',
     ],
   },
-  {
-    title: 'After launch',
-    items: ['A warranty period on what was delivered, with its length set in the contract'],
-  },
 ];
 
-/** Shown only on /pricing: what the fixed price does not cover. */
-export const notIncluded = [
-  'Hosting and cloud costs of your environment, paid by you to the provider, unless you choose the optional managed hosting plan',
-  'Licenses and subscriptions of third-party products, such as Microsoft 365, payment providers and app store accounts',
-  'Anything outside the written scope, which is described and priced as a separate change',
-  'Support after the warranty period, available as an optional monthly plan',
-  'Modernizing a legacy system or integrating systems already in place, which are scoped after an assessment',
-];
-
-/**
- * Shown only on /pricing: optional monthly plans after launch. Owner decision:
- * they are optional, the client can always run the system in its own account
- * with no subscription. No price is published; each plan is quoted per system.
- */
-export const monthlyPlans = [
+/** Shown only on /pricing: what the monthly subscription covers. */
+export const subscriptionScope = [
   {
-    title: 'Managed hosting',
-    body: 'We run the system for you, and one monthly invoice covers the cloud and the work to keep it running.',
+    title: 'Hosting and operation',
     items: [
-      'Cloud infrastructure for the system, billed by us',
+      'Cloud infrastructure for the system, run by Kadmoon',
       'Monitoring and response when something stops',
       'Backups and tested restores',
       'Security updates of the servers and dependencies',
-      'A move to your own cloud account whenever you ask, with the same code and data',
     ],
   },
   {
-    title: 'Support and evolution',
-    body: 'A monthly plan for the system after the warranty period, in your environment or in ours.',
+    title: 'Support and updates',
     items: [
       'A named contact and agreed response times',
-      'Fixes and small adjustments',
-      'A set number of hours each month for new features',
-      'A monthly report of what was done',
+      'Fixes for anything that does not work as specified',
+      'New versions of the system as we release them',
+    ],
+  },
+  {
+    title: 'License and data',
+    items: [
+      'The right to use the system for as long as the subscription is active',
+      'Your data belongs to you',
+      'An export of your data whenever you ask, including when the subscription ends',
     ],
   },
 ];
 
+/** Shown only on /pricing: what neither the implementation nor the subscription covers. */
+export const notIncluded = [
+  'Licenses and subscriptions of third-party products, such as Microsoft 365, payment providers and app store accounts',
+  'New modules, screens or integrations outside the written scope, which are described and priced as a separate change',
+  'The source code, which belongs to Kadmoon and is licensed to you',
+  'Modernizing a legacy system or integrating systems already in place, which are scoped after an assessment',
+];
+
 export const alwaysIncluded = [
-  'A fixed price, agreed before we start, with no open-ended billing',
+  'The implementation fee and the monthly fee agreed before we start',
   'A complete, production-grade system, not a prototype or a demo',
-  'Senior specialists and advanced AI, shipped in up to two months',
-  'Launched in your environment, with the code and documentation handed over',
-  'You own everything, with no lock-in and no required subscription',
+  'Senior specialists and advanced AI, live in up to two months',
+  'Hosting, support and updates in the monthly fee',
+  'Your data stays yours and can be exported',
 ];
 
 /** General questions, shown on the home page. Price questions live in pricingFaqs. */
@@ -238,12 +250,16 @@ export const faqs = [
     a: 'Complete, production-grade systems in up to two months. We start from one of our ready systems, roughly half of the work already done, and tailor it to how your business works.',
   },
   {
-    q: 'Do we own the code?',
-    a: 'Yes. Everything is launched in your own environment, documented, and handed over. You own the code and the system, with no lock-in and no required subscription.',
+    q: 'How is it billed?',
+    a: 'An implementation fee, paid once, and a monthly subscription for each system, made of a base amount plus an amount per active user. Hosting, support and updates are part of the monthly fee.',
   },
   {
-    q: 'Which cloud do you deploy to?',
-    a: 'The one you already use. We deploy on Microsoft Azure, Amazon Web Services, Google Cloud, Oracle Cloud, IBM Cloud, DigitalOcean and Cloudflare, and on your own servers. The account is yours, so the system and its data stay under your control.',
+    q: 'Who owns the system and the data?',
+    a: 'Kadmoon owns the software and licenses it to you for as long as the subscription is active. Your data belongs to you, and we export it whenever you ask, including when the subscription ends.',
+  },
+  {
+    q: 'Where does the system run?',
+    a: 'On cloud infrastructure that Kadmoon runs and is responsible for. We work with Microsoft Azure, Amazon Web Services, Google Cloud, Oracle Cloud, IBM Cloud, DigitalOcean and Cloudflare, and the provider and region are set in the scope.',
   },
   {
     q: 'How does AI fit in without hurting quality?',
@@ -266,32 +282,36 @@ export const faqs = [
 /** Shown only on /pricing. */
 export const pricingFaqs = [
   {
-    q: 'How much will my project cost?',
-    a: 'We price by the size of the build, in four packages: $15,000 for a complete website, then $30,000, $50,000 and $100,000 for systems. A build larger than the largest package is quoted individually. We agree the scope and the number before any work starts.',
+    q: 'How much will my system cost?',
+    a: 'The price has three parts: an implementation fee paid once, a monthly base for each system and a monthly amount per active user. The amounts depend on the scope and the number of users, and you receive them in a written proposal before any work starts.',
   },
   {
-    q: 'Is the price really fixed?',
-    a: 'Yes, for new systems. We agree the full scope and the price up front. If you later want something outside that scope, it is a separately priced change that you decide on.',
+    q: 'What does the implementation fee cover?',
+    a: 'The written scope, the design, the tailoring of the ready system to your processes, sign-in and roles, an admin area, the integrations and data migration listed in the scope, testing, the launch and a walkthrough for your team.',
   },
   {
-    q: 'What is not covered by the fixed price?',
-    a: 'The fixed price applies to new systems, including a new system that replaces an old one and migrates its data. Modernizing a legacy system, integrating systems already in place and support after launch are not fixed price. That work is scoped and priced after an assessment, and the two-month delivery time does not apply to modernization.',
+    q: 'What does the monthly fee cover?',
+    a: 'The license to use the system, hosting on infrastructure Kadmoon runs, monitoring, backups, security updates, support with agreed response times, fixes and new versions. Third-party licenses and new features outside the scope are not included.',
   },
   {
-    q: 'What exactly is included in the fixed price?',
-    a: 'The written scope, the design, the build of every module and screen in that scope, sign-in and roles, an admin area, the integrations and data migration listed in the scope, testing, deployment in your environment, the source code, the documentation, a walkthrough for your team and a warranty period. Hosting, third-party licenses and support after the warranty are not included.',
+    q: 'How are users counted?',
+    a: 'Every system has a monthly amount per active user, on top of its base. The user count is reviewed every month, and the contract defines what counts as an active user.',
   },
   {
-    q: 'What affects the price?',
-    a: 'How much we build, how many systems it integrates with, whether data has to be migrated from an old tool, and how custom the design is. We walk through all of this on the call and put it in writing.',
+    q: 'Can we subscribe to one system now and add others later?',
+    a: 'Yes. Each system is sold on its own and the systems share the same base, so a second system connects to the first. Each system added has its own implementation and its own monthly base.',
   },
   {
-    q: 'Do we own it, and is there an ongoing cost?',
-    a: 'You own the code and the system. There is no required subscription: you can run it in your own cloud account and pay the provider directly. Two monthly plans are optional, managed hosting and support and evolution, each quoted for your system.',
+    q: 'Who owns the system and the data?',
+    a: 'Kadmoon owns the software and licenses it to you for as long as the subscription is active. Your data belongs to you, and we export it whenever you ask, including when the subscription ends.',
+  },
+  {
+    q: 'What is priced separately?',
+    a: 'Modernizing a legacy system and integrating systems already in place are scoped and priced after an assessment, and the two-month delivery time does not apply to modernization. A change outside the written scope is described and priced separately, and you decide whether to include it.',
   },
   {
     q: 'What if I am not sure what I need yet?',
-    a: 'Book a 30-minute call and we help you shape it. Within one business day you get a scoped plan and a fixed quote, with no obligation.',
+    a: 'Book a 30-minute call and we help you shape it. Within one business day you get a scoped plan and a proposal, with no obligation.',
   },
 ];
 

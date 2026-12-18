@@ -25,8 +25,8 @@ const principles = [
     body: 'AI does the heavy lifting on top of the ready system. A senior engineer reviews each step and is accountable for it.',
   },
   {
-    title: 'Ownership',
-    body: 'Up to two months from first call to live, in your environment, with the code and documentation handed over.',
+    title: 'Subscription',
+    body: 'Up to two months from first call to live. After launch, one monthly fee covers hosting, support and updates.',
   },
 ];
 
@@ -35,7 +35,7 @@ const receives = [
   'The scope in writing: the ready system used, what is built for you, and the delivery date.',
   'The design of the system: screens, flows and architecture.',
   'A working version to review every week.',
-  'The system in production, the source code and the documentation.',
+  'The system in production, hosted by Kadmoon, and a walkthrough for your team.',
 ];
 
 /** Relative length of each phase on the timeline. Illustrative, not a schedule. */

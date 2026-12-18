@@ -160,7 +160,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
               </Heading>
             )}
           </div>
-          <Lead>Four phases with a gate at each one. You own the result.</Lead>
+          <Lead>Four phases with a gate at each one. After launch the system runs as a monthly subscription.</Lead>
         </div>
         <div className="mt-16">
           <MethodSteps />

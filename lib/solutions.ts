@@ -43,7 +43,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'AI Development Services: Agents, Chatbots and Automation',
     metaDescription:
-      'AI development for business systems: AI agents, assistants, and document processing built into your CRM, ERP, or internal tools. Fixed scope, you own the code.',
+      'AI development for business systems: AI agents, assistants, and document processing built into your CRM, ERP, or internal tools. Fixed scope, monthly subscription.',
     notes: [
       'Which data is sent to an AI model, and where it is stored, is decided with you during scope and written into the deliverable.',
       'AI model usage is billed by the provider and depends on volume. During scope we estimate it with you.',
@@ -65,7 +65,7 @@ export const solutions: Service[] = [
       'Data migration with validation before the switch',
       'A cutover plan with a way back if something fails',
       'Integrations the old system could not offer',
-      'Documentation and handover of the new code',
+      'Documentation of the new system',
     ],
     integrations:
       'The databases and files of the old system, your accounting and CRM tools, single sign-on, and the services the old system exchanged data with.',
@@ -94,7 +94,7 @@ export const solutions: Service[] = [
     short: 'A first version of your product, built to be used by customers',
     headline: 'SaaS and MVP development,',
     emphasis: 'from scope to a product customers can use.',
-    lead: 'A first version of your software product with accounts, billing hooks, and an admin area, built on a proven base and handed over with the code.',
+    lead: 'A first version of your software product with accounts, billing hooks, and an admin area, built on a proven base and run as a monthly platform subscription.',
     problem:
       'An MVP is often built as a prototype and then thrown away when the first customers arrive. We build the first version as a real product: it has user accounts, roles, an admin area, and a structure that accepts new features, so the team that takes it over continues from it.',
     includes: [
@@ -123,7 +123,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'SaaS and MVP Software Development',
     metaDescription:
-      'SaaS development services and MVP software development: a first version of your product with accounts, roles, and payments. Fixed scope, you own the code.',
+      'SaaS development services and MVP software development: a first version of your product with accounts, roles, and payments. Fixed scope, monthly subscription.',
   },
   {
     group: 'solution',
@@ -161,7 +161,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Mobile App Development Services',
     metaDescription:
-      'Mobile app development services for iOS and Android: apps for field teams, customers, and managers, tied to your systems. Fixed scope, you own the code.',
+      'Mobile app development services for iOS and Android: apps for field teams, customers, and managers, tied to your systems. Fixed scope, monthly subscription.',
   },
   {
     group: 'solution',
@@ -199,7 +199,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Workflow Automation Software, Custom Built',
     metaDescription:
-      'Custom workflow automation software for business processes: request forms, approval routes, reminders, and a full history. Fixed scope, you own the code.',
+      'Custom workflow automation software for business processes: request forms, approval routes, reminders, and a full history. Fixed scope, monthly subscription.',
   },
   {
     group: 'solution',
@@ -275,7 +275,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Client Portal Development',
     metaDescription:
-      'Custom client portal development: a secure customer portal for orders, documents, and invoices, connected to your systems. Fixed scope, you own the code.',
+      'Custom client portal development: a secure customer portal for orders, documents, and invoices, connected to your systems. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -308,12 +308,12 @@ export const solutions: Service[] = [
       },
       {
         q: 'When does custom field service software make sense?',
-        a: 'When your jobs have checklists, pricing, or approval steps that packaged tools cannot model, or when per-user licences grow faster than the business. If a packaged product already fits your job types, it is usually the faster choice.',
+        a: 'When your jobs have checklists, pricing, or approval steps that packaged tools cannot model. If a packaged product already fits your job types, it is usually the faster choice.',
       },
     ],
     metaTitle: 'Custom Field Service Management Software',
     metaDescription:
-      'Custom field service management software: scheduling, dispatch, a mobile app for technicians, and invoicing from the job. Fixed scope, you own the code.',
+      'Custom field service management software: scheduling, dispatch, a mobile app for technicians, and invoicing from the job. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -351,7 +351,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Inventory Management Software',
     metaDescription:
-      'Custom inventory management software: stock by warehouse and lot, receiving, transfers, counts, and reorder rules. Fixed scope, you own the code.',
+      'Custom inventory management software: stock by warehouse and lot, receiving, transfers, counts, and reorder rules. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -389,7 +389,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Transportation Management and Dispatch Software',
     metaDescription:
-      'Custom transportation management software and dispatch software: loads, routes, drivers, live status, and billing in one system. Fixed scope, you own the code.',
+      'Custom transportation management software and dispatch software: loads, routes, drivers, live status, and billing in one system. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -427,7 +427,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Order Management System',
     metaDescription:
-      'A custom order management system: orders from every channel, stock allocation, fulfilment, invoicing, and returns in one record. Fixed scope, you own the code.',
+      'A custom order management system: orders from every channel, stock allocation, fulfilment, invoicing, and returns in one record. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -465,7 +465,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Work Order Management Software',
     metaDescription:
-      'Custom work order management software: maintenance requests, work orders, preventive plans, and asset history, on mobile. Fixed scope, you own the code.',
+      'Custom work order management software: maintenance requests, work orders, preventive plans, and asset history, on mobile. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -503,7 +503,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Estimating and Quoting Software',
     metaDescription:
-      'Custom estimating and quoting software built on your price lists, labor rates, and margin rules, with approvals and e-signature. Fixed scope, you own the code.',
+      'Custom estimating and quoting software built on your price lists, labor rates, and margin rules, with approvals and e-signature. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -541,7 +541,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Procurement and Purchase Order Software',
     metaDescription:
-      'Custom procurement software: requisitions, approvals, purchase orders, receiving, and vendor management in one system. Fixed scope, you own the code.',
+      'Custom procurement software: requisitions, approvals, purchase orders, receiving, and vendor management in one system. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -579,7 +579,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Service Desk and Help Desk Software',
     metaDescription:
-      'Custom service desk software: ticket intake, queues, service levels, knowledge base, and reports for internal teams or customers. Fixed scope, you own the code.',
+      'Custom service desk software: ticket intake, queues, service levels, knowledge base, and reports for internal teams or customers. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -617,7 +617,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Asset Management Software',
     metaDescription:
-      'Custom asset management software: asset register, assignments, barcode scanning, warranties, maintenance history, and audits. Fixed scope, you own the code.',
+      'Custom asset management software: asset register, assignments, barcode scanning, warranties, maintenance history, and audits. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -655,7 +655,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom HR Software for Records, Time Off and Scheduling',
     metaDescription:
-      'Custom HR software: employee records, time off, shift scheduling, attendance, and onboarding, with self-service and approvals. Fixed scope, you own the code.',
+      'Custom HR software: employee records, time off, shift scheduling, attendance, and onboarding, with self-service and approvals. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -693,7 +693,7 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Contract and Document Management Software',
     metaDescription:
-      'Custom contract and document management software: repository, versions, templates, approvals, signatures, and renewal alerts. Fixed scope, you own the code.',
+      'Custom contract and document management software: repository, versions, templates, approvals, signatures, and renewal alerts. Fixed scope, monthly subscription.',
   },
   {
     group: 'system',
@@ -731,6 +731,6 @@ export const solutions: Service[] = [
     ],
     metaTitle: 'Custom Finance, Invoicing and Accounts Payable Software',
     metaDescription:
-      'Custom finance software: invoicing, receivables, payables approvals, expenses, and cash flow, connected to your accounting. Fixed scope, you own the code.',
+      'Custom finance software: invoicing, receivables, payables approvals, expenses, and cash flow, connected to your accounting. Fixed scope, monthly subscription.',
   },
 ];

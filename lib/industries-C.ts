@@ -56,7 +56,7 @@ export const industriesC: Service[] = [
     ],
     metaTitle: 'Custom Manufacturing ERP Software',
     metaDescription:
-      'Custom manufacturing ERP software: production orders, bills of materials, routings, MRP, shop floor reporting and costing. Fixed scope, you own the code.',
+      'Custom manufacturing ERP software: production orders, bills of materials, routings, MRP, shop floor reporting and costing. Fixed scope, monthly subscription.',
   },
   {
     group: 'industry',
@@ -108,7 +108,7 @@ export const industriesC: Service[] = [
     ],
     metaTitle: 'Custom Quality Management Software',
     metaDescription:
-      'Custom quality management software: nonconformances, CAPA, inspections, document control, audits and supplier quality. Fixed scope, you own the code.',
+      'Custom quality management software: nonconformances, CAPA, inspections, document control, audits and supplier quality. Fixed scope, monthly subscription.',
   },
   {
     group: 'industry',
@@ -160,6 +160,6 @@ export const industriesC: Service[] = [
     ],
     metaTitle: 'Custom EHS Software for Incidents and Safety',
     metaDescription:
-      'Custom EHS software: incident and near-miss reporting, investigations, corrective actions, inspections and training records. Fixed scope, you own the code.',
+      'Custom EHS software: incident and near-miss reporting, investigations, corrective actions, inspections and training records. Fixed scope, monthly subscription.',
   },
 ];

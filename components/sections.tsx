@@ -53,18 +53,18 @@ export function StatsBand() {
   );
 }
 
-/** The cloud platforms a system can be launched on. Names only, no logos. */
+/** The cloud platforms Kadmoon hosts systems on. Names only, no logos. */
 export function Clouds({ tone = 'surface' }: { tone?: 'base' | 'surface' }) {
   return (
     <Section tone={tone} className={tone === 'base' ? '!pt-0' : ''}>
       <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center" data-testid="clouds">
         <div>
           <Eyebrow>Where it runs</Eyebrow>
-          <Heading size="md" emphasis="in an account you own." className="mt-5">
-            Launched in the cloud you already use,
+          <Heading size="md" emphasis="on the major clouds." className="mt-5">
+            Hosted and operated by Kadmoon,
           </Heading>
           <Lead className="mt-5">
-            The system is deployed in your own account, so the code, the data and the access stay with you.
+            Kadmoon runs the system and answers for its availability, backups and security updates. The data is yours and we export it whenever you ask.
           </Lead>
         </div>
         <ul className="flex flex-wrap gap-3">
