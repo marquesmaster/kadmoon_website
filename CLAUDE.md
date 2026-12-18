@@ -203,7 +203,9 @@ Articles live in `content/blog/*.md` (frontmatter: `title`, `description`,
 by `lib/blog.ts` and rendered by `app/blog`, `app/blog/[slug]` and
 `app/blog/category/[category]`. Categories: `CRM`, `ERP`, `Internal Tools`,
 `Websites`, `Project Platforms`, `AI in Development`, `Custom Software`,
-`Microsoft`. `lib/hubs.ts` maps each category to its related pages. The sitemap
+`Microsoft`, and for Kadmoon Teams `Security and Compliance` and
+`Staff Augmentation` (their related pages are Teams pages). Teams articles never
+state Kadmoon Teams prices: they link to `/teams/pricing`. `lib/hubs.ts` maps each category to its related pages. The sitemap
 picks articles up automatically. Internal links use the current routes
 (`/method`, `/services/internal-tools`, `/services/web-apps`,
 `/services/microsoft-solutions`). Articles do not state that Kadmoon is or is

@@ -5,6 +5,7 @@ export type HubLink = { label: string; href: string };
 const SERVICES: HubLink = { label: 'All services', href: '/services' };
 const PRICING: HubLink = { label: 'Pricing', href: '/pricing' };
 const METHOD: HubLink = { label: 'Method', href: '/method' };
+const TEAMS_PRICING: HubLink = { label: 'Teams pricing', href: '/teams/pricing' };
 
 const byCategory: Record<string, HubLink[]> = {
   CRM: [{ label: 'Custom CRM', href: '/services/crm' }, PRICING, METHOD],
@@ -19,6 +20,16 @@ const byCategory: Record<string, HubLink[]> = {
   'Project Platforms': [{ label: 'Project platforms', href: '/services/project-platforms' }, PRICING, METHOD],
   Microsoft: [{ label: 'Microsoft solutions', href: '/services/microsoft-solutions' }, PRICING, METHOD],
   'AI in Development': [{ label: 'AI development', href: '/services/ai-development' }, METHOD, PRICING],
+  'Security and Compliance': [
+    { label: 'vCISO', href: '/teams/vciso' },
+    { label: 'SOC 2 readiness', href: '/teams/soc-2-readiness' },
+    TEAMS_PRICING,
+  ],
+  'Staff Augmentation': [
+    { label: 'Dedicated developers', href: '/teams/dedicated-developers' },
+    { label: 'IT staff augmentation', href: '/teams/staff-augmentation' },
+    TEAMS_PRICING,
+  ],
   'Custom Software': [
     SERVICES,
     { label: 'Software modernization', href: '/services/software-modernization' },
@@ -49,6 +60,8 @@ export const categoryIntro: Record<string, string> = {
   'Project Platforms': 'Project, scheduling and field work software: what each type handles, how to evaluate it and where a platform of your own fits.',
   Microsoft: 'SharePoint, Power Apps, Power Automate and Microsoft 365 explained in practical terms, with the limits of each and when custom code is the better choice.',
   'AI in Development': 'What AI does in business software today: assistants, agents, automation and AI-assisted development, with the controls each one needs.',
+  'Security and Compliance': 'SOC 2, HIPAA, ISO 27001 and the security work behind them, explained for growing companies that sell to demanding customers.',
+  'Staff Augmentation': 'Adding senior engineers and specialists to your team: how staff augmentation works, how to hire for AI and what to expect.',
   'Custom Software': 'How custom software projects work: scope, cost drivers, integrations, modernization and how to choose a development company.',
 };
 
@@ -58,6 +71,12 @@ export const categoryIntro: Record<string, string> = {
  * page of its category.
  */
 const bySlugWord: [RegExp, HubLink][] = [
+  [/(^|-)soc-2(-|$)/, { label: 'SOC 2 readiness', href: '/teams/soc-2-readiness' }],
+  [/iso-27001/, { label: 'ISO 27001', href: '/teams/iso-27001' }],
+  [/hipaa/, { label: 'HIPAA compliance', href: '/teams/hipaa-compliance' }],
+  [/staff-augmentation/, { label: 'IT staff augmentation', href: '/teams/staff-augmentation' }],
+  [/ai-engineer/, { label: 'AI engineers', href: '/teams/ai-engineers' }],
+  [/receptionist|(^|-)intake(-|$)/, { label: 'AI intake for law firms', href: '/teams/ai-for-law-firms' }],
   [
     /estimat|takeoff|(^|-)bid(-|$)|change-order/,
     { label: 'Kadmoon Estimating', href: '/products/construction-estimating-software' },
