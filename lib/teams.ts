@@ -150,7 +150,7 @@ export const teamPages: TeamPage[] = [
     name: 'IT staff augmentation',
     short: 'Specialists added to your team for as long as you need them.',
     keyword: 'staff augmentation services (720 / $80); staff augmentation (1,600)',
-    metaTitle: 'IT Staff Augmentation Services with Senior Specialists',
+    metaTitle: 'IT Staff Augmentation Services and Companies Compared',
     metaDescription:
       'IT staff augmentation services: senior engineers, data, AI and security specialists added to your team by the month. Interview every profile first.',
     headline: 'IT staff augmentation',
@@ -280,7 +280,7 @@ export const teamPages: TeamPage[] = [
     name: 'SOC 2 readiness',
     short: 'Ready for the SOC 2 audit in eight weeks.',
     keyword: 'soc 2 compliance services (320 / $242 / KD 12)',
-    metaTitle: 'SOC 2 Compliance Services: Readiness in Eight Weeks',
+    metaTitle: 'SOC 2 Compliance Services: Readiness, Checklist and Audit Prep',
     metaDescription:
       'SOC 2 compliance services: gap assessment, policies, controls, Vanta or Drata setup and preparation for your CPA auditor. Ready for the audit in eight weeks.',
     headline: 'SOC 2 compliance services',
@@ -326,7 +326,7 @@ export const teamPages: TeamPage[] = [
     name: 'HIPAA compliance',
     short: 'Risk assessment, policies and safeguards for health data.',
     keyword: 'hipaa compliance consultant (880 / $100 / KD 0); hipaa risk assessment (480)',
-    metaTitle: 'HIPAA Compliance Consultant for Health Tech Companies',
+    metaTitle: 'HIPAA Compliance Consultant and Compliance Checklist',
     metaDescription:
       'A HIPAA compliance consultant for health tech and healthcare providers: risk assessment, policies, safeguards, BAAs and training, kept current each month.',
     headline: 'HIPAA compliance consultant',
@@ -410,7 +410,7 @@ export const teamPages: TeamPage[] = [
     name: 'Penetration testing',
     short: 'Web, API and cloud tests with a report and a retest.',
     keyword: 'penetration testing services (2,900 / $343 / KD 29)',
-    metaTitle: 'Penetration Testing Services for Web Apps, APIs and Cloud',
+    metaTitle: 'Penetration Testing Services and Pentesting as a Service',
     metaDescription:
       'Penetration testing services for web applications, APIs and cloud environments, with a written report, fixes ranked by risk and a retest included.',
     headline: 'Penetration testing services',

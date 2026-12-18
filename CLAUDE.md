@@ -106,8 +106,15 @@ security and compliance (vCISO, SOC 2 readiness, HIPAA, ISO 27001,
 penetration testing) and managed AI agents (customer service, intake for law
 firms). The header shows the nav of the half the visitor is on (`NavSwitch`).
 
-- Content lives in `lib/teams.ts`; routes are `/teams`, `/teams/<slug>` and
-  `/teams/pricing`. Each page targets one DataForSEO keyword (`keyword` field)
+- Content lives in `lib/teams.ts` (pages, pricing), `lib/teams-hub.ts` (the
+  `/teams` home: primary keyword "tech staffing agency") and
+  `lib/teams-extras.ts` (content sections, comparison table, related articles
+  and extra FAQs of each service page); routes are `/teams`, `/teams/<slug>` and
+  `/teams/pricing`. The `/teams` hero shows an example shortlist
+  (`components/TeamsShortlist.tsx`): fictional, unnamed profiles labeled as an
+  example. Vetting steps and timings shown on `/teams` (profiles in five business
+  days, start within two weeks, technical interview before a profile is sent) are
+  commitments: confirm with the owner before changing them. Each page targets one DataForSEO keyword (`keyword` field)
   and its FAQs come from that keyword's People Also Ask results.
 - The premium American rule applies to Teams too: never mention Brazil,
   nearshore, offshore, the specialists' location or a cost comparison.
