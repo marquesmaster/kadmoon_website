@@ -9,6 +9,10 @@ import { Button, Card, Check, Eyebrow, Heading, Section } from '@/components/ui'
 import { CtaBand, PageHero } from '@/components/sections';
 import { Breadcrumbs, FaqSection } from '@/components/productParts';
 import { TeamSteps } from '@/components/teamsParts';
+import { CompareTable } from '@/components/CompareTable';
+import { PostCard } from '@/components/BlogExplorer';
+import { getAllPostMeta } from '@/lib/blog';
+import { teamExtras } from '@/lib/teams-extras';
 
 export function generateStaticParams() {
   return teamPages.map((p) => ({ slug: p.slug }));
@@ -31,6 +35,18 @@ export default function TeamPage({ params }: { params: { slug: string } }) {
   if (!p) notFound();
   const line = teamLines.find((l) => l.key === p.line)!;
   const siblings = teamPagesByLine(p.line).filter((x) => x.slug !== p.slug);
+  const extra = teamExtras[p.slug];
+  const posts = getAllPostMeta();
+  const articles = (extra?.articles ?? []).flatMap((slug) => posts.filter((x) => x.slug === slug));
+  const faqs = [...p.faqs, ...(extra?.faqs ?? [])];
+  // Alternate base and surface bands down the page. The hero section is band 0.
+  const tone = (i: number) => (i % 2 ? 'surface' : 'base') as 'base' | 'surface';
+  const nSections = extra?.sections.length ?? 0;
+  const tableBand = 1 + nSections;
+  const stepsBand = tableBand + (extra?.table ? 1 : 0);
+  const faqBand = stepsBand + 1;
+  const articlesBand = faqBand + 1;
+  const siblingsBand = articlesBand + (articles.length ? 1 : 0);
 
   return (
     <>
@@ -82,7 +98,40 @@ export default function TeamPage({ params }: { params: { slug: string } }) {
         </div>
       </Section>
 
-      <Section tone="surface">
+      {extra?.sections.map((sec, i) => (
+        <Section key={sec.title} tone={tone(1 + i)}>
+          <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]" data-testid="team-section">
+            <div>
+              <Heading size="md" emphasis={sec.emphasis} className="max-w-xl">
+                {sec.emphasis ? `${sec.title},` : sec.title}
+              </Heading>
+            </div>
+            <div>
+              <p className="text-[18px] font-light leading-relaxed text-muted">{sec.body}</p>
+              {sec.bullets ? (
+                <ul className="mt-7 space-y-3.5">
+                  {sec.bullets.map((b) => (
+                    <Check key={b}>{b}</Check>
+                  ))}
+                </ul>
+              ) : null}
+            </div>
+          </div>
+        </Section>
+      ))}
+
+      {extra?.table ? (
+        <Section tone={tone(tableBand)}>
+          <Heading size="md" className="max-w-3xl">
+            {extra.table.title}
+          </Heading>
+          <div className="mt-10">
+            <CompareTable columns={extra.table.columns} rows={extra.table.rows} testId="team-table" />
+          </div>
+        </Section>
+      ) : null}
+
+      <Section tone={tone(stepsBand)}>
         <Eyebrow>How it works</Eyebrow>
         <Heading size="lg" emphasis="with your approval at each step." className="mt-5 max-w-3xl">
           Four steps,
@@ -92,10 +141,21 @@ export default function TeamPage({ params }: { params: { slug: string } }) {
         </div>
       </Section>
 
-      <FaqSection faqs={p.faqs} />
+      <FaqSection faqs={faqs} tone={tone(faqBand)} />
+
+      {articles.length ? (
+        <Section tone={tone(articlesBand)}>
+          <Eyebrow>From the blog</Eyebrow>
+          <div className="mt-8 grid gap-4 md:grid-cols-3" data-testid="team-articles">
+            {articles.map((a) => (
+              <PostCard key={a.slug} post={a} />
+            ))}
+          </div>
+        </Section>
+      ) : null}
 
       {siblings.length ? (
-        <Section tone="surface">
+        <Section tone={tone(siblingsBand)}>
           <Eyebrow>More in {line.name.toLowerCase()}</Eyebrow>
           <ul className="mt-6 flex flex-wrap gap-3" data-testid="team-siblings">
             {siblings.map((s) => (

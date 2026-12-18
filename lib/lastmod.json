@@ -26,13 +26,14 @@
  "app/services/page.tsx": "2026-12-17",
  "app/sitemap-legacy.xml/route.ts": "2026-12-17",
  "app/sitemap.ts": "2026-12-17",
- "app/teams/[slug]/page.tsx": "2026-12-17",
- "app/teams/page.tsx": "2026-12-17",
+ "app/teams/[slug]/page.tsx": "2026-12-18",
+ "app/teams/page.tsx": "2026-12-18",
  "app/teams/pricing/page.tsx": "2026-12-17",
  "app/terms/page.tsx": "2026-12-10",
  "components/Analytics.tsx": "2026-10-08",
  "components/ArticleToc.tsx": "2026-12-10",
  "components/BlogExplorer.tsx": "2026-12-10",
+ "components/CompareTable.tsx": "2026-12-18",
  "components/ContactForm.tsx": "2026-12-11",
  "components/CookieConsent.tsx": "2026-12-10",
  "components/FloatingContact.tsx": "2026-12-10",
@@ -49,6 +50,7 @@
  "components/ScreenDeck.tsx": "2026-12-10",
  "components/Showcase.tsx": "2026-12-10",
  "components/SiteSwitch.tsx": "2026-12-17",
+ "components/TeamsShortlist.tsx": "2026-12-18",
  "components/postScreens.tsx": "2026-12-17",
  "components/productParts.tsx": "2026-12-16",
  "components/screens-backoffice.tsx": "2026-12-10",
@@ -580,5 +582,7 @@
  "lib/site.ts": "2026-12-12",
  "lib/solutions.ts": "2026-12-10",
  "lib/suite-intake.ts": "2026-10-09",
- "lib/teams.ts": "2026-12-17"
+ "lib/teams-extras.ts": "2026-12-18",
+ "lib/teams-hub.ts": "2026-12-18",
+ "lib/teams.ts": "2026-12-18"
 }

@@ -311,3 +311,23 @@ test('Teams articles link to their Teams pages', async ({ page }) => {
     await expect(page.locator('main')).not.toContainText('$7,900');
   }
 });
+
+test('Teams home shows the full set of sections', async ({ page }) => {
+  await page.goto('/teams');
+  await expect(page.locator('h1')).toContainText('tech staffing agency');
+  await expect(page.getByTestId('teams-shortlist')).toBeVisible();
+  await expect(page.getByTestId('teams-disciplines').locator('a')).toHaveCount(5);
+  await expect(page.getByTestId('teams-models').locator('tbody tr')).toHaveCount(5);
+  await expect(page.getByTestId('teams-timeline').locator('li')).toHaveCount(6);
+  await expect(page.getByTestId('teams-compare').locator('tbody tr')).toHaveCount(6);
+  await expect(page.getByTestId('teams-articles').locator('a')).toHaveCount(6);
+});
+
+test('Teams service pages carry content sections, a table and articles', async ({ page }) => {
+  for (const slug of ['dedicated-developers', 'vciso', 'soc-2-readiness', 'ai-for-law-firms']) {
+    await page.goto(`/teams/${slug}`);
+    await expect(page.getByTestId('team-section').first()).toBeVisible();
+    await expect(page.getByTestId('team-table')).toBeVisible();
+    await expect(page.getByTestId('team-articles').locator('a').first()).toBeVisible();
+  }
+});
