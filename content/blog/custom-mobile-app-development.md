@@ -109,4 +109,4 @@ The factors that set the price are covered in [mobile app development cost](/blo
 
 Kadmoon offers [mobile app development](/services/mobile-app-development) for iOS and Android as part of the system the app belongs to. The app, the back end and the admin area are scoped and delivered together. Each build starts from a ready system, roughly half already built, and is tailored to the client's process. Advanced AI does the heavy lifting and senior engineers review every step. The method is described in [how we work](/method).
 
-A new system with its app has a fixed scope and a fixed price, from $15,000 to $100,000 (see [pricing](/pricing)), delivered in up to two months in the client's environment. The client owns the code. To discuss an app, [book a 30-minute call](/contact).
+A new system with its app has a fixed scope and is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data. To discuss an app, [book a 30-minute call](/contact).

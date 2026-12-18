@@ -16,7 +16,7 @@ faqs:
   - q: "How long does custom website development take?"
     a: "It depends on the number of page types, the amount of content and the integrations. Client-side content preparation is often the longest part. Kadmoon delivers fixed-scope sites in up to two months."
   - q: "Who owns a custom website after it is built?"
-    a: "That depends on the contract, so it should be stated in writing. The client should own the code, the designs, the content and the hosting and domain accounts. With Kadmoon, the client owns the code."
+    a: "That depends on the contract, so it should be stated in writing. The client should own the code, the designs, the content and the hosting and domain accounts. With Kadmoon, the site is hosted by Kadmoon under a monthly subscription, the code belongs to Kadmoon, and the client owns its content and data."
 ---
 
 A custom website development service plans, designs and programs a website for one company instead of fitting that company's content into a ready-made theme. Buyers often compare a custom website development service with templates on appearance alone, which misses most of what the service provides. This article explains what is included, how custom work compares with the alternatives, how to read a proposal, and how to tell whether a company needs custom work at all.
@@ -94,6 +94,6 @@ Buyers do not need to choose the technology, but three questions are worth askin
 
 Kadmoon builds [websites and web apps](/services/web-apps) from a proven base, roughly half already built. The tailored work is the client's design, content structure and integrations. Advanced AI does the heavy lifting in development and senior engineers review every step.
 
-Because Kadmoon also builds CRM, ERP and internal tools, a site that must exchange data with business systems is handled by the same team. Scope and price are fixed before work begins, within the range on the [pricing](/pricing) page, and the site is delivered in up to two months in the client's own environment. The client owns the code. The steps and gates are set out in [how we work](/method), and the principles the designs follow are in [what makes a business website convert](/blog/what-makes-a-business-website-convert).
+Because Kadmoon also builds CRM, ERP and internal tools, a site that must exchange data with business systems is handled by the same team. Scope is fixed before work begins, and the site is delivered in up to two months. Each build has an implementation fee and then a monthly subscription, hosted and operated by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its content and data. The steps and gates are set out in [how we work](/method), and the principles the designs follow are in [what makes a business website convert](/blog/what-makes-a-business-website-convert).
 
 If you are weighing a custom build against a theme, [book a 30-minute call](/contact). We will look at your content and integration needs and tell you which route fits, including when a template is enough.

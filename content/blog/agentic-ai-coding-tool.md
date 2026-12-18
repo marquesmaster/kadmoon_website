@@ -106,7 +106,7 @@ A foundation of existing, well-structured code helps as much as any setting. An 
 
 ## How Kadmoon uses agentic tools
 
-Kadmoon builds business systems with advanced AI doing the heavy lifting and senior engineers reviewing every step. Each build starts from a proven base, roughly half already built, so the agents work inside an established architecture with tests and conventions in place. The engineers define the tasks, review each change and answer for the result. This is how a [custom ERP](/services/erp), CRM or [project platform](/services/project-platforms) is delivered with a fixed scope and a fixed price, from $15,000 to $100,000, in up to two months, in the client's environment, with the client owning the code.
+Kadmoon builds business systems with advanced AI doing the heavy lifting and senior engineers reviewing every step. Each build starts from a proven base, roughly half already built, so the agents work inside an established architecture with tests and conventions in place. The engineers define the tasks, review each change and answer for the result. This is how a [custom ERP](/services/erp), CRM or [project platform](/services/project-platforms) is delivered with a fixed scope in up to two months. Each system has an implementation fee and then a monthly subscription, hosted and operated by Kadmoon, as explained on the [pricing](/pricing) page.
 
 The method is explained in [AI in custom software delivery](/blog/ai-in-custom-software-delivery) and on the [process](/method) page. For the agent's side of the work, see [AI coding agent](/blog/ai-coding-agent). The ranges by system type are on the [pricing](/pricing) page.
 

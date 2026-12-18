@@ -90,13 +90,12 @@ A system built for the firm is the better option under conditions like these:
 - Contracts combine billing models in ways the product does not support, such as a retainer with included hours by role and overage at contract rates.
 - The delivery process has steps specific to the firm, such as quality reviews, regulatory filings or client approvals, that should sit in the same system as time and billing.
 - Clients need a portal to see project status, approve deliverables or download invoices.
-- Every employee needs access, and a per-user license makes the total high for the use each person makes of it.
 - The firm runs several disconnected tools and wants one system that follows its own process. For firms organized around projects, the article on [ERP for project management](/blog/erp-for-project-management) goes further.
 
 ## How Kadmoon would build it
 
 Kadmoon builds a [custom ERP](/services/erp) for service work starting from a proven base, about half of the finished system, which includes clients, projects, users and roles, approvals, document generation, audit history and reporting. The tailored part is the firm's own model: its contract types and rate rules, the staffing view, time and expense entry designed for speed, invoice generation that follows each contract, the management figures above, and the integration with the accounting package and CRM the firm keeps.
 
-Scope and price are fixed before the build begins, from $15,000 to $100,000, and delivery takes up to two months in the firm's environment. The firm owns the code and pays no per-seat license. See [pricing](/pricing) for the structure and [how we work](/method) for the delivery steps. The decision between a product and a build follows the reasoning in [build vs buy software](/blog/build-vs-buy-software).
+The scope is fixed before the build begins, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, with a base per system and an amount per active user. The firm owns its data. See [pricing](/pricing) for the structure and [how we work](/method) for the delivery steps. The decision between a product and a build follows the reasoning in [build vs buy software](/blog/build-vs-buy-software).
 
 If billing takes days each month, or project margin is known only after the work is finished, [book a 30-minute call](/contact). We will review your contract types and tell you whether a packaged product would handle them.

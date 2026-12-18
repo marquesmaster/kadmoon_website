@@ -95,6 +95,6 @@ The questions to ask any vendor are the control questions above: what the agent 
 
 Kadmoon builds [custom ERP](/services/erp) systems and finance tools with these agents included in the design. The build starts from a proven base, roughly half already built, which already contains users, roles, approval flows and audit logging. Document reading, matching logic, exception queues and the review screens are tailored to the client's process, and integrations with the bank, the accounting ledger and other systems are part of the scope, as described in [ERP integration](/blog/erp-integration).
 
-The work is done at a fixed scope and fixed [price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code, and there is no per-seat license. Model usage is billed by the model provider.
+The work is done at a fixed scope, delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data. Model usage is billed by the model provider.
 
 To look at one finance process and see whether a product or a build suits it, [book a 30-minute call](/contact). The delivery method is described on the [process](/method) page.

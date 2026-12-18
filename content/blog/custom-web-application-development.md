@@ -14,7 +14,7 @@ faqs:
   - q: "How long does it take to build a custom web application?"
     a: "It depends on the scope and the starting point. Projects that begin from nothing often take many months. Kadmoon starts from a proven base that is roughly half built and delivers a complete system in up to two months."
   - q: "How much does it cost?"
-    a: "The cost follows the number of workflows, user roles, integrations and the amount of data to migrate. Kadmoon builds at a fixed price between $15,000 and $100,000, agreed with the scope before work starts."
+    a: "The cost follows the number of workflows, user roles, integrations and the amount of data to migrate. Kadmoon charges an implementation fee and then a monthly subscription, with the amounts set in the proposal after the scope is agreed."
   - q: "Who owns a custom web application?"
     a: "That depends on the contract. The client should own the source code, the data and the hosting accounts, and should receive the repository and documentation. Confirm this in writing before signing."
 ---
@@ -115,6 +115,6 @@ Questions to ask any web application development service: who will do the work a
 
 We build [websites and web apps](/services/web-apps), as well as [management and internal tools](/services/internal-tools), from a proven base that is roughly half built. It already contains authentication, roles and permissions, the administrative interface, audit logging, the deployment setup and common modules. The project effort goes into the workflows, rules and integrations that are specific to the client. Advanced AI does the heavy lifting in implementation, and senior engineers review every step.
 
-The scope and a [fixed price](/pricing), from $15,000 to $100,000, are agreed before the work starts. The system is delivered in up to two months, in the client's environment, and the client owns the code with no per-seat license. The steps and the gate at each one are described in [how we work](/method).
+The scope is agreed before the work starts, and the system is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. Kadmoon hosts the system and the client owns its data. The steps and the gate at each one are described in [how we work](/method).
 
 If you have a process that packaged products do not fit, [book a 30-minute call](/contact). We will go through the workflows with you and say whether a custom build or an existing product is the better answer.

@@ -10,7 +10,7 @@ takeaways:
   - "A quote is only reliable when it is attached to a written scope with acceptance criteria, a list of exclusions and the running costs after launch."
 faqs:
   - q: "How much does it cost to develop a web application?"
-    a: "It depends on the scope. A small application with one workflow and one user role is a different project from a platform with several roles, payments and integrations. Kadmoon builds are fixed price, from $15,000 to $100,000, with the figure set after the scope is written down."
+    a: "It depends on the scope. A small application with one workflow and one user role is a different project from a platform with several roles, payments and integrations. Kadmoon builds have an implementation fee and then a monthly subscription, with the amounts set in the proposal after the scope is written down."
   - q: "What costs continue after the web application launches?"
     a: "Hosting, third-party services such as email, payments and maps, monitoring, security updates of the libraries the application depends on, and any new features. These should be estimated before the build starts, because they belong in the total cost."
   - q: "Is a fixed price safer than hourly billing?"
@@ -96,8 +96,8 @@ Then ask each vendor the same questions: what is included, what is excluded, how
 
 ## How Kadmoon prices a web application
 
-For the builds we deliver, web application development cost is agreed before work starts. Kadmoon builds [websites and web apps](/services/web-apps) at a fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. The position within that range follows the drivers above: workflows, roles, integrations and migration. Each build starts from a proven base, roughly half already built, which covers common parts such as authentication, permissions, administration screens and deployment. Advanced AI does the heavy lifting on the tailored part, and senior engineers review every step. The application is delivered in your environment and you own the code, with no per-seat license.
+For the builds we deliver, web application development cost is agreed before work starts. Kadmoon builds [websites and web apps](/services/web-apps) at a fixed scope, delivered in up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. The amounts are set in the proposal and follow the drivers above: workflows, roles, integrations and migration. Each build starts from a proven base, roughly half already built, which covers common parts such as authentication, permissions, administration screens and deployment. Advanced AI does the heavy lifting on the tailored part, and senior engineers review every step. Kadmoon hosts the application, the monthly fee covers hosting, monitoring, backups, security updates, support and new versions, and you own your data.
 
 The [pricing](/pricing) page shows how scope maps to price, and the [process](/method) page describes the steps and the approval gate at each one. A broader view of software budgets is in [custom software development cost](/blog/custom-software-development-cost).
 
-If you have a web application in mind and want a number attached to a written scope, [book a 30-minute call](/contact). We will go through the workflows and integrations, tell you if a packaged product would serve you better, and if a build makes sense, return a fixed price and a delivery date.
+If you have a web application in mind and want a number attached to a written scope, [book a 30-minute call](/contact). We will go through the workflows and integrations, tell you if a packaged product would serve you better, and if a build makes sense, return a proposal with the scope, the amounts and a delivery date.

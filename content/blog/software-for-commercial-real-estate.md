@@ -84,7 +84,7 @@ Firms that raise capital also manage investor commitments, capital calls and dis
 
 Core property accounting for a conventional office, industrial or retail portfolio is well served by packaged platforms, and firms should buy it. The areas where commercial real estate firms most often commission software are these:
 
-- **Brokerage systems.** A brokerage's comparables, relationships and prospecting method are its main asset, and many want them in a system they own, designed around their specialty and their commission structure. The general case is described in [custom CRM development](/blog/custom-crm-development).
+- **Brokerage systems.** A brokerage's comparables, relationships and prospecting method are its main asset, and many want them in a system designed around their specialty and their commission structure. The general case is described in [custom CRM development](/blog/custom-crm-development).
 - **Reporting across systems.** One portfolio view that combines the property management platform, the valuation model, the leasing pipeline and debt information, replacing the monthly spreadsheet assembly.
 - **Leasing and deal workflow.** Tracking each prospective lease from inquiry through approval, with the economic comparison to budget and the internal sign-offs.
 - **Tenant-facing services.** Portals for service requests, billing and building information under the owner's brand, similar to what is described in [customer portal software](/blog/customer-portal-software).
@@ -94,6 +94,6 @@ Core property accounting for a conventional office, industrial or retail portfol
 
 Kadmoon builds these systems as [project and delivery platforms](/services/project-platforms), and brokerage systems on its [custom CRM](/services/crm) base. Each build starts from a proven base, roughly half already built, with users, roles, records, pipelines, documents, approvals and reporting. The tailored part is the property and space data model, the deal stages and commission rules, the critical date tracking, the reports, and the integrations with the accounting platform and data sources the firm keeps and is licensed to use. Advanced AI does the heavy lifting in the build and senior engineers review every step.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The firm owns the code and its data, and there is no per-seat license. See [pricing](/pricing) and [how we work](/method).
+Scope is fixed before work starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user. Kadmoon hosts the system and the firm owns its data. See [pricing](/pricing) and [how we work](/method).
 
 To review how your firm's systems share property and lease data, [book a 30-minute call](/contact).

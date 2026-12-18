@@ -99,7 +99,7 @@ Plants with these patterns often run the packaged system plus spreadsheets that 
 
 We build manufacturing inventory as part of a [custom ERP](/services/erp), starting from a proven base that is roughly half already built: items, locations, purchasing, users, roles and reporting. The tailoring covers the conversion logic, the floor transactions, lot rules, costing reports and the integration with the accounting package the plant keeps. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months, in the client's environment. The client owns the code and there is no per-seat license, which is relevant when every operator on the floor needs to record transactions. See [pricing](/pricing) and [process](/method).
+Scope is fixed, with delivery in up to two months. Kadmoon hosts the system as a monthly subscription after an implementation fee, with a base per system and an amount per active user, and the client owns its data. See [pricing](/pricing) and [process](/method).
 
 Before selecting any system, collect three things: ten representative BOMs including the difficult ones, a description of how material is issued and reported today, and the list of what customers or auditors ask you to trace. Any candidate system should be demonstrated against those.
 

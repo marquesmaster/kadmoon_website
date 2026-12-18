@@ -89,6 +89,6 @@ Building is the stronger option under specific conditions. The company sells in 
 
 Kadmoon builds a [custom CRM](/services/crm) from a proven base, roughly half already built, that includes accounts, contacts, pipeline, activities, permissions, automation and reporting. The tailored part is the company's own process: lead routing rules, stage definitions and required fields, quoting logic, contract and renewal records, handoff to delivery, forecast views and the integrations with marketing tools, billing and accounting. Advanced AI does the heavy lifting in the build and senior engineers review every step.
 
-Scope and price are fixed before the start, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license, so every person who touches revenue can have access. See [pricing](/pricing) and [our process](/method).
+The scope is fixed before the start, with delivery in up to two months. Kadmoon hosts the system as a monthly subscription, with a base per system and an amount per active user, and the client owns its data. See [pricing](/pricing) and [our process](/method).
 
 If your teams report different numbers and you want to examine whether revenue operations software from a vendor or a built system fits your case, [book a 30-minute call](/contact).

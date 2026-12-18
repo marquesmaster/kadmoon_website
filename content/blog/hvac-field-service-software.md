@@ -98,6 +98,6 @@ In these cases the contractor ends up maintaining spreadsheets next to the produ
 
 We build field service systems as a [project and delivery platform](/services/project-platforms) shaped to the contractor's operation. The build starts from a proven base, roughly half already built, with customers, sites, work orders, scheduling, roles, mobile access and reporting. We add the contractor's equipment model, agreement types, pricebook, contract rules and the integration with accounting. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license, which matters as the technician count grows. The steps are in [how we work](/method).
+Scope is fixed before work starts, with delivery in up to two months. Kadmoon hosts the system as a monthly subscription after an implementation fee, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. The client owns its data. The steps are in [how we work](/method).
 
 If your contracts and workflows do not fit the product you use, [book a 30-minute call](/contact). We will review your operation and tell you whether a different product or a built system is the better option.

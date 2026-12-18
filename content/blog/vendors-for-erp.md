@@ -16,7 +16,7 @@ faqs:
   - q: "How many ERP vendors should a company evaluate?"
     a: "A long list of six to eight based on industry fit and company size, reduced to two or three for detailed demonstrations, keeps the work manageable. Evaluating more in depth usually adds time without adding information."
   - q: "Is a custom ERP a realistic alternative to a vendor product?"
-    a: "It can be, when the build starts from a proven base and has a fixed scope. Kadmoon builds are fixed price, from $15,000 to $100,000, delivered in up to two months, and the client owns the code."
+    a: "It can be, when the build starts from a proven base and has a fixed scope. Kadmoon builds are delivered in up to two months, with an implementation fee and then a monthly subscription, and the client owns its data."
 ---
 
 Choosing among vendors for ERP is harder than choosing most software, because the purchase combines a product, a license contract and an implementation project that can last longer than the sales process suggested. This article describes how the vendors for ERP are organized, what each type is suited to, how to run a selection that tests the things that matter, and where a system built for the company fits among the options.
@@ -87,9 +87,9 @@ A few terms deserve attention before signing. These are commercial points to rev
 
 Some selections end with every shortlisted product needing substantial customization. That result says something about the operation: it is specific enough that packaged structures do not fit. In that case a [custom ERP](/services/erp) belongs on the comparison.
 
-The differences are structural. There is one supplier for software and implementation. The system models the company's processes directly, so there is no line between configuration and customization. The client owns the code and runs it in its own environment, with no per-seat license. The general ledger can stay in a standard accounting package, connected by integration, which keeps the build focused on operations. The trade-offs are set out in [custom ERP vs off-the-shelf](/blog/custom-erp-vs-off-the-shelf).
+The differences are structural. There is one supplier for software and implementation. The system models the company's processes directly, so there is no line between configuration and customization. The same supplier hosts and supports the system under a monthly subscription, and the client owns its data. The general ledger can stay in a standard accounting package, connected by integration, which keeps the build focused on operations. The trade-offs are set out in [custom ERP vs off-the-shelf](/blog/custom-erp-vs-off-the-shelf).
 
-Kadmoon builds from a proven base, roughly half already built, and tailors it to the client's operation. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months. The [pricing](/pricing) and [process](/method) pages describe how this works.
+Kadmoon builds from a proven base, roughly half already built, and tailors it to the client's operation. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user. The [pricing](/pricing) and [process](/method) pages describe how this works.
 
 A packaged product remains the right choice when processes are close to standard, when the company needs broad functionality across many areas at once, or when it operates in many countries with local accounting and tax requirements that a large vendor already maintains.
 

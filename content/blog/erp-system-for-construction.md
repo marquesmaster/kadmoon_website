@@ -82,6 +82,6 @@ In those cases the gap is usually filled with spreadsheets kept by project manag
 
 ## How Kadmoon builds it
 
-We start from a proven base, roughly half already built, and tailor it to the contractor's cost code structure, approval rules and billing terms. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before work starts, within the range shown on the [pricing](/pricing) page, and the system is delivered in up to two months in the client's environment. The client owns the code, and there is no per-seat license, which matters when every foreman and project manager needs access. The delivery steps are on the [process](/method) page.
+We start from a proven base, roughly half already built, and tailor it to the contractor's cost code structure, approval rules and billing terms. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed before work starts, and the system is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The monthly fee has a base per system and an amount per active user, and the client owns its data. The delivery steps are on the [process](/method) page.
 
 If your job cost reports depend on spreadsheets maintained outside the accounting system, [book a 30-minute call](/contact). We will review how your jobs are estimated, costed and billed, and say whether a packaged construction suite or a built system is the better fit.

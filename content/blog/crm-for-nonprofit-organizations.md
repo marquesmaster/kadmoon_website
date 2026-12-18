@@ -89,7 +89,7 @@ The third is relying on one person who understands the system. Document the conv
 
 The case for building is narrower here than in many industries, and it tends to arise from programs, not from fundraising. Organizations that deliver services (case management, training, housing, clinics, education) have records that donor products do not model: enrollments, attendance, assessments, outcomes. When funders require outcome reports tied to their grants, the program data and the grant data have to connect.
 
-A [custom CRM](/services/crm) can hold constituents, gifts, grants and program records in one model, so that a grant report draws on actual service data. It also fits organizations with an unusual structure, such as federations with chapters that share some data and keep other data private, or membership bodies with complex dues rules. The organization owns the code and pays no license per user or per record. Design considerations for the underlying data are covered in [database for CRM](/blog/database-for-crm), and the general decision in [build vs buy software](/blog/build-vs-buy-software).
+A [custom CRM](/services/crm) can hold constituents, gifts, grants and program records in one model, so that a grant report draws on actual service data. It also fits organizations with an unusual structure, such as federations with chapters that share some data and keep other data private, or membership bodies with complex dues rules. The organization owns its data and can export it whenever it asks. Design considerations for the underlying data are covered in [database for CRM](/blog/database-for-crm), and the general decision in [build vs buy software](/blog/build-vs-buy-software).
 
 Program records may include sensitive personal information. Access rules and any regulatory requirements should be defined with the organization's legal or compliance advisers before the build.
 
@@ -97,6 +97,6 @@ Program records may include sensitive personal information. Access rules and any
 
 We begin with a proven CRM base, roughly half already built, and tailor the rest to the organization: its constituent roles, gift structure, grant calendar, program records and integrations with online giving and accounting. Advanced AI does the heavy lifting and senior engineers review every step, following the method on our [process](/method) page. Data from the current system is cleaned and migrated as part of the work.
 
-The scope and price are fixed in advance, from $15,000 to $100,000, and delivery takes up to two months in the organization's environment. See [pricing](/pricing).
+The scope is fixed in advance, and delivery takes up to two months. The system has an implementation fee and then a monthly subscription, hosted by Kadmoon. See [pricing](/pricing).
 
 To talk through your current system and whether a packaged donor product or a build fits better, [book a 30-minute call](/contact).

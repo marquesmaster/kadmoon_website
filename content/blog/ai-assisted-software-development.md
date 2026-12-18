@@ -80,13 +80,13 @@ A company hiring a vendor that practices AI assisted software development should
 - **Review.** Every change is read and approved by an engineer with the experience to judge it.
 - **Tests.** Automated tests are part of the delivery and are derived from the agreed acceptance criteria.
 - **Data handling.** The vendor can state which tools process the client's code and data, and under what terms.
-- **Ownership.** The client receives the full source code and the right to modify it. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+- **Ownership.** The contract states who owns the source code, who owns the data and how the data can be exported. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 - **Commitment.** The vendor commits to a scope, a price and a date.
 
 ## How Kadmoon works
 
 Our method follows the pattern above. Every build starts from a proven base, roughly half already built, which supplies the consistent structure that AI-generated work needs. Advanced AI does the heavy lifting across the phases, and senior engineers review every step, with a gate at the end of each one. The steps are set out in [how we work](/method).
 
-We build [CRM](/services/crm), ERP, [management and internal tools](/services/internal-tools), project platforms and websites this way. Each project has a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, and is delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license.
+We build [CRM](/services/crm), ERP, [management and internal tools](/services/internal-tools), project platforms and websites this way. Each project has a fixed scope and is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data and can export it.
 
 If you have a system in mind and want to see how the phases would apply to it, [book a 30-minute call](/contact).

@@ -69,7 +69,7 @@ The technology is rarely the main cause. Common causes are:
 | --- | --- | --- |
 | Packaged enterprise product | Mature features for standard processes, vendor support | Per-user licensing, process must adapt to the product |
 | Extend an existing platform (ERP, CRM, intranet) | Reuses identity, data and licenses already in place | Bound by the platform's model and its upgrade cycle |
-| Custom application | Fits the process exactly, company owns the code | Requires a clear scope and an owner for maintenance |
+| Custom application | Fits the process exactly | Requires a clear scope and an owner for maintenance |
 
 A packaged product is the right answer for processes that are the same in every company. A custom build earns its place where the process is a source of difference or where the available products need so much customization that the project is a build anyway. The comparison method is in [build vs buy software](/blog/build-vs-buy-software), and the general approach to bespoke builds is in [custom web application development](/blog/custom-web-application-development).
 
@@ -77,8 +77,8 @@ A packaged product is the right answer for processes that are the same in every 
 
 In enterprise web application development, a workable first release has one process, one sponsoring department and a fixed list of integrations. The enterprise requirements listed above are included from the start, because retrofitting identity and audit is expensive. Other departments join in later releases once the first one is in daily use.
 
-This approach also fits how Kadmoon works. We build [web applications](/services/web-apps) and [internal tools](/services/internal-tools) at a fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment. Each build starts from a proven base, roughly half already built, that already includes authentication, roles, audit logging and administration. Advanced AI does the heavy lifting on the tailored part and senior engineers review every step. The company owns the code and pays no per-seat license, which matters when the user count is in the hundreds.
+This approach also fits how Kadmoon works. We build [web applications](/services/web-apps) and [internal tools](/services/internal-tools) at a fixed scope, delivered in up to two months. Each build starts from a proven base, roughly half already built, that already includes authentication, roles, audit logging and administration. Advanced AI does the heavy lifting on the tailored part and senior engineers review every step. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, with a base per system and an amount per active user. The company owns its data and can export it whenever it asks.
 
-A fixed scope has a limit that should be stated plainly: a company-wide program with dozens of integrations does not fit in one build. It is delivered as a sequence of releases, each with its own scope and price. The [process](/method) page shows the steps and approval gates, and [pricing](/pricing) shows how scope maps to cost.
+A fixed scope has a limit that should be stated plainly: a company-wide program with dozens of integrations does not fit in one build. It is delivered as a sequence of releases, each with its own scope. The [process](/method) page shows the steps and approval gates, and [pricing](/pricing) explains the commercial model.
 
-To discuss a specific process and the standards your IT and security teams apply, [book a 30-minute call](/contact). We will review the workflow and the integrations, say whether a packaged product would serve better, and if a build fits, return a fixed price and date.
+To discuss a specific process and the standards your IT and security teams apply, [book a 30-minute call](/contact). We will review the workflow and the integrations, say whether a packaged product would serve better, and if a build fits, return a scope, a proposal and a date.

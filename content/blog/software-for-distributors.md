@@ -88,7 +88,7 @@ Distributors tend to reach the limits of packaged software in a few specific pla
 
 A build does not need to replace the whole ERP. A frequent pattern is to keep accounting and basic inventory where they are and build the pricing engine, the rebate tracking or the portal around them, integrated through the existing system's API.
 
-Kadmoon builds these as a [custom ERP](/services/erp) or as a module next to the current system. Each build starts from a proven base, roughly half already built, and is tailored to the distributor's rules. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months, in the client's environment. The client owns the code and pays no per-seat license. See [pricing](/pricing) and [process](/method).
+Kadmoon builds these as a [custom ERP](/services/erp) or as a module next to the current system. Each build starts from a proven base, roughly half already built, and is tailored to the distributor's rules. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon. The client owns its data. See [pricing](/pricing) and [process](/method).
 
 ## How to evaluate
 

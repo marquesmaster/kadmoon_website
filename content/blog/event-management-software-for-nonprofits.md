@@ -99,6 +99,6 @@ In these cases staff typically run the event from a registration tool plus sever
 
 Kadmoon builds [management and internal tools](/services/internal-tools) and [websites and web apps](/services/web-apps) from a proven base, roughly half already built, tailored to the organization. An event build usually includes the public registration site, the participant and guest records, the event's own rules (assignments, teams, pricing), payments through the organization's processor, check-in screens, staff reporting and the integration with the donor database. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed in advance, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months in the organization's environment, following [our process](/method). The organization owns the code and reuses the system each year.
+Scope is fixed in advance, with delivery in up to two months, following [our process](/method). Kadmoon hosts the system for an implementation fee and then a monthly subscription (see [pricing](/pricing)). The organization owns its data and reuses the system each year.
 
 If your signature event runs on spreadsheets beside your event management software for nonprofits, [book a 30-minute call](/contact). We will tell you plainly whether a packaged product could handle it.

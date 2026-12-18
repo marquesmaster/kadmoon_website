@@ -93,13 +93,13 @@ A custom-built workflow makes sense when the process is central to how the compa
 
 - **The rules depend on the company's own data**, such as job budgets, contract terms, inventory or customer history, and the decision screen needs to show that data next to the task.
 - **The workflow is the product of the operation.** A claims process, a loan file, an order fulfillment sequence or a production release is the main work of a department, and staff spend their day in it.
-- **Per-user or per-run licensing does not suit the volume**, because hundreds of occasional participants or very high transaction counts are involved.
+- **Per-run licensing does not suit the volume**, because very high transaction counts are involved.
 - **The process spans several systems with strict consistency needs**, so that a failure in the middle must be handled as a transaction.
-- **The company wants ownership** of the logic and the data over the long term.
+- **The company wants the logic built around its own rules** and ownership of its data over the long term.
 
 In these cases the workflow is one part of an application that also holds the records, the screens and the reports. Approval logic of this kind is discussed in [approval workflow](/blog/approval-workflow), and AI-assisted steps such as document reading and classification in [AI workflow automation](/blog/ai-workflow-automation).
 
-Kadmoon builds these as [management and internal tools](/services/internal-tools). Each build starts from a proven base, roughly half already built, which includes roles, task routing, notifications and an audit log. The tailoring is the company's steps, rules, data and integrations. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months, in the client's environment. The client owns the code and pays no per-seat license. See [pricing](/pricing) and [process](/method).
+Kadmoon builds these as [management and internal tools](/services/internal-tools). Each build starts from a proven base, roughly half already built, which includes roles, task routing, notifications and an audit log. The tailoring is the company's steps, rules, data and integrations. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. See [pricing](/pricing) and [process](/method).
 
 ## A short method for starting
 

@@ -16,7 +16,7 @@ faqs:
   - q: "What does insurtech mean?"
     a: "Insurtech is a general term for technology applied to insurance, and for the companies that build it. It covers software vendors, digital agencies and carriers that operate mainly through software. It is a category and not a single company."
   - q: "How much does custom insurance software cost?"
-    a: "Cost depends on the workflows, the integrations and the data to migrate. Kadmoon builds with a fixed scope and a fixed price, from $15,000 to $100,000, delivered in up to two months, and the client owns the code."
+    a: "Cost depends on the workflows, the integrations and the data to migrate. Kadmoon builds with a fixed scope, delivered in up to two months, for an implementation fee and then a monthly subscription, with the amounts set in the proposal."
 ---
 
 An insurance software development company builds systems for the businesses that sell, underwrite and service insurance: independent agencies, brokers, managing general agents (MGAs), third-party administrators and carriers. Choosing an insurance software development company starts with knowing which part of the operation should be built and which should stay on a packaged core system. This article describes the systems involved, where custom work is useful, the integrations and controls that define a project, how to evaluate a provider, and where Kadmoon fits.
@@ -95,6 +95,6 @@ General guidance on selection is in our article on choosing a [custom software d
 
 Kadmoon is a US custom-software company and does not present itself as a specialist insurance software development company. It builds the systems around the insurance core: [CRM](/services/crm) and pipeline tools for submissions and renewals, internal tools for commissions and operations, portals for clients and agents, and integrations with the systems already in use. Kadmoon does not replace a carrier's policy administration platform within its delivery model, and it says so when a request points that way.
 
-Each build starts from a proven base, roughly half already built, and is tailored to the client's workflows. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before the build, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months, in the client's environment. The client owns the code and pays no per-seat license to Kadmoon. The process is described in [how we work](/method).
+Each build starts from a proven base, roughly half already built, and is tailored to the client's workflows. Advanced AI does the heavy lifting and senior engineers review every step. Scope is fixed in writing before the build, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user (see [pricing](/pricing)). Kadmoon hosts and operates the system and the source code belongs to Kadmoon. The client owns its data and can export it whenever it asks, including when the subscription ends. The process is described in [how we work](/method).
 
 If your team is handling submissions, renewals or commissions in spreadsheets and email, [book a 30-minute call](/contact) and we will identify what can be built around your current systems.

@@ -97,4 +97,4 @@ For Power Apps examples like the ten above, used by employees of one company at 
 
 Custom code is the better choice when the app is the core of the operation, serves people outside the company, or needs logic and interfaces the platform handles poorly. Often the answer is a mix: Power Apps for the internal forms, and a custom service or web application for the part that exceeds it.
 
-This is how we work in our [Microsoft solutions](/services/microsoft-solutions) line. We build in the client's own tenant, with fixed scope and a [fixed price](/pricing), and we say at the start which parts belong on the platform and which need code. If one of these examples resembles a process you still run on spreadsheets and email, [book a 30-minute call](/contact).
+This is how we work in our [Microsoft solutions](/services/microsoft-solutions) line. We build in the client's own tenant, with a fixed scope, and we say at the start which parts belong on the platform and which need code. The pricing model is explained on the [pricing](/pricing) page. If one of these examples resembles a process you still run on spreadsheets and email, [book a 30-minute call](/contact).

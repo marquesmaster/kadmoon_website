@@ -85,6 +85,6 @@ For a single campaign with a standard form, a builder is the right answer, and b
 
 We build landing pages as part of [websites and web apps](/services/web-apps), from a proven base that already includes the page sections, form handling, tracking setup and performance work described above. The base is then tailored to the company's offers and connected to the systems it uses, which is where most of the value is: the form writes to the CRM, the lead carries its source, and the sales team sees it immediately. The principles behind this are the same ones described in [what makes a business website convert](/blog/what-makes-a-business-website-convert), and the design side is covered in [landing page design](/blog/landing-page-design).
 
-The work is fixed scope and [fixed price](/pricing), delivered in up to two months, and the client owns the code and the pages. No promise about a specific conversion rate is honest, because the rate depends on the offer and the traffic. What can be delivered is a fast page, a correct form and measurement the company can trust.
+The work is fixed scope and delivered in up to two months, with an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page. No promise about a specific conversion rate is honest, because the rate depends on the offer and the traffic. What can be delivered is a fast page, a correct form and measurement the company can trust.
 
 If you are planning a campaign and want the page connected to your sales process from the start, [book a 30-minute call](/contact).

@@ -96,7 +96,7 @@ Each of these needs a decision: retire it, replace it with a standard feature, o
 
 A company with standard mailboxes and file shares, and an IT person with time, can complete the move with Microsoft's tools and documentation. Microsoft 365 migration services from a specialist provider make sense when the environment is large, when downtime must be minimal, when there is hybrid coexistence, or when the internal team has no capacity. For those cases a migration specialist is the right choice, and a software builder is not.
 
-Kadmoon's part in a migration is the applications. We rebuild the workflows, forms and database applications that tools leave behind as business software on [Microsoft 365](/services/microsoft-solutions), in the client's own tenant, with a fixed scope and a [fixed price](/pricing).
+Kadmoon's part in a migration is the applications. We rebuild the workflows, forms and database applications that tools leave behind as business software on [Microsoft 365](/services/microsoft-solutions), in the client's own tenant, with a fixed scope. The [pricing](/pricing) page explains how builds are charged.
 
 ## When the platform is enough and when custom code is the better choice
 

@@ -16,7 +16,7 @@ faqs:
   - q: "How hard is it to switch property management software?"
     a: "The effort is mainly in the accounting data. Tenant balances, security deposits, owner balances and open payables have to be transferred and reconciled to the bank on a cutover date. Plan the switch for a month end and reconcile both systems before relying on the new one."
   - q: "Can property management software be custom built?"
-    a: "Yes. It is most often justified as a layer around a packaged accounting core, covering processes such as inspections, renovations, owner reporting or leasing workflows. Kadmoon builds these at a fixed price from $15,000 to $100,000, delivered in up to two months."
+    a: "Yes. It is most often justified as a layer around a packaged accounting core, covering processes such as inspections, renovations, owner reporting or leasing workflows. Kadmoon builds these at a fixed scope, delivered in up to two months, for an implementation fee and then a monthly subscription."
 ---
 
 The best software for property management is the product whose accounting model, unit types and workflows match the portfolio a company actually runs. Rankings and review sites rarely help, because they compare products built for different businesses as if they were interchangeable. This article explains what property management software has to do, which characteristics of a company determine the right product, what to ask vendors, what goes wrong in migrations, and when the best software for property management is partly or wholly a system built for the company.
@@ -121,6 +121,6 @@ Seen together, the three views answer the questions a manager is asked every day
 
 Kadmoon builds these systems as [project and delivery platforms](/services/project-platforms). The proven base, roughly half already built, includes users, roles, records, tasks, documents, approvals, portals and reporting. The tailored part depends on the case: the turn and renovation workflow, inspection forms, the owner reporting portal, or a full operating system for a non-standard model, each integrated with the accounting or property platform the company keeps. Trust accounting rules and lease terms are implemented as the client's own advisers define them. Advanced AI does the heavy lifting in the build and senior engineers review every step.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat or per-unit license for what is built. See [pricing](/pricing) and [how we work](/method).
+Scope is fixed in writing before work starts, with delivery in up to two months. Kadmoon hosts the system for an implementation fee and then a monthly subscription, with a base per system and an amount per active user, and the client owns its data. See [pricing](/pricing) and [how we work](/method).
 
 To discuss which parts of your operation a packaged platform handles well and which it does not, [book a 30-minute call](/contact).

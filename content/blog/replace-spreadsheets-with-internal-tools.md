@@ -10,7 +10,7 @@ takeaways:
   - "Replacing a spreadsheet is a small build. A focused internal tool is one of the faster things to deliver from a proven base."
 faqs:
   - q: "Can't we just use a no-code app or a database tool?"
-    a: "Those help for simple cases. They reach limits when the logic, the permissions, or the integrations become specific to your process, which is usually why the spreadsheet became a problem in the first place. A custom internal tool has no such ceiling, and you own it."
+    a: "Those help for simple cases. They reach limits when the logic, the permissions, or the integrations become specific to your process, which is usually why the spreadsheet became a problem in the first place. A custom internal tool has no such ceiling."
   - q: "How long does an internal tool take to build?"
     a: "A focused internal tool typically ships in a few weeks. It is one of the smaller builds, often starting at the lower end of our pricing."
   - q: "Will it connect to our other systems?"
@@ -49,10 +49,10 @@ The process then runs the same way every time, and the knowledge is in the tool 
 
 ## It is a small build
 
-Replacing a spreadsheet does not require a long project. A focused internal tool is one of the smaller things to build, because the data model and the workflow are usually well understood by the time the spreadsheet has become a problem. We start from a proven base and tailor it, so a tool like this often ships in a few weeks at [the lower end of our pricing](/pricing), and you own the code.
+Replacing a spreadsheet does not require a long project. A focused internal tool is one of the smaller things to build, because the data model and the workflow are usually well understood by the time the spreadsheet has become a problem. We start from a proven base and tailor it, so a tool like this often ships in a few weeks. The commercial model is explained on the [pricing](/pricing) page.
 
 ## When a spreadsheet is still fine
 
 If a spreadsheet is used by one person for a self-contained task, and a mistake in it is cheap to fix, keep it. The case for replacing it is specific: shared dependence, complex logic, and an expensive failure mode. When those three are present, the spreadsheet is costing you more than it looks.
 
-If that describes a file your team relies on, [book a 30-minute call](/contact). We will look at the process, scope a tool around it, and give you a fixed price and a date.
+If that describes a file your team relies on, [book a 30-minute call](/contact). We will look at the process, scope a tool around it, and give you a written scope, a proposal and a date.

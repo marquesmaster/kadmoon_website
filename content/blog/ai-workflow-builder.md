@@ -95,6 +95,6 @@ When several of these are true, the workflow is an application, and treating it 
 
 Kadmoon builds these as [management and internal tools](/services/internal-tools). The build starts from a proven base, roughly half already built, which already includes users, permissions, queues, audit logs and integrations. The workflow steps, the model calls and the review screens are tailored to the client's process. Model providers are called through their APIs, so the provider can be changed later.
 
-The work is done at a fixed scope and fixed [price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code, and there is no per-seat or per-run license from Kadmoon. Model usage is billed by the provider directly to the client.
+The work is done at a fixed scope, delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data. Model usage is billed by the provider directly to the client.
 
 If you have a workflow that has outgrown its builder, or one that is too important to start in a builder, [book a 30-minute call](/contact). We will go through the steps and tell you whether a tool or a build is the better fit. The delivery steps are on the [process](/method) page.

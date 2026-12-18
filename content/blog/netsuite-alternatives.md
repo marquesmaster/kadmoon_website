@@ -10,9 +10,9 @@ takeaways:
   - "A custom ERP does not have to replace everything. It can cover the part of operations the platform handles worst and integrate with the accounting system you keep."
 faqs:
   - q: "What are the alternatives to NetSuite?"
-    a: "Other ERP platforms such as SAP Business One, Microsoft Dynamics 365 Business Central, Sage Intacct, Acumatica and Odoo. A combination of accounting software with separate inventory and order tools. Or a custom ERP built for your operation, which you own."
+    a: "Other ERP platforms such as SAP Business One, Microsoft Dynamics 365 Business Central, Sage Intacct, Acumatica and Odoo. A combination of accounting software with separate inventory and order tools. Or a custom ERP built for your operation."
   - q: "Is a custom ERP realistic for a small or mid-sized business?"
-    a: "Yes, when it is scoped to the part of operations that matters most and starts from a proven base. Our builds are fixed price, from $15,000 to $100,000, and ship in up to two months, which is within the range of an ERP implementation project."
+    a: "Yes, when it is scoped to the part of operations that matters most and starts from a proven base. Our builds have a fixed scope and ship in up to two months. Each has an implementation fee and then a monthly subscription, with the amounts set in the proposal."
   - q: "Do we have to replace our accounting system to move off a large ERP?"
     a: "No. Many companies keep a standard accounting package for the general ledger and tax, and build the operational system around it, with an integration that keeps the two in agreement."
   - q: "How is data moved out of NetSuite or SAP?"
@@ -51,7 +51,7 @@ What changes:
 - Processes are modeled as they are, so nothing is adapted to a template.
 - A sale, a shipment and an invoice are one record seen from different sides, which removes the reconciliation.
 - Reports come from the system, built for the questions the business asks.
-- There is no license per user or per module. You own the code and run it in your environment.
+- Hosting, monitoring, backups, support and new versions are covered by one monthly subscription, and you own your data.
 
 A custom ERP does not have to cover everything. The general ledger and tax compliance are standard work that an accounting package does well. A sensible design keeps that package and builds the operational system around it, with an [integration](/blog/erp-integration) that keeps both in agreement. The trade-offs are discussed in [custom ERP vs off-the-shelf](/blog/custom-erp-vs-off-the-shelf).
 
@@ -69,6 +69,6 @@ The comparison should use the total over several years. On the platform side, co
 
 The usual concern is a multi-year replacement project. That is avoidable. We start from a proven base, roughly half already built, and tailor it. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The first build covers the area of operations that costs the most today, for example order to fulfilment or purchasing and inventory. It ships in up to two months at a [fixed price](/pricing), with the data migrated and the integrations to accounting in place. The existing platform keeps running for everything else until each area is moved, following the staged approach in [migrating off a legacy system](/blog/migrating-off-a-legacy-system).
+The first build covers the area of operations that costs the most today, for example order to fulfilment or purchasing and inventory. It ships in up to two months at a fixed scope, charged as explained on the [pricing](/pricing) page, with the data migrated and the integrations to accounting in place. The existing platform keeps running for everything else until each area is moved, following the staged approach in [migrating off a legacy system](/blog/migrating-off-a-legacy-system).
 
-If you are approaching a renewal and want to compare options with real numbers, [book a 30-minute call](/contact). We will look at your operation, tell you whether another platform is the better answer, and if a build makes sense, give you a fixed price and a date.
+If you are approaching a renewal and want to compare options with real numbers, [book a 30-minute call](/contact). We will look at your operation, tell you whether another platform is the better answer, and if a build makes sense, give you a fixed scope, a proposal and a date.

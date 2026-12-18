@@ -96,8 +96,8 @@ Packaged products are designed for the common case of hourly billing under the f
 
 ## How Kadmoon would build it
 
-Kadmoon builds this kind of tool within its [project and delivery platforms](/services/project-platforms). The proven base, roughly half already built, includes users, roles, clients, matters, approvals, audit history and reporting. The tailored part is the entry screens for desktop and phone, the rate and code structures, the client guideline rules, the submission and prebill review steps, and the integration with the billing or accounting system that remains the financial record. Hosting and access controls are defined with the firm, in the firm's own environment, following the requirements its own advisers set. Advanced AI does the heavy lifting in the build and senior engineers review every step.
+Kadmoon builds this kind of tool within its [project and delivery platforms](/services/project-platforms). The proven base, roughly half already built, includes users, roles, clients, matters, approvals, audit history and reporting. The tailored part is the entry screens for desktop and phone, the rate and code structures, the client guideline rules, the submission and prebill review steps, and the integration with the billing or accounting system that remains the financial record. Access controls are defined with the firm, following the requirements its own advisers set. Advanced AI does the heavy lifting in the build and senior engineers review every step.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000, and delivery takes up to two months. The firm owns the code, and there is no per-seat license. See [pricing](/pricing) and [how we work](/method).
+The scope is fixed before work starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the firm owns its data. See [pricing](/pricing) and [how we work](/method).
 
 If recorded time and billed time are far apart at your firm, [book a 30-minute call](/contact) and we will look at where the gap opens.

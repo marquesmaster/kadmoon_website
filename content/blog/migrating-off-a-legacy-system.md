@@ -44,6 +44,6 @@ Migrating it means extracting it, cleaning it, and mapping it to the new structu
 
 ## Building the replacement
 
-The new system itself is a [custom build](/services) from a proven base, tailored to how you work now rather than to how the old system forced you to work. We start from that base and use advanced AI across the build, and you own the result. A migration off a legacy system is scoped and priced after an assessment of the old system. The [fixed-price packages](/pricing) apply to new systems.
+The new system itself is a [custom build](/services) from a proven base, tailored to how you work now rather than to how the old system forced you to work. We start from that base and use advanced AI across the build. A migration off a legacy system is scoped and priced after an assessment of the old system. The [pricing](/pricing) page explains how new systems are charged.
 
 If you are running on a system that is holding the business back, [book a 30-minute call](/contact). We will look at what you have, plan a migration that keeps you running, and give you a scoped proposal.

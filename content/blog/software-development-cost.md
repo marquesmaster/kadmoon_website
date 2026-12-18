@@ -16,7 +16,7 @@ faqs:
   - q: "What costs continue after the software is delivered?"
     a: "Hosting, third-party services such as email or payment providers, security updates, and changes requested as the business evolves. They should be estimated before the build starts so the total over several years is known."
   - q: "How much does a business system cost with Kadmoon?"
-    a: "Our builds have a fixed scope and a fixed price between $15,000 and $100,000, and are delivered in up to two months. The price is set after scoping and does not depend on the number of users."
+    a: "Our builds have a fixed scope and are delivered in up to two months. Each system has a one-time implementation fee and a monthly subscription, with a base per system and an amount per active user. The amounts are set in the proposal after scoping."
 ---
 
 Software development cost is the sum of the time of the people who define, build, test and deploy a system, plus the services it runs on. The figure on a quote depends as much on the contract model and on what is included as on the size of the project. This article breaks the cost into its parts, explains how each pricing model distributes risk, and gives a method for comparing proposals. A companion article, [custom software development cost](/blog/custom-software-development-cost), covers the price ranges and drivers for business systems specifically.
@@ -101,8 +101,8 @@ These errors distort software development cost estimates more than any other.
 
 ## How Kadmoon prices its builds
 
-Kadmoon builds business systems with a fixed scope and a fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment. Two things make that possible. Each build starts from a proven base in which roughly half of the system already exists, and advanced AI does the heavy lifting of the remaining work while senior engineers review every step. The client owns the code and pays no per-seat license. The ranges by type of system are on the [pricing](/pricing) page, and the steps are on the [process](/method) page.
+Kadmoon builds business systems with a fixed scope, delivered in up to two months. Two things make that possible. Each build starts from a proven base in which roughly half of the system already exists, and advanced AI does the heavy lifting of the remaining work while senior engineers review every step. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. The model is explained on the [pricing](/pricing) page, and the steps are on the [process](/method) page.
 
-This model fits companies that can describe the system they need, such as a [custom CRM](/services/crm), an ERP or an [internal tool](/services/internal-tools). It does not fit open-ended research, and for a company whose needs match a packaged product closely, the subscription is usually the better purchase.
+This model fits companies that can describe the system they need, such as a [custom CRM](/services/crm), an ERP or an [internal tool](/services/internal-tools). It does not fit open-ended research, and for a company whose needs match a packaged product closely, the packaged product is usually the better purchase.
 
-To get a fixed price for a specific system, [book a 30-minute call](/contact). We will go through the workflows, roles and integrations and tell you where the project sits in the range.
+To get a proposal for a specific system, [book a 30-minute call](/contact). We will go through the workflows, roles and integrations and tell you what the scope would include.

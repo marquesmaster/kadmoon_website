@@ -7,7 +7,7 @@ tags: ["low code platform", "low code dev platform", "low code app development p
 takeaways:
   - "A low code platform trades flexibility and ownership for speed: applications are assembled from visual components and run only on the vendor's runtime."
   - "The evaluation should focus on the data model, the licensing model at your real user count, governance, and what you could take with you if you left."
-  - "Low code suits internal, form-based applications with employee users. Core systems, external users and complex logic usually favor custom software the company owns."
+  - "Low code suits internal, form-based applications with employee users. Core systems, external users and complex logic usually favor custom software built for the company."
 faqs:
   - q: "What is a low code platform?"
     a: "It is a product for building applications mostly through visual tools, such as a screen designer, a data modeler and a workflow editor, with code needed only for the parts the visual tools cannot express. The platform also hosts and runs the applications."
@@ -93,15 +93,15 @@ None of these make platforms a bad choice. They define the range in which platfo
 | Fit to your process | You adapt to the product | Good for simple processes | Built for your process |
 | Time to first use | Shortest | Short | Weeks to months |
 | Recurring cost | Subscription per user | Platform license per user or app | Hosting and maintenance |
-| Ownership | Vendor | Vendor runtime, your definitions | You own the code |
+| Ownership | Vendor | Vendor runtime, your definitions | Set by the contract |
 | Ceiling on complexity | Fixed by the product | Fixed by the platform | Set by budget and design |
 
 When a packaged product already does what you need, buy it. A mature accounting or payroll product should not be rebuilt on any platform. When the need is a simple internal process and you already have a platform, use it. When the system is central to operations, has rules of its own, serves people outside the company or will have many users, custom software is usually the sound choice. The full reasoning is in [build vs buy software](/blog/build-vs-buy-software).
 
 ## How Kadmoon approaches the decision
 
-The main argument for a low code platform is speed. Custom development has historically meant long projects with uncertain budgets. That gap is narrower than it was. Kadmoon builds custom [internal tools](/services/internal-tools), CRM and ERP systems starting from a proven base, roughly half already built, and tailors it to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. The result is a complete system with a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code, and we charge no per-seat license of our own.
+The main argument for a low code platform is speed. Custom development has historically meant long projects with uncertain budgets. That gap is narrower than it was. Kadmoon builds custom [internal tools](/services/internal-tools), CRM and ERP systems starting from a proven base, roughly half already built, and tailors it to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. The result is a complete system with a fixed scope, delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page, and the client owns its data.
 
-We also build on a platform when it is the right answer. For companies on Microsoft 365, we deliver applications on SharePoint, Power Apps and Power Automate in the client's tenant, and add custom code where the platform stops. Why ownership matters over the long term is explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+We also build on a platform when it is the right answer. For companies on Microsoft 365, we deliver applications on SharePoint, Power Apps and Power Automate in the client's tenant, and add custom code where the platform stops. For general reading on ownership terms in software contracts, see [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 If you are weighing a platform against a built system for a specific process, [book a 30-minute call](/contact). We will look at the users, the data and the rules, and tell you which option fits.

@@ -78,12 +78,12 @@ For most small businesses at the start, a packaged CRM is the correct answer, an
 
 The signs are specific. The team keeps a spreadsheet beside the CRM because the product has no place for a key record, such as a job site, a policy, a vehicle or a recurring contract. Sales, delivery and billing each keep their own copy of the customer. The company pays for a high tier to get one feature. Or the pricing model itself is the problem, because many occasional users each need a seat.
 
-A [custom CRM](/services/crm) is designed around the company's own stages, records and roles. The data model contains what the business tracks, and the screens show only that. There is no license per user, and the company owns the code. The reasoning for and against is covered in [build vs buy software](/blog/build-vs-buy-software), and the comparison with a widely used platform is in [HubSpot alternatives](/blog/hubspot-alternatives-custom-crm).
+A [custom CRM](/services/crm) is designed around the company's own stages, records and roles. The data model contains what the business tracks, and the screens show only that. The reasoning for and against is covered in [build vs buy software](/blog/build-vs-buy-software), and the comparison with a widely used platform is in [HubSpot alternatives](/blog/hubspot-alternatives-custom-crm).
 
 ## How Kadmoon builds a small business CRM
 
 We start from a proven CRM base, roughly half already built: contacts, companies, pipeline, activities, permissions and reporting. The other half is tailored to how the client works, including its stages, its extra records, its integrations and the migration of existing data. Advanced AI does the heavy lifting in development and senior engineers review every step, following the [process](/method) we use on every build.
 
-The scope and the price are fixed before work begins. Builds range from $15,000 to $100,000 and are delivered in up to two months, in the client's environment. Details are on the [pricing](/pricing) page.
+The scope is fixed before work begins, and builds are delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon. Details are on the [pricing](/pricing) page.
 
-If you are choosing a CRM and are unsure whether a packaged product will fit, [book a 30-minute call](/contact). We will look at how you sell, tell you plainly if an existing product is the better choice, and if a build makes sense, give you a fixed price and a date.
+If you are choosing a CRM and are unsure whether a packaged product will fit, [book a 30-minute call](/contact). We will look at how you sell, tell you plainly if an existing product is the better choice, and if a build makes sense, give you a written scope, a proposal and a date.

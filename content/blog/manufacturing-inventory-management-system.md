@@ -101,6 +101,6 @@ Packaged products assume a model. Some shops do not match it:
 
 In these cases the real stock position usually lives in a spreadsheet or on a whiteboard. A [custom ERP](/services/erp) can model the materials, orders and transactions exactly as the shop works and connect to the accounting package for the financial side, as explained in [ERP integration](/blog/erp-integration).
 
-Kadmoon builds from a proven base, roughly half already built, and tailors it to the process. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before work begins (see [pricing](/pricing)), delivery takes up to two months, the system runs in the client's environment, and the client owns the code without a per-seat license. The delivery steps are on the [process](/method) page.
+Kadmoon builds from a proven base, roughly half already built, and tailors it to the process. Advanced AI does the heavy lifting and senior engineers review every step. Scope is fixed before work begins, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription (see [pricing](/pricing)). Kadmoon hosts and operates the system, and the client owns its data. The delivery steps are on the [process](/method) page.
 
 If your stock records and your shop floor regularly disagree, [book a 30-minute call](/contact). We will review how material moves through production and say whether a packaged product or a built system fits.

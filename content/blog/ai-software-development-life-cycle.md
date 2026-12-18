@@ -92,6 +92,6 @@ The quality of earlier phases shows here. Code that was reviewed and tested is s
 
 Kadmoon applies this life cycle to the systems it builds: [CRM](/services/crm), [ERP](/services/erp), [management and internal tools](/services/internal-tools), project platforms and web apps. Each build starts from a proven base, roughly half already built, which settles most design decisions and provides tested foundations. The remaining work is tailored to the client, with advanced AI doing the heavy lifting and senior engineers reviewing every step. Each phase ends at a gate, as shown on the [process](/method) page.
 
-The result is a fixed scope and fixed [price](/pricing), from $15,000 to $100,000, with delivery in up to two months in the client's environment and the client owning the code. A fuller account of the method is in [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
+The result is a fixed scope, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. A fuller account of the method is in [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
 
 If you want to see how the AI software development life cycle would apply to a system you need, [book a 30-minute call](/contact). We will go through the scope and the phases with you.

@@ -94,6 +94,6 @@ Some food companies have processes that industry products still do not match, or
 
 For these, a [custom ERP](/services/erp) models the lots, recipes and transactions as the company runs them and exchanges data with accounting through an [integration](/blog/erp-integration). The general comparison is in [custom ERP vs off-the-shelf](/blog/custom-erp-vs-off-the-shelf).
 
-Kadmoon builds from a proven base, roughly half already built, and tailors it to the process. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before work begins, within the range on the [pricing](/pricing) page, and delivery takes up to two months in the client's environment. The client owns the code and pays no per-seat license, so production and warehouse staff can all record transactions. The steps are on the [process](/method) page.
+Kadmoon builds from a proven base, roughly half already built, and tailors it to the process. Advanced AI does the heavy lifting and senior engineers review every step. Scope is fixed before work begins, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page. Kadmoon hosts and operates the system, and the client owns its data. The steps are on the [process](/method) page.
 
 If a trace exercise at your company still depends on paper batch sheets, [book a 30-minute call](/contact). We will review your process and say whether an industry product or a built system is the better route.

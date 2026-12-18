@@ -91,4 +91,4 @@ Flows and Excel are enough for periodic reports, simple logs, and moving data be
 
 Custom code is the better choice when the workbook has grown into an operational system: pricing models with many dependent sheets, order tracking with hundreds of daily changes, or data that must reconcile with accounting. The article on how to [replace spreadsheets with internal tools](/blog/replace-spreadsheets-with-internal-tools) describes that move.
 
-Kadmoon builds [Microsoft 365 solutions](/services/microsoft-solutions) in the client's tenant and custom applications where the platform reaches its limit, with fixed scope and a [fixed price](/pricing). Microsoft licensing is separate and depends on your plan. To look at a workbook your operation depends on, [book a 30-minute call](/contact).
+Kadmoon builds [Microsoft 365 solutions](/services/microsoft-solutions) in the client's tenant and custom applications where the platform reaches its limit, with fixed scope. The commercial model is explained on the [pricing](/pricing) page. Microsoft licensing is separate and depends on your plan. To look at a workbook your operation depends on, [book a 30-minute call](/contact).

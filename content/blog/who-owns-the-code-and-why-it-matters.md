@@ -14,7 +14,7 @@ faqs:
   - q: "What is the risk of not owning the code?"
     a: "You depend on one vendor for every change, their pricing, and their continuity. If they raise prices, slow down, or stop operating, you have limited options, because the system cannot easily move. Ownership removes that dependency."
   - q: "What exactly do we get at handover?"
-    a: "The full source code, the system running in your own environment, and the documentation needed to run and extend it. That is what lets another developer, or your own team, take it forward without rebuilding it."
+    a: "When the contract transfers ownership, the full source code, the system running in your own environment, and the documentation needed to run and extend it. That is what lets another developer, or your own team, take it forward without rebuilding it."
   - q: "What do you mean by vendor lock-in?"
     a: "Vendor lock-in is the situation in which a company cannot move away from a supplier without high cost or disruption. With software, it happens when the supplier controls something the company depends on, such as the source code, the hosting accounts, the data format or the knowledge of how the system works."
   - q: "What is a SaaS vendor?"
@@ -52,6 +52,6 @@ It also keeps the leverage balanced. A vendor who knows you cannot leave has lit
 
 Avoiding vendor lock in is decided by the contract and delivered by the handover, so it is worth confirming before the build, not after. Before you commit, check that the agreement gives you the source code, that the system will run in [your own environment](/services), and that the documentation is part of the delivery.
 
-At Kadmoon, this is the default. Every build is launched in your environment, documented, and handed over, and you own the code with no lock-in, at [a fixed price agreed up front](/pricing).
+Kadmoon works under a different model and states it before the build. Kadmoon hosts and operates each system and licenses it for an implementation fee and a monthly subscription, and the source code belongs to Kadmoon. The client owns its data and can export it whenever it asks, including when the subscription ends. The monthly fee covers hosting, monitoring, backups, security updates, support and new versions. The model is explained on the [pricing](/pricing) page.
 
-If you want a system you will actually own, [book a 30-minute call](/contact). We will scope it, price it, and set out exactly what you get at handover.
+If you want to see the terms for a system of your own, [book a 30-minute call](/contact). We will scope it, price it, and set out exactly what you own and what you license.

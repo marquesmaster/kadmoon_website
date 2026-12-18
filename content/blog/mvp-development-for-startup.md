@@ -100,8 +100,8 @@ Treat requests that arrive after launch as input for the next scoped version and
 
 ## How Kadmoon works with founders
 
-Kadmoon builds first versions under a fixed scope and a fixed price, from $15,000 to $100,000, delivered in up to two months. A founder knows the total before committing and receives a complete, working product against a written list. Each build starts from a proven base, roughly half already built, covering accounts, roles, permissions and administration. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon builds first versions under a fixed scope, delivered in up to two months. Each product has an implementation fee and then a monthly subscription, set in the proposal. A founder knows the scope and the fees before committing and receives a complete, working product against a written list. Each build starts from a proven base, roughly half already built, covering accounts, roles, permissions and administration. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The product is delivered in the client's environment, the client owns the code, and there is no per-seat license, which satisfies the ownership points in stage 5. Most founder builds are [web apps](/services/web-apps) or [internal tools](/services/internal-tools) used to run the service behind the product. If no-code tools would answer the founder's question for less effort, we say so.
+Kadmoon hosts and operates the product and licenses it to the client. The source code belongs to Kadmoon, and the client owns its data and can export it whenever it asks. Founders should weigh that against the ownership points in stage 5. Most founder builds are [web apps](/services/web-apps) or [internal tools](/services/internal-tools) used to run the service behind the product. If no-code tools would answer the founder's question for less effort, we say so.
 
-The ranges are on the [pricing](/pricing) page and the delivery gates are in [how we work](/method). To go through your hypothesis and first scope, [book a 30-minute call](/contact).
+The pricing model is on the [pricing](/pricing) page and the delivery gates are in [how we work](/method). To go through your hypothesis and first scope, [book a 30-minute call](/contact).

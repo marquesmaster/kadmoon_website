@@ -7,12 +7,12 @@ tags: ["ai for software development", "ai in software development", "ai software
 takeaways:
   - "AI does not replace senior engineers. It removes the slow, repetitive work so a small senior team can ship more in less time."
   - "The quality comes from the review, not the generation. Every step an AI produces is checked by a specialist who is accountable for it."
-  - "Used this way, advanced AI is why a complete, production-grade system can ship in weeks at a fixed price, rather than quarters."
+  - "Used this way, advanced AI is why a complete, production-grade system can ship in weeks at a fixed scope, rather than quarters."
 faqs:
   - q: "Does using AI mean the code is lower quality?"
     a: "Only if nobody reviews it, which is not how we work. AI handles the repetitive scaffolding and first drafts, and a senior engineer reviews, corrects, and is accountable for every step. The result is held to the same standard as any production system."
   - q: "Is my data or code used to train someone else's model?"
-    a: "No. We build in your environment and hand over the code. AI is a tool in the build, not a destination for your data."
+    a: "No. AI is a tool in the build, not a destination for your data. You own your data and can export it whenever you ask."
   - q: "If AI is doing the work, why do I need a senior team at all?"
     a: "AI is fast and produces confident output even when it is wrong. The judgment about architecture, trade-offs, security, and what good looks like is what a specialist with 10+ years provides, and what AI does not."
   - q: "How has AI impacted software engineers?"
@@ -35,9 +35,9 @@ Every step an AI produces in our builds is reviewed by a [senior specialist with
 
 That division is the method: AI produces the volume, people are responsible for the quality. Without the review, AI produces confident errors at scale. Without AI, the timeline returns to quarters.
 
-## Why this lets us fix the price
+## Why this lets us fix the scope
 
-When the slow, repetitive work is faster and more predictable, the whole build is more predictable. That is what makes a [fixed scope and a fixed price](/pricing) possible. We are not estimating an open-ended number of hours, because the part of the work that used to extend timelines is now fast and reviewed.
+When the slow, repetitive work is faster and more predictable, the whole build is more predictable. That is what makes a fixed scope possible, and the [pricing](/pricing) page explains how each system is charged. We are not estimating an open-ended number of hours, because the part of the work that used to extend timelines is now fast and reviewed.
 
 It is also why the model is a complete system in up to two months, not a prototype. The speed comes from doing the repetitive work faster and spending the senior time where it counts, not from doing less.
 
@@ -45,4 +45,4 @@ It is also why the model is a complete system in up to two months, not a prototy
 
 AI for software development is a tool that, in experienced hands, removes the slowest part of the work. The teams getting real value from it are not the ones generating the most code. They are the ones pairing it with senior judgment and a clear method, so speed and quality are not a trade-off.
 
-That is how we build. For a complete system shipped in weeks and [handed over for you to own](/services), [book a 30-minute call](/contact).
+That is how we build. For a complete system shipped in weeks and [hosted and operated for you](/services), [book a 30-minute call](/contact).

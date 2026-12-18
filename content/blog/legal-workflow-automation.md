@@ -16,7 +16,7 @@ faqs:
   - q: "Is client data safe in an automated legal system?"
     a: "Security depends on how the system is built and operated: access by matter, encryption, audit logs and controlled hosting. Confidentiality and data protection obligations vary by jurisdiction and client, and the firm should confirm requirements with its own ethics and compliance advisers."
   - q: "Should a firm buy practice management software or build its own workflows?"
-    a: "Most firms should start with a practice management product. Building makes sense for a firm or legal department with a specialized, high-volume process that the products handle poorly, and that wants to own the system without paying per user."
+    a: "Most firms should start with a practice management product. Building makes sense for a firm or legal department with a specialized, high-volume process that the products handle poorly, and that wants a system built around that process."
 ---
 
 Legal workflow automation applies software to the administrative steps that surround legal work, so that lawyers and staff spend less time on routing, reminders and retyping. The subject is often presented in abstract terms. This article treats legal workflow automation concretely: the actual sequence of steps in a matter, what can be automated at each one, the constraints that are particular to legal practice, and how a firm or an in-house department should choose between packaged products and a system of its own.
@@ -87,6 +87,6 @@ Practice management products are mature, include legal workflow automation featu
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, roughly half already built, that provides users, roles, records, documents, notifications and audit logs. The tailored work covers the firm's intake forms, matter templates, deadline rules as defined and verified by the firm, document templates and integrations with accounting and e-signature. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The engagement is fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the firm's environment. The firm owns the code and pays no per-seat license. See [pricing](/pricing) and [our process](/method).
+The engagement has a fixed scope and is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the firm owns its data. See [pricing](/pricing) and [our process](/method).
 
 If a practice area in your firm runs on spreadsheets and reminders, [book a 30-minute call](/contact). We will review the process and say plainly whether a packaged product would serve it.

@@ -108,6 +108,6 @@ When staff maintain spreadsheets beside the membership product to handle one of 
 
 Kadmoon builds [custom CRM systems](/services/crm) and [management and internal tools](/services/internal-tools) from a proven base, roughly half already built, tailored to the organization's model. A membership build typically includes the member and organization records, the dues engine with the organization's formula, the renewal sequence, online payment through the organization's processor, a member portal, access control for the website and event systems, and the export to accounting. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The scope and price are fixed before work starts, between $15,000 and $100,000 (see [pricing](/pricing)), and delivery takes up to two months in the organization's environment, as described in [our process](/method). The organization owns the code, and growth in membership does not increase a license fee.
+The scope is fixed before work starts, and delivery takes up to two months, as described in [our process](/method). Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The monthly fee has a base per system and an amount per active user, and the organization owns its data.
 
 If your team calculates dues or tracks chapters outside your membership management software for nonprofits, [book a 30-minute call](/contact). We will review the model and tell you whether a packaged product can handle it.

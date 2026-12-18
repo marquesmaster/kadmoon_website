@@ -98,6 +98,6 @@ A company that answers no to the first five needs a website, and a good content 
 
 Kadmoon builds both [websites and web apps](/services/web-apps). For a public site, the work centers on structure, content and conversion, as discussed in [what makes a business website convert](/blog/what-makes-a-business-website-convert). For an application, the build starts from a proven base, roughly half already built, and the rest is tailored to the client's process. Advanced AI does the heavy lifting and senior engineers review every step.
 
-In both cases the scope and price are fixed before work begins, within the range on the [pricing](/pricing) page, with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license.
+In both cases the scope is fixed before work begins, with delivery in up to two months. Each build has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page.
 
 If you are unsure which of the two you are about to commission, [book a 30-minute call](/contact). We will ask the six questions above about your project and tell you plainly whether you need a website, an application or both.

@@ -110,8 +110,8 @@ A small tracking sheet is enough. Requirements management tools, sometimes calle
 
 ## How Kadmoon handles requirements
 
-Kadmoon delivers at a fixed scope and fixed price, so the requirements are settled before the price is. The work is done with the client's staff and results in a scope written as checkable items with acceptance criteria.
+Kadmoon delivers at a fixed scope, so the requirements are settled before the proposal is priced. The work is done with the client's staff and results in a scope written as checkable items with acceptance criteria.
 
-The starting point helps. Each build begins from a proven base that is roughly half already built, so discussions take place in front of working software. Staff can see how records, approvals and permissions behave and say what must differ for their case, which is faster and more accurate than reviewing text alone. Advanced AI does the heavy lifting in the build and senior engineers review every step. Projects cost between $15,000 and $100,000 (see [pricing](/pricing)), take up to two months and are delivered in the client's environment, with the client owning the code. The same approach is used for a CRM, an ERP or an [internal tool](/services/internal-tools), following the steps on the [process](/method) page.
+The starting point helps. Each build begins from a proven base that is roughly half already built, so discussions take place in front of working software. Staff can see how records, approvals and permissions behave and say what must differ for their case, which is faster and more accurate than reviewing text alone. Advanced AI does the heavy lifting in the build and senior engineers review every step. Projects take up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon (see [pricing](/pricing)), and the client owns its data. The same approach is used for a CRM, an ERP or an [internal tool](/services/internal-tools), following the steps on the [process](/method) page.
 
 To turn a description of your problem into a list of requirements that can be priced, [book a 30-minute call](/contact).

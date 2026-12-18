@@ -6,13 +6,13 @@ primaryKeyword: "custom crm development cost"
 tags: ["custom crm development cost", "custom crm development services", "custom software development cost", "cost of custom software development"]
 takeaways:
   - "The price of a custom CRM is driven by the number of distinct workflows, the integrations, the data migration and the permission model, more than by the number of screens."
-  - "Kadmoon builds are fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months, because each starts from a base that is roughly half already built."
+  - "Kadmoon builds have a fixed scope and are delivered in up to two months, because each starts from a base that is roughly half already built. Each system has an implementation fee and then a monthly subscription."
   - "A fair comparison with a packaged CRM uses the total over several years and includes hosting and maintenance on the custom side and licenses, add-ons and workarounds on the packaged side."
 faqs:
   - q: "How much does a custom CRM cost?"
-    a: "It depends on scope. Kadmoon builds range from $15,000 to $100,000 at a fixed price agreed before work starts. Where a project falls in that range depends on workflows, integrations, migration and reporting."
+    a: "It depends on scope. Kadmoon does not publish amounts. Each system has a one-time implementation fee and a monthly subscription, both set in the proposal before work starts. The implementation fee depends on workflows, integrations, migration and reporting, and the monthly fee has a base per system plus an amount per active user."
   - q: "What ongoing costs come after the build?"
-    a: "Hosting in your own environment, any third-party services the system uses such as email sending or telephony, and maintenance for updates and changes. There is no per-seat license on a system you own."
+    a: "With Kadmoon, a monthly subscription covers hosting, monitoring, backups, security updates, support and new versions. Any third-party services the system uses, such as email sending or telephony, are billed by their providers."
   - q: "Is a custom CRM more expensive than a subscription?"
     a: "In the first year it usually is. Over several years the answer depends on the number of users, the plan and add-ons the subscription requires, and the cost of working around what the product does not do."
   - q: "How can the cost be kept down?"
@@ -57,15 +57,15 @@ Where requirements come from regulation, the specific obligations should be conf
 
 ## Costs that continue after delivery
 
-The build price is one part of custom CRM development cost. A system the company owns has no license fee, and it does have running costs.
+The build price is one part of custom CRM development cost. Every system also has running costs, whether the company pays them one by one or through a subscription.
 
-- **Hosting.** The cloud infrastructure where the application and database run, in the company's own account.
+- **Hosting.** The cloud infrastructure where the application and database run.
 - **Third-party services.** Email delivery, text messaging, telephony, e-signature, mapping or AI services, each billed by its provider according to use.
 - **Maintenance.** Security updates, dependency upgrades and adjustments when an integrated system changes its API.
 - **Changes.** New features as the business changes. These are optional and can be scoped and priced one at a time.
 - **Internal ownership.** Someone in the company who decides priorities and handles user questions.
 
-A supplier who presents a build price without mentioning these is giving an incomplete picture.
+A supplier who presents a build price without mentioning these is giving an incomplete picture. In Kadmoon's model, the monthly subscription covers hosting, monitoring, backups, security updates, support and new versions.
 
 ## Comparing with a packaged subscription
 
@@ -87,19 +87,19 @@ The comparison should cover three to five years and count everything on both sid
 - Maintenance.
 - Changes requested over the period.
 
-For a small team with a standard process, the packaged subscription costs less and is the correct choice. The balance shifts as the number of users rises, as more add-ons are needed and as the gap between the product and the operation grows. The method is laid out in [build vs buy software](/blog/build-vs-buy-software). This article does not state prices for other products. Current figures should be taken from each vendor's own quote.
+For a small team with a standard process, the packaged subscription costs less and is the correct choice. The balance shifts as more add-ons are needed and as the gap between the product and the operation grows. The method is laid out in [build vs buy software](/blog/build-vs-buy-software). This article does not state prices for other products. Current figures should be taken from each vendor's own quote.
 
 ## How Kadmoon prices a build
 
-Kadmoon's builds are fixed scope and fixed price, from $15,000 to $100,000, and are delivered in up to two months. The range is possible because each system starts from a proven base, roughly half already built, which already includes the parts every CRM needs: authentication, roles, contact and company records, pipelines, activity history, search and reporting foundations. The work for each client is the tailoring: their workflows, records, integrations and migration. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon's builds have a fixed scope and are delivered in up to two months. This is possible because each system starts from a proven base, roughly half already built, which already includes the parts every CRM needs: authentication, roles, contact and company records, pipelines, activity history, search and reporting foundations. The work for each client is the tailoring: their workflows, records, integrations and migration. Advanced AI does the heavy lifting and senior engineers review every step.
 
-In general terms, a build near the lower end of the range covers one main sales process, standard records, email and calendar integration and a straightforward migration. A build near the upper end covers several processes, business-specific records, a number of integrations, a complex migration and external users. The exact price is set after scoping.
+In general terms, a smaller build covers one main sales process, standard records, email and calendar integration and a straightforward migration. A larger build covers several processes, business-specific records, a number of integrations, a complex migration and external users. The amounts are set in the proposal after scoping.
 
-Every build includes deployment in the client's environment and ownership of the code. There is no per-seat license, so adding users does not change the cost. Details are on the [pricing](/pricing) page, and the reasoning behind the pricing model is in [fixed scope, fixed price software](/blog/fixed-scope-fixed-price-software).
+Each system has a one-time implementation fee and then a monthly subscription, with a base per system and an amount per active user. Kadmoon hosts and operates the system, and the client owns its data and can export it whenever it asks. Details are on the [pricing](/pricing) page.
 
 ## How scope is controlled
 
-A fixed price depends on a scope that is specific. Before the price is agreed, the scope document lists the workflows, the records and fields, the roles, each integration with its direction and trigger, the reports, and the migration sources. Items that are excluded are written down as well.
+A reliable price depends on a scope that is specific. Before the price is agreed, the scope document lists the workflows, the records and fields, the roles, each integration with its direction and trigger, the reports, and the migration sources. Items that are excluded are written down as well.
 
 Requests that arise during the build are handled in one of two ways: exchanged for an item of similar size, or recorded for a later phase with its own price. This keeps the date and the price intact. The checkpoints are described on the [process](/method) page.
 
@@ -114,4 +114,4 @@ A buyer who brings the following gets a faster and more reliable price from any 
 5. The five to ten reports that management relies on.
 6. The current annual spend on the CRM and related tools, for the comparison.
 
-If you want a fixed price for your case, [book a 30-minute call](/contact). We will go through the scope with you, say whether a packaged product would serve you better, and if a [custom CRM](/services/crm) is justified, give you a price and a delivery date.
+If you want a proposal for your case, [book a 30-minute call](/contact). We will go through the scope with you, say whether a packaged product would serve you better, and if a [custom CRM](/services/crm) is justified, give you a price and a delivery date.

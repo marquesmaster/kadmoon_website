@@ -84,12 +84,12 @@ Most CRM products are licensed per user, with entry tiers that cover contact man
 
 A CRM for contact management alone rarely justifies a custom build. The case appears when contacts need to be connected to records that are specific to the business. A firm whose contacts hold roles on projects, properties or legal matters needs those links to be first-class. An association whose members belong to chapters, committees and certification programs has relationship types no standard product expects. A company whose customer contacts live in an ERP or billing system as well as in the CRM needs one authoritative record instead of two that drift apart.
 
-In those situations a [custom CRM](/services/crm) defines the contact model the business actually has, with its own relationship types, identity rules and permissions, and connects to the other systems that hold customer data. The company owns the code and there is no per-user license, which matters when many staff need occasional access to look someone up.
+In those situations a [custom CRM](/services/crm) defines the contact model the business actually has, with its own relationship types, identity rules and permissions, and connects to the other systems that hold customer data. The system is tailored to the company's process, and the company owns its data.
 
 ## How Kadmoon builds it
 
 We start from a proven base, roughly half already built, that includes people, organizations, relationships, activity timelines, duplicate detection and permissions. We tailor the remaining part to the client: additional record types, matching rules, integrations and the import of existing contacts. The import includes deduplication and format cleanup, following the steps in [CRM migration](/blog/crm-migration). Advanced AI does the heavy lifting and senior engineers review every step, under the method on the [process](/method) page.
 
-Builds have a fixed scope and a fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment. Details are on the [pricing](/pricing) page.
+Builds have a fixed scope and are delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted and operated by Kadmoon. Details are on the [pricing](/pricing) page.
 
 To review the state of your contact data and what level of tool it calls for, [book a 30-minute call](/contact).

@@ -104,6 +104,6 @@ A vendor billing by the hour has little reason to pass efficiency on to the clie
 
 Kadmoon's delivery combines two sources of speed. The first is a proven base, roughly half of each system already built, which removes work entirely for the common parts of business software. The second is advanced AI doing the heavy lifting on the tailored part, with senior engineers reviewing every step. The base matters as much as the AI: it gives generated code a consistent structure to follow, which addresses the codebase factor described above. The method is described in [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
 
-We state the outcome as a commitment and not as a productivity claim: a fixed scope and [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment, with the client owning the code. This applies to the [internal tools](/services/internal-tools), CRM, ERP and other systems we build. The steps are in [how we work](/method).
+We state the outcome as a commitment and not as a productivity claim: a fixed scope agreed in writing before work starts, delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted and operated by Kadmoon, as explained on the [pricing](/pricing) page. This applies to the [internal tools](/services/internal-tools), CRM, ERP and other systems we build. The steps are in [how we work](/method).
 
 If you are weighing a build and want to understand how the timeline is achieved, [book a 30-minute call](/contact).

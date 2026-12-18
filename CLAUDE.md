@@ -71,8 +71,9 @@ deployed via Docker on a Hostinger VPS.
   The other pages may say that a system has an implementation and then runs as
   a monthly subscription, and speak of fixed scope and delivery time. No
   dollar amounts and no "fixed price" wording on any page or in metadata.
-  Blog articles written under the previous offer still mention fixed prices
-  and code ownership; they are pending the owner's decision.
+  Blog articles follow the same offer: none states a Kadmoon price, client
+  code ownership or deployment in the client's environment. General market
+  content about contract models and vendor pricing stays.
 - **Products section** (owner's decision): `/products` presents Kadmoon's own
   subscription products, Kadmoon Estimating (construction estimating software)
   and Kadmoon CMMS. Content is in `lib/products.ts`; routes are `/products`,

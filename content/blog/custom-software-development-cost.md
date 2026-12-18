@@ -7,14 +7,14 @@ tags: ["custom software development cost", "software development cost", "softwar
 takeaways:
   - "The price of custom software is set by scope: the number of workflows, user roles, integrations and the amount of existing data to migrate."
   - "The pricing model matters as much as the estimate. Hourly billing leaves the final cost open. A fixed price moves the estimation risk to the team that builds."
-  - "Starting from a proven base instead of an empty repository lowers both cost and time, which is how a complete system fits in a $15,000 to $100,000 range."
+  - "Starting from a proven base instead of an empty repository lowers both cost and time, which is how a complete system can be delivered in up to two months."
 faqs:
   - q: "How much does custom software development cost?"
-    a: "It depends on the scope. Our builds are fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. The position within that range depends on the workflows, roles, integrations and data migration the system needs."
+    a: "It depends on the scope. Our builds have a fixed scope and are delivered in up to two months. Each system has a one-time implementation fee and a monthly subscription, both set in the proposal. The implementation fee depends on the workflows, roles, integrations and data migration the system needs, and the monthly fee has a base per system plus an amount per active user."
   - q: "Why do software cost estimates vary so much between vendors?"
     a: "Vendors estimate different scopes from the same brief, start from different bases, and price under different models. An hourly estimate and a fixed price are not the same commitment, even when the number is similar."
   - q: "What costs continue after the software is delivered?"
-    a: "Hosting in your cloud account, third-party services the system uses such as email or payments, and maintenance or new features if you want them. There is no per-seat license, because you own the code."
+    a: "With our systems, a monthly subscription covers hosting, monitoring, backups, security updates, support and new versions. Third-party services the system uses, such as email or payments, are a separate cost."
   - q: "How can we lower the cost of a custom build?"
     a: "Reduce the first scope to the workflows that carry the most value, reuse the tools you already run through integrations, and clean the data before migration. A smaller first release that ships is worth more than a large one that slips."
 ---
@@ -49,23 +49,22 @@ When comparing proposals, compare the commitment as well as the figure. An hourl
 
 Software development cost estimation usually assumes the system is written from nothing. Much of any business system is the same from one build to the next: authentication, roles, permissions, audit logs, notifications, reporting, the administrative interface. Rebuilding those each time is where a large share of a traditional budget goes.
 
-We start from a proven base in which roughly half of the system already exists, and spend the project on what is specific to the client. Advanced AI does the heavy lifting on implementation and senior engineers review every step. The result is a shorter project with fewer unknowns, which is what makes a fixed price practical.
+We start from a proven base in which roughly half of the system already exists, and spend the project on what is specific to the client. Advanced AI does the heavy lifting on implementation and senior engineers review every step. The result is a shorter project with fewer unknowns, which is what makes a fixed scope and a delivery date practical.
 
 ## What we charge
 
-Our builds are fixed scope and fixed price, [from $15,000 to $100,000](/pricing), delivered in up to two months. A complete website sits at the lower end. A CRM, an ERP module or an operations platform with several roles and integrations sits higher. The price is agreed before work starts and does not change unless the scope does.
+Our builds have a fixed scope and are delivered in up to two months. Each system has a one-time implementation fee and then a monthly subscription, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. A complete website is a smaller build. A CRM, an ERP module or an operations platform with several roles and integrations is a larger one. The amounts are set in the proposal before work starts.
 
-The system is delivered in your environment and you own the code. There is no per-seat license afterward.
+We host and operate the system, and you own your data and can export it whenever you ask.
 
 ## Costs after delivery
 
 A complete budget includes what comes after launch:
 
-- Hosting in your own cloud account, which depends on usage.
+- The monthly subscription, which covers hosting, monitoring, backups, security updates, support and new versions.
 - Third-party services the system calls, such as email delivery or payment processing.
-- Maintenance and new features, if you choose to keep developing.
 
-Unlike a per-seat license, they do not rise with each new user. Comparing them with the recurring cost of a purchased platform is part of the [build vs buy software](/blog/build-vs-buy-software) decision.
+Comparing them with the recurring cost of a purchased platform is part of the [build vs buy software](/blog/build-vs-buy-software) decision.
 
 ## How to get a number you can rely on
 
@@ -73,4 +72,4 @@ A reliable price needs three inputs from you: the workflows the system must hand
 
 Be cautious with a quote given before anyone has asked about integrations or data. It is an estimate of a different, simpler project.
 
-To get a fixed price for your system, [book a 30-minute call](/contact). We scope the build with you, following the steps in [how we work](/method), and give you a price and a delivery date before you commit.
+To get a proposal for your system, [book a 30-minute call](/contact). We scope the build with you, following the steps in [how we work](/method), and give you a price and a delivery date before you commit.

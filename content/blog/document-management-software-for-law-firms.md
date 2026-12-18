@@ -90,6 +90,6 @@ For general document storage with versions and search, a packaged legal product 
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, roughly half already built, tailored to how the firm works. A document-centered build usually combines the matter record, templates that assemble documents from it, a checklist of required documents per matter type, matter-level access with an audit log and a client upload area. It can connect to the firm's existing document management software for law firms where one is in place, so the built system handles generation and tracking and the packaged system remains the repository.
 
-Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before work begins, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months in the firm's environment, following [our process](/method). The firm owns the code and there is no per-seat license.
+Advanced AI does the heavy lifting and senior engineers review every step. Scope is fixed before work begins, with delivery in up to two months, following [our process](/method). Each system has an implementation fee and then a monthly subscription (see [pricing](/pricing)). Kadmoon hosts and operates the system, and the firm owns its data and can export it whenever it asks.
 
 To discuss a practice area where documents are produced in volume, [book a 30-minute call](/contact).

@@ -16,7 +16,7 @@ faqs:
   - q: "How do 3PLs bill for storage?"
     a: "Agreements vary. Common bases include pallet positions, bins, cubic or square footage, and unit counts, measured daily, weekly or monthly, sometimes with a minimum charge. The system has to take the snapshot that matches each client's agreement."
   - q: "Can a 3PL use a custom-built system instead of a packaged WMS?"
-    a: "Yes, when the scope is defined around its actual services and billing. Kadmoon builds are fixed price, from $15,000 to $100,000, delivered in up to two months, and the 3PL owns the code."
+    a: "Yes, when the scope is defined around its actual services and billing. Kadmoon builds have a fixed scope and are delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the 3PL owns its data."
 ---
 
 A 3PL warehouse management system runs a warehouse where the goods belong to other companies. That single difference changes the requirements compared with a warehouse management system for a company storing its own stock. This article covers what a 3PL warehouse management system has to handle, how billing works inside it, which integrations matter, and how to decide between a packaged product and a system built around your service agreements.
@@ -79,7 +79,6 @@ A built system becomes the better option in specific situations.
 - **Billing that does not fit a rate table.** Agreements with tiered volumes, shared savings, cost-plus labor or client-specific formulas often end up calculated in spreadsheets outside the WMS.
 - **Specialized services.** Kitting with multi-level components, light assembly, quality inspection with recorded results, or handling of regulated goods can be the main business, and packaged products treat them as side features.
 - **A client experience that is part of the offer.** Some 3PLs compete on the portal and reporting they give clients and want to control that fully.
-- **Per-user licensing against seasonal labor.** A system the 3PL owns has no per-seat license, so peak-season staff do not change the software cost.
 
 Where goods are subject to regulatory requirements, such as food or pharmaceutical storage, the specific obligations must be confirmed with the 3PL's compliance advisers before the system is specified.
 
@@ -87,7 +86,7 @@ Where goods are subject to regulatory requirements, such as food or pharmaceutic
 
 We build warehouse and billing systems as a [custom ERP](/services/erp) scoped to the 3PL's services. Each build starts from a proven base, roughly half already built, covering users and roles, multi-tenant data separation, item and location records, and reporting. The tailoring is the client rules, the billing engine for the agreements in use, the portal, and the carrier and accounting integrations. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months. The [pricing](/pricing) page explains the ranges and the [process](/method) page explains the delivery steps. A first build often covers billing and the client portal on top of the existing warehouse operation, since these are the areas where spreadsheets are most common, and extends to floor operations afterward.
+Scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the 3PL owns its data. The [pricing](/pricing) page explains the model and the [process](/method) page explains the delivery steps. A first build often covers billing and the client portal on top of the existing warehouse operation, since these are the areas where spreadsheets are most common, and extends to floor operations afterward.
 
 ## Questions to answer before selecting
 

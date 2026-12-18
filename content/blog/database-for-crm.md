@@ -89,6 +89,6 @@ A common mistake at this point is to treat a spreadsheet or a no-code table as t
 
 Kadmoon builds a [custom CRM](/services/crm) from a proven base in which the core schema already exists: accounts, contacts with dated relationships, activities linked to multiple records, stage history, permissions and audit. That base is roughly half of a typical system. The tailored half adds the entities specific to the client, such as properties, policies, vehicles or projects, and the integrations. Advanced AI does the heavy lifting and senior engineers review every step, including the schema and the migration of existing data, which follows the practice described in [data migration](/blog/data-migration).
 
-The build has a fixed scope and a fixed price from $15,000 to $100,000 (see [pricing](/pricing)) and ships in up to two months. The database runs in the client's environment, and the client owns the code and the data structure.
+The build has a fixed scope and ships in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data and can export it whenever it asks.
 
 If you are specifying a CRM and want the data model reviewed, [book a 30-minute call](/contact).

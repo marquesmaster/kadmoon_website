@@ -113,6 +113,6 @@ In a [custom CRM](/services/crm), the dashboard reads from a data model that alr
 
 We start from a proven CRM base, roughly half already built, which includes role-based dashboards and stage history. The tailored part covers the client's own measures, their definitions, the roles and the integrations that feed them. Advanced AI does the heavy lifting and senior engineers review every step, following our [process](/method). Measure definitions are agreed in writing as part of the scope.
 
-The price is fixed in advance, from $15,000 to $100,000, and delivery takes up to two months in the client's environment, with the code owned by the client. See [pricing](/pricing).
+The scope is fixed in advance, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon. See [pricing](/pricing).
 
 If your team exports CRM data to spreadsheets to get the figures it needs, [book a 30-minute call](/contact). We will look at whether your current CRM's reporting can cover it or whether a build is warranted.

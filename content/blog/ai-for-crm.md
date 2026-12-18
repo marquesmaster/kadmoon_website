@@ -87,6 +87,6 @@ In a system built for the company, AI features are designed with the data model 
 
 Kadmoon builds [custom CRM systems](/services/crm) from a proven base, roughly half already built, tailored to how the client works. AI features are scoped as part of the build like any other function, with a defined input, output and review step. This is separate from how we use AI ourselves in development, where advanced AI does the heavy lifting and senior engineers review every step, as described in [AI in custom software delivery](/blog/ai-in-custom-software-delivery) and on the [process](/method) page.
 
-Builds are fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment. The [pricing](/pricing) page explains the structure.
+Builds are fixed scope, delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon. The [pricing](/pricing) page explains the model.
 
 If you want to assess which AI uses fit your CRM and data as they are today, [book a 30-minute call](/contact). We will say which ones an existing product already covers and which would need to be built.

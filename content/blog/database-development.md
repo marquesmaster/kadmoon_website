@@ -92,6 +92,6 @@ When evaluating a custom software development firm for this work, ask to see the
 
 Kadmoon does database development as part of building business systems, in which the database is designed for the client's records and rules: [internal tools](/services/internal-tools), CRM, ERP and web applications. Each build starts from a proven base, roughly half already built, which includes the tables and logic that every system needs, such as users, roles and audit history. The client-specific model is designed on top and reviewed with the people who use the data. Advanced AI does the heavy lifting and senior engineers review every step, including the schema and the migration of existing data.
 
-Scope and price are fixed before work starts, from $15,000 to $100,000 (see [pricing](/pricing)), and delivery takes up to two months, in the client's environment. The client owns the code and the database. The steps are in [how we work](/method).
+Scope is fixed before work starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon (see [pricing](/pricing)). The client owns its data and can export it whenever it asks. The steps are in [how we work](/method).
 
 If your data lives in spreadsheets or in a database that no longer fits the operation, [book a 30-minute call](/contact) and we will review the structure with you.

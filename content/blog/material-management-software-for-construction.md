@@ -93,7 +93,7 @@ Packaged suites are the right choice when the contractor's material flow is simp
 - **Owner or client reporting.** The contract requires status reports on tracked items in a specific format.
 - **Disconnected tools.** Estimating, purchasing, the field and accounting each have a system, and the same item list is retyped in all of them.
 
-Kadmoon builds material tracking as part of a [custom ERP](/services/erp) or as a module connected to the contractor's accounting and scheduling tools. Each build starts from a proven base, roughly half already built, and is tailored to the contractor's flow. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months, in the client's environment. The client owns the code and there is no per-seat license, so every foreman can have access. See [pricing](/pricing) and [process](/method), and [ERP integration](/blog/erp-integration) for how the connection to accounting is designed.
+Kadmoon builds material tracking as part of a [custom ERP](/services/erp) or as a module connected to the contractor's accounting and scheduling tools. Each build starts from a proven base, roughly half already built, and is tailored to the contractor's flow. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. See [pricing](/pricing) and [process](/method), and [ERP integration](/blog/erp-integration) for how the connection to accounting is designed.
 
 ## Common mistakes
 

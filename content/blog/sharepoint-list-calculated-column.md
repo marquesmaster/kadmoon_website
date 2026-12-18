@@ -95,6 +95,6 @@ Calculated columns, validation and column formatting are enough for derived valu
 
 When the calculations span several lists, depend on dates and users, and have to be correct at every moment, the list is being used as a relational database. At that point a coded application with a real database, or Dataverse, is the better foundation. For more on what lists handle well, see [SharePoint lists](/blog/sharepoint-lists).
 
-Kadmoon builds on SharePoint, Power Apps and Power Automate in the client's own tenant through its [Microsoft solutions](/services/microsoft-solutions) service, with custom code where the platform reaches its limit. Each project has a fixed scope and a fixed price, shown on the [pricing](/pricing) page, and follows the steps in [how we work](/method). Microsoft licensing is separate and depends on your plan.
+Kadmoon builds on SharePoint, Power Apps and Power Automate in the client's own tenant through its [Microsoft solutions](/services/microsoft-solutions) service, with custom code where the platform reaches its limit. Each project has a fixed scope and follows the steps in [how we work](/method). The commercial model is explained on the [pricing](/pricing) page. Microsoft licensing is separate and depends on your plan.
 
 If your lists have accumulated formulas and flows that are hard to trust, [book a 30-minute call](/contact) and we will review the design.

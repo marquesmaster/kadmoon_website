@@ -90,12 +90,12 @@ When evaluating a sales pipeline management CRM, the feature list matters less t
 - Reports for the four numbers by rep, segment and source, without an export.
 - Permissions that let managers see the team and reps see their own deals.
 
-Packaged CRMs cover these needs for most teams with a standard sales process, and for those teams buying is the right decision. The limits tend to appear in three situations: the deal structure is unusual (multiple products with separate approval, recurring contracts, partner deals), the pipeline has to read data from the ERP or the product, or the per-user license becomes a large cost for a team where many people only need to view deals.
+Packaged CRMs cover these needs for most teams with a standard sales process, and for those teams buying is the right decision. The limits tend to appear in two situations: the deal structure is unusual (multiple products with separate approval, recurring contracts, partner deals), or the pipeline has to read data from the ERP or the product.
 
 ## When a custom system fits
 
 A [custom CRM](/services/crm) is worth considering when the sales process is specific enough that the packaged product is being worked around with spreadsheets or side tools. Typical cases are quoting with complex pricing rules, pipelines that continue into delivery or onboarding, and forecasts that combine new sales with renewals from another system. The reasoning is laid out in [custom CRM development](/blog/custom-crm-development).
 
-Kadmoon builds from a proven base, roughly half already built, and tailors stages, rules, reports and integrations to how the team sells. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed before work starts, from $15,000 to $100,000 as described on the [pricing](/pricing) page, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license. The steps are on the [process](/method) page.
+Kadmoon builds from a proven base, roughly half already built, and tailors stages, rules, reports and integrations to how the team sells. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data. The steps are on the [process](/method) page.
 
 If your forecast is prepared in a spreadsheet because the CRM figures are not trusted, [book a 30-minute call](/contact). We will look at the process and the data and say whether configuration of the current product is enough or a build is the better path.

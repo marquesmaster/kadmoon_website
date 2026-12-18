@@ -91,7 +91,7 @@ Some constraints do not fit a generic planning engine.
 
 In these plants the schedule usually lives in a spreadsheet or on a whiteboard maintained by one experienced person. A built planning tool encodes that person's rules, reads orders and stock from the existing system, and gives the result to the floor and to sales.
 
-Kadmoon builds this as part of a [custom ERP](/services/erp) or as a planning module connected to the system already in place. The build starts from a proven base, roughly half already built, and the tailoring is the planning rules and the integration. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000 to $100,000, delivered in up to two months, and the client owns the code. See [pricing](/pricing) and [process](/method).
+Kadmoon builds this as part of a [custom ERP](/services/erp) or as a planning module connected to the system already in place. The build starts from a proven base, roughly half already built, and the tailoring is the planning rules and the integration. Advanced AI does the heavy lifting and senior engineers review every step. Scope is fixed, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. See [pricing](/pricing) and [process](/method).
 
 ## Implementation advice
 

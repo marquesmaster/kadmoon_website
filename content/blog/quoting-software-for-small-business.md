@@ -97,6 +97,6 @@ Rebuilding that spreadsheet as a proper application keeps the logic and adds wha
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, roughly half already built, and tailors the remainder to how the client works. In a quoting build, the tailored part is the pricing engine: the client's formulas, rate tables, minimums and approval thresholds, tested against past quotes until the results match. Around it sit the customer records, document generation, acceptance and the handoff to the job or order. Where the company also wants pipeline tracking, the quoting tool can be part of a [custom CRM](/services/crm).
 
-The scope and price are fixed before work starts, between $15,000 and $100,000 (see [pricing](/pricing)), and delivery takes up to two months in the client's environment. Advanced AI does the heavy lifting and senior engineers review every step, following the gates described in [our process](/method). The client owns the code and there is no per-seat license.
+The scope is fixed before work starts, and delivery takes up to two months. Advanced AI does the heavy lifting and senior engineers review every step, following the gates described in [our process](/method). Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon (see [pricing](/pricing)), and the client owns its data.
 
 If your quotes depend on a spreadsheet that only one person can maintain, [book a 30-minute call](/contact). If your pricing is simple enough for a packaged product, we will tell you that.

@@ -134,6 +134,6 @@ Turn the chosen proposal into a statement of work that lists deliverables, accep
 
 ## How Kadmoon responds to RFPs and briefs
 
-We build [websites and web apps](/services/web-apps) from a proven base that already covers common templates, content editing, forms, tracking and performance, and tailor it to the client. When a company sends us a brief or an RFP, we reply with a written scope, a [fixed price](/pricing) and a delivery date of up to two months, and we state which items are included and which are not. The client owns the code. The people who scope the build are the ones who deliver it, following the steps in [how we work](/method).
+We build [websites and web apps](/services/web-apps) from a proven base that already covers common templates, content editing, forms, tracking and performance, and tailor it to the client. When a company sends us a brief or an RFP, we reply with a written scope, a proposal with an implementation fee and a monthly subscription, as explained on the [pricing](/pricing) page, and a delivery date of up to two months, and we state which items are included and which are not. The client owns its content and data. The people who scope the build are the ones who deliver it, following the steps in [how we work](/method).
 
 If a project needs brand strategy or large-scale content production before any building, we say so, since that work is better done by a specialist first. If you are preparing a request and want a second view on the scope before sending it out, [book a 30-minute call](/contact).

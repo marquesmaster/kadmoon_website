@@ -93,12 +93,12 @@ A CRM for automotive retail fits other parts of the industry poorly.
 
 Three situations recur. A dealer group wants one view of customers across many stores and brands, with shared lead routing and group-level reporting, and its stores run different tools. A business in one of the non-dealer segments above cannot find a product that models its work. Or a dealership has a process of its own, such as a centralized remote sales team or a subscription and rental operation, that the standard products cannot represent.
 
-A [custom CRM](/services/crm) models customers, vehicles, trade-ins and service history as the business defines them. It applies the company's routing and follow-up rules and connects to the DMS, lead sources and phone system as far as those systems allow. The company owns the code and pays no per-user license. For lead handling specifically, see [lead management software](/blog/lead-management-software), and for BDC-style teams, [CRM for call centers](/blog/crm-for-call-centers).
+A [custom CRM](/services/crm) models customers, vehicles, trade-ins and service history as the business defines them. It applies the company's routing and follow-up rules and connects to the DMS, lead sources and phone system as far as those systems allow. The company owns its data and can export it. For lead handling specifically, see [lead management software](/blog/lead-management-software), and for BDC-style teams, [CRM for call centers](/blog/crm-for-call-centers).
 
 ## How Kadmoon builds it
 
 We start from a proven CRM base, roughly half already built, and tailor the rest: the vehicle and trade-in records, lead intake from each source, follow-up plans, service retention lists and the available DMS integration. Advanced AI does the heavy lifting and senior engineers review every step, under the method described on our [process](/method) page.
 
-The scope and price are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months in the client's environment. See [pricing](/pricing) for details.
+The scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon. See [pricing](/pricing) for details.
 
 To go through your sales and service workflow and your DMS constraints, [book a 30-minute call](/contact). Where a dealership product is the better answer, we will tell you.

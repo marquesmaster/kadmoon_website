@@ -16,7 +16,7 @@ faqs:
   - q: "What does a logistics software development company build?"
     a: "Typical builds are transportation management systems, warehouse and inventory systems, order management, driver and warehouse mobile apps, customer portals with shipment tracking, billing and settlement, and integrations with carriers, marketplaces and accounting."
   - q: "How much does custom logistics software cost?"
-    a: "It depends on the number of workflows, integrations and user roles. Kadmoon builds these systems at a fixed price between $15,000 and $100,000, agreed before work starts, with delivery in up to two months."
+    a: "It depends on the number of workflows, integrations and user roles. Kadmoon charges an implementation fee and then a monthly subscription, with a base per system and an amount per active user. The amounts are set in the proposal before work starts, and delivery takes up to two months."
 ---
 
 A logistics software development company designs and builds the systems that carriers, brokers, third-party logistics providers, distributors and shippers use to move and store goods. Choosing a logistics software development company is different from choosing a general agency, because the work depends on knowing how loads, inventory, documents and charges relate to each other in a real operation. This article explains what such a company does, the systems it typically builds, how to evaluate one, and where Kadmoon fits.
@@ -61,7 +61,7 @@ Pages that rank each logistics software development company are usually built on
 
 **What is fixed and what is open?** Hourly contracts leave the client carrying the risk of an expanding project. A fixed scope with a fixed price requires the provider to understand the work before committing.
 
-**Who owns the result?** The client should own the code and be able to run it in its own environment. Recurring license fees per user should be stated plainly if they exist.
+**Who owns the result?** The contract should state who owns the code and the data, where the system runs, and how the client can export its data. Recurring fees per user should be stated plainly if they exist.
 
 **Who does the work?** The people who scope the system should be the ones who build it.
 
@@ -86,6 +86,6 @@ A built system is justified when the operation has rules the products do not exp
 
 Kadmoon is a US custom-software company. For logistics operators it builds [transportation management](/services/transportation-management) and [inventory management](/services/inventory-management) systems, customer portals, and the [system integration](/services/system-integration) that connects them to carriers and accounting. Each build starts from a proven base, roughly half already built, and is tailored to how the client operates. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The terms are fixed scope and [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code and Kadmoon charges no per-seat license. The delivery steps are described in [how we work](/method).
+The terms are a fixed scope, delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The monthly fee has a base per system and an amount per active user, and the client owns its data and can export it on request. The delivery steps are described in [how we work](/method).
 
 To go through your operation and identify what should be bought and what should be built, [book a 30-minute call](/contact).

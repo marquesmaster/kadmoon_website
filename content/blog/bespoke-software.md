@@ -87,6 +87,6 @@ With these in place, the company can change supplier, hire its own developer or 
 
 Kadmoon builds in the fourth position of the table: bespoke from a base. Each system starts from a proven base that is roughly half already built, and the remaining work is tailoring to the client's process, data, rules and integrations. Advanced AI does the heavy lifting and senior engineers review every step. The company builds CRM, [ERP](/services/erp), management and internal tools, project and delivery platforms, and websites and web apps.
 
-The scope and the price are fixed before the build begins. Prices range from $15,000 to $100,000, as set out on the [pricing](/pricing) page, and delivery takes up to two months in the client's environment. The client owns the code and pays no per-seat license. The method is described on the [process](/method) page, and the reasoning behind the commercial model in [fixed scope, fixed price software](/blog/fixed-scope-fixed-price-software).
+The scope is fixed in writing before the build begins, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The source code belongs to Kadmoon, and the client owns its data and can export it whenever it asks. The method is described on the [process](/method) page.
 
 To check whether your case calls for a system made to order or for a product, [book a 30-minute call](/contact).

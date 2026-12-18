@@ -16,7 +16,7 @@ faqs:
   - q: "Should we use a chatbot product or have one built?"
     a: "A packaged chatbot product is the right choice when the need is answering common questions from a help center on a website. A built chatbot fits when it must act inside your own systems, follow business rules the product cannot express, or run in your environment with your data controls."
   - q: "Who owns the chatbot after it is built?"
-    a: "That depends on the contract, so confirm it before signing. With Kadmoon the client owns the code, the prompts and the configuration, and the system runs in the client's environment. The AI model provider's usage fees are paid by the client directly."
+    a: "That depends on the contract, so confirm it before signing. With Kadmoon, Kadmoon hosts and licenses the system and owns the source code, and the client owns its data and can export it whenever it asks. The AI model provider's usage fees are paid by the client directly."
 ---
 
 AI chatbot development services cover the design, building and deployment of a chatbot that uses a large language model to understand questions and respond in natural language. Companies that buy AI chatbot development services usually have one of two goals: answer customers or employees from the company's own content, or let people complete a task by conversation. This article explains what the work consists of, the main design decisions, how to evaluate a provider and where a packaged product is enough.
@@ -88,6 +88,6 @@ AI chatbot development services are justified when the chatbot must work inside 
 
 Kadmoon builds chatbots as part of its [AI development](/services/ai-development) work, usually connected to a system the client already runs or one Kadmoon is building, such as a CRM, a client portal or an internal tool. Each build starts from a proven base, roughly half already built, that includes retrieval, conversation logging, an evaluation runner and handoff. It is then tailored to the client's content, systems and rules. Advanced AI does the heavy lifting in the build and senior engineers review every step.
 
-The scope lists the use cases, the knowledge sources, each action with its permission rule and the acceptance tests. The [price](/pricing) is fixed before work starts, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The client owns the code and pays Kadmoon no per-seat license. Model usage fees go directly to the model provider chosen. The steps and gates are in [how we work](/method).
+The scope lists the use cases, the knowledge sources, each action with its permission rule and the acceptance tests. The scope is fixed before work starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data. Model usage fees go directly to the model provider chosen. The steps and gates are in [how we work](/method).
 
 To review a chatbot use case and see whether it should be bought or built, [book a 30-minute call](/contact).

@@ -92,7 +92,7 @@ None of this moves with a mailbox or a file. A flow imported into the target sti
 
 The identity, mail, file and device work is infrastructure work. It belongs with the internal IT team, often supported by a provider of Microsoft 365 migration services that performs these projects routinely. For that part, a migration specialist is the right choice.
 
-The application layer is software work, and it is where Kadmoon fits. We rebuild or redeploy the list-based applications, Power Apps apps and flows in the target tenant, and replace the ones that were already strained with a proper system. The work is done on [Microsoft 365](/services/microsoft-solutions) in the client's own tenant, with a fixed scope and a [fixed price](/pricing). How records are carried across is described in [data migration](/blog/data-migration).
+The application layer is software work, and it is where Kadmoon fits. We rebuild or redeploy the list-based applications, Power Apps apps and flows in the target tenant, and replace the ones that were already strained with a proper system. The work is done on [Microsoft 365](/services/microsoft-solutions) in the client's own tenant, with a fixed scope agreed before work starts. The commercial model is on the [pricing](/pricing) page. How records are carried across is described in [data migration](/blog/data-migration).
 
 ## When the platform is enough and when custom code is the better choice
 

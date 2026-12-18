@@ -101,6 +101,6 @@ The general reasoning is the same as in any [build vs buy software](/blog/build-
 
 Kadmoon builds a [custom CRM](/services/crm) from a proven base, roughly half already built, covering contacts, relationships, activities, tasks, documents, permissions and audit history. The tailored half is the firm's own model: households and entities, service tiers, onboarding and review workflows, and the integrations with the systems it uses. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before the build, from $15,000 to $100,000 as described on the [pricing](/pricing) page, with delivery in up to two months following our [process](/method). The system is deployed in the firm's own environment, which keeps client data under the firm's control. The firm owns the code, and there is no per-seat license. Moving existing records is planned as part of the project, along the lines of [CRM migration](/blog/crm-migration).
+Scope is fixed before the build, with delivery in up to two months following our [process](/method). The system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as described on the [pricing](/pricing) page. The firm owns its data and can export it whenever it asks. Moving existing records is planned as part of the project, along the lines of [CRM migration](/blog/crm-migration).
 
 To discuss whether an industry product or a build suits your firm, [book a 30-minute call](/contact).

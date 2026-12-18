@@ -67,7 +67,7 @@ These are the areas where software solutions for insurance companies are most of
 | Referral workflow | Authority rules are simple | Authority depends on several factors and changes often |
 | Management reporting | One core system holds the data | Data comes from several systems |
 
-A reasonable test is to ask how often the process changes. If the rules are stable and common across the industry, a vendor module is likely sufficient. If the company adjusts them each quarter, a tool it owns and can change is more practical. The general reasoning is covered in [build vs buy software](/blog/build-vs-buy-software).
+A reasonable test is to ask how often the process changes. If the rules are stable and common across the industry, a vendor module is likely sufficient. If the company adjusts them each quarter, a tool built around its own rules is more practical. The general reasoning is covered in [build vs buy software](/blog/build-vs-buy-software).
 
 ## Integration is the main risk
 
@@ -83,6 +83,6 @@ Insurers hold personal, financial and sometimes health information, and are subj
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, roughly half already built, and tailors the rest to the client's process. Advanced AI does the heavy lifting and senior engineers review every step. Within the wider field of software for insurance companies, the fit is the surrounding layer described above: intake, workbench, referral, portal and reporting tools that connect to the existing core.
 
-Each build has a fixed scope and a fixed price, within the range on the [pricing](/pricing) page, and is delivered in up to two months in the insurer's own environment. The company owns the code, with no per-seat license, which matters when a portal has to serve a large number of outside agents. Core system replacement is outside that range and is better handled by a core vendor. The delivery steps are described in [how we work](/method).
+Each build has a fixed scope and is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. Kadmoon hosts the system and the company owns its data. Core system replacement is outside this kind of build and is better handled by a core vendor. The delivery steps are described in [how we work](/method).
 
 If your underwriters or claims staff are working around the core system with email and spreadsheets, [book a 30-minute call](/contact). We will map the workflow and tell you whether a vendor module or a built tool is the better route.

@@ -10,7 +10,7 @@ takeaways:
   - "A custom CRM is not built from scratch. It starts from a proven base and is tailored to your sales motion, so it ships in weeks rather than quarters."
 faqs:
   - q: "Isn't a custom CRM much more expensive than a subscription?"
-    a: "The upfront price is higher, but a subscription CRM has real recurring costs: per-seat fees that grow, paid add-ons for basic needs, and the hours your team spends working around it. A custom CRM is a fixed, one-time build that you own, with no per-seat fee and no lock-in."
+    a: "It depends on the comparison. A packaged CRM has per-seat fees, paid add-ons for basic needs, and the hours your team spends working around it. A custom CRM from Kadmoon has an implementation fee and then a monthly subscription, with a base per system and an amount per active user, set in the proposal. The monthly fee covers hosting, support and new versions, and you own your data."
   - q: "Can a custom CRM connect to the tools we already use?"
     a: "Yes. Integrations with email and calendar, your website and lead forms, billing, and your other systems are part of the build. A custom CRM is meant to sit in the middle of how you work."
   - q: "How long does a custom CRM take to build?"
@@ -38,7 +38,7 @@ None of these is a disaster on its own. Together they mean the team works around
 
 A [custom CRM](/services/crm) starts from your sales motion, not the vendor's. The stages match how deals move. The data model holds your pricing, your accounts, and your handoffs. The automation covers the follow-ups and reminders your team does by hand today.
 
-The pipeline then reflects reality, the forecast is based on real stages, and the work lives in one system instead of across tabs. There is also no per-seat fee that grows each time you hire, because you own it.
+The pipeline then reflects reality, the forecast is based on real stages, and the work lives in one system instead of across tabs. You also do not pay for add-ons to get one feature, because the system is built around what your team uses.
 
 A custom CRM usually includes:
 
@@ -53,10 +53,10 @@ A custom CRM usually includes:
 
 Custom software used to mean a long, risky project because everything was built from zero. That is no longer the case. Accounts, permissions, reporting, automation, and integrations are components we have built many times. We start from that proven base and tailor it to your motion, with advanced AI doing the heavy lifting and senior engineers reviewing every step.
 
-A custom CRM therefore ships in [weeks at a fixed price](/pricing), not quarters on an open-ended contract. You agree the scope and the number before we start, and you own the code at the end.
+A custom CRM therefore ships in weeks at a fixed scope, not quarters on an open-ended contract. You agree the scope before we start. The CRM has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page, and you own your data.
 
 ## When to stay off-the-shelf
 
 If a subscription CRM fits your motion and the team works well inside it, keep it. Custom pays off when the tool is actively costing you: in workarounds, in unreliable data, in seats you do not need, or in a forecast you cannot trust.
 
-If that describes your team, [book a 30-minute call](/contact). We will look at how you sell, scope a CRM around it, and give you a fixed price and a date.
+If that describes your team, [book a 30-minute call](/contact). We will look at how you sell, scope a CRM around it, and give you a proposal and a date.

@@ -86,7 +86,7 @@ The first sign is a unit of work the products cannot represent. A company that i
 
 The second is reporting obligations in a fixed format. When a regulator or a major client requires a specific report, generated from the field data, the system should produce it directly.
 
-The third is subcontractors. Operations that distribute work to outside crews need them in the system with restricted access, and per-user licensing for a changing population of outside workers becomes hard to manage.
+The third is subcontractors. Operations that distribute work to outside crews need them in the system with restricted access, and the population of outside workers changes often.
 
 The fourth is data that belongs in the core system. If field results drive billing, asset records or compliance status, a tight connection matters more than a long feature list. The broader context is covered in [operations management software](/blog/operations-management-software), and the move away from paper and spreadsheets in [replace spreadsheets with internal tools](/blog/replace-spreadsheets-with-internal-tools).
 
@@ -94,6 +94,6 @@ The fourth is data that belongs in the core system. If field results drive billi
 
 Kadmoon builds [management and internal tools](/services/internal-tools) for field work from a proven base, roughly half already built, that provides users, roles, scheduling, records, file storage, notifications and audit logs. The tailored part is the company's operation: its work types, forms, assignment rules, mobile screens with offline support, review steps, required reports and integrations. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Projects are fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code, and there is no per-seat license, so every worker and subcontractor can have an account. See [pricing](/pricing) and [our process](/method).
+Projects are fixed scope, delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, with a base per system and an amount per active user. The client owns its data. See [pricing](/pricing) and [our process](/method).
 
 To discuss how your crews work today and what a system would need to cover, [book a 30-minute call](/contact). If a packaged product fits your operation, we will tell you which category to look at.

@@ -100,6 +100,6 @@ Skipping the first stage does not save time. It moves the same decisions into de
 
 Kadmoon builds [websites and web apps](/services/web-apps) from a proven base, roughly half already built. The remaining half is tailored to the client's users, tasks and rules. Advanced AI does the heavy lifting in development, and senior engineers review every step. That combination is why a complete application can ship in up to two months.
 
-Scope and price are fixed before work begins, within the range published on the [pricing](/pricing) page. The app is delivered in the client's own environment, the client owns the code, and there is no per-seat license. Each stage has a gate, described in [how we work](/method).
+Scope is fixed before work begins. Each app has an implementation fee and then a monthly subscription, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. Kadmoon hosts and operates the app, and the client owns its data. Each stage has a gate, described in [how we work](/method).
 
 If you are planning to build web app software and want to test the scope before committing, [book a 30-minute call](/contact). We will go through your users, tasks and records and tell you what a first version should contain and whether a packaged product would serve you instead.

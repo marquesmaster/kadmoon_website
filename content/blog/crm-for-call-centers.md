@@ -16,7 +16,7 @@ faqs:
   - q: "Should a call center use the CRM built into its phone platform?"
     a: "It can, when the operation is a standard support or sales queue. When agents need order, policy, account or scheduling data from other systems during the call, a CRM that integrates those sources is usually a better fit."
   - q: "How long does it take to build a custom call center CRM?"
-    a: "Kadmoon delivers builds in up to two months at a fixed price, starting from a base that is roughly half already built. The telephony platform and the systems to integrate are checked before the price is agreed."
+    a: "Kadmoon delivers builds in up to two months at a fixed scope, starting from a base that is roughly half already built. The telephony platform and the systems to integrate are checked before the scope is agreed."
 ---
 
 A CRM for call centers has a narrower job than a general sales CRM. It has to put the right customer record in front of an agent at the moment a call connects, and capture what happened with as little typing as possible when the call ends. This article explains what the system has to do, how the telephony integration works, what to check when comparing products, and when a system built for the operation is the better choice.
@@ -88,6 +88,6 @@ A [custom CRM](/services/crm) puts those records on one agent screen, applies th
 
 ## How Kadmoon builds it
 
-Kadmoon starts from a proven CRM base, roughly half already built, and tailors the agent screen, the dispositions, the case and callback logic and the integrations to the operation. Advanced AI does the heavy lifting and senior engineers review every step. The build has a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, and is delivered in up to two months in the client's environment. The client owns the code and there is no per-seat license, which matters for a team whose headcount changes with call volume. The delivery steps are described in [how we work](/method).
+Kadmoon starts from a proven CRM base, roughly half already built, and tailors the agent screen, the dispositions, the case and callback logic and the integrations to the operation. Advanced AI does the heavy lifting and senior engineers review every step. The build has a fixed scope and is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. Kadmoon hosts the system and the client owns its data. The delivery steps are described in [how we work](/method).
 
 If your agents work across several windows during a call, [book a 30-minute call](/contact). We will review the call flow and the systems involved and tell you whether a packaged product covers it or whether a build is justified.

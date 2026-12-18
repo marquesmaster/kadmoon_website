@@ -99,4 +99,4 @@ The fourth point is the one most often missing. When campaign pages are built in
 
 We build [websites and web apps](/services/web-apps) from a proven base that includes the homepage structure, service page templates and a library of sections for campaign pages. Because everything comes from one codebase, a new campaign page uses the same design, the same tracking and the same form handling as the rest of the site, and the client's team can assemble it without a new project. Forms connect to the company's CRM, with the source of each lead stored.
 
-The work is fixed scope and [fixed price](/pricing), delivered in up to two months, and the client owns the code. If you are about to run campaigns and want the homepage and the campaign pages planned together, [book a 30-minute call](/contact).
+The work is fixed scope, delivered in up to two months, under the model explained on the [pricing](/pricing) page. If you are about to run campaigns and want the homepage and the campaign pages planned together, [book a 30-minute call](/contact).

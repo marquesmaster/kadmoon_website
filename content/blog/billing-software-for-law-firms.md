@@ -96,6 +96,6 @@ In each case the built component reads time and matter data from the existing sy
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, roughly half already built, tailored to the firm's rules. Before fixing a scope we review what the firm's billing system exposes through its interfaces, because that determines what the built layer can read and write. Advanced AI does the heavy lifting and senior engineers review every step. Kadmoon does not advise on bar rules; trust and ethics requirements are confirmed by the firm with its own advisers.
 
-Scope and price are agreed in advance, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months in the firm's environment as described in [our process](/method). The firm owns the code.
+The scope is agreed in advance, with delivery in up to two months as described in [our process](/method). Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The firm owns its data.
 
 If invoices are being calculated or checked in spreadsheets beside your billing system, [book a 30-minute call](/contact). If a packaged product already covers your arrangements, we will say so.

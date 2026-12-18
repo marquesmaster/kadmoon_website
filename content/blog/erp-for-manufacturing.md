@@ -16,7 +16,7 @@ faqs:
   - q: "Can a manufacturing ERP connect to machines?"
     a: "Yes, through a manufacturing execution layer or direct integrations that collect counts, run times and downtime. Many plants start with operators reporting on tablets or scanners and add machine data later."
   - q: "Can Kadmoon build an ERP for a manufacturer?"
-    a: "Yes. We build the operational system around the plant's production mode, with a fixed scope and price, and integrate it with the accounting package the company keeps."
+    a: "Yes. We build the operational system around the plant's production mode, with a fixed scope, and integrate it with the accounting package the company keeps."
   - q: "What is ERP used for in manufacturing?"
     a: "A manufacturer uses an ERP to plan and record production alongside the rest of the business. It holds bills of materials and routings, calculates what to buy and make, tracks inventory and work in process, schedules production orders, collects cost, and posts the results to finance, so that planning, the shop floor and accounting use the same data."
 ---
@@ -118,6 +118,6 @@ Packaged ERP systems for manufacturing are the right choice for plants with stan
 
 A built system is the better option when the plant's advantage sits in rules a product does not model: a quoting calculation based on material, geometry and machine time, a product configurator, scheduling constraints particular to your equipment, or customer-specific documents and portals. In those cases companies commonly keep the packaged system for accounting and inventory and run the specific work in spreadsheets, which is the situation a build is meant to remove.
 
-Kadmoon builds a [custom ERP](/services/erp) around the way the plant works. Each build starts from a proven base with roughly half already built, such as items, inventory movements, orders, purchasing, users and reporting, and the production records are tailored to the production mode. Advanced AI does the heavy lifting and senior engineers review every step. Scope and [price are fixed](/pricing) before work starts, from $15,000 to $100,000, with delivery in up to two months in your environment. You own the code and there is no per-seat license, so every operator can have a login.
+Kadmoon builds a [custom ERP](/services/erp) around the way the plant works. Each build starts from a proven base with roughly half already built, such as items, inventory movements, orders, purchasing, users and reporting, and the production records are tailored to the production mode. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. You own your data.
 
 If you are deciding between a packaged ERP for manufacturing and a build, [book a 30-minute call](/contact). We will go through your production mode and tell you plainly which path we would take. The delivery steps are in [how we work](/method).

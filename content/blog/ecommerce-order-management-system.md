@@ -89,6 +89,6 @@ We deliver order management as part of a [custom ERP](/services/erp). The online
 
 Payment processing stays with your provider, and the system stores no card data. Each connection is specified the way we describe in [ecommerce ERP integration](/blog/ecommerce-erp-integration), with an owner for every record and defined handling for failed transfers.
 
-The work is done at a fixed scope and fixed price, between $15,000 and $100,000, and delivered in up to two months in your environment, with the code owned by you and no per-seat license. The [pricing](/pricing) page and [how we work](/method) explain the terms. For the stock side of the same problem, see the [multi channel inventory management system](/blog/multi-channel-inventory-management-system) guide.
+The work is done at a fixed scope and delivered in up to two months. The system has an implementation fee and then a monthly subscription, hosted and operated by Kadmoon, and you own your data. The [pricing](/pricing) page and [how we work](/method) explain the terms. For the stock side of the same problem, see the [multi channel inventory management system](/blog/multi-channel-inventory-management-system) guide.
 
 If orders are being managed through exports, spreadsheets and manual status updates, [book a 30-minute call](/contact). We will map your order states with you and say whether a packaged product would cover them.

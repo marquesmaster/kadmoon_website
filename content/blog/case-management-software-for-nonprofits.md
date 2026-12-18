@@ -105,6 +105,6 @@ Organizations in this position often arrive with a large spreadsheet or an aging
 
 Kadmoon builds [management and internal tools](/services/internal-tools) from a proven base, roughly half already built, and tailors the rest to the organization's programs. A case system build includes the client and household model, intake with duplicate checking, program enrollment, assessments, service recording designed for quick entry, restricted notes, role-based access with an audit log and the funder reports defined during scoping. Advanced AI does the heavy lifting and senior engineers review every step. Privacy requirements are set by the organization with its legal counsel and funders.
 
-The scope and price are fixed before work begins, from $15,000 to $100,000 (see [pricing](/pricing)), and delivery takes up to two months in the organization's environment, following [our process](/method). The organization owns the code, and adding case workers does not add license fees.
+The scope is fixed before work begins, and delivery takes up to two months, following [our process](/method). Each system has an implementation fee and then a monthly subscription with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. Kadmoon hosts the system, and the organization owns its data and can export it whenever it asks.
 
 To review your programs and reports against packaged case management software for nonprofits, [book a 30-minute call](/contact).

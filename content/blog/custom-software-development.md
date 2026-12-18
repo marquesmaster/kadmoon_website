@@ -16,7 +16,7 @@ faqs:
   - q: "How long does a custom system take to build?"
     a: "It depends on scope and method. Projects written entirely from zero often run for many months. Kadmoon delivers in up to two months because each build starts from a proven base that is roughly half already built."
   - q: "Who maintains the system after delivery?"
-    a: "Whoever the owner chooses. If the client owns the code and it is documented, maintenance can be done by the original supplier, by another firm or by an internal developer."
+    a: "It depends on the contract. If the client owns the code and it is documented, maintenance can be done by the original supplier, by another firm or by an internal developer. In a Kadmoon build, Kadmoon hosts and maintains the system, and this is covered by the monthly fee."
   - q: "Can you create your own software?"
     a: "Yes. A company can build software with its own developers, with a low-code platform for simpler applications, or by hiring a custom software company. The choice depends on the complexity of the system, the skills available in house, and who will maintain the system after it goes live."
   - q: "What is SQA in software development?"
@@ -104,6 +104,6 @@ Custom software development firms differ mainly in how they handle these five po
 
 Kadmoon is a US custom software company. It builds CRM, ERP, [management and internal tools](/services/internal-tools), project and delivery platforms, and websites and web apps. Each build starts from a proven base in which roughly half the system already exists: users and permissions, records and workflows, reporting, integrations machinery and the administrative functions that every business system needs. The project effort goes into the part that is specific to the client.
 
-Advanced AI does the heavy lifting in development and senior engineers review every step. The scope is fixed in writing, the price is fixed between $15,000 and $100,000, and delivery takes up to two months. The system is installed in the client's environment, the client owns the code and there is no per-seat license. The [pricing](/pricing) page explains the range and the [process](/method) page shows the stages and their gates.
+Advanced AI does the heavy lifting in development and senior engineers review every step. The scope is fixed in writing and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. The [pricing](/pricing) page explains the model and the [process](/method) page shows the stages and their gates.
 
 If you are weighing a build against a product, [book a 30-minute call](/contact). We will tell you which parts of your need a product covers well and which would justify a system of your own.

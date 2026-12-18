@@ -91,12 +91,12 @@ For a residential manager with a standard process, the modules of the existing s
 
 A build is worth considering in several cases. A firm manages a portfolio type that residential products model poorly, such as commercial space with complex lease terms, student housing leased by the bed, short-term rentals or mixed portfolios. A firm wants an owner portal and reporting that go beyond standard statements, as a point of difference when competing for contracts. A firm operating in several markets needs lead routing, approval rules and reporting across offices. Or staff maintain spreadsheets for owner prospects, renewals and vendor compliance because no single tool covers them, a pattern discussed in [replace spreadsheets with internal tools](/blog/replace-spreadsheets-with-internal-tools).
 
-A [custom CRM](/services/crm) holds owners, properties, units, prospects, residents and vendors in one model designed for the firm, with both pipelines and the renewal process built in, and connects to the accounting system for lease and financial data. The firm owns the code, and there is no charge per user or per unit. For the sales and brokerage side of the industry, see [CRM systems for real estate](/blog/crm-systems-for-real-estate).
+A [custom CRM](/services/crm) holds owners, properties, units, prospects, residents and vendors in one model designed for the firm, with both pipelines and the renewal process built in, and connects to the accounting system for lease and financial data. The firm owns its data and can export it. For the sales and brokerage side of the industry, see [CRM systems for real estate](/blog/crm-systems-for-real-estate).
 
 ## How Kadmoon builds it
 
 We start from a proven CRM base, roughly half already built, and tailor the other half: the firm's property and unit records, owner and leasing pipelines, renewal rules, communication channels and the available integration with its accounting system. Advanced AI does the heavy lifting and senior engineers review every step, as described on the [process](/method) page.
 
-The scope and price are fixed in advance, from $15,000 to $100,000, and the system is delivered in up to two months in the client's environment. See [pricing](/pricing).
+The scope is fixed in advance, and the system is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon. See [pricing](/pricing).
 
 To review how your firm tracks owners, leads and renewals today, [book a 30-minute call](/contact). If your current software already covers the need, we will tell you.

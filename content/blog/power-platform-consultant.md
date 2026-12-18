@@ -86,7 +86,7 @@ These errors recur when a company engages a Power Platform consultant.
 
 Kadmoon is a US custom-software company. Microsoft solutions are one of its service lines: business software built on SharePoint, Power Apps, Power Automate and Teams, in the client's own tenant, with custom code where the platform reaches its limit.
 
-The model is a fixed scope and a fixed price, from $15,000 to $100,000, delivered in up to two months. Each build starts from a proven base, advanced AI does the heavy lifting, and senior engineers review every step, as described in the [method](/method). The client owns what is built, and Kadmoon charges no per-seat license of its own. Microsoft licensing is separate and depends on the client's plan. Details are on the [Microsoft solutions](/services/microsoft-solutions) and [pricing](/pricing) pages.
+The model is a fixed scope, delivered in up to two months. Each build starts from a proven base, advanced AI does the heavy lifting, and senior engineers review every step, as described in the [method](/method). Microsoft licensing is separate and depends on the client's plan. Details are on the [Microsoft solutions](/services/microsoft-solutions) and [pricing](/pricing) pages.
 
 This model fits a company that needs a defined system delivered. A company that wants ongoing advisory hours or an embedded administrator is better served by a retainer with an individual consultant or a managed services firm.
 

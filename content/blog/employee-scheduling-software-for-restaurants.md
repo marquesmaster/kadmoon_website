@@ -88,7 +88,6 @@ A built system becomes reasonable for groups with specific needs:
 - **A proprietary labor model.** Staffing is computed from the group's own drivers, such as menu mix, prep volume or delivery orders, and the products only accept a simple sales ratio.
 - **Shared staff across locations and concepts.** A commissary kitchen, a catering arm and several restaurants draw on the same people with rules about travel, rates and priority.
 - **Events and catering.** Staffing for an event depends on the event order, which lives in another system.
-- **Many users.** A large hourly workforce makes per-seat licensing a significant recurring cost, and ownership of the system changes that equation.
 
 The reasoning follows the general [build vs buy software](/blog/build-vs-buy-software) analysis: buy what is standard, build what reflects how the group actually runs.
 
@@ -96,6 +95,6 @@ The reasoning follows the general [build vs buy software](/blog/build-vs-buy-sof
 
 We build restaurant scheduling as a [project and delivery platform](/services/project-platforms) fitted to the group's operation. The build starts from a proven base, roughly half already built, with users, roles, calendars, notifications and reporting. We add positions and qualifications, the group's forecasting inputs and staffing rules, the manager's scheduling board, the employee mobile screens, and the integrations with the point of sale and payroll. The labor rules to enforce are provided and confirmed by the client. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license. The steps are in [how we work](/method).
+Scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. Kadmoon hosts the system and the client owns its data. The steps are in [how we work](/method).
 
 If your group has outgrown the scheduling module it uses, [book a 30-minute call](/contact). We will review your labor model and tell you whether a different product or a built system is the better path.

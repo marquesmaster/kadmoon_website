@@ -16,7 +16,7 @@ faqs:
   - q: "Is a cloud inventory system the same as a warehouse management system?"
     a: "No. An inventory system records what is in stock and where. A warehouse management system also directs the work: where to put goods away, which bin to pick from, in what sequence and by whom."
   - q: "Can inventory software be hosted in our own cloud account?"
-    a: "Yes, when the software is built for you or licensed for self-hosting. A Kadmoon build is delivered in the client's environment and the client owns the code."
+    a: "Yes, when the software is built for you or licensed for self-hosting. A Kadmoon build is different: Kadmoon hosts and operates it under a monthly subscription, and the client owns its data and can export it whenever it asks."
   - q: "What is cloud-based inventory management?"
     a: "It is the tracking of stock in software that runs on remote servers and is used through a browser or mobile app, instead of software installed on the company's own machines. Quantities, locations, receipts, shipments and adjustments are recorded in one shared database, so every user and connected system sees the same figures. The provider or the company's cloud account handles servers, backups and updates."
   - q: "What is FIFO, LIFO, and JIT?"
@@ -102,6 +102,6 @@ A build is worth considering in cases such as these:
 
 In these situations the packaged system records the simple part and the rest is kept in side files. The general reasoning is in [build vs buy software](/blog/build-vs-buy-software).
 
-Kadmoon builds inventory and operations systems as part of its [custom ERP](/services/erp) work. Each build starts from a proven base with roughly half already built (items, locations, movements, users, permissions, reporting) and is tailored to the company's rules, including mobile screens for scanning. Advanced AI does the heavy lifting and senior engineers review every step. The scope and [price are fixed](/pricing) in advance, from $15,000 to $100,000, and delivery takes up to two months. The system runs in the client's environment, which can be the client's own cloud account, so it remains an inventory management system cloud users can reach from any site. The client owns the code and there is no per-seat license.
+Kadmoon builds inventory and operations systems as part of its [custom ERP](/services/erp) work. Each build starts from a proven base with roughly half already built (items, locations, movements, users, permissions, reporting) and is tailored to the company's rules, including mobile screens for scanning. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed in advance, and delivery takes up to two months. Kadmoon hosts and operates the system, so it remains an inventory management system cloud users can reach from any site. Each system has an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page, and the client owns its data and can export it whenever it asks.
 
 If your stock records and your shelves do not agree and you are comparing a cloud based inventory management system with a build, [book a 30-minute call](/contact). We will look at how stock moves through your company and tell you whether a product or a build fits. The delivery steps are in [how we work](/method).

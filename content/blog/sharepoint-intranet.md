@@ -101,6 +101,6 @@ If the goal is news, policies, department pages and links to the tools people us
 
 Custom work is justified when the intranet has to carry processes: request and approval tools, onboarding that creates accounts and tasks, a project or client directory fed by other systems, or dashboards over operational data. Those are applications that happen to be opened from the intranet.
 
-Kadmoon builds that application layer as part of its [Microsoft solutions](/services/microsoft-solutions) service, in the client's own tenant, with custom code where SharePoint, Power Apps and Power Automate reach their limit. Projects have a fixed scope and a [fixed price](/pricing) between $15,000 and $100,000, and are delivered in up to two months following the steps in [our method](/method). The client owns everything that is built. Microsoft licensing is separate and depends on the client's plan.
+Kadmoon builds that application layer as part of its [Microsoft solutions](/services/microsoft-solutions) service, in the client's own tenant, with custom code where SharePoint, Power Apps and Power Automate reach their limit. Projects have a fixed scope and are delivered in up to two months following the steps in [our method](/method). The pricing model is explained on the [pricing](/pricing) page. Microsoft licensing is separate and depends on the client's plan.
 
 To review a SharePoint intranet plan or an existing site that employees are not using, [book a 30-minute call](/contact).
