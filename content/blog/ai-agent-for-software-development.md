@@ -94,7 +94,7 @@ A business owner who needs a system does not need to choose an AI tool for softw
 
 Kadmoon uses AI agents as part of daily delivery. Each system, whether a [CRM](/services/crm), an [ERP](/services/erp) or an [internal tool](/services/internal-tools), starts from a proven base that is roughly half already built. That base gives the agents established patterns and tests to work against, which is the condition under which they perform well. Advanced AI does the heavy lifting, and senior engineers review every step. The [process](/method) has a gate at each stage.
 
-The result for the client is a fixed scope and fixed [price](/pricing), from $15,000 to $100,000, delivery in up to two months in the client's environment, and ownership of the code. More detail on the method is in [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
+The result for the client is a fixed scope and delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. More detail on the method is in [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
 
 ## Summary of the practice
 

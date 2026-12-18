@@ -98,12 +98,12 @@ A company that commissions software cannot review code itself, but it can ask ho
 - What automated checks run before approval?
 - Who are the reviewers, and how much experience do they have?
 - Are tests delivered with the system?
-- Does the client receive the full repository, including its history?
+- Who owns the code, and can the client see the review history?
 
 The last question connects to ownership, discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How Kadmoon reviews
 
-At Kadmoon, advanced AI does the heavy lifting of each build, and senior engineers review every step. The engineers who scope a system write the tasks and approve the changes, so the reviewer knows the requirement. Each build starts from a proven base, roughly half already built, with established conventions and tests against which new code is checked. This is the method behind our [custom CRM](/services/crm), ERP and [internal tools](/services/internal-tools): fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months in the client's environment, with the client owning the code. The gates at each step are on the [process](/method) page, the ranges are on the [pricing](/pricing) page, and the overall approach is in [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
+At Kadmoon, advanced AI does the heavy lifting of each build, and senior engineers review every step. The engineers who scope a system write the tasks and approve the changes, so the reviewer knows the requirement. Each build starts from a proven base, roughly half already built, with established conventions and tests against which new code is checked. This is the method behind our [custom CRM](/services/crm), ERP and [internal tools](/services/internal-tools): fixed scope, delivered in up to two months, with each system hosted by Kadmoon under an implementation fee and a monthly subscription. The gates at each step are on the [process](/method) page, the commercial model is on the [pricing](/pricing) page, and the overall approach is in [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
 
 To talk about a system you need built under this method, [book a 30-minute call](/contact).

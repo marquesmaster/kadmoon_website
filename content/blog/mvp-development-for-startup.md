@@ -1,25 +1,25 @@
 ---
 title: "MVP development for startup founders: a stage-by-stage plan"
-description: "A practical plan for MVP development for startup founders: validating before building, choosing who builds, protecting ownership, launching and reading results."
+description: "A practical plan for MVP development for startup founders: validating before building, choosing who builds, settling ownership, launching and reading results."
 category: "Custom Software"
 primaryKeyword: "mvp development for startup"
 tags: ["mvp development for startup", "mvp development for startups", "mvp development", "software development mvp"]
 takeaways:
   - "Part of the uncertainty about a product can be removed before any code is written, through customer conversations, a manual version of the service and pre-commitments."
-  - "A founder without a technical co-founder should favor a defined scope with one accountable builder and keep the code, cloud accounts and domain in the company's name."
+  - "A founder without a technical co-founder should favor a defined scope with one accountable builder and have the contract state who owns the code and the data, where the product runs and how the data can be exported."
   - "The first version should be instrumented to answer one question about user behavior, and the decision rule for that answer should be set before launch."
 faqs:
   - q: "What is the first step in MVP development for a startup?"
     a: "The first step is stating the hypothesis: who the customer is, what problem they have, and what behavior would show that the product solves it. The scope of the first version follows from that statement."
   - q: "Can a non-technical founder build an MVP?"
-    a: "Yes. The options are no-code tools for simple products, or contracting a builder. In the second case the founder needs a written scope, ownership of the code and accounts, and regular demonstrations of working software."
+    a: "Yes. The options are no-code tools for simple products, or contracting a builder. In the second case the founder needs a written scope, a contract that states who owns the code and the data, and regular demonstrations of working software."
   - q: "Should a startup find a technical co-founder before building?"
     a: "If the technology is the core of the business, a technical co-founder or early technical hire is valuable. If the product is a known type of software applied to a specific market, a first version can be built by an outside company while that search continues."
   - q: "What should a startup do after launching the MVP?"
     a: "Observe what users do, compare it with the decision rule set before launch, talk to the users who stopped, and choose whether to extend the product, change it or stop. New requests go into a backlog for a scoped second version."
 ---
 
-MVP development for startup companies is the process of turning an untested idea into the smallest working product that can show whether customers want it. For a founder, MVP development for startup purposes is as much about managing limited money and time as it is about software. This article follows the stages in order: what to validate before building, how to define the first version, who should build it, how to protect ownership, and what to do with the results.
+MVP development for startup companies is the process of turning an untested idea into the smallest working product that can show whether customers want it. For a founder, MVP development for startup purposes is as much about managing limited money and time as it is about software. This article follows the stages in order: what to validate before building, how to define the first version, who should build it, how to settle ownership, and what to do with the results.
 
 ## Stage 1: reduce uncertainty before writing code
 
@@ -60,17 +60,17 @@ A written scope of two to five pages is sufficient at this stage: the workflow i
 
 For a founder with no technical background, the main difficulty is judging work they cannot read. A defined scope with acceptance criteria and a single accountable builder reduces that difficulty, because the founder evaluates working software against a list. An arrangement paid by the hour with no fixed result puts the technical risk on the person least able to assess it. The comparison in [in house vs outsource software development](/blog/in-house-vs-outsource-software-development) goes further into this choice.
 
-## Stage 5: protect ownership
+## Stage 5: settle ownership in writing
 
-A startup's product is one of its main assets, and investors and acquirers will examine who owns it. Arrange the following from the first day, and have the contract reviewed by an attorney.
+A startup's product is one of its main assets, and investors and acquirers will examine who owns it. Arrangements differ: in some the builder assigns the code to the company, and in others the builder keeps the code, hosts the product and licenses it. Settle the following in writing before the build, and have the contract reviewed by an attorney.
 
-- The contract assigns all code and deliverables to the company.
-- The source code repository belongs to the company's account.
-- The cloud hosting account, the domain and third-party service accounts are in the company's name, with the builder given access.
-- The technology is a common, documented one that other engineers can maintain.
-- Documentation of the architecture and deployment is part of the delivery.
+- Who owns the source code, and what the company holds if the code stays with the builder.
+- That the data belongs to the company and can be exported whenever it asks, including when the contract ends.
+- Where the product runs, who operates it and what the recurring fees cover.
+- Who holds the domain and the third-party service accounts.
+- What documentation is part of the delivery.
 
-These points determine whether the company can change builder, hire its own team or pass technical review later. They are explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+These points determine what the company can show in a technical or legal review and what changing builder would involve. They are explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## Stage 6: launch narrow and instrument it
 
@@ -100,8 +100,8 @@ Treat requests that arrive after launch as input for the next scoped version and
 
 ## How Kadmoon works with founders
 
-Kadmoon builds first versions under a fixed scope and a fixed price, from $15,000 to $100,000, delivered in up to two months. A founder knows the total before committing and receives a complete, working product against a written list. Each build starts from a proven base, roughly half already built, covering accounts, roles, permissions and administration. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon builds first versions under a fixed scope, delivered in up to two months. Each product has an implementation fee and then a monthly subscription, set in the proposal. A founder knows the scope and the fees before committing and receives a complete, working product against a written list. Each build starts from a proven base, roughly half already built, covering accounts, roles, permissions and administration. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The product is delivered in the client's environment, the client owns the code, and there is no per-seat license, which satisfies the ownership points in stage 5. Most founder builds are [web apps](/services/web-apps) or [internal tools](/services/internal-tools) used to run the service behind the product. If no-code tools would answer the founder's question for less effort, we say so.
+Kadmoon hosts and operates the product and licenses it to the client. The source code belongs to Kadmoon, and the client owns its data and can export it whenever it asks. Founders should weigh that against the ownership points in stage 5. Most founder builds are [web apps](/services/web-apps) or [internal tools](/services/internal-tools) used to run the service behind the product. If no-code tools would answer the founder's question for less effort, we say so.
 
-The ranges are on the [pricing](/pricing) page and the delivery gates are in [how we work](/method). To go through your hypothesis and first scope, [book a 30-minute call](/contact).
+The pricing model is on the [pricing](/pricing) page and the delivery gates are in [how we work](/method). To go through your hypothesis and first scope, [book a 30-minute call](/contact).

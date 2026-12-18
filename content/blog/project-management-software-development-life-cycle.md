@@ -81,6 +81,6 @@ Tracking this in email and spreadsheets works for a single small project. Compan
 
 ## How Kadmoon applies it
 
-Kadmoon delivers custom systems under a fixed scope, so in our work the project management software development life cycle is a single sequence of gates. Scope and price are agreed before development starts, in a range from $15,000 to $100,000, with delivery in up to two months. Each stage ends with a gate the client approves, and the build starts from a proven base, with advanced AI doing the heavy lifting and senior engineers reviewing every step. The gates are listed in [how we work](/method), and the commercial terms are on the [pricing page](/pricing).
+Kadmoon delivers custom systems under a fixed scope, so in our work the project management software development life cycle is a single sequence of gates. The scope is agreed in writing before development starts, with delivery in up to two months. Each stage ends with a gate the client approves, and the build starts from a proven base, with advanced AI doing the heavy lifting and senior engineers reviewing every step. The gates are listed in [how we work](/method), and the commercial terms are on the [pricing page](/pricing).
 
 If you are planning a software project and want to see what a fixed scope would contain, [book a 30-minute call](/contact). We will go through the stages with your case and identify what needs to be decided before any code is written.

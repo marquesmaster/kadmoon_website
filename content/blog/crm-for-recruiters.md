@@ -89,12 +89,12 @@ A third is ignoring data retention. Candidate records contain personal data, and
 
 A packaged platform is the right choice for a firm whose process matches the standard model. A build is worth considering when the firm's method is its advantage and the product cannot express it. Examples include a search firm that scores candidates with its own assessment model, a staffing firm in a licensed field that must track credentials and expirations per assignment, or a firm whose commission and split rules need spreadsheets every month.
 
-A [custom CRM](/services/crm) models both pipelines, the submission record and the placement as the firm defines them, with matching rules based on the fields that matter in its market. It connects to the email, job board, timesheet and payroll tools already in use through a [CRM integration](/blog/crm-integration). The firm owns the code and pays no license per recruiter. Costs and trade-offs are discussed in [custom CRM development](/blog/custom-crm-development).
+A [custom CRM](/services/crm) models both pipelines, the submission record and the placement as the firm defines them, with matching rules based on the fields that matter in its market. It connects to the email, job board, timesheet and payroll tools already in use through a [CRM integration](/blog/crm-integration). The firm owns its data. Costs and trade-offs are discussed in [custom CRM development](/blog/custom-crm-development).
 
 ## How Kadmoon approaches the build
 
 We begin with a proven CRM base, roughly half already built, and tailor the remainder to the firm: its stages, its candidate fields, its ownership and commission rules and its integrations. Advanced AI does the heavy lifting in development, and senior engineers review every step under the method on our [process](/method) page. Existing candidate and client data is migrated and checked for duplicates as part of the work.
 
-Scope and price are agreed before the start. Builds range from $15,000 to $100,000 and ship in up to two months, as set out on the [pricing](/pricing) page.
+Scope is agreed before the start, and builds ship in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page.
 
 To discuss how your firm recruits and whether a packaged platform or a build is the better fit, [book a 30-minute call](/contact).

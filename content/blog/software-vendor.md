@@ -16,7 +16,7 @@ faqs:
   - q: "How many vendors should be evaluated?"
     a: "Enough to see real differences, and few enough to evaluate each one properly. A long list reduced by written criteria to a short list of two to four, each tested with the same scenarios, is a common and workable approach."
   - q: "Who owns software built by a custom development vendor?"
-    a: "It depends entirely on the contract. Ownership of the code should be stated explicitly, along with delivery of the source and the right to have another team maintain it. In Kadmoon's contracts the client owns the code."
+    a: "It depends entirely on the contract. The contract should state who owns the code, who owns the data, where the system runs and how the data can be exported. In Kadmoon's model, Kadmoon hosts and licenses the system, and the client owns its data."
 ---
 
 A software vendor is a company that supplies software, or services around software, to other businesses. Choosing a software vendor is a longer commitment than choosing most suppliers, because the product becomes part of daily operations and replacing it later is expensive. This article describes the types of vendor, how to evaluate them, the contract terms that matter, and how to keep the relationship from becoming a dependency the company cannot manage.
@@ -28,7 +28,7 @@ The word is used for businesses that do quite different things, and it helps to 
 - **Product publishers.** They develop and license a product, such as an ERP, a CRM or an accounting package. They decide the roadmap and the price list. Most now sell by subscription, commonly per user.
 - **Resellers and distributors.** They sell a publisher's product, sometimes bundled with their own services. The license terms still come from the publisher.
 - **Implementation partners.** They configure a publisher's product for a client, migrate data and train users. Their work is billed separately from the license.
-- **Custom software developers.** They build a system to the client's specification. There is no product license, and the terms of ownership are set by contract.
+- **Custom software developers.** They build a system to the client's specification. The terms of ownership, hosting and licensing are set by contract.
 - **Managed service providers.** They operate software on behalf of the client, covering hosting, monitoring and support.
 
 A single project often involves three of these. When something fails, each one may point to another, so the contract should say who is accountable for the working result.
@@ -41,8 +41,8 @@ Vendor software is delivered under one of a few arrangements, and each one gives
 | --- | --- | --- |
 | Subscription product | The right to use the product while paying | Roadmap, price changes, the data format |
 | Perpetual license | The right to use a version indefinitely | Updates without a maintenance contract |
-| Custom build with code ownership | The system and its source code | Nothing structural, if the contract is clear |
-| Custom build on the vendor's platform | A system that runs only on that platform | The platform, and therefore the exit |
+| Custom build with the code assigned to the client | The system and its source code | Set by the contract; the client also takes on the operation |
+| Custom build hosted and licensed by the vendor | The right to use a system built for it, operated by the vendor, and its own data | The code and the hosting, so the data export terms matter |
 
 The fourth row deserves attention. Some vendors build to order on a proprietary platform or framework that the client cannot take elsewhere. The work is custom, but the dependence is the same as with a product.
 
@@ -93,8 +93,8 @@ None of these proves a bad vendor, but each one is a reason to slow down and ask
 
 ## When the vendor is a custom developer
 
-A packaged product is the right choice when the company's process is close to what the product assumes, which is usually the case for accounting, payroll and email. A custom developer becomes the better option when the process is specific to the company, when per-user fees grow faster than the value received, or when several products would have to be connected to do one job. The comparison is developed in [build vs buy software](/blog/build-vs-buy-software), and the difference between delivery models is explained in [software on demand vs software house](/blog/software-on-demand-vs-software-house).
+A packaged product is the right choice when the company's process is close to what the product assumes, which is usually the case for accounting, payroll and email. A custom developer becomes the better option when the process is specific to the company, or when several products would have to be connected to do one job. The comparison is developed in [build vs buy software](/blog/build-vs-buy-software), and the difference between delivery models is explained in [software on demand vs software house](/blog/software-on-demand-vs-software-house).
 
-Kadmoon is a vendor of this second kind. We build [custom CRM](/services/crm), [ERP](/services/erp) and internal systems from a proven base that is roughly half built, tailored to how the client works, with advanced AI doing the heavy lifting and senior engineers reviewing every step. Scope and price are fixed before work starts, between $15,000 and $100,000, with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license, which addresses the exit question directly. Details are on the [pricing](/pricing) and [process](/method) pages.
+Kadmoon is a vendor of this second kind. We build [custom CRM](/services/crm), [ERP](/services/erp) and internal systems from a proven base that is roughly half built, tailored to how the client works, with advanced AI doing the heavy lifting and senior engineers reviewing every step. The scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon. The client owns its data and can export it whenever it asks, including when the subscription ends, which addresses the data side of the exit question. Details are on the [pricing](/pricing) and [process](/method) pages.
 
 If you are comparing vendors for a core system and want a custom option on the table, [book a 30-minute call](/contact). We will tell you plainly whether a built system or a packaged product fits your case.

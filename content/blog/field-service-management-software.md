@@ -87,14 +87,13 @@ The fit weakens in situations such as these:
 - Jobs that span days and need crews, subcontractors and progress billing.
 - A work order that must originate in or return to an ERP, with inventory and costing kept there.
 - A customer portal where clients request service and see the status of their sites.
-- A growing field team that makes per-user licensing a significant annual line.
 
 Companies in these situations often keep the packaged product and surround it with spreadsheets. That is the signal to compare a build, using the approach in [build vs buy software](/blog/build-vs-buy-software).
 
 ## How Kadmoon builds a field service system
 
-Kadmoon builds [project and delivery platforms](/services/project-platforms) at a fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. Each build starts from a proven base, roughly half already built, that includes users, roles, records, scheduling components and administration. The tailored half models the company's own jobs, contracts, equipment and price rules, with a mobile interface for technicians and integrations to the accounting or ERP system in use. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon builds [project and delivery platforms](/services/project-platforms) at a fixed scope, delivered in up to two months. Each build starts from a proven base, roughly half already built, that includes users, roles, records, scheduling components and administration. The tailored half models the company's own jobs, contracts, equipment and price rules, with a mobile interface for technicians and integrations to the accounting or ERP system in use. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The system runs in the client's environment, the client owns the code and there is no per-seat license, so adding technicians does not add software cost. Closely related topics are covered in [work order management software](/blog/work-order-management-software). Price bands are on the [pricing](/pricing) page and the delivery steps on [process](/method).
+Kadmoon hosts the system as a monthly subscription, with a base per system and an amount per active user, and the client owns its data. Closely related topics are covered in [work order management software](/blog/work-order-management-software). The commercial model is on the [pricing](/pricing) page and the delivery steps on [process](/method).
 
 To review how your jobs run today and whether a packaged product or a build fits better, [book a 30-minute call](/contact). We will go through a typical job and an unusual one and give you a direct recommendation.

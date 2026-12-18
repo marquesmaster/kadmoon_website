@@ -99,7 +99,6 @@ Building is the better route when:
 
 - customers need a single view combining data from several systems, such as orders from the ERP, tickets from support and documents from a project system
 - the process is specific to the business, such as multi-step approvals, configured quotes or regulated document exchange
-- the per-user pricing of packaged products becomes disproportionate for a large customer base
 - the portal is part of the service the company sells and has to carry its brand and its logic
 - there is no API-ready product behind it, and the portal is being built together with the internal system it reads from
 
@@ -109,4 +108,4 @@ That last case is common. A company replacing spreadsheets with a [custom CRM](/
 
 We build customer portals as [web apps](/services/web-apps) from a proven base that already includes authentication, company accounts with roles, permission checks at the data level, audit logging, document handling and the administrative interface. The work specific to each client is the set of views and actions its customers need and the integrations with the systems that hold the data, which we examine before the scope is set.
 
-The scope and a [fixed price](/pricing) are agreed before work starts. Delivery takes up to two months, in the client's environment, and the client owns the code with no charge per portal user. To review what your customers ask for most and whether a packaged portal would cover it, [book a 30-minute call](/contact).
+The scope is agreed before work starts, and delivery takes up to two months. Each portal has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. To review what your customers ask for most and whether a packaged portal would cover it, [book a 30-minute call](/contact).

@@ -10,15 +10,15 @@ takeaways:
   - "The scope should state the screens, the roles, the offline behavior and who publishes the app, before a price is agreed."
 faqs:
   - q: "What is custom mobile app development?"
-    a: "It is building an app for one company's process and data, in place of adapting the company to a packaged app. The company decides what the app does and owns the result."
+    a: "It is building an app for one company's process and data, in place of adapting the company to a packaged app. The company decides what the app does."
   - q: "When does a business need its own app?"
     a: "When people do the work on a phone: technicians, drivers, inspectors and sales teams in the field, or customers who follow orders and requests. If the work is done at a desk, a web application is usually enough."
   - q: "What do mobile app development services include?"
     a: "Scoping, design of the screens, the app for iOS and Android, the back end, an admin area, integrations, testing on real devices, publication in the stores and support after launch. Not every supplier includes all of them, so the list should be confirmed."
   - q: "How do I choose a mobile app development company?"
-    a: "Check that the scope is written before the price, that the same people who scope the work build it, that you will own the code and the store accounts, and that the back end and integrations are part of the proposal."
+    a: "Check that the scope is written before the price, that the same people who scope the work build it, that the contract states who owns the code, the data and the store accounts, and that the back end and integrations are part of the proposal."
   - q: "Who owns the app after it is built?"
-    a: "That depends on the contract. The code, the store listing and the accounts should be in the client's name. Confirm this before signing."
+    a: "That depends on the contract. It should state who owns the code, who holds the store listing and accounts, and that the data belongs to the client and can be exported. Confirm this before signing."
 ---
 
 Custom mobile app development is the work of building an app around one company's process, connected to that company's data. It differs from installing a packaged app in the same way custom software differs from a product: the company decides what the app does, and the app fits the way the work is done. This article explains when a business needs its own app, what a complete project includes, how it is built and how to choose a company to build it.
@@ -58,7 +58,7 @@ The app on the phone is the visible part. A project that works in production has
 5. **Sign-in, roles and permissions**, shared with the main system.
 6. **Offline behavior**, defined screen by screen.
 7. **Publication** in the App Store and Google Play.
-8. **Documentation and handover** of the code.
+8. **Documentation and handover** to the people who will run the app.
 
 A proposal that covers only the first item leaves the rest to be discovered later.
 
@@ -99,7 +99,7 @@ These points separate proposals that look alike.
 - **Scope before price.** A number given before the screens and integrations are listed will change.
 - **The whole system.** The back end, the admin area and the integrations are in the proposal.
 - **Who does the work.** The people who scope the project are the ones who build it.
-- **Ownership.** The code, the store accounts and the listing are yours.
+- **Ownership.** The contract states who owns the code, the data, the store accounts and the listing.
 - **Working versions.** You install the app on your own phone during the build, not only at the end.
 - **After launch.** The warranty, the updates and the running costs are written down.
 
@@ -109,4 +109,4 @@ The factors that set the price are covered in [mobile app development cost](/blo
 
 Kadmoon offers [mobile app development](/services/mobile-app-development) for iOS and Android as part of the system the app belongs to. The app, the back end and the admin area are scoped and delivered together. Each build starts from a ready system, roughly half already built, and is tailored to the client's process. Advanced AI does the heavy lifting and senior engineers review every step. The method is described in [how we work](/method).
 
-A new system with its app has a fixed scope and a fixed price, from $15,000 to $100,000 (see [pricing](/pricing)), delivered in up to two months in the client's environment. The client owns the code. To discuss an app, [book a 30-minute call](/contact).
+A new system with its app has a fixed scope and is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data. To discuss an app, [book a 30-minute call](/contact).

@@ -95,12 +95,11 @@ A system built for the company becomes reasonable in a narrower set of cases:
 - Scheduling depends on data in another system, such as production orders, a project plan or a patient appointment book, and must update when that data changes.
 - Rules come from a labor agreement or an operating model that no product can express without workarounds.
 - Scheduling is one part of a larger operational system the company is already building, and a separate product would split the data.
-- The workforce is large enough that per-employee licensing becomes a significant recurring cost compared with owning the software.
 
 The comparison method is described in [build vs buy software](/blog/build-vs-buy-software).
 
 ## How Kadmoon approaches it
 
-Kadmoon builds [project and delivery platforms](/services/project-platforms) and internal tools at a fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. Each build starts from a proven base, roughly half already built, with users, roles, calendars and administration in place. The tailored part encodes the company's coverage rules, qualifications and approval flow, and connects the schedule to the systems that create demand and to payroll. Advanced AI does the heavy lifting and senior engineers review every step. The system runs in the client's environment, the client owns the code and there is no per-seat license. Price bands are on [pricing](/pricing) and the steps are on [process](/method).
+Kadmoon builds [project and delivery platforms](/services/project-platforms) and internal tools at a fixed scope, delivered in up to two months. Each build starts from a proven base, roughly half already built, with users, roles, calendars and administration in place. The tailored part encodes the company's coverage rules, qualifications and approval flow, and connects the schedule to the systems that create demand and to payroll. Advanced AI does the heavy lifting and senior engineers review every step. Kadmoon hosts the system as a monthly subscription, with a base per system and an amount per active user, and the client owns its data. The pricing model is on [pricing](/pricing) and the steps are on [process](/method).
 
 If your scheduling rules do not fit the products you have tried, [book a 30-minute call](/contact). We will review the rules and the systems involved and tell you plainly if a packaged product is still the better option.

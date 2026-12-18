@@ -96,10 +96,10 @@ A general treatment of cost drivers for any build is in [custom software develop
 - **Underestimating administration screens.** Staff use the back office all day. If it is weak, they return to spreadsheets.
 - **Ignoring search engine continuity.** Moving stores changes addresses. Product and category URLs need redirects, as explained in [website redesign SEO](/blog/website-redesign-seo).
 - **No plan for peaks.** A store that works on a normal day and fails during a promotion loses its most valuable hours.
-- **Depending on a builder's proprietary framework.** The company should own the code and be able to hand it to another team.
+- **No written terms on ownership and export.** The contract should state who owns the code and the data, where the store runs, who operates it and how the data can be exported.
 
 ## How Kadmoon approaches ecommerce builds
 
 We build [websites and web apps](/services/web-apps) from a proven base, roughly half already built, which includes accounts, roles, administration, order structures and the deployment setup. In an ecommerce project, the client-specific work is the product model, the pricing rules, the order process and the integrations. Where a platform already serves the client well for catalog and checkout, we recommend keeping it and building only the missing component. Where the store depends on an operational system that does not exist yet, that system can be built alongside it as a [custom ERP](/services/erp).
 
-The scope and a [fixed price](/pricing), from $15,000 to $100,000, are agreed before work starts. Delivery takes up to two months, in the client's environment, and the client owns the code. To go through your products and order process and find out which option applies, [book a 30-minute call](/contact).
+The scope is agreed before work starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page, and the client owns its data. To go through your products and order process and find out which option applies, [book a 30-minute call](/contact).

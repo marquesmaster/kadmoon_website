@@ -95,7 +95,7 @@ A built system becomes relevant in specific situations:
 
 - The organization has workflows that products do not model, such as a multi-site group with its own referral routing rules or a specialty with unusual authorization steps.
 - Work is spread across several systems, and staff need one queue that shows referrals, authorizations and denials together.
-- The organization wants the logic and the data in its own environment.
+- The organization wants the logic tailored to its own rules and wants to keep ownership of its data.
 
 In those cases, what gets built is usually a work management layer: a system that receives items, applies the organization's rules, uses AI to read documents and draft outputs, presents each item to staff for a decision and writes results back to the core systems. The reasoning for this kind of project is in [custom healthcare software development](/blog/custom-healthcare-software-development).
 
@@ -103,6 +103,6 @@ In those cases, what gets built is usually a work management layer: a system tha
 
 Kadmoon builds this layer as a [management and internal tool](/services/internal-tools). The build starts from a proven base, roughly half already built, with users, roles, queues, audit logs and integration services in place. The queues, rules, document reading and review screens are tailored to the organization. Advanced AI does the heavy lifting in the build, and senior engineers review every step.
 
-The system is delivered in the client's environment, which keeps data location and access under the organization's control, and the client owns the code. Scope and [price](/pricing) are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months. Kadmoon does not provide compliance attestations. The client's compliance and legal advisers define the requirements, and the system is built to them.
+Kadmoon hosts and operates the system, and the client owns its data and can export it whenever it asks. Scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page. Kadmoon does not provide compliance attestations. The client's compliance and legal advisers define the requirements, and the system is built to them.
 
 To review an administrative workflow and what your current systems allow, [book a 30-minute call](/contact). Related reading: [CRM for healthcare](/blog/crm-for-healthcare).

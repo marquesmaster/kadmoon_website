@@ -86,6 +86,6 @@ In each of these, the firm's process is its method of investing, and fitting it 
 
 Kadmoon builds investment operations systems as [project and delivery platforms](/services/project-platforms). The proven base, roughly half already built, provides users, roles, records, pipelines, tasks, documents, approvals and reporting. The tailored part is the deal pipeline and underwriting inputs, the acquisition checklist, the renovation budget and draw tracking, imports from property managers' reports, the portfolio dashboard, and, where needed, an investor view with positions and documents. Distribution rules are implemented from the firm's agreements as interpreted by its own advisers. Accounting remains in the firm's accounting system, connected by integration. Advanced AI does the heavy lifting during the build and senior engineers review every step.
 
-Scope and price are fixed in advance, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The firm owns the code and its data, with no per-seat license. See [pricing](/pricing) and [how we work](/method).
+Scope is fixed in advance, and delivery takes up to two months. Kadmoon hosts the system for an implementation fee and then a monthly subscription, with a base per system and an amount per active user, and the firm owns its data. See [pricing](/pricing) and [how we work](/method).
 
 To go through your investment process stage by stage and see where a system would help, [book a 30-minute call](/contact).

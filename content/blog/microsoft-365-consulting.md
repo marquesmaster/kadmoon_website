@@ -85,12 +85,12 @@ Partner status and certifications indicate that a firm has met Microsoft's progr
 
 Kadmoon is a US custom-software company, and Microsoft 365 is one of our service lines. Our work is the business application category described above: [software built on SharePoint, Power Apps, Power Automate and Teams](/services/microsoft-solutions), in the client's own tenant, with custom code where the platform reaches its limit. We do not resell licenses or run tenant administration. For licensing, migration and managed security, a reseller or managed service provider is the right choice.
 
-For applications, we work with a fixed scope and a [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months. Each build starts from a proven base that is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step, following the gates described in [our method](/method). The client owns everything built. Microsoft licensing is separate and depends on the client's plan.
+For applications, we work with a fixed scope, delivered in up to two months, and the commercial model is explained on the [pricing](/pricing) page. Each build starts from a proven base that is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step, following the gates described in [our method](/method). Microsoft licensing is separate and depends on the client's plan.
 
 ## When the platform is enough and when custom code is better
 
 Microsoft 365 is enough for internal processes where all users are employees with accounts, the data volume is moderate, and the rules fit into lists, forms and flows. Approvals, requests, registers, document control and team trackers are typical. Using what the subscription already includes is the sensible first option in these cases.
 
-Custom code is the better choice when the process needs relational data at scale, external users, a specific interface, heavy integration with systems outside Microsoft, or when premium licensing for many users would cost more over time than a system the company owns. The two approaches can be combined: collaboration and documents stay in Microsoft 365, and the transactional core is a custom application. Our article on [what is Power Platform](/blog/what-is-power-platform) describes the tools on the platform side of that decision.
+Custom code is the better choice when the process needs relational data at scale, external users, a specific interface, or heavy integration with systems outside Microsoft. The two approaches can be combined: collaboration and documents stay in Microsoft 365, and the transactional core is a custom application. Our article on [what is Power Platform](/blog/what-is-power-platform) describes the tools on the platform side of that decision.
 
 If you have a process in mind and want a direct assessment of whether it belongs on Microsoft 365, [book a 30-minute call](/contact).

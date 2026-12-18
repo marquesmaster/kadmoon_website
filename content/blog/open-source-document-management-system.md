@@ -103,8 +103,8 @@ It fits poorly when there is no technical staff, when the required features exis
 
 ## The third option: a system built for the company
 
-Some companies look at open source because they want ownership and no per-seat fee, and what they actually need is document handling inside an operational process: contracts tied to clients and billing, project documents tied to jobs and subcontractors, or files tied to cases. A general document system, open or commercial, then has to be integrated with the systems that hold those records.
+Some companies look at open source when what they actually need is document handling inside an operational process: contracts tied to clients and billing, project documents tied to jobs and subcontractors, or files tied to cases. A general document system, open or commercial, then has to be integrated with the systems that hold those records.
 
-Kadmoon builds [internal tools](/services/internal-tools) for these cases, starting from a proven base and tailoring the data model, workflow and permissions to the company. The build has a fixed scope and a fixed price, from $15,000 to $100,000, and is delivered in up to two months in the client's environment. The client owns the code, and Kadmoon charges no per-seat license of its own. Hosting and maintenance still have to be planned, as with any software the company owns. See [pricing](/pricing) for how the scope is priced, and [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters) for the ownership question.
+Kadmoon builds [internal tools](/services/internal-tools) for these cases, starting from a proven base and tailoring the data model, workflow and permissions to the company. The build has a fixed scope and is delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon. The monthly fee covers hosting, monitoring, backups, security updates, support and new versions, and the client owns its data. See [pricing](/pricing) for how the model works.
 
 To compare a self-hosted product, a cloud product and a build for your situation, [book a 30-minute call](/contact).

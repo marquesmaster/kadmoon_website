@@ -16,7 +16,7 @@ faqs:
   - q: "Are websites part of custom software development?"
     a: "They can be. A marketing site built on a standard template is closer to a design service. A site with a customer portal, online quoting, booking or connection to internal systems is a web application and is built with the same methods as other business software."
   - q: "What does Kadmoon include in a project?"
-    a: "The fixed scope covers definition, design, the build, the integrations and migration named in the scope, testing, deployment in the client's environment and handover of the code and documentation."
+    a: "The fixed scope covers definition, design, the build, the integrations and migration named in the scope, testing, deployment and documentation. After launch, Kadmoon hosts and operates the system under a monthly subscription."
 ---
 
 Custom software development services is a broad label. One supplier uses it for renting out programmers by the hour, another for delivering a complete system with training and support. A buyer comparing proposals needs to know which services are inside each one. This article lists the services one by one, states what each should produce, shows how they are packaged, and explains which a typical business system needs.
@@ -71,9 +71,9 @@ Some custom software development services are sold where they are not needed. A 
 
 ## Kadmoon's version
 
-Kadmoon sells the full project package, and only that. One fixed scope covers definition, design, build, testing, the integrations and migration listed in the scope, deployment in the client's environment and handover. The systems are CRM, ERP, management and internal tools, project and delivery platforms, and [websites and web apps](/services/web-apps).
+Kadmoon sells the full project package, and only that. One fixed scope covers definition, design, build, testing, the integrations and migration listed in the scope, deployment and documentation. The systems are CRM, ERP, management and internal tools, project and delivery platforms, and [websites and web apps](/services/web-apps).
 
-Two things make this possible within a fixed price of $15,000 to $100,000 and a delivery time of up to two months. Each build starts from a proven base that is roughly half already built, which removes much of the architecture and development work that a project from zero would repeat. Advanced AI does the heavy lifting in the build, with senior engineers reviewing every step. The client owns the code and pays no per-seat license. The [pricing](/pricing) page shows what moves a project within the range, and the [process](/method) page shows the sequence of steps.
+Two things make this possible within a delivery time of up to two months. Each build starts from a proven base that is roughly half already built, which removes much of the architecture and development work that a project from zero would repeat. Advanced AI does the heavy lifting in the build, with senior engineers reviewing every step. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. The [pricing](/pricing) page explains the model, and the [process](/method) page shows the sequence of steps.
 
 Kadmoon does not offer staff augmentation or open-ended hourly work. Companies that need those should look for a supplier built around them.
 

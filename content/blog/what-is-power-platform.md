@@ -83,6 +83,6 @@ Power Platform is enough for internal processes with moderate data volumes: requ
 
 Custom code is the better choice when the application serves many external users, needs a complex interface, carries heavy business rules, processes large volumes, or when per-user licensing for a premium design would exceed the value of staying on the platform. The two approaches also combine: a coded application with its own database can use Power Automate for approvals and SharePoint for documents.
 
-Kadmoon delivers both through its [Microsoft solutions](/services/microsoft-solutions) service, building in the client's own tenant and adding custom code where the platform reaches its limit. Each project has a fixed scope and a fixed price, in the range shown on the [pricing](/pricing) page, and follows the delivery steps in [how we work](/method). The client owns what is built. Microsoft licensing is separate and depends on your plan.
+Kadmoon delivers both through its [Microsoft solutions](/services/microsoft-solutions) service, building in the client's own tenant and adding custom code where the platform reaches its limit. Each project has a fixed scope, with the pricing model explained on the [pricing](/pricing) page, and follows the delivery steps in [how we work](/method). Microsoft licensing is separate and depends on your plan.
 
 To review where the platform fits in your operation, [book a 30-minute call](/contact).

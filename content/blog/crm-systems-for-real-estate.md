@@ -15,8 +15,8 @@ faqs:
     a: "Usually yes. Products built for agents come with lead capture, follow-up plans and property search integration already set up, which a solo agent has no time to configure in a general platform."
   - q: "What should a brokerage CRM integrate with?"
     a: "Lead sources such as listing portals and the brokerage website, the MLS data feed where the local rules allow it, email, calendar and text messaging, the e-signature and transaction document tools, and the accounting system used for commission payments."
-  - q: "Can a brokerage own its CRM instead of licensing one?"
-    a: "Yes. A custom system is built around the brokerage's lead routing, transaction steps and commission rules, runs in its own environment and has no per-agent license. It suits brokerages whose process differs from what the packaged products assume."
+  - q: "Can a brokerage have a CRM built for it instead of using a packaged one?"
+    a: "Yes. A custom system is built around the brokerage's lead routing, transaction steps and commission rules. It suits brokerages whose process differs from what the packaged products assume."
   - q: "What are CRM systems in real estate?"
     a: "They are systems that agents and brokerages use to record leads, contacts, properties of interest and every interaction with a buyer or seller. A real estate CRM typically captures leads from listing portals and websites, schedules follow-up over long buying cycles, and links contacts to transactions and commissions."
 ---
@@ -80,12 +80,12 @@ Rules on MLS data use, advertising, and calls and text messages to consumers app
 
 The case for building appears at the team and brokerage level. Typical signs: lead routing rules that no product supports, a commission plan calculated by hand each month, agents using three or four tools that do not share data, or a per-agent license bill that grows with every recruit while many agents barely use the product.
 
-A [custom CRM](/services/crm) holds contacts, properties, transactions and commissions in one data model designed for the brokerage. Routing follows its rules. The commission engine implements its actual plan. Leads from each source enter through an [integration](/blog/crm-integration) built for that source. The brokerage owns the code and the data, with no per-agent fee. Related topics are covered in [AI for real estate agents](/blog/ai-for-real-estate-agents) and, for the rental side, [CRM for property managers](/blog/crm-for-property-managers).
+A [custom CRM](/services/crm) holds contacts, properties, transactions and commissions in one data model designed for the brokerage. Routing follows its rules. The commission engine implements its actual plan. Leads from each source enter through an [integration](/blog/crm-integration) built for that source. The brokerage owns its data and can export it whenever it asks. Related topics are covered in [AI for real estate agents](/blog/ai-for-real-estate-agents) and, for the rental side, [CRM for property managers](/blog/crm-for-property-managers).
 
 ## How Kadmoon builds it
 
 We start from a proven CRM base, roughly half already built, and tailor the other half to the brokerage: its records, routing, transaction steps, commission rules and integrations. Advanced AI does the heavy lifting and senior engineers review every step, following our [process](/method). Existing contacts and transaction history are migrated as part of the build.
 
-The scope and price are fixed in advance, from $15,000 to $100,000, with delivery in up to two months in the client's environment. See [pricing](/pricing) for how this is structured.
+The scope is fixed in advance, with delivery in up to two months. The system has an implementation fee and then a monthly subscription, hosted by Kadmoon. See [pricing](/pricing) for how this is structured.
 
 To review how your team or brokerage handles leads and transactions, [book a 30-minute call](/contact). If a packaged real estate product is the better fit, we will say so.

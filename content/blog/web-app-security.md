@@ -97,14 +97,14 @@ A buyer can learn a great deal from a few direct questions.
 - How are third-party libraries kept up to date after launch?
 - What is logged, and how long are logs kept?
 - How are backups taken, and when was a restore last tested?
-- Who owns the code and the hosting accounts at the end of the project?
+- Who owns the code and the data, where does the system run, and who operates it?
 
-The last question matters for security as well as for commercial reasons. A company that does not control its own code and infrastructure cannot have it independently reviewed or move it when needed. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+The last question matters for security as well as for commercial reasons. The contract should state who owns the code and the data, who has access to production, and how the data can be exported. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How Kadmoon handles security in a build
 
 Kadmoon builds [websites and web apps](/services/web-apps) and [internal tools](/services/internal-tools) from a proven base, roughly half already built. Authentication, role-based permissions and audit logging are treated as foundations of the system and are specified during scoping, so they are not added near the end. Advanced AI does the heavy lifting in development, and senior engineers review every step, including the security-relevant parts of each change.
 
-The system is delivered in the client's own environment, and the client owns the code, which leaves the client free to commission an independent review. Kadmoon does not claim compliance certifications. Where regulated data is involved, the requirements are defined with the client's advisers during scoping and included in the fixed scope and price, within the range on the [pricing](/pricing) page. The delivery gates are described in [how we work](/method).
+Kadmoon hosts and operates the system, and the monthly subscription covers hosting, monitoring, backups and security updates. The client owns its data and can export it whenever it asks. Kadmoon does not claim compliance certifications. Where regulated data is involved, the requirements are defined with the client's advisers during scoping and included in the fixed scope. The commercial model is on the [pricing](/pricing) page. The delivery gates are described in [how we work](/method).
 
 If you are planning an application that will hold sensitive data, or want a second opinion on one you already run, [book a 30-minute call](/contact). We will go through the access model and the controls with you and point out where the risks are.

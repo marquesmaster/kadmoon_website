@@ -43,16 +43,16 @@ A custom ERP typically covers:
 - Roles, permissions, and a full audit trail
 - Reporting across the whole operation
 
-Because it is built around your processes, there is no reimplementation and no fighting the core on each upgrade. Because you own it, there is no per-seat license that grows with headcount.
+Because it is built around your processes, there is no reimplementation and no fighting the core on each upgrade. The data is yours, and you can export it whenever you ask.
 
 ## Start with one area, not everything
 
 The concern with custom ERP is the multi-year rebuild. That is avoidable. The practical way to build a custom ERP is to start with the area of operations that costs you the most today, ship it, and grow from there.
 
-This is possible because we start from a proven base, roughly half already built, and tailor it, with advanced AI doing the heavy lifting and senior engineers reviewing every step. A focused part of the system ships in [weeks at a fixed price](/pricing), and connects to the tools you already run while the rest stays where it is.
+This is possible because we start from a proven base, roughly half already built, and tailor it, with advanced AI doing the heavy lifting and senior engineers reviewing every step. A focused part of the system ships in [weeks at a fixed scope](/pricing), and connects to the tools you already run while the rest stays where it is.
 
 ## When off-the-shelf is the right call
 
 If your operations are standard and a platform fits them, use the platform. Custom ERP is worth it when the standard tools make you work their way, when the reconciliation never ends, or when the reporting you need is always one more project away.
 
-If that is your situation, [book a 30-minute call](/contact). We will find the area of operations that costs you most, scope a system around it, and give you a fixed price and a date.
+If that is your situation, [book a 30-minute call](/contact). We will find the area of operations that costs you most, scope a system around it, and give you a proposal with the implementation fee, the monthly subscription and a date.

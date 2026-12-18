@@ -16,7 +16,7 @@ faqs:
   - q: "Is the inventory module in accounting software enough?"
     a: "Often it is, for a business with one location and simple buying and selling. It tends to fall short when there are several locations, lot or serial tracking, assembly, or sales channels that need live stock levels."
   - q: "When should a small business consider custom inventory software?"
-    a: "When the staff spends significant time on workarounds that no packaged product removes, for example unusual units, pricing rules, consignment stock or a process that spans several tools. Kadmoon builds such systems at a fixed price from $15,000 to $100,000."
+    a: "When the staff spends significant time on workarounds that no packaged product removes, for example unusual units, pricing rules, consignment stock or a process that spans several tools. Kadmoon builds such systems at a fixed scope, for an implementation fee and a monthly subscription."
 ---
 
 The best inventory management system for small business owners is the one that fits how their company buys, stores and sells, at a level of complexity the team will actually maintain. Product rankings cannot answer that, because they do not know the business. This article gives a method instead: the categories of product, a requirements checklist, a way to test candidates, and an honest view of when a small business should and should not consider custom software.
@@ -117,6 +117,6 @@ A custom system is worth considering in a narrower set of cases:
 
 The comparison should follow the method in [build vs buy software](/blog/build-vs-buy-software), counting the staff time spent on workarounds along with subscription costs.
 
-When a build is justified, Kadmoon delivers it as a [custom ERP](/services/erp) scoped to the inventory and order process. It starts from a proven base, roughly half already built, and is tailored to the business. Advanced AI does the heavy lifting and senior engineers review every step. The scope and price are fixed in advance (the range is on the [pricing](/pricing) page), delivery follows our [process](/method) and takes up to two months, and the client owns the code with no per-seat license.
+When a build is justified, Kadmoon delivers it as a [custom ERP](/services/erp) scoped to the inventory and order process. It starts from a proven base, roughly half already built, and is tailored to the business. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed in advance, and delivery follows our [process](/method) and takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted and operated by Kadmoon (the model is on the [pricing](/pricing) page), and the client owns its data.
 
 If you have worked through the checklist and no packaged product meets the required lines, [book a 30-minute call](/contact). We will tell you whether we see a packaged option you missed before discussing a build.

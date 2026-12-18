@@ -10,7 +10,7 @@ takeaways:
   - "The reliable ways to lower the total are cutting whole features, starting on one platform and building on an existing base, and not reducing testing or security."
 faqs:
   - q: "How much does it cost to build an MVP?"
-    a: "It depends on the scope. There is no single market price that applies to every product. Kadmoon builds, including first versions, are fixed price and range from $15,000 to $100,000 depending on modules, roles and integrations."
+    a: "It depends on the scope. There is no single market price that applies to every product. Kadmoon builds, including first versions, have a one-time implementation fee and a monthly subscription, with amounts set in the proposal according to modules, roles and integrations."
   - q: "Why do MVP quotes from different vendors vary so much?"
     a: "Because each vendor fills the gaps in an unwritten scope with its own assumptions about features, platforms, design, testing and what happens after launch. Rates and team seniority also differ. A written scope narrows the spread."
   - q: "What costs continue after the MVP is launched?"
@@ -104,8 +104,8 @@ A reasonable plan reserves part of the available budget for the period after lau
 
 ## How Kadmoon prices a first version
 
-Kadmoon builds, including first versions of products, are fixed scope and fixed price, from $15,000 to $100,000, delivered in up to two months. Where a build falls in that range depends on the factors above: workflows, roles, integrations and data. We write the scope with the client first and set the price against it.
+Kadmoon builds, including first versions of products, have a fixed scope and are delivered in up to two months. Each has a one-time implementation fee and then a monthly subscription, with a base per system and an amount per active user. The amounts depend on the factors above: workflows, roles, integrations and data. We write the scope with the client first and set the amounts against it.
 
-Each build starts from a proven base, roughly half already built, which covers the common parts of a product. Advanced AI does the heavy lifting and senior engineers review every step. The product is delivered in the client's environment, the client owns the code, and there is no per-seat license. First versions are most often [web apps](/services/web-apps) or [internal tools](/services/internal-tools). The guide to [MVP software development](/blog/mvp-software-development) covers how to choose what goes into the scope.
+Each build starts from a proven base, roughly half already built, which covers the common parts of a product. Advanced AI does the heavy lifting and senior engineers review every step. Kadmoon hosts and operates the product, and the client owns its data and can export it whenever it asks. First versions are most often [web apps](/services/web-apps) or [internal tools](/services/internal-tools). The guide to [MVP software development](/blog/mvp-software-development) covers how to choose what goes into the scope.
 
-The ranges are on the [pricing](/pricing) page and the delivery steps are in [how we work](/method). For a price on your scope, [book a 30-minute call](/contact).
+The model is explained on the [pricing](/pricing) page and the delivery steps are in [how we work](/method). For a price on your scope, [book a 30-minute call](/contact).

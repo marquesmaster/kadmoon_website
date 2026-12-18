@@ -16,7 +16,7 @@ faqs:
   - q: "What is the difference between an agency and a freelancer?"
     a: "A freelancer is one person with one set of skills and limited availability. An agency supplies several roles, such as design, engineering and testing, and can continue the work if one person leaves. A freelancer suits small, well-defined tasks. A system that runs part of a business usually needs a team."
   - q: "How does Kadmoon work compared with a typical agency?"
-    a: "We deliver complete systems for a fixed scope and fixed price, from $15,000 to $100,000, in up to two months. Each build starts from a proven base and is tailored to the client. The client owns the code and pays no per-seat license."
+    a: "We deliver complete systems for a fixed scope in up to two months. Each build starts from a proven base and is tailored to the client. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data."
 ---
 
 A software development agency is a company that builds software for other companies. The term covers very different businesses, from a firm that rents out individual programmers to one that delivers a finished system under a single contract, and a buyer who treats them as interchangeable will compare proposals that cannot be compared. This article explains the types of agency, the engagement models, how each is priced, and how to evaluate one before signing.
@@ -58,19 +58,19 @@ A sales conversation will always go well. These questions produce more useful an
 - **What is the first thing I will see, and when?** A credible agency names a concrete deliverable in the first weeks, such as a working screen with real data.
 - **How do you handle a change?** There should be a written procedure: the change is described, priced and approved before work starts on it.
 - **How do you use AI in development?** Most agencies now use AI tools. The useful answer explains what the tools produce and how engineers review it. See [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
-- **Where does the code live during the project?** The client should have access to the repository from the start, not only at the end.
+- **Where does the code live during the project?** Ask who holds the repository and how the client can follow progress from the start, not only at the end.
 - **What happens after launch?** Clarify the warranty period, what counts as a defect and the terms for later changes.
 
 ## Contract terms to read closely
 
 Four clauses deserve attention before signing.
 
-1. **Intellectual property.** The contract should assign the code written for the project to the client on payment, and list any third-party or agency components with their license terms.
+1. **Intellectual property.** The contract should state who owns the code written for the project and who owns the data, and list any third-party or agency components with their license terms.
 2. **Acceptance.** There should be defined criteria and a period for the client to test each delivery.
-3. **Termination.** If the engagement ends early, the client should receive everything produced and paid for up to that date.
-4. **Dependencies.** Check whether the system depends on a platform or hosting account that only the agency controls.
+3. **Termination.** The contract should say what the client receives if the engagement ends early, including an export of its data.
+4. **Dependencies.** Check where the system runs, who controls the hosting account, and how the data can be exported.
 
-These points decide whether the client can continue with another team later. The reasoning is explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+These points decide what the client keeps if it later moves to another team. The reasoning is explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## When an agency is the wrong choice
 
@@ -78,8 +78,8 @@ Hiring a software development agency is not always the best route. A company who
 
 ## How Kadmoon works
 
-Kadmoon works in the project delivery model, at a fixed scope and fixed price. Each build, whether a [custom CRM](/services/crm), an ERP, an internal tool or a project platform, starts from a proven base that is roughly half already built, and the remaining work is tailoring to how the client operates. Advanced AI does the heavy lifting and senior engineers review every step. Projects are priced between $15,000 and $100,000 and delivered in up to two months, in the client's environment. The client owns the code and there is no per-seat license.
+Kadmoon works in the project delivery model, at a fixed scope. Each build, whether a [custom CRM](/services/crm), an ERP, an internal tool or a project platform, starts from a proven base that is roughly half already built, and the remaining work is tailoring to how the client operates. Advanced AI does the heavy lifting and senior engineers review every step. Projects are delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon. The client owns its data.
 
-This is a custom software development agency model for companies that can define what they need. If the scope is still open, the first conversation is spent defining it. The stages are on the [process](/method) page and the ranges on the [pricing](/pricing) page.
+This is a custom software development agency model for companies that can define what they need. If the scope is still open, the first conversation is spent defining it. The stages are on the [process](/method) page and the pricing model on the [pricing](/pricing) page.
 
 To describe the system you have in mind and find out whether it fits this model, [book a 30-minute call](/contact).

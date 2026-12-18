@@ -71,8 +71,8 @@ A ranking of top companies is a starting list at best, and it will not show whic
 | --- | --- |
 | Handling of health data | How are access, audit logging and encryption implemented, and who on the team may see real data |
 | Integration experience | Which standards and EHR interfaces has the team worked with, and how do they verify access before quoting |
-| Hosting | Whether the system runs in the organization's own cloud account, under its own agreements |
-| Ownership | Whether the organization receives the source code and can change provider later |
+| Hosting | Where the system runs, who operates it and under which agreements |
+| Ownership | Who owns the code and the data, and how the data can be exported if the organization changes provider later |
 | Scope and price | Whether the deliverable is specified in writing and how changes are priced |
 | Team | Who does the work and how senior they are |
 | Honesty about limits | Whether the provider names what it does not do, such as regulated device software |
@@ -87,6 +87,6 @@ For the core clinical record, billing and other standard functions, a packaged p
 
 Kadmoon is a US custom-software company. It is not a healthcare-only firm and it does not build EHRs or regulated medical device software. It builds the operational systems around the clinical record: [internal tools](/services/internal-tools) for intake, referrals, authorizations and credentialing, [client portals](/services/client-portals) for patients and partners, and [workflow automation](/services/workflow-automation) for approvals and handoffs, with the integrations the organization's systems permit.
 
-Each build starts from a proven base and is tailored to the organization's process. Advanced AI does the heavy lifting in development and senior engineers review every step. Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), and delivery takes up to two months. The system is delivered in the client's environment, so health data stays under the client's own hosting agreements, and the client owns the code. Security controls are implemented to the requirements set by the client's compliance advisers. The delivery steps are in [how we work](/method). A related operational topic is covered in [practice management software for healthcare](/blog/practice-management-software-for-healthcare).
+Each build starts from a proven base and is tailored to the organization's process. Advanced AI does the heavy lifting in development and senior engineers review every step. Scope is fixed before work starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page. Kadmoon hosts and operates the system, and the client owns its data and can export it whenever it asks. Security controls are implemented to the requirements set by the client's compliance advisers. The delivery steps are in [how we work](/method). A related operational topic is covered in [practice management software for healthcare](/blog/practice-management-software-for-healthcare).
 
 If your staff tracks referrals, authorizations or credentialing in spreadsheets beside the EHR, [book a 30-minute call](/contact). We will review the workflow and the integration options and tell you whether it can be built at a fixed scope.

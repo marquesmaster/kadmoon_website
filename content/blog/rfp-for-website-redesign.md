@@ -75,7 +75,7 @@ Mark each item as required or optional. Ask vendors to price optional items sepa
 
 ### 6. Technical requirements and constraints
 
-Any required or preferred platform, hosting constraints, single sign-on, browser support, performance targets. If you have no preference, say so and ask the vendor to recommend and justify. State that the company will own the code, the design files and all accounts.
+Any required or preferred platform, hosting constraints, single sign-on, browser support, performance targets. If you have no preference, say so and ask the vendor to recommend and justify. Ask the vendor to state who owns the code, the design files and the content, where the site runs, who operates it and how the content and data can be exported.
 
 ### 7. Budget and timeline
 
@@ -134,6 +134,6 @@ Turn the chosen proposal into a statement of work that lists deliverables, accep
 
 ## How Kadmoon responds to RFPs and briefs
 
-We build [websites and web apps](/services/web-apps) from a proven base that already covers common templates, content editing, forms, tracking and performance, and tailor it to the client. When a company sends us a brief or an RFP, we reply with a written scope, a [fixed price](/pricing) and a delivery date of up to two months, and we state which items are included and which are not. The client owns the code. The people who scope the build are the ones who deliver it, following the steps in [how we work](/method).
+We build [websites and web apps](/services/web-apps) from a proven base that already covers common templates, content editing, forms, tracking and performance, and tailor it to the client. When a company sends us a brief or an RFP, we reply with a written scope, a proposal with an implementation fee and a monthly subscription, as explained on the [pricing](/pricing) page, and a delivery date of up to two months, and we state which items are included and which are not. The client owns its content and data. The people who scope the build are the ones who deliver it, following the steps in [how we work](/method).
 
 If a project needs brand strategy or large-scale content production before any building, we say so, since that work is better done by a specialist first. If you are preparing a request and want a second view on the scope before sending it out, [book a 30-minute call](/contact).

@@ -98,7 +98,7 @@ A custom system is the exception at this size, and it is worth saying so directl
 - Inventory is tied to jobs, and the owner needs to see material reserved, issued and returned per job.
 - The business already runs on a set of connected spreadsheets that encode real rules, and no product reproduces them. The path out of that situation is described in [replace spreadsheets with internal tools](/blog/replace-spreadsheets-with-internal-tools).
 
-In those cases Kadmoon builds inventory as part of a [custom ERP](/services/erp) scoped to the business. Each build starts from a proven base, roughly half already built, and is tailored to how the company works. Advanced AI does the heavy lifting and senior engineers review every step. The price is fixed, from $15,000 to $100,000, with delivery in up to two months, in the client's environment, with the code owned by the client and no per-seat license. The [pricing](/pricing) page shows how scope maps to price.
+In those cases Kadmoon builds inventory as part of a [custom ERP](/services/erp) scoped to the business. Each build starts from a proven base, roughly half already built, and is tailored to how the company works. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted and operated by Kadmoon, and the client owns its data. The [pricing](/pricing) page explains the model.
 
 ## Mistakes to avoid
 

@@ -74,12 +74,12 @@ We do not state Microsoft's prices or capacity figures because they change. Chec
 | --- | --- | --- | --- |
 | Relational data | Limited, through lookup columns | Native | Native |
 | Record-level security | Possible but hard to maintain | Built in through roles | Built in code |
-| Licensing | Usually within Microsoft 365 | Premium, by user or app | No per-user platform license |
+| Licensing | Usually within Microsoft 365 | Premium, by user or app | Set by the contract |
 | Large volumes | Delegation and view limits | Designed for it, capacity is paid | Depends on design |
 | External users | Awkward | Through Power Pages | Full control |
 | Who maintains it | Power users | Power Platform makers and developers | Software developers |
 
-Lists are the right start for simple registers. Dataverse is the right choice when the application is relational and internal and the company accepts premium licensing. A custom database is the right choice when the user count makes per-user licensing expensive, when external users are the main audience, or when the logic exceeds what the platform expresses well.
+Lists are the right start for simple registers. Dataverse is the right choice when the application is relational and internal and the company accepts premium licensing. A custom database is the right choice when external users are the main audience, or when the logic exceeds what the platform expresses well.
 
 ## Common mistakes
 
@@ -93,6 +93,6 @@ Lists are the right start for simple registers. Dataverse is the right choice wh
 
 Dataverse with a model-driven or canvas app is enough for internal applications where the users are employees, the data is relational, and the screens are mostly forms, lists and simple dashboards. Case tracking, asset registers, inspections and approval-heavy processes fit this well. If a packaged Dynamics 365 application already covers the process, buying it is usually better than rebuilding it.
 
-Custom code is the better choice when hundreds or thousands of occasional users would each need a license, when the application faces customers, when processing is heavy or highly specific, or when the company wants full ownership of the code and data model with no dependence on a licensing model. The reasoning is the same as in any [build vs buy software](/blog/build-vs-buy-software) decision.
+Custom code is the better choice when the application faces customers, when processing is heavy or highly specific, or when the data model and logic need to follow the company's process more closely than the platform allows. The reasoning is the same as in any [build vs buy software](/blog/build-vs-buy-software) decision.
 
-Kadmoon builds [business software on Microsoft 365](/services/microsoft-solutions) in the client's own tenant, and custom applications with their own database when that is the better fit. Scope and [price are fixed](/pricing) before work starts, from $15,000 to $100,000, with delivery in up to two months. The client owns the code, and Microsoft licensing is separate and depends on the client's plan. To work out which data layer suits your application, [book a 30-minute call](/contact).
+Kadmoon builds [business software on Microsoft 365](/services/microsoft-solutions) in the client's own tenant, and custom applications with their own database when that is the better fit. Scope is fixed before work starts, with delivery in up to two months. The commercial model is on the [pricing](/pricing) page. Microsoft licensing is separate and depends on the client's plan. To work out which data layer suits your application, [book a 30-minute call](/contact).

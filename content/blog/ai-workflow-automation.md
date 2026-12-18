@@ -90,6 +90,6 @@ A built system is the better fit when the workflow is central to operations and 
 
 Kadmoon builds AI workflow automation as part of [management and internal tools](/services/internal-tools), CRM and ERP systems. The build starts from a proven base, roughly half already built, that provides users, roles, queues, notifications, audit logging and integration services. The specific steps, rules, model calls and review screens are tailored to the client's process. Advanced AI does the heavy lifting in the build, and senior engineers review every step.
 
-Scope and [price](/pricing) are fixed before work starts, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The client owns the code, and there is no per-seat license. Model usage is billed by the provider to the client's own account, and the provider can be changed.
+Scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The model provider can be changed.
 
 If you have a process where staff spend their day reading and retyping, [book a 30-minute call](/contact). We will map the steps with you and identify which need a model, which need rules and whether a tool would be enough. The delivery steps are described on the [process](/method) page.

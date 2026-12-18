@@ -90,12 +90,12 @@ Packaged platforms assume a lead comes in, is nurtured and is passed to a salesp
 
 A company with a customer base that buys repeatedly needs segments built from order history, service records or usage data that lives in operational systems. A company selling through dealers or partners needs attribution that passes through a third party. A company with a very large contact list and a small team may find that pricing tied to contact volume no longer matches the value it gets. Agencies have their own case, described in [CRM for marketing agencies](/blog/crm-for-marketing-agencies).
 
-A [custom CRM](/services/crm) puts the marketing records and the operational data in one model. Segments can use any field the business has. Attribution follows the company's actual path to a sale. Sending can remain with a specialized email service connected through an [email integration](/blog/email-integration-crm), since delivery of large volumes of mail is standard work that a dedicated service does well. The company owns the code, and there is no license per user.
+A [custom CRM](/services/crm) puts the marketing records and the operational data in one model. Segments can use any field the business has. Attribution follows the company's actual path to a sale. Sending can remain with a specialized email service connected through an [email integration](/blog/email-integration-crm), since delivery of large volumes of mail is standard work that a dedicated service does well. The company owns its data.
 
 ## How Kadmoon builds it
 
 We start from a proven CRM base, roughly half already built, and tailor the rest: your lifecycle stages, source and campaign structure, qualification rules, integrations with the website and sending tools, and the migration of existing contacts with their history. Advanced AI does the heavy lifting and senior engineers review every step, as described on the [process](/method) page.
 
-Scope and price are fixed before work begins, from $15,000 to $100,000, with delivery in up to two months in your environment. The [pricing](/pricing) page gives the details.
+Scope is fixed before work begins, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted and operated by Kadmoon. The [pricing](/pricing) page gives the details.
 
 To look at how marketing and sales data connect in your company today, [book a 30-minute call](/contact). If a packaged platform already covers what you need, we will tell you.

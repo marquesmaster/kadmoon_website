@@ -88,7 +88,7 @@ Dashboard development does not always mean writing code. There are three ways to
 | Option | Fits when | Limits |
 | --- | --- | --- |
 | Reports inside an existing product | The data lives in one system and its built-in reports cover the need | Cannot combine other sources, limited layout |
-| A reporting and analytics tool | Data is already consolidated and clean, and the need is analysis by people who explore | Per-user licensing in many products, read-only, separate from the daily workflow |
+| A reporting and analytics tool | Data is already consolidated and clean, and the need is analysis by people who explore | Read-only, separate from the daily workflow |
 | A dashboard built into a custom system | The screen is part of how work is done, users act on what they see, or external users need access | Has to be scoped and built |
 
 A reporting tool is the right choice for analytical use over data that is already in good shape. A built dashboard is the better choice for operational use, where the screen shows live records and the user approves, assigns or updates from the same place. It is also the usual choice when customers or suppliers need a view of their own data under the company's own login and branding.
@@ -99,6 +99,6 @@ General AI assistants can now draw charts from an uploaded file and write the co
 
 Kadmoon is a custom software development company, and the dashboards it delivers are part of working systems, not standalone reporting projects. A [custom internal tool](/services/internal-tools) includes the screens where records are created and the dashboards that summarize them, so the numbers come from the same database the team works in. Examples of this approach are described in [dashboard for CRM](/blog/dashboard-for-crm) and in [replacing spreadsheets with internal tools](/blog/replace-spreadsheets-with-internal-tools). Reporting for specific functions is covered in [sales reporting software](/blog/sales-reporting-software).
 
-Each build starts from a proven base and is tailored to the company's process. Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code. The delivery steps are in [how we work](/method).
+Each build starts from a proven base and is tailored to the company's process. The scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data. The delivery steps are in [how we work](/method).
 
 If your team assembles its numbers by hand each week, or your dashboards show data that nobody trusts, [book a 30-minute call](/contact). We will review the decisions you need to support and say whether a reporting tool or a built system is the better fit.

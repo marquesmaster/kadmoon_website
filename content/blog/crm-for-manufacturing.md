@@ -110,6 +110,6 @@ For a manufacturer with a simple catalog and a small direct sales team, the firs
 
 Kadmoon builds a [custom CRM](/services/crm) from a proven base, roughly half already built, with accounts, contacts, pipeline, activities, documents, permissions and reporting. The tailored half is specific to the manufacturer: the RFQ workflow with approvals and revisions, the account view fed by ERP data, partner records and registrations, item-level forecasts and the integration that turns a won quote into a sales order. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The scope and price are fixed before the build begins, from $15,000 to $100,000 (see [pricing](/pricing)), and delivery takes up to two months following our [process](/method). The system runs in the manufacturer's environment. The company owns the code and pays no per-seat license, so engineers, estimators and customer service can all work in the same system as sales.
+The scope is fixed before the build begins, and delivery takes up to two months following our [process](/method). Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The manufacturer owns its data, and engineers, estimators and customer service can work in the same system as sales.
 
 To review your quote process and ERP setup, [book a 30-minute call](/contact). If your ERP's own module covers what you need, we will tell you.

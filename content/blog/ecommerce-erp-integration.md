@@ -94,6 +94,6 @@ Sometimes the examination shows that the ERP itself is the constraint, and the c
 
 We build integrations as part of a [custom ERP](/services/erp) or as a defined piece of work around the systems a client keeps. For each of the seven flows we document the owner, direction, timing, mapping and error handling, and we check each system's API before committing to a scope. Monitoring, retries, the error queue and the daily comparison report are included. Our builds start from a proven base, with AI doing the heavy lifting and senior engineers reviewing every step.
 
-The price is fixed before work starts, within our range of $15,000 to $100,000 for complete systems, delivered in up to two months in the client's environment, and the client owns the code. See [pricing](/pricing) and [how we work](/method). The order-handling side of the same problem is covered in [ecommerce order management system](/blog/ecommerce-order-management-system).
+The scope is fixed before work starts, and complete systems are delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. See [pricing](/pricing) and [how we work](/method). The order-handling side of the same problem is covered in [ecommerce order management system](/blog/ecommerce-order-management-system).
 
 If orders are being retyped or the store and the ERP disagree on stock or revenue, [book a 30-minute call](/contact). We will go through the flows with you and identify which ones a connector can handle.

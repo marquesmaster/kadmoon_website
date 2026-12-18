@@ -16,7 +16,7 @@ faqs:
   - q: "How is an AI workflow different from an AI agent?"
     a: "In a workflow the sequence of steps is defined in advance and the model fills in specific steps, such as classifying or drafting. An agent decides the sequence itself. Workflows are more predictable and easier to test, which suits most business processes."
   - q: "When should a workflow be custom built?"
-    a: "When it holds rules the business depends on, processes high volumes, needs screens for people to review and correct items, or has to run inside your own environment for data reasons. In those cases the workflow is effectively an application."
+    a: "When it holds rules the business depends on, processes high volumes, needs screens for people to review and correct items, or handles data under requirements the builder cannot meet. In those cases the workflow is effectively an application."
 ---
 
 An AI workflow builder is a tool for assembling a business process out of steps, where some of the steps are performed by a language model. A typical example reads an incoming email, decides what kind of request it is, extracts the details, looks up the customer and creates a task for the right person. This article explains the parts every AI workflow builder has, the categories of tools available, the criteria for comparing them, and the point at which a workflow is better built as software.
@@ -86,7 +86,7 @@ Some workflows outgrow that. The signs are consistent:
 - People need screens to review, correct and search the items the workflow processes.
 - The workflow holds rules the business depends on, such as approvals, pricing or eligibility.
 - Volume makes per-run billing a significant line.
-- The data cannot leave the company's environment.
+- The data is subject to handling requirements the builder cannot meet.
 - The workflow has to work with an internal or older system that has no connector.
 
 When several of these are true, the workflow is an application, and treating it as one gives it a database, permissions, tests and an audit trail. The general reasoning is in [build vs buy software](/blog/build-vs-buy-software), and the non-AI version of the same decision is covered in [workflow automation software](/blog/workflow-automation-software).
@@ -95,6 +95,6 @@ When several of these are true, the workflow is an application, and treating it 
 
 Kadmoon builds these as [management and internal tools](/services/internal-tools). The build starts from a proven base, roughly half already built, which already includes users, permissions, queues, audit logs and integrations. The workflow steps, the model calls and the review screens are tailored to the client's process. Model providers are called through their APIs, so the provider can be changed later.
 
-The work is done at a fixed scope and fixed [price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code, and there is no per-seat or per-run license from Kadmoon. Model usage is billed by the provider directly to the client.
+The work is done at a fixed scope, delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data.
 
 If you have a workflow that has outgrown its builder, or one that is too important to start in a builder, [book a 30-minute call](/contact). We will go through the steps and tell you whether a tool or a build is the better fit. The delivery steps are on the [process](/method) page.

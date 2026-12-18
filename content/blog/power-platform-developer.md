@@ -85,7 +85,7 @@ Many companies combine these: internal makers for small departmental apps under 
 
 ## Where Kadmoon fits
 
-Kadmoon is a US custom-software company. One of our service lines is [business software on Microsoft 365](/services/microsoft-solutions): SharePoint, Power Apps, Power Automate and Teams, built in the client's own tenant. What we offer is a defined way of working: the scope is written and agreed, the [price is fixed](/pricing) between $15,000 and $100,000, and delivery takes up to two months. Each build starts from a proven base, advanced AI does the heavy lifting, and senior engineers review every step, as described in [our method](/method). The client owns everything that is built. Microsoft licensing is separate and depends on the client's plan, and we identify the licenses a design needs during scoping.
+Kadmoon is a US custom-software company. One of our service lines is [business software on Microsoft 365](/services/microsoft-solutions): SharePoint, Power Apps, Power Automate and Teams, built in the client's own tenant. What we offer is a defined way of working: the scope is written and agreed, the amounts are set in the proposal under the model on the [pricing](/pricing) page, and delivery takes up to two months. Each build starts from a proven base, advanced AI does the heavy lifting, and senior engineers review every step, as described in [our method](/method). Microsoft licensing is separate and depends on the client's plan, and we identify the licenses a design needs during scoping.
 
 ## When the platform is enough and when custom code is better
 

@@ -7,7 +7,7 @@ tags: ["database for crm", "crm database design", "crm data model", "custom crm"
 takeaways:
   - "A CRM is a relational data problem, and a relational database such as PostgreSQL is the usual choice because the value lies in the links between people, companies, deals and activities."
   - "The decisions that determine long-term quality are how contacts relate to companies, how activities and stage changes are stored as history, and how duplicates are prevented."
-  - "Whoever controls the database controls reporting and integration, which is one of the practical differences between a packaged CRM and one the company owns."
+  - "The design of the schema decides what can be reported and integrated, which is one of the practical differences between a packaged CRM and a custom one."
 faqs:
   - q: "What type of database is best for a CRM?"
     a: "A relational database. CRM data consists of entities with many relationships and the reports depend on joining them. PostgreSQL, MySQL and SQL Server are all used. Search and analytics components can be added beside it when volume requires."
@@ -19,7 +19,7 @@ faqs:
     a: "Fields that are central to the business should be real columns. Occasional or user-defined fields can go in a JSON column or a separate attribute table. The choice affects query speed and reporting."
 ---
 
-Every customer relationship system sits on a database, and the design of the database for CRM decides what the system can report, how it integrates and how well it ages. This article explains what a database for CRM contains, the modeling decisions that matter, the mistakes that appear a year later, and how the question changes between a packaged product and a system the company owns. It is written for people specifying or building a CRM, and for managers who want to understand why some systems cannot answer simple questions.
+Every customer relationship system sits on a database, and the design of the database for CRM decides what the system can report, how it integrates and how well it ages. This article explains what a database for CRM contains, the modeling decisions that matter, the mistakes that appear a year later, and how the question changes between a packaged product and a custom system. It is written for people specifying or building a CRM, and for managers who want to understand why some systems cannot answer simple questions.
 
 ## Why a relational database is the default
 
@@ -77,11 +77,11 @@ Regulated sectors need an audit trail of reads as well as writes in some cases. 
 
 Performance problems in CRMs usually come from three places: activity tables that grow without indexes on record and date, list views that load every column, and reports run against the live transactional tables. Indexes on foreign keys, pagination and a reporting replica or summary tables solve most of them.
 
-## Packaged CRM and owned database
+## Packaged CRM and custom database
 
 With a packaged CRM, the vendor owns the schema. The company configures objects and fields through the vendor's tools and reaches the data through an API or scheduled exports. This is convenient and sufficient for many businesses. Its limits are the objects the product permits, API rate constraints, and reporting restricted to what the product's report builder can express.
 
-With a system the company owns, the schema is designed around the business, and reporting tools or other applications can query the database directly. The cost is that someone has to design it well. The trade-off is examined in [custom CRM development](/blog/custom-crm-development), and the general case for a purpose-built database is in [custom database software](/blog/custom-database-software).
+With a custom system, the schema is designed around the business, and reporting and integrations can be built on the full data model. The cost is that someone has to design it well. The trade-off is examined in [custom CRM development](/blog/custom-crm-development), and the general case for a purpose-built database is in [custom database software](/blog/custom-database-software).
 
 A common mistake at this point is to treat a spreadsheet or a no-code table as the database for CRM. That works for a small list and fails for the reasons given above: no relationships, no history, no control over simultaneous edits.
 
@@ -89,6 +89,6 @@ A common mistake at this point is to treat a spreadsheet or a no-code table as t
 
 Kadmoon builds a [custom CRM](/services/crm) from a proven base in which the core schema already exists: accounts, contacts with dated relationships, activities linked to multiple records, stage history, permissions and audit. That base is roughly half of a typical system. The tailored half adds the entities specific to the client, such as properties, policies, vehicles or projects, and the integrations. Advanced AI does the heavy lifting and senior engineers review every step, including the schema and the migration of existing data, which follows the practice described in [data migration](/blog/data-migration).
 
-The build has a fixed scope and a fixed price from $15,000 to $100,000 (see [pricing](/pricing)) and ships in up to two months. The database runs in the client's environment, and the client owns the code and the data structure.
+The build has a fixed scope and ships in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data and can export it whenever it asks.
 
 If you are specifying a CRM and want the data model reviewed, [book a 30-minute call](/contact).

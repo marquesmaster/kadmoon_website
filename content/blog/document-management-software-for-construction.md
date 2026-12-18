@@ -90,13 +90,13 @@ A built system fits in other circumstances:
 
 - **Owners and developers** who need one permanent record across many projects and many contractors, independent of whichever platform each contractor uses.
 - **Companies with their own document types and approval rules,** such as manufacturers, modular builders or engineering-led firms whose controlled documents include fabrication drawings, quality records and procedures.
-- **Long-term archives** that the company wants to hold in its own environment, searchable, with retention rules applied.
+- **Long-term archives** that the company wants to keep as its own data, searchable, with retention rules applied.
 - **Documents tied to other business records,** such as assets, leases or maintenance history, where the document is one part of a larger system. See [document workflow automation](/blog/document-workflow-automation) for the workflow side.
 
 ## How Kadmoon would build it
 
 Kadmoon builds document control as part of its [project and delivery platforms](/services/project-platforms). The proven base, roughly half already built, provides users, roles, permissions by party, file storage, versioning, audit history and notifications. The tailored part is the document types and numbering rules the company uses, the review and approval steps, the transmittal and distribution records, the search fields, the retention rules defined by the client with its advisers, and the integrations with the systems that create or consume the documents. Advanced AI does the heavy lifting in the build, and senior engineers review every step.
 
-The scope and the price are fixed in advance, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The client owns the code and the archive sits in its own infrastructure, with no per-seat license limiting who can be given access. See [pricing](/pricing) and [how we work](/method). Ownership is discussed further in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters), and the wider category in [management software for construction](/blog/management-software-for-construction).
+The scope is fixed in advance, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user. Kadmoon hosts the system, and the client owns its data and can export the archive whenever it asks. See [pricing](/pricing) and [how we work](/method). The wider category is discussed in [management software for construction](/blog/management-software-for-construction).
 
 To review how your project records are controlled today, [book a 30-minute call](/contact).

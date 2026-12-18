@@ -10,7 +10,7 @@ takeaways:
   - "Quotes can only be compared when every vendor prices the same written scope, including content, redirects, tracking and post-launch support."
 faqs:
   - q: "How much does a website redesign cost?"
-    a: "It depends on the scope. A visual refresh on the existing platform is a small project. A rebuild with new templates, rewritten content, integrations and migration is a larger one. Kadmoon builds websites and web apps at a fixed price between $15,000 and $100,000, agreed before work starts."
+    a: "It depends on the scope. A visual refresh on the existing platform is a small project. A rebuild with new templates, rewritten content, integrations and migration is a larger one. Kadmoon builds websites and web apps at a fixed scope agreed before work starts, for an implementation fee and then a monthly subscription, with the amounts set in the proposal."
   - q: "What is the average cost for a website redesign?"
     a: "Published averages mix very different projects and say little about any one of them. A more reliable method is to write down your scope and ask two or three vendors to price exactly that scope."
   - q: "What costs are often left out of redesign quotes?"
@@ -87,7 +87,7 @@ Ask every vendor whether the following are included, and get the answer in writi
 - Support and fixes after launch, and for how long
 - Ownership of the design files and the code
 
-The last point affects future cost. If the vendor keeps the code or builds on a proprietary system, moving away later means paying for another rebuild. The reasoning is in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+The last point affects future cost. If the vendor keeps the code or hosts the site, the proposal should say how the content and data can be exported and what the recurring fees cover, because those terms decide what moving away later would involve. The reasoning is in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How to build a budget
 
@@ -109,6 +109,6 @@ For a small company with standard needs, a site builder subscription with a good
 
 ## How Kadmoon prices this work
 
-We build [websites and web apps](/services/web-apps) from a proven base, roughly half already built, which covers the common templates, the content management, forms, tracking, redirects and performance work. The base is tailored to the company's brand, content and systems. Because the starting point is known, we can agree on a fixed scope and a [fixed price](/pricing), between $15,000 and $100,000, before the work begins, with delivery in up to two months. The price depends on the factors described above, mainly the number of templates, the functionality and the integrations. The client owns the code, and there is no per-seat license.
+We build [websites and web apps](/services/web-apps) from a proven base, roughly half already built, which covers the common templates, the content management, forms, tracking, redirects and performance work. The base is tailored to the company's brand, content and systems. Because the starting point is known, we can agree on a fixed scope before the work begins, with delivery in up to two months. Each build has an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page. The amounts are set in the proposal and depend on the factors described above, mainly the number of templates, the functionality and the integrations. Kadmoon hosts and operates the site and the source code belongs to Kadmoon. The client owns its data and can export it whenever it asks, including when the subscription ends.
 
 If you want a price for a specific scope, [book a 30-minute call](/contact). We will go through the templates, features and integrations with you and tell you whether the project fits this model or whether a simpler option would serve you better.

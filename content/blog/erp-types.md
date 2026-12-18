@@ -16,7 +16,7 @@ faqs:
   - q: "What is a two-tier ERP?"
     a: "It is an arrangement in which a large company keeps one ERP at headquarters and runs a second, lighter ERP at subsidiaries or divisions, with integration between them for consolidation."
   - q: "Is a custom ERP a type of ERP?"
-    a: "Yes. It is a system built for one company's processes instead of licensed from a vendor. It can be deployed in the cloud or on the company's own servers, and the company owns the code."
+    a: "Yes. It is a system built for one company's processes instead of licensed from a vendor. It can be deployed in the cloud or on the company's own servers, and who owns the code depends on the contract with the builder."
 ---
 
 Articles about enterprise resource planning types often mix categories that answer different questions, listing cloud ERP next to manufacturing ERP as if they were alternatives. They are not: one describes where the system runs, and the other what it is designed for. This article separates the enterprise resource planning types into four independent axes, explains the trade-offs on each, and gives a method for narrowing the choice.
@@ -72,7 +72,7 @@ The tier names describe design assumptions, not strict limits. The practical que
 
 **Open source ERP.** The source code is available, sometimes with a community edition and a paid edition. The company can modify the code and avoid some license fees. Implementation, hosting and support remain costs, and modifications must be maintained across versions.
 
-**Custom-built ERP.** Developed for one company. The data model and screens follow that company's processes. The company owns the code and pays no per-user license. It requires a clear scope and a capable builder, and the company takes responsibility for the system's maintenance, directly or under contract.
+**Custom-built ERP.** Developed for one company. The data model and screens follow that company's processes. Ownership of the code, hosting and the way the system is charged depend on the contract with the builder. It requires a clear scope and a capable builder, and maintenance is handled by the company or by the builder under contract.
 
 ## Postmodern, composable and other labels
 
@@ -94,8 +94,8 @@ To choose among the enterprise resource planning types, work through constraints
 
 ## Where a custom ERP fits
 
-On the four axes, a system built by Kadmoon is custom in origin, scoped to the client's own processes, deployed in the client's environment (commonly the client's cloud account), and sized for the company as it operates. Each [custom ERP](/services/erp) starts from a proven base, roughly half already built, which supplies the common structures. The rest is tailored, including integrations with the accounting package and other tools the client keeps. Scope and price are fixed beforehand, from $15,000 to $100,000, with delivery in up to two months. The client owns the code. See [pricing](/pricing) and [how we work](/method).
+On the four axes, a system built by Kadmoon is custom in origin, scoped to the client's own processes, deployed in the cloud and hosted by Kadmoon, and sized for the company as it operates. Each [custom ERP](/services/erp) starts from a proven base, roughly half already built, which supplies the common structures. The rest is tailored, including integrations with the accounting package and other tools the client keeps. Scope is fixed beforehand, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, and the client owns its data. See [pricing](/pricing) and [how we work](/method).
 
-This type is the better option for companies whose key processes are poorly served by packaged products, or who want to own the system they run on. For a company with standard processes, a packaged product of the right tier and scope is the sensible choice, and an overview of the packaged market is in our article on [vendors for ERP](/blog/vendors-for-erp).
+This type is the better option for companies whose key processes are poorly served by packaged products, or who want a system built around how they work. For a company with standard processes, a packaged product of the right tier and scope is the sensible choice, and an overview of the packaged market is in our article on [vendors for ERP](/blog/vendors-for-erp).
 
 To place your own requirements on these axes with someone who builds these systems, [book a 30-minute call](/contact).

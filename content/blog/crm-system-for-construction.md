@@ -18,7 +18,7 @@ faqs:
   - q: "What is the difference between a CRM for a general contractor and for a subcontractor?"
     a: "A general contractor pursues owners and manages bids from subcontractors. A subcontractor often bids the same project to several general contractors and needs to track each of those bids separately under one project."
   - q: "What is the average cost of a CRM system?"
-    a: "There is no useful single average, because the cost depends on the pricing model and the size of the company. Subscription products charge per user per month, with higher tiers for automation and reporting, and the total also includes setup, data migration, integrations and training. A custom CRM is priced by scope, usually as a one-time build cost plus hosting and maintenance."
+    a: "There is no useful single average, because the cost depends on the pricing model and the size of the company. Subscription products charge per user per month, with higher tiers for automation and reporting, and the total also includes setup, data migration, integrations and training. A custom CRM is priced by scope, usually as a build fee plus recurring fees for hosting and maintenance."
 ---
 
 A CRM system for construction has to follow the way contractors win work, which is through invitations to bid, negotiated contracts and relationships that last many years. A pipeline designed for selling subscriptions does not describe that process. This article explains what the system needs to record, how the needs of general contractors and subcontractors differ, where the CRM should stop, and how to decide between a packaged product and one built for the company.
@@ -90,6 +90,6 @@ When testing any candidate, load last year's bid log into it. If the product can
 
 Kadmoon builds a [custom CRM](/services/crm) starting from a proven base that is roughly half built already, including companies, contacts, pipeline, documents, permissions and reporting. The tailored half is the construction model: projects with multiple bids, the go or no-go scoring, the bid calendar, result tracking and the handoff to the project system. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The engagement has a fixed scope and a fixed price, from $15,000 to $100,000 (see [pricing](/pricing)), and is delivered in up to two months through the [process](/method) we follow on every build. The system runs in your environment. You own the code and pay no per-seat license, which matters for a contractor that wants estimators, project managers and executives all to have access.
+The engagement has a fixed scope and is delivered in up to two months through the [process](/method) we follow on every build. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user (see [pricing](/pricing)). Kadmoon hosts the system and you own your data.
 
 If you want a second opinion on your bid tracking, [book a 30-minute call](/contact). Bring your bid log and we will tell you whether a packaged product can hold it.

@@ -51,7 +51,7 @@ The market offers three broad ways to produce an application with AI involved.
 
 | Approach | What it is | Fits | Limits |
 | --- | --- | --- | --- |
-| AI app builder | A product that generates an app from a text description | Prototypes, simple tools, idea validation | Complex rules, integrations, ownership of the result |
+| AI app builder | A product that generates an app from a text description | Prototypes, simple tools, idea validation | Complex rules, integrations, long-term maintenance |
 | AI powered software development platform | Tooling for engineers: assistants, agents, review and testing | Teams that already have engineers | Requires skilled people to direct and verify it |
 | Engineering team that works with AI | A delivery team using these tools under senior review | Production systems with a deadline | Depends on the team's method and discipline |
 
@@ -84,8 +84,8 @@ Many business applications need none of it. An approval workflow, an inventory s
 
 ## How Kadmoon applies both meanings
 
-Kadmoon builds [websites and web apps](/services/web-apps) using AI in the first sense on every project. Each build starts from a proven base, roughly half already built. Advanced AI does the heavy lifting on the tailored part, and senior engineers review every step. That combination is how a complete application is delivered in up to two months at a fixed scope and fixed price, from $15,000 to $100,000, in the client's environment, with the client owning the code.
+Kadmoon builds [websites and web apps](/services/web-apps) using AI in the first sense on every project. Each build starts from a proven base, roughly half already built. Advanced AI does the heavy lifting on the tailored part, and senior engineers review every step. That combination is how a complete application is delivered in up to two months at a fixed scope. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page.
 
 AI features in the second sense are included when the scope calls for them and they pass the three-part test above. They are specified like any other requirement, with expected behavior, a fallback and a cost estimate. The method is on the [process](/method) page and price bands are on [pricing](/pricing). For the delivery side of the topic, see [AI assisted software development](/blog/ai-assisted-software-development).
 
-To discuss an application and whether AI features would earn their place in it, [book a 30-minute call](/contact). We will review the workflows, point out where a model helps and where rules are enough, and return a fixed price and date.
+To discuss an application and whether AI features would earn their place in it, [book a 30-minute call](/contact). We will review the workflows, point out where a model helps and where rules are enough, and return a proposal with a fixed scope and a delivery date.

@@ -5,14 +5,14 @@ category: "CRM"
 primaryKeyword: "hubspot alternatives"
 tags: ["hubspot alternatives", "salesforce alternatives", "custom crm", "build your own crm", "CRM"]
 takeaways:
-  - "Switching from one packaged CRM to another keeps the same structure: per-seat pricing, feature tiers and a data model designed for the average company."
+  - "Switching from one packaged CRM to another keeps the same structure: feature tiers and a data model designed for the average company."
   - "A custom CRM is an alternative worth evaluating when your pipeline has stages, objects or rules the packaged products cannot represent without workarounds."
   - "If a packaged CRM fits your process and your team is small, staying on it is the right decision. The case for custom depends on fit, not on preference."
 faqs:
   - q: "What are the main alternatives to HubSpot?"
-    a: "There are two groups. The first is other packaged CRM platforms, such as Salesforce, Pipedrive and Zoho CRM, which differ in price and features but share the same model. The second is a custom CRM built around your own sales process, which you own."
+    a: "There are two groups. The first is other packaged CRM platforms, such as Salesforce, Pipedrive and Zoho CRM, which differ in price and features but share the same model. The second is a custom CRM built around your own sales process."
   - q: "Is a custom CRM more expensive than HubSpot or Salesforce?"
-    a: "At the start, yes. A packaged CRM has a low entry cost that grows with seats and tiers. A custom CRM is a one-time fixed price with no per-seat license. Which is cheaper depends on team size and the number of years considered."
+    a: "At the start, yes. A packaged CRM has a low entry cost that grows with seats and tiers. A custom CRM has an implementation fee and then a monthly subscription. Which is cheaper depends on team size and the number of years considered."
   - q: "Can we move our data out of HubSpot or Salesforce?"
     a: "Yes. Contacts, companies, deals and activity history can be exported or read through the platform's API, then mapped and loaded into the new system. Migration is part of the scope of a custom CRM build."
   - q: "Can a custom CRM keep working with our email, calendar and marketing tools?"
@@ -48,8 +48,8 @@ In practice this changes four things:
 
 - **The model fits.** Nothing is forced into a field that was meant for something else.
 - **Reporting is built in.** The numbers the business runs on come from the system directly.
-- **There is no per-seat license.** Adding a salesperson does not raise the software bill.
-- **You own it.** The code and the data are yours, in your environment. See [who owns the code](/blog/who-owns-the-code-and-why-it-matters).
+- **Operation is included.** The monthly fee covers hosting, monitoring, backups, security updates, support and new versions.
+- **The data is yours.** You can export it whenever you ask, including when the subscription ends.
 
 The trade-off is that a custom CRM has to be scoped and paid for before it is used, and it does not come with a marketplace of ready-made add-ons. Integrations to the tools you depend on are built as part of the project.
 
@@ -59,16 +59,16 @@ Three questions settle most cases.
 
 **Does a packaged CRM fit your sales process with configuration alone?** If yes, use one. If the team keeps parallel spreadsheets or misuses fields to make it work, the fit is poor.
 
-**What does the CRM cost over the next few years at your expected headcount?** Include seats, tier upgrades, add-ons and administration. Compare that total with a one-time build. The method is the same as in any [build vs buy software](/blog/build-vs-buy-software) comparison.
+**What does the CRM cost over the next few years at your expected headcount?** Include seats, tier upgrades, add-ons and administration. Compare that total with the implementation fee and monthly subscription of a build. The method is the same as in any [build vs buy software](/blog/build-vs-buy-software) comparison.
 
 **Is the way you sell an advantage?** If your process is part of why customers choose you, software that enforces a generic process works against it.
 
-A small team with a simple pipeline should stay on a packaged product. A team with a specific process, a growing seat count and reporting that lives in spreadsheets has a real case for building. The signs are covered in more detail in [custom CRM development](/blog/custom-crm-development).
+A small team with a simple pipeline should stay on a packaged product. A team with a specific process and reporting that lives in spreadsheets has a real case for building. The signs are covered in more detail in [custom CRM development](/blog/custom-crm-development).
 
 ## What the move involves
 
 Building your own CRM does not mean a long project. We start from a proven CRM base, roughly half already built, and tailor it to your process. Advanced AI does the heavy lifting and senior engineers review every step.
 
-A typical build covers the pipeline and records, roles and permissions, the migration of contacts, deals and history from the current platform, integrations to email, calendar and accounting, and the reports the business needs. It ships in up to two months at a [fixed price](/pricing) agreed before work starts. The current CRM keeps running until the new one is ready, so the sales team does not stop.
+A typical build covers the pipeline and records, roles and permissions, the migration of contacts, deals and history from the current platform, integrations to email, calendar and accounting, and the reports the business needs. It ships in up to two months, with the scope agreed in writing before work starts. The commercial model is on the [pricing](/pricing) page. The current CRM keeps running until the new one is ready, so the sales team does not stop.
 
-If you are evaluating alternatives and want to know whether custom is realistic for your team, [book a 30-minute call](/contact). We will look at your pipeline, tell you whether a packaged product is enough, and if it is not, give you a fixed price and a date.
+If you are evaluating alternatives and want to know whether custom is realistic for your team, [book a 30-minute call](/contact). We will look at your pipeline, tell you whether a packaged product is enough, and if it is not, give you a written scope, a proposal and a date.

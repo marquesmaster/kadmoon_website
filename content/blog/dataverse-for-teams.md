@@ -107,4 +107,4 @@ Dataverse for Teams is enough for a team-sized app with related data, used insid
 
 A larger system needs a different foundation: full Dataverse where the Microsoft platform fits, or a custom application with its own database where the requirements go past it, such as customer-facing access, heavy integrations, complex calculations or high volume. A custom application can still appear as a tab in Teams and sign users in with their Microsoft 365 accounts.
 
-We build on both sides of that line in our [Microsoft solutions](/services/microsoft-solutions) work, in the client's own tenant, with a fixed scope and a [fixed price](/pricing). If you are deciding where a new app should store its data, [book a 30-minute call](/contact) and we will go through the options with you.
+We build on both sides of that line in our [Microsoft solutions](/services/microsoft-solutions) work, in the client's own tenant, with a fixed scope. The commercial model is explained on the [pricing](/pricing) page. If you are deciding where a new app should store its data, [book a 30-minute call](/contact) and we will go through the options with you.

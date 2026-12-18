@@ -7,7 +7,7 @@ tags: ["bespoke software", "software bespoke", "custom software", "build vs buy"
 takeaways:
   - "Bespoke and custom mean the same thing. The first term is more common in British usage and the second in American usage."
   - "The real choice is rarely between fully bespoke and fully packaged. Most companies sit somewhere between, and the position should be chosen per function."
-  - "The lasting benefits of a system made to order are fit and ownership, and both depend on terms set at the start of the project."
+  - "The lasting benefit of a system made to order is fit, and the terms on code ownership, hosting and data should be set in writing at the start of the project."
 faqs:
   - q: "What is bespoke software?"
     a: "It is software designed and built for a single organization, around its own processes, in contrast to an off-the-shelf product sold in the same form to many customers. The word comes from tailoring, where a bespoke garment is made to one person's measurements."
@@ -16,7 +16,7 @@ faqs:
   - q: "What are the disadvantages of bespoke software?"
     a: "A higher initial outlay than a subscription, a wait before the system is usable, the need to define requirements carefully, and responsibility for maintenance. These are reduced, though not removed, by a clear scope, a fixed price and a build that starts from proven components."
   - q: "Does the client always own bespoke software?"
-    a: "No. Ownership depends on the contract. Some suppliers retain rights to the code or license it back to the client. The assignment of the code should be stated in writing before work begins."
+    a: "No. Ownership depends on the contract. Some suppliers assign the code to the client, and others keep it and license the system to the client. Who owns the code and who owns the data should be stated in writing before work begins."
 ---
 
 Bespoke software is software made to order for one organization. The term is borrowed from tailoring, and it is used in business to distinguish a system built around a company's own process from a product bought ready-made. This article explains where the word comes from and how it relates to custom software, places bespoke software on the range of available options, and examines the trade-offs in fit, time, money and ownership.
@@ -59,20 +59,20 @@ A company whose process is still changing month to month should also wait. Softw
 
 ## The money question
 
-The two options spend money on different schedules. A subscription product has a small initial cost and a recurring fee that usually rises with the number of users and the edition chosen. A system made to order has a larger initial cost and lower recurring costs, mainly hosting and maintenance.
+The two options spend money on different schedules. A subscription product has a small initial cost and a recurring fee that usually rises with the number of users and the edition chosen. A system made to order has a larger initial cost, and its recurring costs for hosting and maintenance are set by the contract.
 
 No general rule says which is lower in total. The comparison has to be made with the company's own figures over a period of several years: license fees at the expected headcount, the cost of configuring and integrating the product, the hours staff spend on work the product does not cover, and on the other side the build price, hosting and an allowance for maintenance and changes. The elements of the build price are explained in [software development cost](/blog/software-development-cost).
 
 ## Ownership
 
-Ownership is the second lasting benefit, and it is not automatic. A company that commissions a system should confirm in the contract that:
+Ownership of a system built to order is not automatic. It is set by the contract, and arrangements differ: some suppliers assign the code to the client, and others keep the code, host the system and license it. A company that commissions a system should confirm that the contract states:
 
-- the source code written for the project is assigned to the client;
-- any pre-existing components from the supplier are licensed to the client without time limit and without per-user fees;
-- the system runs in accounts the client controls;
-- documentation is delivered with the code.
+- who owns the source code written for the project and any pre-existing components from the supplier;
+- that the data belongs to the client, and how it can be exported, including when the contract ends;
+- where the system runs and who operates it;
+- what the recurring fees cover and how they change as users are added.
 
-With these in place, the company can change supplier, hire its own developer or leave the system unchanged for years, and its cost does not rise when it adds staff. Without them, a system built to order can bind the company more tightly than a subscription would. The topic is developed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+With these points in writing, the company knows what it holds, what it licenses and what leaving would involve. Without them, a system built to order can bind the company more tightly than a packaged subscription would. The topic is developed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How to commission it well
 
@@ -87,6 +87,6 @@ With these in place, the company can change supplier, hire its own developer or 
 
 Kadmoon builds in the fourth position of the table: bespoke from a base. Each system starts from a proven base that is roughly half already built, and the remaining work is tailoring to the client's process, data, rules and integrations. Advanced AI does the heavy lifting and senior engineers review every step. The company builds CRM, [ERP](/services/erp), management and internal tools, project and delivery platforms, and websites and web apps.
 
-The scope and the price are fixed before the build begins. Prices range from $15,000 to $100,000, as set out on the [pricing](/pricing) page, and delivery takes up to two months in the client's environment. The client owns the code and pays no per-seat license. The method is described on the [process](/method) page, and the reasoning behind the commercial model in [fixed scope, fixed price software](/blog/fixed-scope-fixed-price-software).
+The scope is fixed in writing before the build begins, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The source code belongs to Kadmoon, and the client owns its data and can export it whenever it asks. The method is described on the [process](/method) page.
 
 To check whether your case calls for a system made to order or for a product, [book a 30-minute call](/contact).

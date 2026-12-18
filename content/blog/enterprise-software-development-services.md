@@ -81,20 +81,20 @@ Rankings of companies that sell enterprise software development services are of 
 1. **Evidence of similar systems.** Ask what the provider has built with comparable roles, integrations and data volumes, and what went wrong on those projects.
 2. **Who is on the team.** Ask whether the people in the sales meetings are the people who will build.
 3. **How scope is written.** A provider that cannot show a sample specification will have trouble controlling scope.
-4. **Ownership.** Confirm that the client receives the source code, the documentation and control of the hosting accounts, with no dependency on a proprietary framework owned by the provider.
-5. **Environment.** Confirm where the system will run. Many organizations require it to run in their own cloud account or tenant.
+4. **Ownership.** Confirm in writing who owns the source code and who owns the data, what documentation the client receives, and how the data can be exported.
+5. **Environment.** Confirm where the system will run and who operates it, and check that against the organization's own policies on hosting and data location.
 6. **Security practice.** Ask how permissions are tested, how secrets are stored and how dependencies are kept current. Compliance obligations specific to the industry should be confirmed with the client's own advisers.
 7. **Use of AI.** Most providers now use AI coding tools. Ask how output is reviewed and who is accountable for it.
 8. **After delivery.** Ask what support looks like, what it costs, and whether another team could take over the code.
 
 ## Where packaged software is the better answer
 
-Custom development is not the default. For processes that are the same in every company, such as payroll, general ledger or email, a packaged product is faster to adopt and is maintained by its vendor. Custom software is justified where the process is specific to the company, where packaged products would need heavy customization, or where per-user licensing does not match how the system would be used. The reasoning is laid out in [build vs buy software](/blog/build-vs-buy-software).
+Custom development is not the default. For processes that are the same in every company, such as payroll, general ledger or email, a packaged product is faster to adopt and is maintained by its vendor. Custom software is justified where the process is specific to the company, where packaged products would need heavy customization, or where the system has to integrate closely with others the company already runs. The reasoning is laid out in [build vs buy software](/blog/build-vs-buy-software).
 
 ## Where Kadmoon fits
 
-Kadmoon offers custom software development services under the fixed-scope model. It builds CRM, [ERP](/services/erp), internal tools, project platforms and web applications, each starting from a proven base that is roughly half built and then tailored to the client's process. Advanced AI does the heavy lifting in the build, and senior engineers review every step. Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), and delivery takes up to two months in the client's environment. The client owns the code, and there is no per-seat license from Kadmoon. The process is described in [how we work](/method).
+Kadmoon offers custom software development services under the fixed-scope model. It builds CRM, [ERP](/services/erp), internal tools, project platforms and web applications, each starting from a proven base that is roughly half built and then tailored to the client's process. Advanced AI does the heavy lifting in the build, and senior engineers review every step. Scope is fixed before work starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page. Kadmoon hosts and operates the system, and the client owns its data and can export it whenever it asks. The process is described in [how we work](/method).
 
 This model fits a system with clear boundaries: one process, a defined set of roles and a known list of integrations. It also fits a first phase of a larger plan. It is not the right model for a multi-year transformation program across many business units, which needs a provider organized for that scale. Related reading: [enterprise web application development](/blog/enterprise-web-application-development).
 
-If you have a system in mind and want to know whether it can be specified and built at a fixed price, [book a 30-minute call](/contact). We will review the scope with you and say plainly whether it fits.
+If you have a system in mind and want to know whether it can be specified and built at a fixed scope, [book a 30-minute call](/contact). We will review the scope with you and say plainly whether it fits.

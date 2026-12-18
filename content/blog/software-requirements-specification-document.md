@@ -110,8 +110,8 @@ The last point matters most. A document approved only by managers tends to descr
 
 ## How Kadmoon specifies a build
 
-Kadmoon commits to a fixed scope and a fixed price, from $15,000 to $100,000, with delivery in up to two months, so the specification is the foundation of the commitment. It is written before the price is set and covers the items in the outline above.
+Kadmoon commits to a fixed scope, with delivery in up to two months, so the specification is the foundation of the commitment. It is written before the proposal is set and covers the items in the outline above.
 
-The method shortens the writing. Each build starts from a proven base that is roughly half already built, so standard behavior such as user management, permissions, audit history and record handling is already defined and demonstrable. The specification concentrates on what is particular to the client: its entities, rules, approvals, reports and integrations. Reviewing a working base with the client's staff also surfaces requirements that a document alone would miss. This applies equally to a CRM, an ERP or a [management tool](/services/internal-tools). The steps are on the [process](/method) page and the price range on the [pricing](/pricing) page.
+The method shortens the writing. Each build starts from a proven base that is roughly half already built, so standard behavior such as user management, permissions, audit history and record handling is already defined and demonstrable. The specification concentrates on what is particular to the client: its entities, rules, approvals, reports and integrations. Reviewing a working base with the client's staff also surfaces requirements that a document alone would miss. This applies equally to a CRM, an ERP or a [management tool](/services/internal-tools). The steps are on the [process](/method) page and the commercial model on the [pricing](/pricing) page.
 
 If you have a draft specification, or only a description of the problem, [book a 30-minute call](/contact) and we will tell you what is still missing before it can be priced.

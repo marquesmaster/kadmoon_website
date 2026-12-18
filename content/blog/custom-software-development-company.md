@@ -16,9 +16,9 @@ faqs:
   - q: "Should I choose the lowest quote?"
     a: "Only if the quotes cover the same scope under the same terms, which is rarely the case. Check what each one includes, who carries the risk of an overrun and what you own at the end before comparing totals."
   - q: "How is Kadmoon different from other development companies?"
-    a: "We build from a proven base that is roughly half already built, tailor it to the client, and commit to a fixed scope and a fixed price between $15,000 and $100,000 with delivery in up to two months. The client owns the code."
+    a: "We build from a proven base that is roughly half already built, tailor it to the client, and commit to a fixed scope with delivery in up to two months. Each system has an implementation fee and then a monthly subscription. Kadmoon hosts and operates the system, and the client owns its data."
   - q: "How much does it cost to develop custom software?"
-    a: "The cost depends on the scope: the number of screens and workflows, the integrations with other systems, the volume of data to migrate, security and compliance needs, and the seniority and location of the team. Pricing models also differ, with hourly billing shifting the risk of overruns to the client. Kadmoon works with a fixed scope and a fixed price between $15,000 and $100,000."
+    a: "The cost depends on the scope: the number of screens and workflows, the integrations with other systems, the volume of data to migrate, security and compliance needs, and the seniority and location of the team. Pricing models also differ, with hourly billing shifting the risk of overruns to the client. Kadmoon works with a fixed scope, an implementation fee and a monthly subscription, with the amounts set in the proposal."
 ---
 
 A custom software development company builds systems to order for clients whose needs are not met by a packaged product. Choosing one is difficult because the buyer usually commissions software a few times in a career, while the seller negotiates such contracts every month. This article sets out a selection method in five steps: prepare a brief, build a shortlist, compare proposals, check the people and the process, and read the contract.
@@ -47,7 +47,7 @@ Filter candidates on facts that can be checked:
 - **Type of work.** A firm that builds consumer mobile apps works differently from one that builds business systems such as CRM, ERP and internal tools. Look for a match with the kind of system needed.
 - **Project size.** A supplier whose usual project is far larger or far smaller than yours will be a poor fit in either direction.
 - **Commercial model.** Decide whether hourly billing, a dedicated team or a fixed price suits the situation, and exclude suppliers that do not offer it.
-- **Ownership terms.** Exclude any supplier that will not assign the code to the client.
+- **Ownership terms.** Ask each supplier to state in writing who owns the code and the data, where the system runs and how the data can be exported, and exclude any that will not.
 
 ## Step 3: compare proposals on the same terms
 
@@ -86,21 +86,21 @@ The proposal describes intentions. These checks test whether a custom software d
 
 The contract should cover, at minimum:
 
-1. assignment of the code and related rights to the client on payment;
+1. who owns the code and who owns the data, where the system runs and who operates it, and how the client can export its data;
 2. acceptance criteria and the review period for each delivery;
 3. the change procedure;
 4. the warranty: its length and what it covers;
 5. confidentiality and the handling of the client's data;
 6. what the client receives if the engagement ends early.
 
-Have the company's lawyer review it. Ownership and exit terms decide whether the system remains under the client's control, as discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+Have the company's lawyer review it. Ownership and exit terms decide what the client keeps if the relationship ends, as discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## Warning signs
 
 - A price given before any questions were asked.
 - No written exclusions.
-- Reluctance to give repository access during the project.
-- A system that can only run on the supplier's own platform.
+- No written statement of who owns the code and the data.
+- No defined way for the client to export its data.
 - Payment schedule tied to dates and not to deliveries.
 - A different team in each meeting.
 
@@ -110,6 +110,6 @@ None of these proves bad faith, but each one shifts risk to the client and shoul
 
 Kadmoon is a US custom software company that builds CRM, [ERP](/services/erp), management and internal tools, project platforms, and websites and web apps. Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step.
 
-On the criteria above: the scope is written as checkable items before the price is set, the price is fixed between $15,000 and $100,000, delivery takes up to two months and happens in the client's environment, and the client owns the code with no per-seat license. The stages and their gates are on the [process](/method) page, and the [pricing](/pricing) page explains what moves a project within the range.
+On the criteria above: the scope is written as checkable items before the price is set, and delivery takes up to two months. The commercial model differs from a one-time build with code assignment. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user. Kadmoon hosts and operates the system and the source code belongs to Kadmoon. The client owns its data and can export it whenever it asks, including when the subscription ends. The stages and their gates are on the [process](/method) page, and the [pricing](/pricing) page explains the model.
 
 This model fits companies that can define what they need. A company still exploring an idea, or one that needs a permanent engineering team, should look at other arrangements. To find out which applies to you, [book a 30-minute call](/contact) and bring your brief, even in draft.

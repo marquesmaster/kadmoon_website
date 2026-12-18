@@ -99,7 +99,7 @@ A built system fits when the process is central to the business and specific to 
 - Volume or number of participants makes per-user or per-transaction licensing a poor fit.
 - The company wants to own the logic and change it on its own schedule.
 
-Kadmoon builds these as [management and internal tools](/services/internal-tools). Each build starts from a proven base, roughly half already built, and is tailored to the redesigned process, with integrations to the systems that hold the data. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed, from $15,000 to $100,000, with delivery in up to two months, in the client's environment, and the client owns the code. See [pricing](/pricing) and [process](/method).
+Kadmoon builds these as [management and internal tools](/services/internal-tools). Each build starts from a proven base, roughly half already built, and is tailored to the redesigned process, with integrations to the systems that hold the data. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. See [pricing](/pricing) and [process](/method).
 
 Companies that want outside help with the selection and mapping work itself can read [business process automation services](/blog/business-process-automation-services) for what such an engagement should include.
 

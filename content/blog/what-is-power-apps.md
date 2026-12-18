@@ -89,6 +89,6 @@ It is a weaker fit in these cases:
 
 For internal forms, approvals and tracking over SharePoint or Dataverse, Power Apps is usually enough and is faster to deliver than a coded application. When the application needs external users, a complex interface, heavy business rules or high volume, custom code is the better choice, often still using Microsoft 365 for sign-in and documents.
 
-Kadmoon builds on both sides of that line. Our [Microsoft solutions](/services/microsoft-solutions) service delivers Power Apps, Power Automate and SharePoint solutions in the client's own tenant, with custom code where the platform reaches its limit. The scope and the price are fixed before work starts, as described on the [pricing](/pricing) page, and the delivery steps are in [how we work](/method). Kadmoon charges no per-seat license of its own. Microsoft licensing is separate and depends on your plan.
+Kadmoon builds on both sides of that line. Our [Microsoft solutions](/services/microsoft-solutions) service delivers Power Apps, Power Automate and SharePoint solutions in the client's own tenant, with custom code where the platform reaches its limit. The scope is fixed in writing before work starts, the commercial model is explained on the [pricing](/pricing) page, and the delivery steps are in [how we work](/method). Microsoft licensing is separate and depends on your plan.
 
 To check whether your case belongs on Power Apps or in a custom application, [book a 30-minute call](/contact).

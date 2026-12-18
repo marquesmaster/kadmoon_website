@@ -16,7 +16,7 @@ faqs:
   - q: "How long does an enterprise rollout take?"
     a: "It depends on the number of teams, the integrations and the amount of process change. The configuration is usually the shorter part. Agreeing on common stages, fields and reporting rules, and training people, takes longer."
   - q: "Can a custom platform meet enterprise security requirements?"
-    a: "A built platform can integrate with the corporate identity provider, enforce role-based access, keep audit logs and run in the company's own environment. The specific requirements are defined with the client's security team before the scope is fixed."
+    a: "A built platform can integrate with the corporate identity provider, enforce role-based access and keep audit logs. The specific requirements are defined with the client's security team before the scope is fixed."
 ---
 
 Project management software for enterprise is evaluated on different criteria from the tools a single team picks for itself. A team needs to track its tasks. A large organization needs many teams to track work in a way that can be governed, secured and summarized, which is why project management software for enterprise is as much about administration and integration as about task lists. This article sets out the requirements, the trade-offs in a rollout, how to evaluate vendors, and where a platform built for a business unit fits.
@@ -84,6 +84,6 @@ The case for building is narrower and usually sits in one business unit. Some pr
 
 We build [project and delivery platforms](/services/project-platforms) for a defined process, not a company-wide replacement of the corporate tool. Each build starts from a proven base, roughly half already built, with roles and permissions, audit history, workflow, notifications and reporting. We tailor it to the unit's stages and rules and connect it to the corporate identity provider, the finance system and the portfolio reporting the company already uses. Security requirements are agreed with the client's security team before the scope is closed. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work begins, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and there is no per-seat license, which is relevant where many occasional users need access. The delivery method is described in [how we work](/method).
+Scope is fixed before work begins, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data. The delivery method is described in [how we work](/method).
 
 If one of your core delivery processes is running on a heavily customized general tool, [book a 30-minute call](/contact). We will assess whether it should stay there or move to a platform built for it.

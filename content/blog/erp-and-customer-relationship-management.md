@@ -79,7 +79,7 @@ With two separate products, these cases require a large and fragile integration 
 
 We build both sides: a [custom CRM](/services/crm) and a [custom ERP](/services/erp), separately or as one system. Each build starts from a proven base, roughly half already built, and is tailored to the way the client sells and delivers. Advanced AI does the heavy lifting and senior engineers review every step.
 
-A common first scope is the path from quote to invoice, because it crosses the boundary where most errors occur. The general ledger usually stays in the accounting package the company already uses. Scope and price are fixed, from $15,000 to $100,000, delivered in up to two months, in the client's environment, with the code owned by the client and no per-seat license. See [pricing](/pricing) and [process](/method) for details.
+A common first scope is the path from quote to invoice, because it crosses the boundary where most errors occur. The general ledger usually stays in the accounting package the company already uses. The scope is fixed and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. See [pricing](/pricing) and [process](/method) for details.
 
 A pair of packaged products is the better answer when the sales process and the operation are both close to standard and the handoff is a simple order. In that case, choose good products and invest in a clean integration.
 

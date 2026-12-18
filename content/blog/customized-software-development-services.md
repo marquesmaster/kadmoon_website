@@ -16,7 +16,7 @@ faqs:
   - q: "What types of software developers work on a custom project?"
     a: "There is no official list. On a business system the usual roles are front-end and back-end developers, a database or data engineer, a quality assurance engineer, a DevOps or infrastructure engineer, a designer and a technical lead. Small teams combine several of these in one person."
   - q: "How much do customized software development services cost?"
-    a: "Cost depends on scope, integrations and data migration. Hourly contracts have no fixed total. Kadmoon works with a fixed scope and a fixed price, from $15,000 to $100,000, agreed before the build starts."
+    a: "Cost depends on scope, integrations and data migration. Hourly contracts have no fixed total. Kadmoon works with a fixed scope agreed before the build starts, an implementation fee and a monthly subscription, with the amounts set in the proposal."
 ---
 
 Customized software development services are the work a provider does to design, build and deliver software that fits one company, in place of a packaged product used as it comes. Search results for customized software development services are mostly lists of companies, which helps little without a way to compare them. This article explains what the term covers, the degrees of customization, what a service should include, the contract models, and the questions that separate one provider from another.
@@ -34,8 +34,8 @@ The terms custom, customized and bespoke are used almost interchangeably by prov
 | Configuration | Settings, fields and workflows inside a packaged product | The vendor owns the product, you own the data | Your process is close to standard |
 | Extension | Add-ons, scripts or integrations around a packaged product | Mixed. Extensions may be yours, the core is not | A few gaps in an otherwise good fit |
 | Low-code build | An application assembled on a platform | You own the app, within the platform license | Forms, lists and approvals for internal users |
-| Tailored build from a base | A provider's tested foundation adapted to your process | You, if the contract transfers the full code | The process is specific and time matters |
-| Fully bespoke | Everything written from an empty repository | You | Unusual requirements with no usable precedent |
+| Tailored build from a base | A provider's tested foundation adapted to your process | Set by the contract | The process is specific and time matters |
+| Fully bespoke | Everything written from an empty repository | Set by the contract | Unusual requirements with no usable precedent |
 
 Moving down the table increases fit and control. It also increases the responsibility for defining what the software must do. The comparison between the first and the last rows is covered in [build vs buy software](/blog/build-vs-buy-software).
 
@@ -75,8 +75,8 @@ No model is correct for every case. A fixed price is appropriate when the system
 A list of companies ranked by a directory does not show how each one works. These questions do.
 
 1. Can you show a system similar in type to mine, and explain what was difficult in it?
-2. Who owns the source code, and when is it transferred? The reasons are explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
-3. Is there any license fee payable to you after delivery?
+2. Who owns the source code, and who owns the data? The arrangements are explained in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+3. What recurring fees apply after delivery, and what do they cover?
 4. Where will the system run, and who holds the administrator access?
 5. What exactly is included in the price, and how is a change handled?
 6. What do you need from my team, and how many hours per week?
@@ -86,12 +86,12 @@ A provider that answers these in writing is easier to hold to account than one t
 
 ## When a packaged product is the better choice
 
-If the process is standard, such as general ledger accounting, payroll or email marketing, a packaged product is the right choice. It is already built and maintained by the vendor. Customized software development services are justified when the process is specific to the company, when several products would have to be connected to cover it, or when per-user license fees grow with headcount for functions the company barely uses.
+If the process is standard, such as general ledger accounting, payroll or email marketing, a packaged product is the right choice. It is already built and maintained by the vendor. Customized software development services are justified when the process is specific to the company or when several products would have to be connected to cover it.
 
 ## Where Kadmoon fits
 
 Kadmoon is a US custom-software company. It works in the fourth row of the table above: each system starts from a proven base, roughly half already built, and is tailored to how the client works. The systems are CRM, ERP, [internal tools](/services/internal-tools), project platforms, websites and web apps, and business software on Microsoft 365. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The contract is fixed scope and fixed price, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months, in the client's environment. The client owns the code, and Kadmoon charges no per-seat license. The steps and the review gates are described in [how we work](/method).
+The contract is fixed scope, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user (see [pricing](/pricing)). Kadmoon hosts and operates the system and the source code belongs to Kadmoon. The client owns its data and can export it whenever it asks, including when the subscription ends. The steps and the review gates are described in [how we work](/method).
 
 To find out whether your case calls for a built system or a packaged product, [book a 30-minute call](/contact).

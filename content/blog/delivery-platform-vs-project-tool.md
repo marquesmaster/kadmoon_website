@@ -46,10 +46,10 @@ Because the stages and the reporting match your process, the platform becomes th
 
 ## Start where delivery is hardest
 
-You do not have to replace every tool at once. The practical approach is to build the platform around the part of delivery that is hardest to run today, the part where the workarounds cost the most, and grow it from there. We start from a proven base and tailor it, so a focused platform ships in [weeks at a fixed price](/pricing), and connects to the systems you already run.
+You do not have to replace every tool at once. The practical approach is to build the platform around the part of delivery that is hardest to run today, the part where the workarounds cost the most, and grow it from there. We start from a proven base and tailor it, so a focused platform ships in weeks at a fixed scope, and connects to the systems you already run. The [pricing](/pricing) page explains how it is charged.
 
 ## When a general tool is still right
 
 If your delivery fits a general project tool and the team works well inside it, keep it. Packaged project management software for agencies covers standard client work well. A custom platform earns its cost when the workarounds are constant: separate spreadsheets for the numbers, manual client updates, and reporting that is always put together after the fact.
 
-If that is where your team is, [book a 30-minute call](/contact). We will look at how you deliver, scope a platform around it, and give you a fixed price and a date.
+If that is where your team is, [book a 30-minute call](/contact). We will look at how you deliver, scope a platform around it, and give you a proposal and a date.

@@ -101,6 +101,6 @@ For these, the [Power Apps Patch function](/blog/power-apps-patch-function) give
 
 For internal data entry over SharePoint or Dataverse, Power Apps forms are enough and are quick to deliver. When a screen needs dense editable grids, complex multi-step transactions, offline work with conflict handling, or use by many external people, a coded application with its own database handles the requirement with less strain.
 
-Kadmoon builds business software on Microsoft 365 in the client's own tenant through its [Microsoft solutions](/services/microsoft-solutions) service, and writes custom code where the platform reaches its limit. Projects have a fixed scope and a fixed price, shown on the [pricing](/pricing) page, and follow the steps in [how we work](/method). Microsoft licensing is separate and depends on your plan.
+Kadmoon builds business software on Microsoft 365 in the client's own tenant through its [Microsoft solutions](/services/microsoft-solutions) service, and writes custom code where the platform reaches its limit. Projects have a fixed scope and follow the steps in [how we work](/method). The commercial model is explained on the [pricing](/pricing) page. Microsoft licensing is separate and depends on your plan.
 
 If your forms have become hard to maintain or are losing data, [book a 30-minute call](/contact) and we will look at the design with you.

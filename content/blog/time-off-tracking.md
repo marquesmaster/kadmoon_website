@@ -88,6 +88,6 @@ This is the same reasoning as any [build vs buy software](/blog/build-vs-buy-sof
 
 Kadmoon builds leave management as a module of a larger system, usually a [project or delivery platform](/services/project-platforms) or a scheduling system. The build starts from a proven base, roughly half already built, which includes users, roles, approvals, notifications and audit history. On top of it we configure the leave types and policy rules the client has confirmed, the request and approval flow, the calendar, and the connections to payroll and to the schedule or capacity plan. Advanced AI does the heavy lifting in the build and senior engineers review every step.
 
-The scope and the price are fixed before work starts, [from $15,000 to $100,000](/pricing), and delivery takes up to two months in the client's environment. The client owns the code and there is no per-seat license. The steps are described in [how we work](/method).
+The scope is fixed in writing before work starts, and delivery takes up to two months. Kadmoon hosts the system for an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page, and the client owns its data. The steps are described in [how we work](/method).
 
 If leave is currently tracked in a spreadsheet that feeds a schedule by hand, [book a 30-minute call](/contact). We will tell you whether a packaged HR product solves it or whether it belongs in a system built around your operation.

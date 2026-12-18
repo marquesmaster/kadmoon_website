@@ -102,6 +102,6 @@ In these cases the document store is one part of a matter workflow system, and t
 
 ## How Kadmoon approaches it
 
-We build matter and document systems as part of our [internal tools](/services/internal-tools) work, either as a custom application or on SharePoint and the Power Platform in the firm's own tenant. Each build starts from a proven base and is tailored to the firm's matter types, templates and security policy. Scope and [price](/pricing) are fixed before work starts, delivery takes up to two months, and the firm owns the code. Retention periods, confidentiality rules and similar requirements are defined by the firm with its advisers, and we implement what the firm specifies.
+We build matter and document systems as part of our [internal tools](/services/internal-tools) work, either as a custom application or on SharePoint and the Power Platform in the firm's own tenant. Each build starts from a proven base and is tailored to the firm's matter types, templates and security policy. The scope is fixed before work starts and delivery takes up to two months. The pricing model is explained on the [pricing](/pricing) page. Retention periods, confidentiality rules and similar requirements are defined by the firm with its advisers, and we implement what the firm specifies.
 
 If your firm's documents are split between a file server, inboxes and a practice management product, [book a 30-minute call](/contact). We will tell you plainly whether a packaged product covers your case or whether a build is worth considering.

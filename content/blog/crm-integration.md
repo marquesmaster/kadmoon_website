@@ -105,6 +105,6 @@ Sometimes the list of integrations reveals a different problem. If the CRM needs
 
 Integrations are part of the fixed scope of every system we build. Each flow is specified before work starts: source, destination, trigger, matching rule, field mapping and error handling. We start from a proven base, roughly half already built, and advanced AI does the heavy lifting while senior engineers review every step. The method is on the [process](/method) page.
 
-Builds are priced in advance, from $15,000 to $100,000, and delivered in up to two months in the client's environment, with the code owned by the client. See [pricing](/pricing).
+Builds are scoped in advance and delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. See [pricing](/pricing).
 
 To map the integrations around your CRM and decide which are worth building, [book a 30-minute call](/contact).

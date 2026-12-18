@@ -7,7 +7,7 @@ tags: ["cloud warehouse management system", "warehouse management system", "syst
 takeaways:
   - "A cloud WMS removes the on-site server and makes multi-site visibility simple, and it makes the warehouse dependent on network quality between the floor and the hosted system."
   - "The decisive technical checks are response time on handheld devices, behavior during a connection loss, label printing from the cloud and integration with on-site equipment."
-  - "Hosted does not have to mean rented: a warehouse system can run in the company's own cloud account with the same access from every site."
+  - "Cloud delivery and the commercial terms are separate questions: the contract should state who hosts and operates the system, who owns the data and how it can be exported."
 faqs:
   - q: "What is a cloud warehouse management system?"
     a: "It is warehouse management software hosted by a vendor or a cloud provider and used through browsers and mobile devices, with no application server in the warehouse building."
@@ -77,16 +77,16 @@ A hosted product suits companies with several sites, companies without IT staff 
 
 More care is needed for sites with unreliable internet service, operations with heavy automation that require tight real-time control, and companies whose processes depart far from the standard and need deep changes to the software.
 
-## Hosted in your own account
+## Who hosts and operates the system
 
-Cloud delivery and vendor subscription are often treated as the same thing. They are separate decisions. A warehouse system can run in a cloud account that belongs to the company. Workers and offices reach it through the internet exactly as they would a vendor's product. The company controls the database, the timing of every change and the connections to other systems, and it is free to place a small local component in the warehouse for printing or for buffering scans during a connection loss.
+Cloud delivery and vendor subscription are often treated as the same thing. They are separate decisions. A warehouse system can be a packaged product on the vendor's platform, a custom system hosted and operated by the company that built it, or a system in a cloud account that belongs to the company using it. Workers and offices reach it through the internet in all three cases. The contract should state who owns the code and who owns the data, where the system runs and who operates it, how the data can be exported, and what the recurring fees cover. A small local component can be placed in the warehouse for printing or for buffering scans during a connection loss.
 
-This arrangement is practical for a custom system. A packaged hosted product remains the right choice for a conventional warehouse that wants the vendor to operate everything and whose processes match the standard. The general reasoning is in [build vs buy software](/blog/build-vs-buy-software).
+A custom system is practical when the processes depart from the standard. A packaged hosted product remains the right choice for a conventional warehouse that wants the vendor to operate everything and whose processes match the standard. The general reasoning is in [build vs buy software](/blog/build-vs-buy-software).
 
 ## How Kadmoon builds it
 
-Kadmoon builds warehouse functions as part of a [custom ERP](/services/erp) or as a dedicated operations system, delivered in the client's environment, which can be the client's own cloud account. The build starts from a proven base with roughly half already built (items, bins, movements, orders, users, reporting). The scanning screens, put-away and picking rules, labels and integrations are tailored to the warehouse. Advanced AI does the heavy lifting and senior engineers review every step.
+Kadmoon builds warehouse functions as part of a [custom ERP](/services/erp) or as a dedicated operations system, which Kadmoon hosts and operates. The build starts from a proven base with roughly half already built (items, bins, movements, orders, users, reporting). The scanning screens, put-away and picking rules, labels and integrations are tailored to the warehouse. Advanced AI does the heavy lifting and senior engineers review every step.
 
-The scope and [price are fixed](/pricing) before work starts, from $15,000 to $100,000, with delivery in up to two months. The client owns the code and there is no per-seat license, so adding workers, devices or sites does not add software fees. The related topic of hosted stock records without directed warehouse work is covered in [cloud based inventory management system](/blog/cloud-based-inventory-management-system).
+The scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. The client owns its data and can export it whenever it asks. The related topic of hosted stock records without directed warehouse work is covered in [cloud based inventory management system](/blog/cloud-based-inventory-management-system).
 
 If you are evaluating a cloud warehouse management system and want an independent view of the trade-offs for your site, [book a 30-minute call](/contact). We will go through your connectivity, devices and processes and say which arrangement fits. The delivery steps are in [how we work](/method).

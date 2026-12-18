@@ -90,6 +90,6 @@ A packaged product remains the right choice when projects are self-contained, wh
 
 We build scheduling as part of a [project and delivery platform](/services/project-platforms) tailored to the client's process. The build starts from a proven base, roughly half already built, with projects, tasks, roles, approvals and reporting in place. We then add what is specific: the client's project templates with their standard dependencies, the calendars, the baseline and variance reports, and the integrations that feed dates from the ERP, the CRM or the field. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work begins, [from $15,000 to $100,000](/pricing), with delivery in up to two months in the client's environment. The client owns the code and pays no per-seat license. The method is described in [how we work](/method).
+Scope is fixed in writing before work begins, with delivery in up to two months. Kadmoon hosts the system for an implementation fee and then a monthly subscription, with a base per system and an amount per active user (see [pricing](/pricing)), and the client owns its data. The method is described in [how we work](/method).
 
 If your schedules are maintained by copying dates between systems, [book a 30-minute call](/contact). We will review how your dates are produced and say plainly whether a packaged scheduler or a built module fits.

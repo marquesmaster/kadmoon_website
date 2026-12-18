@@ -96,6 +96,6 @@ There are three routes, and most companies use more than one.
 
 The third route follows the usual [build vs buy software](/blog/build-vs-buy-software) reasoning. It is justified when the process is specific to the company and central to how it operates.
 
-Kadmoon builds systems on that third route: [management and internal tools](/services/internal-tools), CRM and ERP with AI steps placed where the work happens. Each build starts from a proven base, roughly half already built, and is tailored to the client's process. Scope and [price](/pricing) are fixed, from $15,000 to $100,000, with delivery in up to two months in the client's environment. The client owns the code.
+Kadmoon builds systems on that third route: [management and internal tools](/services/internal-tools), CRM and ERP with AI steps placed where the work happens. Each build starts from a proven base, roughly half already built, and is tailored to the client's process. The scope is fixed, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data.
 
 If you have a candidate use and want to know which route fits, [book a 30-minute call](/contact). We will look at the task, the data and the risk, and say plainly whether a packaged tool is enough.

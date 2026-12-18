@@ -80,7 +80,7 @@ The stages are typically:
 1. **Scope.** The process is mapped and the deliverable is written down and approved.
 2. **Design.** Screens, flows and architecture are defined and approved.
 3. **Build.** The system is built in iterations, with a working version reviewed each week.
-4. **Launch.** The system is deployed in the client's environment, with documentation and handover.
+4. **Launch.** The system is deployed and goes into use, with documentation.
 
 A change requested after the scope is approved is described and decided separately, so the agreed scope continues unchanged in the meantime.
 

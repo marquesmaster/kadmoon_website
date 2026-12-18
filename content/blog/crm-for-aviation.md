@@ -16,7 +16,7 @@ faqs:
   - q: "Should the CRM store maintenance or airworthiness records?"
     a: "Generally no. Those records have their own regulatory requirements and belong in the maintenance system. The CRM can show a summary or a link. The exact requirements should be confirmed with your compliance staff."
   - q: "How much does a custom CRM for an aviation company cost?"
-    a: "Kadmoon builds at a fixed price between $15,000 and $100,000, depending on scope, with delivery in up to two months. The price is agreed before the build begins."
+    a: "Kadmoon charges an implementation fee and then a monthly subscription, with a base per system and an amount per active user. The amounts depend on scope and are set in the proposal before the build begins. Delivery takes up to two months."
   - q: "What does CRM stand for in aviation?"
     a: "In flight operations, CRM usually stands for crew resource management, the training and practices that cover communication, teamwork and decision making among flight crews. On the commercial side of an aviation business, CRM stands for customer relationship management, the software that tracks customers, quotes and sales activity. This article deals with the second meaning."
   - q: "What are the four types of CRM?"
@@ -90,6 +90,6 @@ If an aviation suite already runs operations and its customer module covers the 
 
 A system built for the company fits when the commercial process spans divisions, when quoting rules are specific, or when the customer module of the operational suite is too limited and the general CRM needs so much configuration that it has become a project of its own.
 
-Kadmoon builds a [custom CRM](/services/crm) from a proven base, roughly half already built, and tailors the rest: the aircraft record and its ownership history, the quote builder, the inspection forecast, the integrations. Advanced AI does the heavy lifting and senior engineers review every step. Scope and price are fixed in advance, from $15,000 to $100,000 as explained on the [pricing](/pricing) page, and delivery takes up to two months following our [process](/method). The system runs in your environment, you own the code, and there is no per-seat license. Why ownership matters over the long term is discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+Kadmoon builds a [custom CRM](/services/crm) from a proven base, roughly half already built, and tailors the rest: the aircraft record and its ownership history, the quote builder, the inspection forecast, the integrations. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed in advance, and delivery takes up to two months following our [process](/method). Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. You own your data and can export it on request.
 
 To review your commercial process and see which option fits, [book a 30-minute call](/contact). We will tell you plainly if a packaged product is the better answer.

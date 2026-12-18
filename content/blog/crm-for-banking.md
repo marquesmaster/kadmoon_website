@@ -99,6 +99,6 @@ A common outcome with large platforms in small institutions is partial adoption:
 
 Kadmoon builds a [custom CRM](/services/crm) from a proven base, roughly half already built, with customers, relationships, activities, pipeline, tasks, permissions and audit history. The tailored half is the institution's own: the load from the core, householding rules, referral routing, onboarding sequences and the commercial pipeline. Advanced AI does the heavy lifting and senior engineers review every step. Kadmoon implements the controls the bank's compliance and security teams specify and does not certify regulatory compliance.
 
-Scope and price are fixed in advance, from $15,000 to $100,000 (see [pricing](/pricing)), with delivery in up to two months following our [process](/method). The system is deployed in the bank's own environment, which keeps customer data inside the institution's controls. The bank owns the code and pays no per-seat license, so every branch employee can use the referral function without a license calculation. Ownership is discussed in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+Scope is fixed in advance, with delivery in up to two months following our [process](/method). Each system has an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page. Kadmoon hosts and operates the system, and the bank owns its data and can export it whenever it asks.
 
 To discuss your core, your priorities and the options, [book a 30-minute call](/contact).

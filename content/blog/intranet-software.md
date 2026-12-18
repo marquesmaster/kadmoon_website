@@ -91,6 +91,6 @@ In these cases the news and pages are the small part, and the tools are the prod
 
 We build custom intranets and employee portals as part of our [internal tools](/services/internal-tools) work. Where the company runs on Microsoft 365, we often build on SharePoint and the Power Platform in the client's own tenant, adding custom code where the platform reaches its limit, as described under [Microsoft solutions](/services/microsoft-solutions). Where the requirements go further, we build a web application that signs employees in with their existing accounts.
 
-Each build starts from a proven base and is tailored to the company's processes. The scope and the [price](/pricing) are fixed before work starts, delivery takes up to two months, and the client owns the code. We charge no per-seat license of our own. Microsoft licensing, where it applies, is separate and depends on the client's plan.
+Each build starts from a proven base and is tailored to the company's processes. The scope is fixed before work starts and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page, and the client owns its data. Microsoft licensing, where it applies, is separate and depends on the client's plan.
 
 If your intranet is a set of links that few people open, or you are choosing a product and are unsure whether it will cover the operational part, [book a 30-minute call](/contact). We will go through the task list with you and say which type of solution fits.

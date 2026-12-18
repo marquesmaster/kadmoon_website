@@ -90,6 +90,6 @@ In those cases a single system holding clients, engagements, staffing, time, bil
 
 Kadmoon builds [management and internal tools](/services/internal-tools) and [project and delivery platforms](/services/project-platforms) from a proven base, roughly half already built. The tailored part is the firm's engagement terms, rate structures, staffing rules and reports. Advanced AI does the heavy lifting in development, and senior engineers review every step.
 
-Scope and price are fixed before work starts, within the range on the [pricing](/pricing) page, with delivery in up to two months in the firm's own environment. The firm owns the code and pays no per-seat license. Accounting usually stays in the existing package, with an integration that sends invoices and reads payments.
+Scope is fixed before work starts, with delivery in up to two months. Kadmoon hosts the system as a monthly subscription after an implementation fee, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. The firm owns its data. Accounting usually stays in the existing package, with an integration that sends invoices and reads payments.
 
 If your partners are waiting on spreadsheets to learn utilization or margin, [book a 30-minute call](/contact). We will review your billing models and current tools and tell you whether better configuration, a packaged suite or a built system fits your firm.

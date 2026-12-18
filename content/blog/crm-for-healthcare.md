@@ -94,14 +94,14 @@ For an organization whose needs match one of these, a packaged product is the ri
 
 ## When a custom healthcare CRM fits
 
-A build is worth considering in specific circumstances. An organization has an intake process with steps no product models, such as clinical screening, benefits verification and a waitlist with priority rules. A group has grown by acquisition, runs several EHR and scheduling systems, and needs one view of referrals across all of them. A provider wants the system in its own environment under its own controls instead of in a multi-tenant product. Or the licensing model charges per user for a large front-desk and call center staff that uses a small part of the product.
+A build is worth considering in specific circumstances. An organization has an intake process with steps no product models, such as clinical screening, benefits verification and a waitlist with priority rules. A group has grown by acquisition, runs several EHR and scheduling systems, and needs one view of referrals across all of them. Or the organization needs reports in its own terms that no product produces.
 
-A [custom CRM](/services/crm) implements the organization's own referral and intake workflow, with access rules and audit logging defined together with its compliance team, and runs in the client's environment. Connections to the EHR and scheduling systems carry only the agreed fields, through whatever interfaces those systems provide, following the approach in [CRM integration](/blog/crm-integration). Related uses of automation in this field are covered in [AI agents for healthcare](/blog/ai-agents-for-healthcare).
+A [custom CRM](/services/crm) implements the organization's own referral and intake workflow, with access rules and audit logging defined together with its compliance team. Connections to the EHR and scheduling systems carry only the agreed fields, through whatever interfaces those systems provide, following the approach in [CRM integration](/blog/crm-integration). Related uses of automation in this field are covered in [AI agents for healthcare](/blog/ai-agents-for-healthcare).
 
 ## How Kadmoon builds it
 
 We begin with a proven CRM base, roughly half already built, and tailor the remainder to the organization: referral and intake stages, records, roles and permissions, reporting and integrations. Advanced AI does the heavy lifting in development and senior engineers review every step, as set out on our [process](/method) page. Security and access requirements supplied by the client's compliance advisers are part of the fixed scope.
 
-Builds cost from $15,000 to $100,000 at a fixed price and are delivered in up to two months. The client owns the code. See [pricing](/pricing).
+Builds are delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. See [pricing](/pricing).
 
 To discuss your referral or intake workflow and whether a packaged product or a build suits it, [book a 30-minute call](/contact).

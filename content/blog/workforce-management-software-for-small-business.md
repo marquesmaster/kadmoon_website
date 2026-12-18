@@ -86,6 +86,6 @@ In these cases the scheduling rules sit in data that the packaged product does n
 
 Kadmoon builds [management and internal tools](/services/internal-tools) starting from a proven base, with roughly half of the system already built, and tailors the rest to how the client operates. For a workforce system that usually means the client's own assignment rules, a mobile view for workers, time capture tied to jobs, an approval step for exceptions and an export to the payroll provider the client already uses. Payroll calculation stays with the payroll system.
 
-The scope and price are fixed before work begins, from $15,000 to $100,000 (see [pricing](/pricing)), and delivery takes up to two months in the client's environment. Advanced AI does the heavy lifting and senior engineers review every step, as described in [our process](/method). The client owns the code, and there is no per-seat license as headcount grows.
+The scope is fixed before work begins, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. Advanced AI does the heavy lifting and senior engineers review every step, as described in [our process](/method). The monthly fee has a base per system and an amount per active user, and the client owns its data.
 
 If your schedule is held together by one person and a spreadsheet, [book a 30-minute call](/contact). We will look at your rules and tell you whether a packaged product covers them.

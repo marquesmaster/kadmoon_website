@@ -7,7 +7,7 @@ tags: ["cloud based construction project management software", "project manageme
 takeaways:
   - "The practical benefit of the cloud in construction is one current set of drawings, RFIs and logs shared by the office, the field and outside parties."
   - "The questions that separate products are offline behavior on site, access for subcontractors and owners, data export and the accounting connection."
-  - "A cloud system can also be one the contractor owns, built around its process and hosted in its own cloud account."
+  - "A cloud system can also be one built around the contractor's process, hosted by the firm that built it, with the data owned by the contractor."
 faqs:
   - q: "What does cloud based mean for construction software?"
     a: "The software and its data run on servers reached over the internet, instead of on a computer in the contractor's office. Users open it in a browser or a mobile app, and everyone works on the same current information."
@@ -16,10 +16,10 @@ faqs:
   - q: "Who owns the project data in a cloud product?"
     a: "The contract with the vendor defines it. Contractors should confirm that they can export all documents and records in usable formats, during the subscription and after it ends, since project records are needed for years after closeout."
   - q: "Can a custom system be cloud based too?"
-    a: "Yes. A system built for a contractor is normally deployed in the contractor's own cloud account. It is reached from a browser and mobile devices in the same way, and the contractor owns the code and the data."
+    a: "Yes. A system built for a contractor is also hosted in the cloud. It is reached from a browser and mobile devices in the same way. Kadmoon hosts the systems it builds as a monthly subscription, and the contractor owns its data."
 ---
 
-Cloud based construction project management software keeps drawings, RFIs, submittals, change orders, schedules and daily logs on a central service that the office, the field and outside parties reach over the internet. For a contractor, the appeal of cloud based construction project management software is practical: the superintendent on site and the project manager in the office look at the same current information. This article explains what the cloud changes, what to verify before buying, the limits of subscription platforms, and how a contractor can own a cloud system built for its process.
+Cloud based construction project management software keeps drawings, RFIs, submittals, change orders, schedules and daily logs on a central service that the office, the field and outside parties reach over the internet. For a contractor, the appeal of cloud based construction project management software is practical: the superintendent on site and the project manager in the office look at the same current information. This article explains what the cloud changes, what to verify before buying, the limits of subscription platforms, and how a contractor can have a cloud system built for its process.
 
 ## What the cloud changes in construction
 
@@ -78,23 +78,23 @@ Their limits are structural and worth understanding.
 
 None of these is a flaw in a product built for a broad market. They are the terms of buying a standard platform, and they are set out in more general form in [build vs buy software](/blog/build-vs-buy-software).
 
-## A cloud system the contractor owns
+## A cloud system built for the contractor
 
-Cloud based project management software does not have to be rented. A system built for a contractor is also deployed in the cloud, in an account that belongs to the contractor with a provider such as AWS, Microsoft Azure or Google Cloud. Field and office users reach it through the browser and mobile devices in the same way. The differences are that the workflows are the contractor's own, there is no fee per user or per dollar of construction volume, and the code and data belong to the company. The implications of that ownership are described in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+Cloud based project management software does not have to be a standard product. A system built for a contractor is also deployed in the cloud, with a provider such as AWS, Microsoft Azure or Google Cloud. Field and office users reach it through the browser and mobile devices in the same way. The differences are that the workflows are the contractor's own, there is no fee per dollar of construction volume, and the data belongs to the company and can be exported on request.
 
 This option fits certain contractors more than others:
 
 - **Specialty and self-performing contractors** whose work is organized by units, crews and production, which general contractor platforms treat as secondary.
 - **Developers and owner-builders** who manage projects from acquisition and entitlement through construction and need one record across those stages.
 - **Contractors with a strong existing process** for estimating handoff, buyout or change management that gives them an advantage they do not want to flatten.
-- **Companies with many occasional users**, such as field staff and subcontractors, where per-user licensing is the main cost.
+- **Companies with many occasional users**, such as field staff and subcontractors, whose access needs differ from what a standard platform assumes.
 
-The contractor takes on responsibility for hosting costs and for maintaining the system, directly or through a support agreement. That should be weighed honestly against the subscription it replaces.
+A built system also has a recurring cost for hosting, maintenance and support. That should be weighed honestly against the subscription it replaces.
 
 ## How Kadmoon builds it
 
-We build these systems as a [project and delivery platform](/services/project-platforms) tailored to the contractor. The build starts from a proven base, roughly half already built, with projects, documents, workflows, roles and permissions, mobile access, audit history and reporting. We add the contractor's own stages and forms, the RFI, submittal and change order flows as it runs them, offline entry for the field, external access for subcontractors and design teams, and the integration with the accounting system. It is deployed in the client's cloud environment. Advanced AI does the heavy lifting and senior engineers review every step.
+We build these systems as a [project and delivery platform](/services/project-platforms) tailored to the contractor. The build starts from a proven base, roughly half already built, with projects, documents, workflows, roles and permissions, mobile access, audit history and reporting. We add the contractor's own stages and forms, the RFI, submittal and change order flows as it runs them, offline entry for the field, external access for subcontractors and design teams, and the integration with the accounting system. Advanced AI does the heavy lifting and senior engineers review every step.
 
-Scope and price are fixed before work starts, [from $15,000 to $100,000](/pricing), with delivery in up to two months. The client owns the code and there is no per-seat license. The delivery steps are in [how we work](/method).
+The scope is fixed before work starts, with delivery in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The monthly fee has a base per system and an amount per active user and covers hosting, monitoring, backups, security updates, support and new versions. The client owns its data. The delivery steps are in [how we work](/method).
 
-If you are weighing a subscription renewal against owning your system, [book a 30-minute call](/contact). We will go through your process and tell you which option fits.
+If you are weighing a subscription renewal against a system built for your process, [book a 30-minute call](/contact). We will go through your process and tell you which option fits.

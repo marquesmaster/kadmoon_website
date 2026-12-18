@@ -42,8 +42,8 @@ A proposal should make clear which of the four it covers. Many disappointments c
 | Management or process consultancy | Process maps, redesign and a roadmap | Implementation is often a separate contract |
 | Tool implementation partner | Automations configured on a specific platform | The recommendation tends to be the platform it sells |
 | RPA specialist | Software robots that operate existing applications | Suited to legacy systems without APIs, sensitive to screen changes |
-| Managed automation service | Automations built and run for a monthly fee | The logic may remain in the provider's accounts |
-| Custom software company | A system built for the process, owned by the client | Requires a defined scope and an initial investment |
+| Managed automation service | Automations built and run for a monthly fee | Confirm what the monthly fee covers and how the data can be exported |
+| Custom software company | A system built for the process, with ownership and hosting set by the contract | Requires a defined scope and an initial investment |
 
 None of these is wrong in general. The right one depends on the process. A handoff between two cloud products is a job for an implementation partner or an internal builder. A process running on an old system with no API may need RPA. A process that is central to the business and unlike anyone else's is a candidate for built software. An overview of the underlying technologies is in the article on [business process automation](/blog/business-process-automation).
 
@@ -63,7 +63,7 @@ These questions produce more information than a reference list.
 
 1. **What exactly will exist at the end?** Ask for the deliverable in concrete terms: which steps are automated, which systems are connected, which screens and reports exist.
 2. **How will we know it is done?** Acceptance criteria should be written, with real test cases from your operation.
-3. **Who owns the result?** Confirm that accounts, configurations and code are in your name and that you can continue without the provider.
+3. **Who owns the result?** Confirm in writing who owns the code and the data, where the system runs, how the data can be exported and what the recurring fees cover.
 4. **Why this technology?** A provider that offers only one platform will recommend it. Ask what the alternative would have been and why it was rejected.
 5. **What happens when it fails?** Ask to see how failures are detected, who is notified and how a failed case is reprocessed.
 6. **Who will do the work?** The people in the sales meeting are often not the people who build. Ask to meet the team.
@@ -86,6 +86,6 @@ Many products are marketed as business process automation softwares, and a provi
 
 Kadmoon is a custom software company, so it belongs in the last row of the table above. We are the right choice when the process needs its own system: records, rules, screens, permissions and integrations that no packaged product provides in the form the company works. We are not the right choice for linking two cloud products with a simple rule. A no-code tool handles that well, and we say so when it applies.
 
-When a build is warranted, we deliver it as an [internal tool](/services/internal-tools). The system starts from a proven base, roughly half already built, and is tailored to the process. Advanced AI does the heavy lifting and senior engineers review every step. The scope and the price are fixed before work begins, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The client owns the code and pays no per-seat license. The steps are described in [how we work](/method), the ranges are on the [pricing](/pricing) page, and the article on [software on demand vs software house](/blog/software-on-demand-vs-software-house) compares this model with traditional development firms.
+When a build is warranted, we deliver it as an [internal tool](/services/internal-tools). The system starts from a proven base, roughly half already built, and is tailored to the process. Advanced AI does the heavy lifting and senior engineers review every step. The scope is fixed before work begins, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, and the client owns its data. The steps are described in [how we work](/method), the model is explained on the [pricing](/pricing) page, and the article on [software on demand vs software house](/blog/software-on-demand-vs-software-house) compares this model with traditional development firms.
 
 If you are comparing business process automation services for a specific process, [book a 30-minute call](/contact). We will tell you which type of provider the process calls for, including when that is not us.

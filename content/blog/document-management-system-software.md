@@ -62,7 +62,7 @@ Document management system software is sold in five main models.
 | On-premises | Installed on the company's servers | Policy or regulation requires local control |
 | Suite-based | Built on the document features of an office suite the company already licenses | Most users already work in that suite |
 | Open source | Free license, operated and supported by the company or a contractor | In-house technical capacity exists |
-| Custom-built | Developed for the company, which owns the code | Document handling is tied to a specific business process |
+| Custom-built | Developed for the company, with ownership and hosting set by the contract | Document handling is tied to a specific business process |
 
 The pricing structure deserves attention, since per-user licensing behaves differently when hundreds of occasional readers need access. Ask how read-only users, external users and storage are charged. The trade-offs of hosted products are covered in [cloud-based document management system](/blog/cloud-based-document-management-system).
 
@@ -107,6 +107,6 @@ For general business documents, a packaged DMS or the document features of the o
 
 A built system is the better option when documents are inseparable from an operational process. Examples are a firm that generates client deliverables from its own data and needs each one linked to the engagement, a manufacturer whose quality documents are tied to parts and production orders, or a lender whose loan files follow a checklist that differs by product. In those cases the document functions belong inside the business application, with the same records, permissions and rules. Documents can still be stored in the company's existing cloud storage, with the application managing the metadata, status and workflow.
 
-Kadmoon builds these systems as [internal tools](/services/internal-tools) from a proven base, tailored to how the client works, with advanced AI doing the heavy lifting and senior engineers reviewing every step. Scope and price are fixed in advance, from $15,000 to $100,000 as shown on the [pricing](/pricing) page, and delivery takes up to two months following the steps in [how we work](/method). The client owns the code, and Kadmoon charges no per-seat license of its own.
+Kadmoon builds these systems as [internal tools](/services/internal-tools) from a proven base, tailored to how the client works, with advanced AI doing the heavy lifting and senior engineers reviewing every step. The scope is fixed in advance, and delivery takes up to two months following the steps in [how we work](/method). Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data.
 
 If you are evaluating a DMS and are unsure whether a product or a built system fits, [book a 30-minute call](/contact) and we will give you a direct assessment.

@@ -100,6 +100,6 @@ For storing documents, publishing pages and tracking simple records, SharePoint 
 
 Custom code is the better choice when the work depends on a relational data model, complex rules, large volumes or access by customers. A purpose-built application then holds the records, and SharePoint keeps the documents.
 
-Kadmoon builds these solutions in the client's own tenant as part of its [Microsoft solutions](/services/microsoft-solutions) service, with custom code where the platform reaches its limit. Each build has a fixed scope and a fixed price, as shown on the [pricing](/pricing) page, and follows the steps in [how we work](/method). Microsoft licensing is separate and depends on your plan.
+Kadmoon builds these solutions in the client's own tenant as part of its [Microsoft solutions](/services/microsoft-solutions) service, with custom code where the platform reaches its limit. Each build has a fixed scope, with the pricing model explained on the [pricing](/pricing) page, and follows the steps in [how we work](/method). Microsoft licensing is separate and depends on your plan.
 
 If your team has outgrown plain libraries and lists, [book a 30-minute call](/contact) and we will discuss what to build next.

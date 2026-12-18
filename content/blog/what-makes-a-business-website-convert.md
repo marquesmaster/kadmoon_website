@@ -52,7 +52,7 @@ A template is a reasonable choice for a simple brochure site with no special req
 - It needs to stay fast and reliable as traffic grows.
 - It includes a web app, portal, or dashboard, not just pages.
 
-The usual objection to custom is cost. Because we start from a proven base, a custom site is faster and less expensive than a from-scratch build, and it avoids the later cost of forcing a template to do something it was not designed for. It ships at [a fixed price](/pricing), and you own the code.
+The usual objection to custom is cost. Because we start from a proven base, a custom site is faster and less expensive than a from-scratch build, and it avoids the later cost of forcing a template to do something it was not designed for. It ships at a fixed scope, and the [pricing](/pricing) page explains how it is charged.
 
 ## Where to start
 

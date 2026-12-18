@@ -16,7 +16,7 @@ faqs:
   - q: "When does a small business outgrow packaged scheduling software?"
     a: "When staff start keeping a spreadsheet next to the tool to track things it cannot hold, such as job requirements, travel time, equipment or customer contract terms. That side spreadsheet is the sign that the schedule depends on rules the product does not model."
   - q: "How much does a custom scheduling system cost?"
-    a: "Kadmoon builds systems at a fixed price between $15,000 and $100,000, defined before work starts, delivered in up to two months. The amount depends on the rules, the integrations and the number of user roles."
+    a: "Kadmoon charges a one-time implementation fee and then a monthly subscription, with a base per system and an amount per active user. The amounts are set in the proposal before work starts, and delivery takes up to two months. The implementation fee depends on the rules, the integrations and the number of user roles."
   - q: "Does Google have a free scheduling tool?"
     a: "Yes, with limits. Google Calendar has an appointment schedule feature that creates a booking page where customers pick an open slot. Personal Google accounts get a basic version, and the fuller features, such as multiple booking pages and payment collection, require a paid Google plan. Check the current Google documentation for what each plan includes."
   - q: "Does Office 365 have a scheduling tool?"
@@ -100,6 +100,6 @@ In these cases, staff run the packaged tool and a spreadsheet side by side, and 
 
 We build scheduling as part of a [project and delivery platform](/services/project-platforms) or an operations system shaped to the client's rules. Each build starts from a proven base, roughly half already built, with users, roles, calendars, notifications and reporting. We add the client's own entities and rules, the booking or dispatch screens, and the integrations with payments, payroll or accounting. Advanced AI does the heavy lifting, and senior engineers review every step.
 
-Scope and price are fixed before the build starts, [from $15,000 to $100,000](/pricing), and delivery takes up to two months in the client's environment. The client owns the code and there is no per-seat license, which matters for businesses with many part-time or seasonal users. The steps are in [how we work](/method).
+The scope is fixed before the build starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. Kadmoon hosts the system, and the client owns its data. The steps are in [how we work](/method).
 
 If you are unsure whether your scheduling problem needs a product or a build, [book a 30-minute call](/contact). We will look at how your schedule is made today and give you a direct answer.

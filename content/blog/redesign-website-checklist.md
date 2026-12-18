@@ -124,10 +124,10 @@ Content should be underway before design is final. Designs built around placehol
 - Links to the site in email signatures, printed materials, directory listings and advertising campaigns.
 - PDFs and downloadable files with their own inbound links.
 - Paid campaign destinations that point to addresses about to change.
-- Ownership: the client should hold the domain, the hosting account, the analytics property, the design files and the code. The reasons are set out in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+- Ownership: the client should hold the domain and the analytics property, and the contract should state who owns the design files and the code, who hosts the site and how the content can be exported. The arrangements are set out in [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 
 ## How Kadmoon runs a redesign
 
 We build [websites and web apps](/services/web-apps) from a proven base, so many technical items above are already in place when the project begins: editable templates, form handling with CRM delivery, structured data, sitemaps, redirect handling, performance work and the deployment setup. The project time goes into structure, content and the client's integrations. Each phase ends with a gate where the client approves before the next begins, as described in [how we work](/method).
 
-The scope and a [fixed price](/pricing) are agreed before the work starts, delivery takes up to two months, and the client owns the code and the accounts. What the budget depends on is explained in [website redesign cost](/blog/website-redesign-cost). If you are planning a redesign and want to review the scope against this list, [book a 30-minute call](/contact).
+The scope is agreed in writing before the work starts and delivery takes up to two months. The work is charged as an implementation fee and then a monthly subscription, as explained on the [pricing](/pricing) page, and the client owns its content and data. What the budget depends on is explained in [website redesign cost](/blog/website-redesign-cost). If you are planning a redesign and want to review the scope against this list, [book a 30-minute call](/contact).

@@ -86,7 +86,7 @@ For AI features, there is an additional recurring cost: usage charges from the m
 3. **Timeline.** A delivery date and intermediate demonstrations.
 4. **Team.** Who does the work, their experience, and whether the people who scope the project also build it.
 5. **Use of AI in delivery.** Which activities it supports and how its output is reviewed.
-6. **Ownership.** Full source code delivered to the client, with the right to modify and host it. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
+6. **Ownership.** Who owns the source code, who owns the data and how the data can be exported. See [who owns the code and why it matters](/blog/who-owns-the-code-and-why-it-matters).
 7. **Environment.** Where the system runs and under whose accounts.
 8. **Running costs.** Hosting, third-party services and model usage.
 9. **Data handling.** Which outside services process the company's data. Regulated data requires confirmation of the applicable requirements with the company's compliance or legal advisers.
@@ -102,6 +102,6 @@ A company should also consider not commissioning software at all. Where the need
 
 Kadmoon's service falls mainly under the second meaning. We build business systems: [CRM](/services/crm), [ERP](/services/erp), [management and internal tools](/services/internal-tools), project and delivery platforms, and websites and web apps. Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting, and senior engineers review every step.
 
-The terms are fixed scope and [fixed price](/pricing), from $15,000 to $100,000, delivered in up to two months in the client's environment. The client owns the code and pays no per-seat license. The delivery method, with its gate at each step, is described in [how we work](/method).
+The scope is fixed in writing before work starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, with a base per system and an amount per active user, as explained on the [pricing](/pricing) page. Kadmoon hosts and operates the system, and the client owns its data. The delivery method, with its gate at each step, is described in [how we work](/method).
 
 If you are comparing proposals or deciding what to ask for, [book a 30-minute call](/contact). We will help you define the scope and tell you whether a packaged product would serve you better.

@@ -102,6 +102,6 @@ Visual design matters, and guidance on that subject is in [B2B website design](/
 
 Kadmoon builds [websites and web apps](/services/web-apps) from a proven base, roughly half already built, and tailors the structure, design and integrations to the client's buyers and sales process. Because the same team builds [custom CRM](/services/crm) systems and customer portals, the connection between the site and the sales process is part of the project and is not left for later. Advanced AI does the heavy lifting in development and senior engineers review every step.
 
-Scope and price are fixed before work begins, within the range on the [pricing](/pricing) page, with delivery in up to two months in the client's environment. The client owns the code.
+Scope is fixed before work begins, with delivery in up to two months. Each build has an implementation fee and then a monthly subscription, hosted and operated by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data and content.
 
 If your site is not giving your buyers what they need to move forward, [book a 30-minute call](/contact). We will review it from the point of view of each reader in the buying group and tell you where the gaps are.

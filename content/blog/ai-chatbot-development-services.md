@@ -7,16 +7,16 @@ tags: ["ai chatbot development services", "ai chatbot development company", "cha
 takeaways:
   - "The language model is a small part of the work. Most of the effort goes into the knowledge the chatbot reads, the systems it can act on, the rules it must follow and the tests that prove it behaves."
   - "A chatbot that only answers questions and a chatbot that performs actions in business systems are different projects with different risk, and the scope should say which one is being built."
-  - "A provider should deliver an evaluation set, conversation logs, a human handoff path and ownership of the code and prompts, in addition to the chat window."
+  - "A provider should deliver an evaluation set, conversation logs, a human handoff path and a written statement of who owns the code, the prompts and the data, in addition to the chat window."
 faqs:
   - q: "What do AI chatbot development services include?"
     a: "They normally include defining the use cases, preparing the knowledge sources, building retrieval so answers come from company content, connecting the chatbot to business systems, writing the rules and prompts, testing against a set of real questions, building the handoff to a person and deploying to the chosen channels with logging."
   - q: "How long does it take to build an AI chatbot?"
     a: "A question-answering chatbot over a clean set of documents is short work. A chatbot that looks up orders, books appointments or changes records takes longer because each action needs an integration, permission checks and tests. Kadmoon scopes each build to ship in up to two months."
   - q: "Should we use a chatbot product or have one built?"
-    a: "A packaged chatbot product is the right choice when the need is answering common questions from a help center on a website. A built chatbot fits when it must act inside your own systems, follow business rules the product cannot express, or run in your environment with your data controls."
+    a: "A packaged chatbot product is the right choice when the need is answering common questions from a help center on a website. A built chatbot fits when it must act inside your own systems, follow business rules the product cannot express, or run under data controls the product does not offer."
   - q: "Who owns the chatbot after it is built?"
-    a: "That depends on the contract, so confirm it before signing. With Kadmoon the client owns the code, the prompts and the configuration, and the system runs in the client's environment. The AI model provider's usage fees are paid by the client directly."
+    a: "That depends on the contract, so confirm it before signing. With Kadmoon, Kadmoon hosts and licenses the system and owns the source code, and the client owns its data and can export it whenever it asks."
 ---
 
 AI chatbot development services cover the design, building and deployment of a chatbot that uses a large language model to understand questions and respond in natural language. Companies that buy AI chatbot development services usually have one of two goals: answer customers or employees from the company's own content, or let people complete a task by conversation. This article explains what the work consists of, the main design decisions, how to evaluate a provider and where a packaged product is enough.
@@ -72,7 +72,7 @@ The pages that rank for this search are mostly lists of providers, so buyers are
 2. **What happens when the chatbot does not know?** The answer should describe a specific behavior, with examples.
 3. **How are actions secured?** Look for per-user permissions, confirmations and an audit log.
 4. **Which model, and can it be changed?** The build should not be tied so closely to one model that switching requires a rewrite.
-5. **What do we own?** Code, prompts, the evaluation set and the logs should belong to the client.
+5. **What do we own?** The contract should state who owns the code, the prompts and the evaluation set. The conversation logs and other data should belong to the client and be exportable.
 6. **How is the price structured?** Separate the build price from ongoing model usage and from any platform license.
 7. **Who maintains it?** Content changes, model updates and new use cases will come. Ask what is included and what a change costs.
 
@@ -88,6 +88,6 @@ AI chatbot development services are justified when the chatbot must work inside 
 
 Kadmoon builds chatbots as part of its [AI development](/services/ai-development) work, usually connected to a system the client already runs or one Kadmoon is building, such as a CRM, a client portal or an internal tool. Each build starts from a proven base, roughly half already built, that includes retrieval, conversation logging, an evaluation runner and handoff. It is then tailored to the client's content, systems and rules. Advanced AI does the heavy lifting in the build and senior engineers review every step.
 
-The scope lists the use cases, the knowledge sources, each action with its permission rule and the acceptance tests. The [price](/pricing) is fixed before work starts, from $15,000 to $100,000, and delivery takes up to two months in the client's environment. The client owns the code and pays Kadmoon no per-seat license. Model usage fees go directly to the model provider chosen. The steps and gates are in [how we work](/method).
+The scope lists the use cases, the knowledge sources, each action with its permission rule and the acceptance tests. The scope is fixed before work starts, and delivery takes up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The client owns its data. Model usage fees go directly to the model provider chosen. The steps and gates are in [how we work](/method).
 
 To review a chatbot use case and see whether it should be bought or built, [book a 30-minute call](/contact).

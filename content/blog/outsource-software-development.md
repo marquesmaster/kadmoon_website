@@ -7,16 +7,16 @@ tags: ["outsource software development", "outsource software development company
 takeaways:
   - "Outsourcing comes in three models, staff augmentation, a dedicated team and a project with a defined result, and each one places the management effort and the risk on a different party."
   - "Selection should rest on evidence from the scoping conversation and on who will do the work, and less on portfolios and presentations."
-  - "Control is kept through ownership of the code and accounts, written acceptance criteria and working software reviewed every week."
+  - "Control is kept through written terms on ownership, hosting and data export, written acceptance criteria and working software reviewed every week."
 faqs:
   - q: "What does it mean to outsource software development?"
     a: "It means contracting an outside company or individual to design, build or maintain software, in place of doing the work with employees. The arrangement can cover a whole project, a team working under your direction, or individual specialists."
   - q: "What should be prepared before contacting a vendor?"
     a: "A description of the problem, the users and the main workflows, the systems that have to be connected, any existing data, the date by which the system is needed and the budget range. A vendor can help refine this, and the starting point should be yours."
   - q: "How do I protect my intellectual property when outsourcing?"
-    a: "The contract should assign ownership of the code and all deliverables to your company, and the repository, cloud accounts and domains should be in your company's name from the first day. Have the contract reviewed by your attorney."
+    a: "The contract should state who owns the code and the deliverables, that your data belongs to your company and can be exported, where the system runs and who operates it. Have the contract reviewed by your attorney."
   - q: "What are the main risks of outsourcing software development?"
-    a: "A scope that is too vague to enforce, a team different from the one presented during the sale, dependence on the vendor for access to your own system, and progress that is reported in documents and not shown in working software."
+    a: "A scope that is too vague to enforce, a team different from the one presented during the sale, no written way to export your data, and progress that is reported in documents and not shown in working software."
 ---
 
 Companies outsource software development when they need a system built and do not have, or do not want to hire, the team to build it. The decision to outsource software development is common and reasonable, and the results vary widely depending on how the engagement is set up. This article covers the engagement models, what to prepare, how to select a company, what the contract has to cover, and how to keep control while the work is under way.
@@ -54,8 +54,8 @@ Lists of outsource software development companies are long, and portfolios look 
 - **Who does the work.** Ask who will be on the project, how senior they are, and whether the people in the scoping conversation are the people who will build.
 - **How the scope is written.** Ask for a sample scope document. It should list deliverables, exclusions and acceptance criteria.
 - **How change is handled.** There should be a written procedure with a price given before the work starts.
-- **What you own.** Code, documentation and accounts should belong to you without conditions after payment.
-- **What happens after delivery.** Ask about the warranty period, support terms and how a handover to another team would work.
+- **What you own.** The proposal should state who owns the code, who owns the data, where the system runs and how the data can be exported.
+- **What happens after delivery.** Ask about the warranty period, support terms and what the recurring fees cover.
 - **How AI is used.** Most teams now use AI tools in development. Ask how generated code is reviewed and who is accountable for it.
 
 References from past clients are worth requesting. Ask those clients about the period after delivery, which is where the quality of the work shows.
@@ -66,11 +66,12 @@ The contract should be reviewed by your attorney. From an operational standpoint
 
 - Scope, exclusions and acceptance criteria, attached as a document both parties signed.
 - Price and payment schedule tied to verifiable milestones.
-- Assignment of intellectual property to your company.
+- Who owns the intellectual property, and what is licensed to your company if the vendor keeps the code.
+- Ownership of your data and how it can be exported, including at termination.
 - Confidentiality and handling of your data.
 - The change procedure.
 - The warranty period and the definition of a defect.
-- Termination terms, including delivery of all work completed to date.
+- Termination terms, including what your company receives when the contract ends.
 
 The mechanics of pricing a defined result are described in the article on the [fixed price contract](/blog/fixed-price-contract).
 
@@ -78,7 +79,7 @@ The mechanics of pricing a defined result are described in the article on the [f
 
 Control does not come from status reports. It comes from a few practical arrangements.
 
-**Hold the accounts.** The code repository, the cloud hosting account, the domain and any third-party service accounts should be created in your company's name, with the vendor given access. If the relationship ends, you remove access and keep everything.
+**Know who holds the accounts.** The contract should say who holds the code repository, the cloud hosting account, the domain and any third-party service accounts, and what your company keeps if the relationship ends. Whatever the arrangement, your data should be exportable on request.
 
 **See working software every week.** A short demonstration of what was built, in an environment you can log in to, shows real progress. Percent-complete figures in a report do not.
 
@@ -86,7 +87,7 @@ Control does not come from status reports. It comes from a few practical arrange
 
 **Test against the acceptance criteria as you go.** Accepting module by module avoids a large and contentious review at the end.
 
-**Ask for documentation as a deliverable.** A description of the architecture, the data model and the deployment steps should be delivered with the code.
+**Ask for documentation as a deliverable.** A description of the architecture, the data model and the deployment steps should be part of the delivery.
 
 ## When outsourcing is the wrong choice
 
@@ -94,6 +95,6 @@ If software is the product your company sells and will evolve for years, a core 
 
 ## How Kadmoon fits
 
-Kadmoon works under the third model. We deliver a defined system for a fixed scope and a fixed price, from $15,000 to $100,000, in up to two months. Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. The system is delivered in the client's environment, the client owns the code, and there is no per-seat license. The systems we build include [CRM](/services/crm), [ERP](/services/erp), [internal tools](/services/internal-tools) and [project platforms](/services/project-platforms).
+Kadmoon works under the third model. We deliver a defined system for a fixed scope in up to two months. Each build starts from a proven base, roughly half already built, and is tailored to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. After delivery, Kadmoon hosts and operates the system under a monthly subscription and licenses it to the client. The source code belongs to Kadmoon, and the client owns its data and can export it whenever it asks. The systems we build include [CRM](/services/crm), [ERP](/services/erp), [internal tools](/services/internal-tools) and [project platforms](/services/project-platforms).
 
-The ranges are on the [pricing](/pricing) page and the delivery steps are in [how we work](/method). To find out whether your project fits this model, [book a 30-minute call](/contact).
+The pricing model is on the [pricing](/pricing) page and the delivery steps are in [how we work](/method). To find out whether your project fits this model, [book a 30-minute call](/contact).

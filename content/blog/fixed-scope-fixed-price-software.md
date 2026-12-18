@@ -29,7 +29,7 @@ You also do not know the final number until you reach it. You commit to an open 
 
 ## How fixed scope, fixed price works
 
-The [fixed model](/pricing) reverses the risk. Before any work starts, we agree exactly what the system does and one price for it. If the build turns out harder than expected, the builder absorbs it inside the fixed price. You know the number, the date, and the deliverable before you commit.
+The fixed model reverses the risk. Before any work starts, we agree exactly what the system does and what the build costs. If the build turns out harder than expected, the builder absorbs it inside the fixed price. You know the number, the date, and the deliverable before you commit.
 
 The incentive also reverses. We are paid for a finished system, not for hours, so the structure rewards shipping rather than extending the work.
 
@@ -47,6 +47,6 @@ The scope limits runaway bills. The change process keeps you able to adjust, on 
 
 ## What you get
 
-Time and materials still suits work that cannot be specified in advance, such as open-ended research or a product whose direction changes every week. For a system whose purpose is known, the comparison of fixed price vs time and materials favors the fixed model. With a fixed scope and a fixed price, you get one clear number for a complete, production-grade system, delivered in up to two months, [in your own environment and owned by you](/services). The builder carries the risk of the build running long, and you keep the certainty.
+Time and materials still suits work that cannot be specified in advance, such as open-ended research or a product whose direction changes every week. For a system whose purpose is known, the comparison of fixed price vs time and materials favors the fixed model. With a fixed scope, you know what a complete, production-grade system includes before work starts, and it is delivered in up to two months. The builder carries the risk of the build running long, and you keep the certainty. At Kadmoon, [each system](/services) has a one-time implementation fee set in the proposal and then a monthly subscription that covers hosting, monitoring, backups, security updates, support and new versions, as explained on the [pricing](/pricing) page.
 
 If that is how you prefer to buy software, [book a 30-minute call](/contact). We will scope your system, price it, and tell you what you will have and when.

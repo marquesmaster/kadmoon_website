@@ -106,4 +106,4 @@ Power Automate cloud flows are enough when the process connects services that al
 
 Custom code is the better choice when the logic is dense, with many rules and exceptions that are easier to express and test as code, when volume makes request limits a daily concern, when several records must change together or not at all, or when the process needs its own screens and database. In those cases a small service or application does the work, and flows remain as the glue at the edges.
 
-Kadmoon builds business software on [Microsoft 365](/services/microsoft-solutions) in the client's own tenant, with custom code where the platform reaches its limit. Scope and [price](/pricing) are fixed before work starts, and the client owns the result. If you want a second opinion on whether a process belongs in a flow, [book a 30-minute call](/contact).
+Kadmoon builds business software on [Microsoft 365](/services/microsoft-solutions) in the client's own tenant, with custom code where the platform reaches its limit. Scope and [price](/pricing) are fixed before work starts. If you want a second opinion on whether a process belongs in a flow, [book a 30-minute call](/contact).

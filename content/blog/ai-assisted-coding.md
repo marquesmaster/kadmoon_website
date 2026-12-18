@@ -88,6 +88,6 @@ Searches for the best AI for coding focus on the tool. In practice the outcome d
 
 Our method combines three elements. Each system starts from a proven base, roughly half already built, covering the parts common to business software. Advanced AI does the heavy lifting on the tailored half. Senior engineers review every step. The base supplies an established structure for the AI to work within, which keeps the generated code consistent with the rest of the system. The approach is explained in [AI in custom software delivery](/blog/ai-in-custom-software-delivery).
 
-This is how a complete [CRM](/services/crm), ERP or [internal tool](/services/internal-tools) is delivered in up to two months, at a fixed scope and a [fixed price](/pricing) from $15,000 to $100,000, in the client's environment, with the client owning the code. The delivery steps and their checkpoints are set out in [how we work](/method).
+This is how a complete [CRM](/services/crm), ERP or [internal tool](/services/internal-tools) is delivered in up to two months, at a fixed scope. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The delivery steps and their checkpoints are set out in [how we work](/method).
 
 If you need a system built and want to understand how AI would be used on your project, [book a 30-minute call](/contact).

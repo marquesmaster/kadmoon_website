@@ -12,9 +12,9 @@ faqs:
   - q: "What is a build vs buy analysis?"
     a: "It is a structured comparison between purchasing an existing software product and commissioning one built for your business. It weighs fit to your process, total cost over several years, time to a working system, control over changes, and who owns the result."
   - q: "Is building custom software always more expensive than buying?"
-    a: "No. Buying is cheaper at the start. Over several years, per-seat licenses, the implementation project, integrations and manual workarounds add up, and a system built once and owned can cost less. The comparison has to be made on the multi-year total."
+    a: "No. Buying is cheaper at the start. Over several years, per-seat licenses, the implementation project, integrations and manual workarounds add up, and a system built for the process can cost less. The comparison has to be made on the multi-year total."
   - q: "How long does it take to build instead of buy?"
-    a: "It depends on the scope and the starting point. We start from a proven base that is roughly half built and tailor it, which is how a complete system ships in up to two months at a fixed price."
+    a: "It depends on the scope and the starting point. We start from a proven base that is roughly half built and tailor it, which is how a complete system ships in up to two months with a fixed scope."
   - q: "Can we buy now and build later?"
     a: "Yes, and it is common. A standard product can carry the business while the process is still changing. Once the process is stable and the product has become a constraint, the data moves to a system built around how you work."
 ---
@@ -54,8 +54,8 @@ That last risk is the one that pushes most buyers away from building, and it is 
 1. **Is this process a differentiator?** If customers would not notice the difference, buy.
 2. **How well does the best available product fit?** A product that covers the process with configuration alone is a strong case for buying. One that needs heavy customization or parallel spreadsheets is not.
 3. **What is the five-year total on each side?** Add licenses at the expected headcount, implementation, integrations and the staff time spent on workarounds. Compare that with the build price plus upkeep.
-4. **How much will the process change?** A purchased product changes on the vendor's roadmap. A system you own changes when you decide.
-5. **Who needs to own the data and the logic?** With a purchased product, both live inside the vendor's platform. With a built system, [you own the code](/blog/who-owns-the-code-and-why-it-matters) and the data.
+4. **How much will the process change?** A purchased product changes on the vendor's roadmap. A system built for your process is changed at your request.
+5. **Who needs to own the data and the logic?** With a purchased product, both live inside the vendor's platform. With a built system, ownership of the code and the data is set in the contract, as discussed in [who owns the code](/blog/who-owns-the-code-and-why-it-matters). In our builds, the data is yours and can be exported whenever you ask, and we host and license the system.
 
 If the answers point to a differentiating process, a poor fit, and a five-year total that is close, building is the stronger option.
 
@@ -71,8 +71,8 @@ The decision also does not need to cover the whole company. The common outcome i
 
 ## What changes the math on building
 
-The traditional objection to building is the timeline: a year of development before anything is usable. That assumes every system starts from an empty repository. We start from a proven base, roughly half already built, and tailor it to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. A complete system ships in up to two months, at a [fixed price between $15,000 and $100,000](/pricing), in your environment, with the code owned by you.
+The traditional objection to building is the timeline: a year of development before anything is usable. That assumes every system starts from an empty repository. We start from a proven base, roughly half already built, and tailor it to how the client works. Advanced AI does the heavy lifting and senior engineers review every step. A complete system ships in up to two months, with a fixed scope. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page.
 
 That puts the build side of the comparison in the same range of time and cost as the implementation project of a large purchased platform.
 
-If you are weighing this decision for a specific system, [book a 30-minute call](/contact). We will go through the process with you, tell you plainly whether buying is the better choice, and if a build makes sense, give you a fixed price and a date. The steps are described in [how we work](/method).
+If you are weighing this decision for a specific system, [book a 30-minute call](/contact). We will go through the process with you, tell you plainly whether buying is the better choice, and if a build makes sense, give you a written scope, a proposal and a date. The steps are described in [how we work](/method).

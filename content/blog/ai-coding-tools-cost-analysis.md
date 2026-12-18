@@ -94,7 +94,7 @@ A company that buys software has a simpler version of the same question: whether
 
 Under hourly billing, the supplier's efficiency reduces hours only if the supplier chooses to pass it on, and the buyer cannot easily verify it. Under a fixed price for a fixed scope, the supplier carries the tool costs, the review costs and the risk of rework, and the buyer compares one number against the value of the system. The mechanics are in [fixed scope, fixed price software](/blog/fixed-scope-fixed-price-software).
 
-Kadmoon works this way. Each system starts from a proven base, roughly half already built, and advanced AI does the heavy lifting on the rest while senior engineers review every step. That combination is what allows a complete [CRM](/services/crm), [ERP](/services/erp) or internal tool to be delivered in up to two months at a fixed [price](/pricing) between $15,000 and $100,000, in the client's environment, with the client owning the code. The general cost factors are covered in [custom software development cost](/blog/custom-software-development-cost).
+Kadmoon works with a fixed scope. Each system starts from a proven base, roughly half already built, and advanced AI does the heavy lifting on the rest while senior engineers review every step. That combination is what allows a complete [CRM](/services/crm), [ERP](/services/erp) or internal tool to be delivered in up to two months. Each system has an implementation fee and then a monthly subscription, hosted by Kadmoon, as explained on the [pricing](/pricing) page. The general cost factors are covered in [custom software development cost](/blog/custom-software-development-cost).
 
 ## Running the analysis
 
