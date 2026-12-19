@@ -1,9 +1,10 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import type { ReactNode } from 'react';
 import { builtForYou, clouds, cta, priceParts, faqs as defaultFaqs, method, readySystems, stats, workedWith } from '@/lib/content';
 import { services, type Service } from '@/lib/services';
 import { Button, Card, Check, Container, Eyebrow, Heading, Lead, Panel, Section } from './ui';
 
+import { href, t } from '@/lib/i18n/server';
 /** Top of every inner page. */
 export function PageHero({
   eyebrow,
@@ -23,11 +24,11 @@ export function PageHero({
       <div className="pointer-events-none absolute inset-0 bg-dots opacity-60" aria-hidden />
       <div className="pointer-events-none absolute inset-0 glow-hero" aria-hidden />
       <Container className="relative py-20 md:py-28">
-        <div className="rise"><Eyebrow>{eyebrow}</Eyebrow></div>
+        <div className="rise"><Eyebrow>{t(eyebrow)}</Eyebrow></div>
         <Heading as="h1" size="lg" emphasis={emphasis} className="rise rise-1 mt-5 max-w-4xl">
-          {title}
+          {t(title)}
         </Heading>
-        <Lead className="rise rise-2 mt-7 max-w-2xl">{lead}</Lead>
+        <Lead className="rise rise-2 mt-7 max-w-2xl">{t(lead)}</Lead>
         {children ? <div className="rise rise-3 mt-9 flex flex-wrap gap-4">{children}</div> : null}
       </Container>
     </section>
@@ -43,10 +44,10 @@ export function StatsBand() {
           className="border-line p-5 max-lg:border-b max-lg:odd:border-r max-lg:[&:nth-last-child(-n+2)]:border-b-0 sm:p-7 lg:border-r lg:last:border-r-0 md:p-8"
         >
           <p className={`origin-left text-[40px] sm:text-6xl font-extralight transition-transform duration-300 hover:scale-105 tracking-[-0.05em] ${i === 2 ? 'text-accent-soft' : 'text-white'}`}>
-            {s.value}
+            {t(s.value)}
           </p>
-          <p className="mt-3 text-[16px] leading-snug text-white sm:mt-4 sm:text-[18px]">{s.label}</p>
-          <p className="mt-1.5 text-[15px] font-light leading-snug text-muted">{s.note}</p>
+          <p className="mt-3 text-[16px] leading-snug text-white sm:mt-4 sm:text-[18px]">{t(s.label)}</p>
+          <p className="mt-1.5 text-[15px] font-light leading-snug text-muted">{t(s.note)}</p>
         </div>
       ))}
     </div>
@@ -59,18 +60,18 @@ export function Clouds({ tone = 'surface' }: { tone?: 'base' | 'surface' }) {
     <Section tone={tone} className={tone === 'base' ? '!pt-0' : ''}>
       <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center" data-testid="clouds">
         <div>
-          <Eyebrow>Where it runs</Eyebrow>
+          <Eyebrow>{t('Where it runs')}</Eyebrow>
           <Heading size="md" emphasis="on the major clouds." className="mt-5">
-            Hosted and operated by Kadmoon,
+            {t('Hosted and operated by Kadmoon,')}
           </Heading>
           <Lead className="mt-5">
-            Kadmoon runs the system and answers for its availability, backups and security updates. The data is yours and we export it whenever you ask.
+            {t('Kadmoon runs the system and answers for its availability, backups and security updates. The data is yours and we export it whenever you ask.')}
           </Lead>
         </div>
         <ul className="flex flex-wrap gap-3">
           {clouds.map((c) => (
             <li key={c} className="rounded-full border border-line bg-raised px-5 py-3 text-[17px] font-light text-white">
-              {c}
+              {t(c)}
             </li>
           ))}
         </ul>
@@ -83,28 +84,27 @@ export function Clouds({ tone = 'surface' }: { tone?: 'base' | 'surface' }) {
 export function BillingBlock({ tone = 'base', name, className = '', note }: { tone?: 'base' | 'surface'; name?: string; className?: string; note?: string }) {
   return (
     <div data-testid="billing" className={className}>
-      <Eyebrow>How it is billed</Eyebrow>
+      <Eyebrow>{t('How it is billed')}</Eyebrow>
       <Heading size="md" emphasis="then a monthly subscription." className="mt-5">
-        One implementation,
+        {t('One implementation,')}
       </Heading>
       <Lead className="mt-5 max-w-3xl">
-        {name ? `${name} is` : 'Each system is'} sold on its own or combined with other systems. The amounts are set in
-        your proposal, and the{' '}
-        <a href="/pricing" className="text-white underline decoration-accent underline-offset-4">
-          pricing page
+        {t(name ? `${name} is` : 'Each system is')}{' '}{t('sold on its own or combined with other systems. The amounts are set in your proposal, and the')}{' '}
+        <a href={href('/pricing')} className="text-white underline decoration-accent underline-offset-4">
+          {t('pricing page')}
         </a>{' '}
-        explains what each part covers.
+        {t('explains what each part covers.')}
       </Lead>
       <div className="mt-10 grid gap-4 md:grid-cols-3">
         {priceParts.map((p) => (
           <div key={p.title} className={`rounded-3xl border border-line p-7 ${tone === 'base' ? 'bg-surface' : 'bg-base'}`}>
-            <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-dim">{p.when}</p>
-            <h3 className="mt-3 text-xl font-normal text-white">{p.title}</h3>
-            <p className="mt-2 text-[17px] font-light leading-relaxed text-muted">{p.body}</p>
+            <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-dim">{t(p.when)}</p>
+            <h3 className="mt-3 text-xl font-normal text-white">{t(p.title)}</h3>
+            <p className="mt-2 text-[17px] font-light leading-relaxed text-muted">{t(p.body)}</p>
           </div>
         ))}
       </div>
-      {note ? <p className="mt-6 max-w-3xl text-[16px] font-light text-muted">{note}</p> : null}
+      {note ? <p className="mt-6 max-w-3xl text-[16px] font-light text-muted">{t(note)}</p> : null}
     </div>
   );
 }
@@ -125,18 +125,18 @@ export function MethodSteps({ showGate = false }: { showGate?: boolean }) {
         <li key={m.n} className="group relative lg:pr-8">
           <div className="flex items-center">
             <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full border border-white/70 text-[17px] text-white transition-colors duration-300 group-hover:border-accent group-hover:bg-accent">
-              {m.n}
+              {t(m.n)}
             </span>
             {i < method.length - 1 ? (
               <span className="ml-0 hidden h-px flex-1 bg-gradient-to-r from-accent to-accent/20 lg:block" aria-hidden />
             ) : null}
           </div>
-          <h3 className="mt-6 text-2xl font-normal tracking-tight text-white">{m.name}</h3>
-          <p className="mt-3 text-[16px] font-light leading-relaxed text-muted">{m.body}</p>
+          <h3 className="mt-6 text-2xl font-normal tracking-tight text-white">{t(m.name)}</h3>
+          <p className="mt-3 text-[16px] font-light leading-relaxed text-muted">{t(m.body)}</p>
           {showGate ? (
             <p className="mt-4 border-l-2 border-accent pl-3 text-[15px] text-white">
-              <span className="text-accent-soft">Gate: </span>
-              {m.gate}
+              <span className="text-accent-soft">{t('Gate:')}{' '}</span>
+              {t(m.gate)}
             </p>
           ) : null}
         </li>
@@ -156,8 +156,8 @@ export function ServiceGrid({ items = services }: { items?: Service[] }) {
         >
           <div>
             <p className="text-[13px] text-dim">{String(i + 1).padStart(2, '0')}</p>
-            <h3 className="mt-3 text-2xl font-normal tracking-tight text-white">{s.name}</h3>
-            <p className="mt-2 text-[16px] font-light leading-snug text-muted">{s.short}</p>
+            <h3 className="mt-3 text-2xl font-normal tracking-tight text-white">{t(s.name)}</h3>
+            <p className="mt-2 text-[16px] font-light leading-snug text-muted">{t(s.short)}</p>
           </div>
           <span className="mt-4 grid h-10 w-10 place-items-center self-end rounded-full bg-white/10 sm:mt-6 sm:h-11 sm:w-11 text-white transition-all duration-300 group-hover:-rotate-45 group-hover:bg-accent">
             <svg width="18" height="12" viewBox="0 0 22 12" fill="none" aria-hidden>
@@ -176,19 +176,19 @@ export function WorkedWith() {
     <div className="border-b border-line py-10">
       <Container>
         <p className="text-[17px] font-light text-muted">
-          Organizations our specialists have delivered software for
+          {t('Organizations our specialists have delivered software for')}
         </p>
       </Container>
       <div className="fade-x mt-6 overflow-hidden" aria-hidden>
         <div className="flex w-max animate-marquee gap-14 pr-14">
           {row.map((name, i) => (
             <span key={`${name}-${i}`} className="whitespace-nowrap text-2xl font-light tracking-tight text-white/45">
-              {name}
+              {t(name)}
             </span>
           ))}
         </div>
       </div>
-      <p className="sr-only">{workedWith.join(', ')}</p>
+      <p className="sr-only">{t(workedWith.join(', '))}</p>
     </div>
   );
 }
@@ -199,14 +199,14 @@ export function Faq({ items = defaultFaqs }: { items?: { q: string; a: string }[
       {items.map((f) => (
         <details key={f.q} className="group">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-6 text-xl font-light text-white [&::-webkit-details-marker]:hidden">
-            {f.q}
+            {t(f.q)}
             <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-white/20 text-accent-soft transition-transform group-open:rotate-45">
               <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden>
                 <path d="M6 0v12M0 6h12" stroke="currentColor" strokeWidth="1.4" />
               </svg>
             </span>
           </summary>
-          <p className="max-w-3xl pb-7 text-[17px] font-light leading-relaxed text-muted">{f.a}</p>
+          <p className="max-w-3xl pb-7 text-[17px] font-light leading-relaxed text-muted">{t(f.a)}</p>
         </details>
       ))}
     </div>
@@ -229,13 +229,13 @@ export function CtaBand({
     <Section>
       <Panel className="px-7 py-14 md:px-16 md:py-20">
         <Heading size="lg" emphasis={emphasis} className="max-w-3xl">
-          {title}
+          {t(title)}
         </Heading>
-        <Lead className="mt-6 max-w-2xl">{body}</Lead>
+        <Lead className="mt-6 max-w-2xl">{t(body)}</Lead>
         <div className="mt-9 flex flex-wrap gap-4">
-          <Button href={cta.href}>{cta.label}</Button>
+          <Button href={cta.href}>{t(cta.label)}</Button>
           <Button href={briefHref} variant="ghost">
-            Send a project brief
+            {t('Send a project brief')}
           </Button>
         </div>
       </Panel>
@@ -248,15 +248,15 @@ export function ReadySystems() {
   return (
     <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr]">
       <Card className="bg-base">
-        <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">Ready systems</p>
+        <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">{t('Ready systems')}</p>
         <div className="mt-6 grid gap-8 sm:grid-cols-2">
           {readySystems.map((g) => (
             <div key={g.group}>
-              <h3 className="text-xl font-normal text-white">{g.group}</h3>
+              <h3 className="text-xl font-normal text-white">{t(g.group)}</h3>
               <ul className="mt-4 space-y-2.5">
                 {g.items.map((i) => (
                   <li key={i} className="text-[15px] font-light leading-snug text-muted">
-                    {i}
+                    {t(i)}
                   </li>
                 ))}
               </ul>
@@ -265,10 +265,10 @@ export function ReadySystems() {
         </div>
       </Card>
       <Card className="bg-base">
-        <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">Built for you</p>
+        <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent-soft">{t('Built for you')}</p>
         <ul className="mt-6 space-y-3.5">
           {builtForYou.map((i) => (
-            <Check key={i}>{i}</Check>
+            <Check key={i}>{t(i)}</Check>
           ))}
         </ul>
       </Card>

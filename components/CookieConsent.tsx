@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
+import { useHref, useT } from '@/lib/i18n/client';
 const KEY = 'kadmoon-consent';
 
 declare global {
@@ -21,6 +22,8 @@ function gtag(...args: unknown[]) {
  * analytics/marketing tags may fire. The choice is remembered in localStorage.
  */
 export function CookieConsent() {
+  const t = useT();
+  const href = useHref();
   const [show, setShow] = useState(false);
 
   useEffect(() => {
@@ -61,14 +64,13 @@ export function CookieConsent() {
   return (
     <div
       role="dialog"
-      aria-label="Cookie consent"
+      aria-label={t('Cookie consent')}
       className="fixed inset-x-4 bottom-4 z-50 mx-auto max-w-xl rounded-3xl border border-line bg-raised p-6 shadow-2xl md:inset-x-auto md:bottom-6 md:left-6"
     >
       <p className="text-[15px] font-light leading-relaxed text-muted">
-        We use cookies to understand traffic and improve the site. You can accept analytics cookies
-        or continue with only what is essential. See our{' '}
-        <a href="/privacy" className="text-accent-soft underline underline-offset-4">
-          Privacy Policy
+        {t('We use cookies to understand traffic and improve the site. You can accept analytics cookies or continue with only what is essential. See our')}{' '}
+        <a href={href('/privacy')} className="text-accent-soft underline underline-offset-4">
+          {t('Privacy Policy')}
         </a>
         .
       </p>
@@ -78,14 +80,14 @@ export function CookieConsent() {
           onClick={() => choose(true)}
           className="rounded-full bg-accent px-5 py-2.5 text-[15px] font-medium text-white transition-colors hover:bg-accent-hover"
         >
-          Accept
+          {t('Accept')}
         </button>
         <button
           type="button"
           onClick={() => choose(false)}
           className="rounded-full border border-white/20 px-5 py-2.5 text-[15px] font-medium text-white transition-colors hover:border-white/50"
         >
-          Essential only
+          {t('Essential only')}
         </button>
       </div>
     </div>

@@ -6,7 +6,7 @@ production-grade systems in weeks, not quarters: CRM, ERP, operations and
 internal tools, project platforms, and websites and web apps, each built from a
 proven, reusable base and tailored to how the client actually works. Fixed scope,
 an implementation fee and a monthly subscription per system. The markets are the **United States and Canada** (owner's decision), in
-English. A French version for Quebec is planned.
+English and in French (Canada). The French version lives under `/fr` (see "French version").
 
 **Positioning principle (the owner's decision):** the brand is **premium and
 American**. It sells outcome, authority and direction, never price. Quality,
@@ -217,6 +217,35 @@ firms). The header shows the nav of the half the visitor is on (`NavSwitch`).
   `lib/rate-limit.ts`, `lib/suite-intake.ts`, `lib/prisma.ts`, `prisma/`.
 - `internal/scopes/*.md`: internal delivery playbooks, **never served or linked
   from the site.**
+
+## French version (`/fr`)
+
+- Every page except the blog exists in French (Canada) under `/fr`, with the
+  same slugs (`/fr/pricing`, `/fr/services/crm`). The blog stays in English.
+  The fictional example screens (`components/screens*.tsx`) and the
+  open-graph image also stay in English.
+- **English is the source.** Text is written in English in the pages and in
+  `lib/*.ts`, and rendered through `t()` (`lib/i18n/server.ts` in server
+  components, `useT()` from `lib/i18n/client.ts` in client components). The
+  French text is in `lib/i18n/fr/*.json`, keyed by the English string. A string
+  without a French entry is shown in English.
+- Routing: two root layouts, `app/(en)` and `app/(fr)`. The files under
+  `app/(fr)/fr` only set the language and reuse the English page. Internal
+  links use `@/components/Link`, which keeps `/fr` on French pages. hreflang
+  (`en-US`, `en-CA`, `fr-CA`) comes from `alternatesFor()` and the sitemap.
+- **After any change to English text**, run
+  `I18N_COLLECT=/tmp/missing.jsonl npm run build`, then
+  `node scripts/i18n.mjs missing /tmp/missing.jsonl`, translate the listed
+  strings into a file of `lib/i18n/fr`, and run
+  `node scripts/i18n.mjs client /tmp/missing.jsonl.client` and
+  `node scripts/i18n.mjs check`.
+- French text rules: Canadian French, formal "vous", the same content rules as
+  the English (no hype, no em or en dash, no invented facts, the same offer and
+  ownership rules). Prices stay in US dollars, written "49 $ US". Glossary:
+  logiciel sur mesure, frais d'implantation, abonnement mensuel, utilisateur
+  actif, poste (seat), portée, proposition, courriel, infonuagique, hub de
+  solutions. The French privacy policy and terms are a translation of the
+  English text and need the same review by counsel.
 
 ## Blog and SEO (DataForSEO)
 

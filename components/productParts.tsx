@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { getAllPostMeta } from '@/lib/blog';
 import type { Product, ProductFaq } from '@/lib/products';
 import { allServices } from '@/lib/services';
@@ -8,6 +8,7 @@ import { PostCard } from './BlogExplorer';
 import { Eyebrow, Heading, Section } from './ui';
 import { Faq } from './sections';
 
+import { t } from '@/lib/i18n/server';
 type Crumb = { name: string; path: string };
 
 export function Breadcrumbs({ items }: { items: Crumb[] }) {
@@ -25,20 +26,20 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
           })),
         }}
       />
-      <nav aria-label="Breadcrumb" className="border-b border-line bg-base">
+      <nav aria-label={t('Breadcrumb')} className="border-b border-line bg-base">
         <ol className="mx-auto flex w-full max-w-site flex-wrap gap-x-2 px-6 py-4 text-[14px] font-light text-dim md:px-10">
           {items.map((c, i) => (
             <li key={c.path} className="flex gap-x-2">
               {i < items.length - 1 ? (
                 <>
                   <Link href={c.path} className="hover:text-white">
-                    {c.name}
+                    {t(c.name)}
                   </Link>
                   <span aria-hidden>/</span>
                 </>
               ) : (
                 <span aria-current="page" className="text-muted">
-                  {c.name}
+                  {t(c.name)}
                 </span>
               )}
             </li>
@@ -63,9 +64,9 @@ export function FaqSection({ faqs, tone = 'base' }: { faqs: ProductFaq[]; tone?:
           })),
         }}
       />
-      <Eyebrow>Questions</Eyebrow>
+      <Eyebrow>{t('Questions')}</Eyebrow>
       <Heading size="lg" emphasis="answered." className="mt-5">
-        Questions people ask,
+        {t('Questions people ask,')}
       </Heading>
       <div className="mt-12 max-w-4xl">
         <Faq items={faqs} />
@@ -83,7 +84,7 @@ export function ProductNav({ product, current }: { product: Product; current?: s
   ].filter((l) => l.slug !== current);
   return (
     <div data-testid="product-nav">
-      <Eyebrow>More of {product.name}</Eyebrow>
+      <Eyebrow>{t('More of')}{' '}{t(product.name)}</Eyebrow>
       <ul className="mt-6 flex flex-wrap gap-3">
         {links.map((l) => (
           <li key={l.slug}>
@@ -91,7 +92,7 @@ export function ProductNav({ product, current }: { product: Product; current?: s
               href={`/products/${product.slug}${l.slug ? `/${l.slug}` : ''}`}
               className="inline-block rounded-full border border-white/20 px-5 py-2.5 text-[16px] text-white transition-colors hover:border-accent"
             >
-              {l.name}
+              {t(l.name)}
             </Link>
           </li>
         ))}
@@ -106,7 +107,7 @@ export function ProductArticles({ slugs }: { slugs: string[] }) {
   if (!articles.length) return null;
   return (
     <div data-testid="product-articles">
-      <Eyebrow>From the blog</Eyebrow>
+      <Eyebrow>{t('From the blog')}</Eyebrow>
       <div className="mt-8 grid gap-4 md:grid-cols-3">
         {articles.map((p) => (
           <PostCard key={p.slug} post={p} />
@@ -121,7 +122,7 @@ export function CustomBuildLinks({ product }: { product: Product }) {
   if (!related.length) return null;
   return (
     <div>
-      <Eyebrow>Need it built around your process?</Eyebrow>
+      <Eyebrow>{t('Need it built around your process?')}</Eyebrow>
       <ul className="mt-6 flex flex-wrap gap-3">
         {related.map((r) => (
           <li key={r.slug}>
@@ -129,7 +130,7 @@ export function CustomBuildLinks({ product }: { product: Product }) {
               href={`/services/${r.slug}`}
               className="inline-block rounded-full border border-white/20 px-5 py-2.5 text-[16px] text-white transition-colors hover:border-accent"
             >
-              Custom {r.name.toLowerCase()}
+              {t('Custom')}{' '}{t(r.name.toLowerCase())}
             </Link>
           </li>
         ))}

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { contactOptions, needBySlug } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 
+import { useT } from '@/lib/i18n/client';
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
 const field =
@@ -11,7 +12,11 @@ const field =
 const label = 'mb-2 block text-[12px] font-medium uppercase tracking-[0.14em] text-dim';
 
 /** `compact` is the short version used in the floating panel: no size or need fields. */
+/** Shown with the company email after it, so the sentence is the same string in both languages. */
+const GENERIC_ERROR = 'Something went wrong. Email us directly at';
+
 export function ContactForm({ compact = false }: { compact?: boolean }) {
+  const t = useT();
   const id = compact ? 'q' : 'f';
   const [status, setStatus] = useState<Status>('idle');
   const [error, setError] = useState('');
@@ -76,7 +81,7 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
       form.reset();
       setNeed('');
     } catch {
-      setError(`Something went wrong. Email us directly at ${siteConfig.email}.`);
+      setError(GENERIC_ERROR);
       setStatus('error');
     }
   }
@@ -84,16 +89,16 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
   if (status === 'sent') {
     return (
       <div className={`flex flex-col items-start justify-center ${compact ? 'min-h-[200px]' : 'min-h-[320px]'}`} role="status">
-        <h3 className={`font-light tracking-tight text-white ${compact ? 'text-2xl' : 'text-3xl'}`}>Thanks. Your message is on its way.</h3>
+        <h3 className={`font-light tracking-tight text-white ${compact ? 'text-2xl' : 'text-3xl'}`}>{t('Thanks. Your message is on its way.')}</h3>
         <p className="mt-4 max-w-md text-[17px] font-light leading-relaxed text-muted">
-          We reply within one business day with a scoped plan.
+          {t('We reply within one business day with a scoped plan.')}
         </p>
         <button
           type="button"
           onClick={() => setStatus('idle')}
           className="mt-6 text-[15px] text-accent-soft underline underline-offset-4"
         >
-          Send another message
+          {t('Send another message')}
         </button>
       </div>
     );
@@ -103,26 +108,26 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
     <form onSubmit={handleSubmit} className="space-y-5">
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor={`${id}-name`} className={label}>Name</label>
-          <input id={`${id}-name`} name="name" required autoComplete="name" className={field} placeholder="Jane Doe" />
+          <label htmlFor={`${id}-name`} className={label}>{t('Name')}</label>
+          <input id={`${id}-name`} name="name" required autoComplete="name" className={field} placeholder={t('Jane Doe')} />
         </div>
         <div>
-          <label htmlFor={`${id}-email`} className={label}>Work email</label>
-          <input id={`${id}-email`} name="email" type="email" required autoComplete="email" className={field} placeholder="jane@acme.com" />
+          <label htmlFor={`${id}-email`} className={label}>{t('Work email')}</label>
+          <input id={`${id}-email`} name="email" type="email" required autoComplete="email" className={field} placeholder={t('jane@acme.com')} />
         </div>
       </div>
       <div className={`grid gap-5 ${compact ? '' : 'sm:grid-cols-2'}`}>
         <div>
-          <label htmlFor={`${id}-company`} className={label}>Company</label>
-          <input id={`${id}-company`} name="company" required autoComplete="organization" className={field} placeholder="Acme Corp" />
+          <label htmlFor={`${id}-company`} className={label}>{t('Company')}</label>
+          <input id={`${id}-company`} name="company" required autoComplete="organization" className={field} placeholder={t('Acme Corp')} />
         </div>
         {compact ? null : (
         <div>
-          <label htmlFor={`${id}-size`} className={label}>Company size</label>
+          <label htmlFor={`${id}-size`} className={label}>{t('Company size')}</label>
           <select id={`${id}-size`} name="size" className={field} defaultValue="">
-            <option value="" disabled>Select</option>
+            <option value="" disabled>{t('Select')}</option>
             {contactOptions.size.map((o) => (
-              <option key={o} value={o} className="bg-raised">{o}</option>
+              <option key={o} value={o} className="bg-raised">{t(o)}</option>
             ))}
           </select>
         </div>
@@ -130,24 +135,24 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
       </div>
       {compact ? null : (
       <div>
-        <label htmlFor={`${id}-need`} className={label}>What you need</label>
+        <label htmlFor={`${id}-need`} className={label}>{t('What you need')}</label>
         <select id={`${id}-need`} name="need" className={field} value={need} onChange={(e) => setNeed(e.target.value)}>
-          <option value="" disabled>Select</option>
+          <option value="" disabled>{t('Select')}</option>
           {contactOptions.need.map((o) => (
-            <option key={o} value={o} className="bg-raised">{o}</option>
+            <option key={o} value={o} className="bg-raised">{t(o)}</option>
           ))}
         </select>
       </div>
       )}
       <div>
-        <label htmlFor={`${id}-message`} className={label}>Message</label>
+        <label htmlFor={`${id}-message`} className={label}>{t('Message')}</label>
         <textarea
           id={`${id}-message`}
           name="message"
           rows={compact ? 3 : 5}
           required
           className={`${field} resize-none`}
-          placeholder="Tell us about the system, the process it supports, and where it hurts today."
+          placeholder={t('Tell us about the system, the process it supports, and where it hurts today.')}
         />
       </div>
 
@@ -165,11 +170,11 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
         disabled={status === 'sending'}
         className="inline-flex w-full items-center justify-center rounded-full bg-accent px-7 py-4 text-[17px] font-medium text-white transition-colors hover:bg-accent-hover disabled:cursor-not-allowed disabled:opacity-60"
       >
-        {status === 'sending' ? 'Sending' : 'Send project brief'}
+        {t(status === 'sending' ? 'Sending' : 'Send project brief')}
       </button>
 
       {status === 'error' && error ? (
-        <p role="alert" className="text-[15px] text-accent-soft">{error}</p>
+        <p role="alert" className="text-[15px] text-accent-soft">{t(error)}{error === GENERIC_ERROR ? ` ${siteConfig.email}.` : ''}</p>
       ) : null}
     </form>
   );

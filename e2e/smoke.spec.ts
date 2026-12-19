@@ -351,3 +351,64 @@ test('solutions hub page lists the common combinations', async ({ page }) => {
   await expect(page.getByTestId('hub-combos').locator('h3')).toHaveCount(4);
   await expect(page.getByTestId('hub-combos').locator('a[href="/services/crm"]').first()).toBeVisible();
 });
+
+test.describe('French version', () => {
+  const pages = ['/fr', '/fr/services', '/fr/services/crm', '/fr/pricing', '/fr/method', '/fr/about', '/fr/contact', '/fr/products', '/fr/teams', '/fr/teams/pricing', '/fr/privacy', '/fr/terms'];
+  for (const path of pages) {
+    test(`GET ${path} renders in French`, async ({ page }) => {
+      const res = await page.goto(path);
+      expect(res?.status()).toBeLessThan(400);
+      await expect(page.locator('html')).toHaveAttribute('lang', 'fr-CA');
+      await expect(page.locator('h1')).toHaveCount(1);
+      await expect(page.locator('footer')).toContainText('Tous droits réservés.');
+    });
+  }
+
+  test('French pages link to French pages and declare both languages', async ({ page }) => {
+    await page.goto('/fr/pricing');
+    await expect(page.locator('h1')).toContainText('abonnement mensuel');
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://kadmoon.com/fr/pricing');
+    await expect(page.locator('link[hreflang="en-US"]')).toHaveAttribute('href', 'https://kadmoon.com/pricing');
+    await expect(page.locator('link[hreflang="fr-CA"]')).toHaveAttribute('href', 'https://kadmoon.com/fr/pricing');
+    await expect(page.locator('header a[href="/fr/services"]').first()).toBeAttached();
+    await expect(page.locator('header nav a[href="/services"]')).toHaveCount(0);
+    // The blog exists in English only.
+    await expect(page.locator('header a[href="/blog"]').first()).toBeAttached();
+  });
+
+  test('English pages declare the French version and stay in English', async ({ page }) => {
+    await page.goto('/pricing');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en-US');
+    await expect(page.locator('link[hreflang="fr-CA"]')).toHaveAttribute('href', 'https://kadmoon.com/fr/pricing');
+    await expect(page.locator('footer')).toContainText('All rights reserved.');
+  });
+
+  test('language switch moves between the two versions of a page', async ({ page }) => {
+    await page.goto('/services/crm');
+    await page.getByTestId('language-switch').getByRole('link', { name: 'FR' }).click();
+    await expect(page).toHaveURL(/\/fr\/services\/crm$/);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'fr-CA');
+    await page.getByTestId('language-switch').getByRole('link', { name: 'EN' }).click();
+    await expect(page).toHaveURL(/\/services\/crm$/);
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en-US');
+  });
+
+  test('mobile menu and contact form are in French', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 800 });
+    await page.goto('/fr/contact');
+    await expect(page.getByLabel('Courriel professionnel')).toBeVisible();
+    await expect(async () => {
+      if (!(await page.locator('#mobile-menu').isVisible())) {
+        await page.getByRole('button', { name: 'Ouvrir le menu' }).click();
+      }
+      await expect(page.locator('#mobile-menu a[href="/fr/pricing"]')).toContainText('Tarification', { timeout: 1000 });
+    }).toPass({ timeout: 10000 });
+  });
+
+  test('sitemap lists the French pages', async ({ request }) => {
+    const xml = await (await request.get('/sitemap.xml')).text();
+    expect(xml).toContain('https://kadmoon.com/fr/services/crm');
+    expect(xml).toContain('hreflang="fr-CA"');
+    expect(xml).not.toContain('https://kadmoon.com/fr/blog');
+  });
+});

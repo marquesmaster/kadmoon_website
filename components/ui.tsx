@@ -1,6 +1,7 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import type { ReactNode } from 'react';
 
+import { t } from '@/lib/i18n/server';
 export function Container({ children, className = '' }: { children: ReactNode; className?: string }) {
   return <div className={`mx-auto w-full max-w-site px-6 md:px-10 ${className}`}>{children}</div>;
 }
@@ -50,7 +51,7 @@ export function Heading({
   return (
     <Tag className={`${sizes[size]} font-light text-white ${className}`}>
       {children}
-      {emphasis ? <span className="block text-accent-soft">{emphasis}</span> : null}
+      {emphasis ? <span className="block text-accent-soft">{t(emphasis)}</span> : null}
     </Tag>
   );
 }
@@ -99,11 +100,11 @@ export function Button({
   );
   return external ? (
     <a href={href} target="_blank" rel="noopener noreferrer" className={cls}>
-      {inner}
+      {t(inner)}
     </a>
   ) : (
     <Link href={href} className={cls}>
-      {inner}
+      {t(inner)}
     </Link>
   );
 }

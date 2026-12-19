@@ -1,3 +1,4 @@
+import { t } from '@/lib/i18n/server';
 /** A comparison table in the site style. The first column holds row labels. */
 export function CompareTable({
   columns,
@@ -24,7 +25,7 @@ export function CompareTable({
                   highlightLast && i === last ? 'text-accent-soft' : 'text-dim'
                 }`}
               >
-                {c}
+                {t(c)}
               </th>
             ))}
           </tr>
@@ -43,7 +44,7 @@ export function CompareTable({
                         : 'font-light text-muted'
                   }`}
                 >
-                  {cell}
+                  {t(cell)}
                 </td>
               ))}
             </tr>

@@ -1,13 +1,15 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { cta, nav } from '@/lib/content';
 import { teamLines, teamPagesByLine } from '@/lib/teams';
 import { useIsTeams } from './SiteSwitch';
 
+import { useT } from '@/lib/i18n/client';
 export function MobileMenu() {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const teams = useIsTeams();
@@ -26,7 +28,7 @@ export function MobileMenu() {
         type="button"
         aria-expanded={open}
         aria-controls="mobile-menu"
-        aria-label={open ? 'Close menu' : 'Open menu'}
+        aria-label={t(open ? 'Close menu' : 'Open menu')}
         onClick={() => setOpen((v) => !v)}
         className="grid h-11 w-11 place-items-center rounded-full border border-white/20 text-white"
       >
@@ -48,12 +50,12 @@ export function MobileMenu() {
             <>
               {teamLines.map((l) => (
                 <div key={l.key} className="mb-6">
-                  <p className="text-[12px] uppercase tracking-[0.16em] text-dim">{l.name}</p>
+                  <p className="text-[12px] uppercase tracking-[0.16em] text-dim">{t(l.name)}</p>
                   <ul className="mt-3">
                     {teamPagesByLine(l.key).map((p) => (
                       <li key={p.slug}>
                         <Link href={`/teams/${p.slug}`} className="block border-b border-line py-3.5 text-xl font-light text-white">
-                          {p.name}
+                          {t(p.name)}
                         </Link>
                       </li>
                     ))}
@@ -68,7 +70,7 @@ export function MobileMenu() {
                 ].map((l) => (
                   <li key={l.href}>
                     <Link href={l.href} className="block py-3 text-xl font-light text-white">
-                      {l.label}
+                      {t(l.label)}
                     </Link>
                   </li>
                 ))}
@@ -76,24 +78,24 @@ export function MobileMenu() {
             </>
           ) : (
             <>
-              <p className="text-[12px] uppercase tracking-[0.16em] text-dim">Services</p>
+              <p className="text-[12px] uppercase tracking-[0.16em] text-dim">{t('Services')}</p>
               <ul className="mt-3">
                 {nav.services.map((s) => (
                   <li key={s.href}>
                     <Link href={s.href} className="block border-b border-line py-3.5 text-xl font-light text-white">
-                      {s.label}
+                      {t(s.label)}
                     </Link>
                   </li>
                 ))}
               </ul>
               <Link href="/services" className="mt-4 inline-block text-[17px] text-accent-soft">
-                All services →
+                {t('All services →')}
               </Link>
               <ul className="mt-6">
                 {nav.links.map((l) => (
                   <li key={l.href}>
                     <Link href={l.href} className="block py-3 text-xl font-light text-white">
-                      {l.label}
+                      {t(l.label)}
                     </Link>
                   </li>
                 ))}
@@ -106,7 +108,7 @@ export function MobileMenu() {
             rel="noopener noreferrer"
             className="mt-6 flex items-center justify-center rounded-full bg-accent px-6 py-4 text-[17px] font-medium text-white"
           >
-            {cta.label}
+            {t(cta.label)}
           </a>
         </div>
       ) : null}
