@@ -412,3 +412,10 @@ test.describe('French version', () => {
     expect(xml).not.toContain('https://kadmoon.com/fr/blog');
   });
 });
+
+test('footer links to the company profiles', async ({ page }) => {
+  await page.goto('/');
+  const links = page.getByTestId('social-links');
+  await expect(links.getByRole('link', { name: 'Kadmoon on LinkedIn' })).toHaveAttribute('href', 'https://www.linkedin.com/company/kadmoon/');
+  await expect(links.getByRole('link', { name: 'Kadmoon on Instagram' })).toHaveAttribute('href', 'https://www.instagram.com/kadmoonusa/');
+});
