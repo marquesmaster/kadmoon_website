@@ -23,6 +23,8 @@ jobs:
         run: npm ci
       - name: Lint
         run: npm run lint
+      - name: French dictionary
+        run: node scripts/i18n.mjs check
       - name: Build
         run: npm run build
 

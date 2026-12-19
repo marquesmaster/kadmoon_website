@@ -1,7 +1,8 @@
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { placements, teamLines, teamPagesByLine, teamStats, teamSteps, type TeamLine } from '@/lib/teams';
 import { Container } from './ui';
 
+import { t } from '@/lib/i18n/server';
 /** The four steps of an engagement, per line, in the style of the method line. */
 export function TeamSteps({ line }: { line: TeamLine }) {
   const steps = teamSteps[line];
@@ -17,8 +18,8 @@ export function TeamSteps({ line }: { line: TeamLine }) {
               <span className="hidden h-px flex-1 bg-gradient-to-r from-accent to-accent/20 lg:block" aria-hidden />
             ) : null}
           </div>
-          <h3 className="mt-6 text-2xl font-normal tracking-tight text-white">{m.name}</h3>
-          <p className="mt-3 text-[16px] font-light leading-relaxed text-muted">{m.body}</p>
+          <h3 className="mt-6 text-2xl font-normal tracking-tight text-white">{t(m.name)}</h3>
+          <p className="mt-3 text-[16px] font-light leading-relaxed text-muted">{t(m.body)}</p>
         </li>
       ))}
     </ol>
@@ -31,10 +32,10 @@ export function TeamStats() {
       {teamStats.map((s, i) => (
         <div key={s.label} className="border-line p-6 max-sm:border-b max-sm:last:border-b-0 sm:border-r sm:last:border-r-0 md:p-8">
           <p className={`text-[44px] font-extralight tracking-[-0.05em] sm:text-6xl ${i === 0 ? 'text-accent-soft' : 'text-white'}`}>
-            {s.value}
+            {t(s.value)}
           </p>
-          <p className="mt-3 text-[17px] leading-snug text-white sm:text-[18px]">{s.label}</p>
-          <p className="mt-1.5 text-[15px] font-light leading-snug text-muted">{s.note}</p>
+          <p className="mt-3 text-[17px] leading-snug text-white sm:text-[18px]">{t(s.label)}</p>
+          <p className="mt-1.5 text-[15px] font-light leading-snug text-muted">{t(s.note)}</p>
         </div>
       ))}
     </div>
@@ -46,11 +47,11 @@ export function Placements() {
   return (
     <div className="border-b border-line py-10" data-testid="placements">
       <Container>
-        <p className="text-[17px] font-light text-muted">Companies where our specialists have been placed</p>
+        <p className="text-[17px] font-light text-muted">{t('Companies where our specialists have been placed')}</p>
         <ul className="mt-6 flex flex-wrap gap-x-12 gap-y-4">
           {placements.map((name) => (
             <li key={name} className="text-2xl font-light tracking-tight text-white/60">
-              {name}
+              {t(name)}
             </li>
           ))}
         </ul>
@@ -66,14 +67,14 @@ export function TeamLineGrid() {
       {teamLines.map((l, i) => (
         <div key={l.key} className="flex flex-col rounded-3xl border border-line bg-surface p-7 md:p-8">
           <p className="text-[13px] text-dim">{String(i + 1).padStart(2, '0')}</p>
-          <h3 className="mt-3 text-2xl font-normal tracking-tight text-white">{l.name}</h3>
-          <p className="mt-2 text-[16px] font-light leading-snug text-muted">{l.short}</p>
+          <h3 className="mt-3 text-2xl font-normal tracking-tight text-white">{t(l.name)}</h3>
+          <p className="mt-2 text-[16px] font-light leading-snug text-muted">{t(l.short)}</p>
           <ul className="mt-6 space-y-3 border-t border-line pt-6">
             {teamPagesByLine(l.key).map((p) => (
               <li key={p.slug}>
                 <Link href={`/teams/${p.slug}`} className="group block text-[17px] font-light text-white hover:text-accent-soft">
-                  {p.name}
-                  <span className="block text-[15px] text-dim group-hover:text-muted">{p.short}</span>
+                  {t(p.name)}
+                  <span className="block text-[15px] text-dim group-hover:text-muted">{t(p.short)}</span>
                 </Link>
               </li>
             ))}

@@ -4,6 +4,8 @@ import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { ContactForm } from './ContactForm';
 
+import { useT } from '@/lib/i18n/client';
+import { stripLocale } from '@/lib/i18n/shared';
 /**
  * Floating button, bottom right, that opens a short version of the contact
  * form. It posts to the same /api/contact route as the full form, so the lead
@@ -11,6 +13,7 @@ import { ContactForm } from './ContactForm';
  * form is already on the page.
  */
 export function FloatingContact() {
+  const t = useT();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
@@ -31,7 +34,7 @@ export function FloatingContact() {
     return () => document.removeEventListener('keydown', onKey);
   }, [open]);
 
-  if (pathname === '/contact') return null;
+  if (stripLocale(pathname) === '/contact') return null;
 
   return (
     <>
@@ -39,18 +42,18 @@ export function FloatingContact() {
         <div
           id="quick-brief"
           role="dialog"
-          aria-label="Send a project brief"
+          aria-label={t('Send a project brief')}
           className="fixed bottom-24 right-4 z-40 max-h-[calc(100vh-8rem)] w-[min(calc(100vw-2rem),400px)] overflow-y-auto rounded-3xl border border-line bg-raised p-6 shadow-2xl md:right-6"
         >
           <div className="flex items-start justify-between gap-4">
             <div>
-              <h2 className="text-xl font-normal tracking-tight text-white">Send a project brief</h2>
-              <p className="mt-1 text-[14px] font-light text-muted">We reply within one business day.</p>
+              <h2 className="text-xl font-normal tracking-tight text-white">{t('Send a project brief')}</h2>
+              <p className="mt-1 text-[14px] font-light text-muted">{t('We reply within one business day.')}</p>
             </div>
             <button
               type="button"
               onClick={() => setOpen(false)}
-              aria-label="Close"
+              aria-label={t('Close')}
               className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-white/20 text-white transition-colors hover:border-accent-soft"
             >
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden>
@@ -80,7 +83,7 @@ export function FloatingContact() {
             strokeLinejoin="round"
           />
         </svg>
-        {open ? 'Close' : 'Send a brief'}
+        {t(open ? 'Close' : 'Send a brief')}
       </button>
     </>
   );

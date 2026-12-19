@@ -1,10 +1,11 @@
 'use client';
 
-import Link from 'next/link';
+import Link from '@/components/Link';
 import { useState } from 'react';
 import { ScreenDeck, useRotation } from './ScreenDeck';
 import { screens } from './screens';
 
+import { useT } from '@/lib/i18n/client';
 const INTERVAL = 4200;
 
 /**
@@ -13,6 +14,7 @@ const INTERVAL = 4200;
  * Hover or focus pauses it.
  */
 export function Showcase() {
+  const t = useT();
   const [paused, setPaused] = useState(false);
   const [active, setActive] = useRotation(screens.length, INTERVAL, paused);
 
@@ -26,7 +28,7 @@ export function Showcase() {
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
     >
-      <div role="tablist" aria-label="System types" className="flex flex-wrap justify-center gap-2.5">
+      <div role="tablist" aria-label={t('System types')} className="flex flex-wrap justify-center gap-2.5">
         {screens.map((s, i) => (
           <button
             key={s.key}
@@ -41,7 +43,7 @@ export function Showcase() {
                 : 'border-white/15 text-muted hover:border-white/40 hover:text-white'
             }`}
           >
-            {s.label}
+            {t(s.label)}
             {i === active && !paused && (
               <span
                 className="showcase-progress absolute inset-x-0 bottom-0 h-0.5 origin-left bg-accent-soft"
@@ -54,10 +56,10 @@ export function Showcase() {
       </div>
 
       <div key={current.key} className="sc-caption mt-10 text-center">
-        <p className="text-display-md font-light tracking-tight text-white">{current.label}</p>
-        <p className="mx-auto mt-3 max-w-2xl text-[19px] font-light text-muted">{current.line}</p>
+        <p className="text-display-md font-light tracking-tight text-white">{t(current.label)}</p>
+        <p className="mx-auto mt-3 max-w-2xl text-[19px] font-light text-muted">{t(current.line)}</p>
         <Link href={current.href} className="mt-4 inline-flex items-center gap-2 text-[16px] text-accent-soft hover:text-white">
-          See how we build it <span aria-hidden>→</span>
+          {t('See how we build it')}{' '}<span aria-hidden>→</span>
         </Link>
       </div>
 
@@ -75,7 +77,7 @@ export function Showcase() {
       </div>
 
       <p className="mt-10 text-center text-[14px] font-light text-dim">
-        Every system is designed around the client&apos;s own process.
+        {t('Every system is designed around the client\'s own process.')}
       </p>
     </div>
   );

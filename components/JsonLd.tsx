@@ -1,7 +1,8 @@
+import { deep } from '@/lib/i18n/server';
 import { siteConfig } from '@/lib/site';
 
 export function Ld({ data }: { data: object }) {
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(deep(data)) }} />;
 }
 
 /** Organization, ProfessionalService and WebSite structured data. */
