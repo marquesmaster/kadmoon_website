@@ -7,7 +7,7 @@ import { CtaBand, PageHero, ReadySystems, StatsBand, WorkedWith } from '@/compon
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Kadmoon, Inc. is a US custom-software company. Senior specialists with 10+ years in IT ship complete CRM, ERP and operations systems in up to two months.',
+    'Kadmoon, Inc. is a US custom-software company serving the United States and Canada. Senior specialists ship complete systems in up to two months.',
   alternates: { canonical: `${siteConfig.url}/about` },
 };
 
@@ -37,7 +37,7 @@ export default function AboutPage() {
         eyebrow={since}
         title="A senior US software team"
         emphasis="that ships complete systems in up to two months."
-        lead="Kadmoon, Inc. is a US custom-software company. We build the systems a business runs on: CRM, ERP, operations tools, web systems, and solutions on Microsoft 365."
+        lead="Kadmoon, Inc. is a US custom-software company that works with businesses in the United States and Canada. We build the systems a business runs on: CRM, ERP, operations tools, web systems, and solutions on Microsoft 365."
       >
         <Button href={cta.href}>{cta.label}</Button>
         <Button href="/services" variant="ghost">

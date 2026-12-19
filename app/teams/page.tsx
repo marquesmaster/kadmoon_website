@@ -44,7 +44,7 @@ export default function TeamsPage() {
           serviceType: 'Technical staffing and IT staff augmentation',
           description: hubMeta.description,
           provider: { '@id': `${siteConfig.url}/#business` },
-          areaServed: { '@type': 'Country', name: siteConfig.country },
+          areaServed: siteConfig.areaServed.map((name) => ({ '@type': 'Country', name })),
           url: `${siteConfig.url}/teams`,
           hasOfferCatalog: {
             '@type': 'OfferCatalog',
@@ -70,7 +70,7 @@ export default function TeamsPage() {
               A tech staffing agency for senior engineers, security leads and AI,
             </Heading>
             <Lead className="rise rise-2 mt-7 max-w-xl">
-              Kadmoon Teams works with US companies. We place senior software and AI engineers on your team, run your
+              Kadmoon Teams works with companies in the United States and Canada. We place senior software and AI engineers on your team, run your
               security and compliance with a part-time CISO, and manage AI agents that answer your calls and chats. You
               interview every specialist. We handle the contract, payroll and replacement.
             </Lead>

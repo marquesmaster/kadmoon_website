@@ -12,6 +12,8 @@ export const siteConfig = {
   region: 'Texas',
   regionCode: 'TX',
   country: 'United States',
+  /** Countries the company serves (owner's decision): the United States and Canada. */
+  areaServed: ['United States', 'Canada'],
   countryCode: 'US',
   // --- Business location / NAP (Name, Address, Phone) ---
   // Fill these with REAL, verifiable data once the US address and phone exist.
@@ -35,7 +37,7 @@ export const siteConfig = {
   titleTemplate: '%s | Kadmoon',
   // Kept to 120-160 chars, no em dashes (SEO + humanizer).
   description:
-    'A US custom software development company. Senior specialists ship complete CRM, ERP and operations systems in up to two months, at a fixed scope.',
+    'A US custom software development company serving the United States and Canada. Senior specialists ship complete systems in up to two months.',
   ogImageAlt: 'Kadmoon: custom software, built to run your business.',
   keywords: [
     'custom software development',

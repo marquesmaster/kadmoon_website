@@ -48,7 +48,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           name: s.metaTitle,
           description: s.metaDescription,
           provider: { '@id': `${siteConfig.url}/#business` },
-          areaServed: { '@type': 'Country', name: siteConfig.country },
+          areaServed: siteConfig.areaServed.map((name) => ({ '@type': 'Country', name })),
           url: `${siteConfig.url}/services/${s.slug}`,
         }}
       />

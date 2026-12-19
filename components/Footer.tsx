@@ -13,8 +13,8 @@ export function Footer() {
           <div className="col-span-2 lg:col-span-1">
             <Logo />
             <p className="mt-5 max-w-sm text-[16px] font-light leading-relaxed text-muted">
-              A US custom-software company. Senior specialists ship complete, production-grade
-              systems in up to two months, at a fixed scope.
+              A US custom-software company serving the United States and Canada. Senior specialists
+              ship complete, production-grade systems in up to two months, at a fixed scope.
             </p>
             <p className="mt-4 max-w-sm text-[15px] text-white">{since}</p>
             <a href={`mailto:${siteConfig.email}`} className="mt-5 inline-block text-[16px] text-white underline decoration-accent underline-offset-4">

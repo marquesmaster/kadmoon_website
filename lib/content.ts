@@ -289,6 +289,10 @@ export const faqs = [
     a: 'Yes. When your company already runs on Microsoft 365, we build on SharePoint, Power Apps and Power Automate, and we write custom code where those tools reach their limit.',
   },
   {
+    q: 'Which countries do you serve?',
+    a: 'Kadmoon is a US company and works with businesses in the United States and Canada.',
+  },
+  {
     q: 'What if I am not sure what I need yet?',
     a: 'Book a 30-minute call and we help you shape it. Within one business day you get a scoped plan, with no obligation.',
   },
@@ -327,6 +331,10 @@ export const pricingFaqs = [
   {
     q: 'How are Microsoft 365 solutions priced?',
     a: 'SharePoint, Power Apps and Power Automate solutions are built in your own Microsoft 365 tenant, so Kadmoon does not host them. There is an implementation fee, and then a monthly subscription that covers support and evolution: fixes, adjustments and new features. Microsoft licensing is separate.',
+  },
+  {
+    q: 'Do you work with companies in Canada?',
+    a: 'Yes. Kadmoon is a US company and works with businesses in the United States and Canada. Proposals and invoices are in US dollars.',
   },
   {
     q: 'What is priced separately?',
