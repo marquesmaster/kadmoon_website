@@ -44,6 +44,9 @@ deployed via Docker on a Hostinger VPS.
 - **Marketing websites have two models** (owner's decision, `websiteModels`
   in `lib/content.ts`): a one-time project, or an implementation plus a fixed
   monthly fee. No per-user amount and no published price.
+- **Microsoft solutions** (owner's decision): built in the client's tenant,
+  not hosted by Kadmoon. Implementation fee, then a monthly subscription that
+  covers support and evolution.
 - **Kadmoon hosts and licenses** (owner's decision). The system runs on
   infrastructure Kadmoon operates and the source code belongs to Kadmoon. The
   client pays for use, owns its data and can export it. Never write that the

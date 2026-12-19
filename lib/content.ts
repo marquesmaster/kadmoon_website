@@ -325,6 +325,10 @@ export const pricingFaqs = [
     a: 'A website is offered in two models: a one-time project, or an implementation fee followed by a fixed monthly fee for hosting, support and updates. A website has no amount per user. The amounts are set in the proposal.',
   },
   {
+    q: 'How are Microsoft 365 solutions priced?',
+    a: 'SharePoint, Power Apps and Power Automate solutions are built in your own Microsoft 365 tenant, so Kadmoon does not host them. There is an implementation fee, and then a monthly subscription that covers support and evolution: fixes, adjustments and new features. Microsoft licensing is separate.',
+  },
+  {
     q: 'What is priced separately?',
     a: 'Modernizing a legacy system and integrating systems already in place are scoped and priced after an assessment, and the two-month delivery time does not apply to modernization. A change outside the written scope is described and priced separately, and you decide whether to include it.',
   },

@@ -243,7 +243,8 @@ export const services: Service[] = [
       },
     ],
     notes: [
-      'Everything is built in your Microsoft 365 tenant. Your company owns the apps, the flows, and the data.',
+      'Everything is built in your Microsoft 365 tenant, where the apps, the flows, and the data stay.',
+      'After the implementation, a monthly subscription covers support and evolution: fixes, adjustments, and new features on what was built.',
       'Microsoft licensing is separate and depends on your plan. During scoping we tell you which licenses the build needs.',
     ],
     faqs: [
