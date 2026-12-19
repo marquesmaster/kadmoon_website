@@ -39,7 +39,7 @@
  "app/(fr)/fr/teams/pricing/page.tsx": "2026-12-19",
  "app/(fr)/fr/terms/page.tsx": "2026-12-19",
  "app/(fr)/layout.tsx": "2026-12-19",
- "app/api/contact/route.ts": "2026-12-11",
+ "app/api/contact/route.ts": "2026-12-19",
  "app/fonts/OUTFIT-LICENSE.txt": "2026-12-10",
  "app/fonts/outfit-variable.woff2": "2026-12-10",
  "app/globals.css": "2026-12-17",
@@ -50,7 +50,7 @@
  "app/sitemap.ts": "2026-12-19",
  "components/Analytics.tsx": "2026-10-08",
  "components/ArticleToc.tsx": "2026-12-10",
- "components/BlogExplorer.tsx": "2026-12-10",
+ "components/BlogExplorer.tsx": "2026-12-19",
  "components/CompareTable.tsx": "2026-12-19",
  "components/ContactForm.tsx": "2026-12-19",
  "components/CookieConsent.tsx": "2026-12-19",
@@ -622,6 +622,6 @@
  "lib/solutions.ts": "2026-12-19",
  "lib/suite-intake.ts": "2026-10-09",
  "lib/teams-extras.ts": "2026-12-18",
- "lib/teams-hub.ts": "2026-12-18",
+ "lib/teams-hub.ts": "2026-12-19",
  "lib/teams.ts": "2026-12-18"
 }
