@@ -17,6 +17,8 @@ export type Service = {
   /** Extra blocks, used by the Microsoft line. */
   blocks?: { name: string; body: string }[];
   notes?: string[];
+  /** Sets of systems sold together, used by the solutions hub page. Each system is a service slug. */
+  combos?: { name: string; systems: string[]; body: string }[];
   /** core: the six service lines. solution: a kind of engagement. system: a kind of system. industry: a system for one industry. */
   group?: 'core' | 'solution' | 'system' | 'industry';
   /** Questions people search for, answered. Rendered with FAQ structured data. */

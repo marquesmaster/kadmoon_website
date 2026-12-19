@@ -177,12 +177,12 @@ test('contact form preselects the service from the URL', async ({ page }) => {
 
 test('footer links to the solution, system and industry pages', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('footer a[href^="/services/"]')).toHaveCount(37);
+  await expect(page.locator('footer a[href^="/services/"]')).toHaveCount(38);
 });
 
 test('home links to solutions, systems and articles', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByTestId('home-solutions').locator('a')).toHaveCount(31);
+  await expect(page.getByTestId('home-solutions').locator('a')).toHaveCount(32);
   await expect(page.getByTestId('home-products').locator('a[href^="/products/"]')).toHaveCount(19);
   await expect(page.getByTestId('home-articles').locator('a')).toHaveCount(3);
 });
@@ -344,4 +344,10 @@ test('home and service pages show how a system is billed', async ({ page }) => {
   await expect(page.getByTestId('billing').locator('a[href="/pricing"]')).toBeVisible();
   await page.goto('/services/software-modernization');
   await expect(page.getByTestId('billing')).toHaveCount(0);
+});
+
+test('solutions hub page lists the common combinations', async ({ page }) => {
+  await page.goto('/services/solutions-hub');
+  await expect(page.getByTestId('hub-combos').locator('h3')).toHaveCount(4);
+  await expect(page.getByTestId('hub-combos').locator('a[href="/services/crm"]').first()).toBeVisible();
 });
