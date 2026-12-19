@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import { builtForYou, clouds, cta, faqs as defaultFaqs, method, readySystems, stats, workedWith } from '@/lib/content';
+import { builtForYou, clouds, cta, priceParts, faqs as defaultFaqs, method, readySystems, stats, workedWith } from '@/lib/content';
 import { services, type Service } from '@/lib/services';
 import { Button, Card, Check, Container, Eyebrow, Heading, Lead, Panel, Section } from './ui';
 
@@ -75,6 +75,44 @@ export function Clouds({ tone = 'surface' }: { tone?: 'base' | 'surface' }) {
           ))}
         </ul>
       </div>
+    </Section>
+  );
+}
+
+/** How a system is charged: implementation, monthly base and active users. No amounts. */
+export function BillingBlock({ tone = 'base', name, className = '', note }: { tone?: 'base' | 'surface'; name?: string; className?: string; note?: string }) {
+  return (
+    <div data-testid="billing" className={className}>
+      <Eyebrow>How it is billed</Eyebrow>
+      <Heading size="md" emphasis="then a monthly subscription." className="mt-5">
+        One implementation,
+      </Heading>
+      <Lead className="mt-5 max-w-3xl">
+        {name ? `${name} is` : 'Each system is'} sold on its own or combined with other systems. The amounts are set in
+        your proposal, and the{' '}
+        <a href="/pricing" className="text-white underline decoration-accent underline-offset-4">
+          pricing page
+        </a>{' '}
+        explains what each part covers.
+      </Lead>
+      <div className="mt-10 grid gap-4 md:grid-cols-3">
+        {priceParts.map((p) => (
+          <div key={p.title} className={`rounded-3xl border border-line p-7 ${tone === 'base' ? 'bg-surface' : 'bg-base'}`}>
+            <p className="text-[12px] font-medium uppercase tracking-[0.14em] text-dim">{p.when}</p>
+            <h3 className="mt-3 text-xl font-normal text-white">{p.title}</h3>
+            <p className="mt-2 text-[17px] font-light leading-relaxed text-muted">{p.body}</p>
+          </div>
+        ))}
+      </div>
+      {note ? <p className="mt-6 max-w-3xl text-[16px] font-light text-muted">{note}</p> : null}
+    </div>
+  );
+}
+
+export function Billing({ tone = 'base', name }: { tone?: 'base' | 'surface'; name?: string }) {
+  return (
+    <Section tone={tone}>
+      <BillingBlock tone={tone} name={name} />
     </Section>
   );
 }

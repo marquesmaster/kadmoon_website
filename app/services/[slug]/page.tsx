@@ -6,7 +6,7 @@ import { allServices, getService } from '@/lib/services';
 import { siteConfig } from '@/lib/site';
 import { Ld } from '@/components/JsonLd';
 import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/components/ui';
-import { CtaBand, Faq, MethodSteps, PageHero } from '@/components/sections';
+import { BillingBlock, CtaBand, Faq, MethodSteps, PageHero } from '@/components/sections';
 import { ScaledScreen } from '@/components/ScaledScreen';
 import { serviceScreens } from '@/components/serviceScreens';
 import { PostCard } from '@/components/BlogExplorer';
@@ -165,6 +165,17 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         <div className="mt-16">
           <MethodSteps />
         </div>
+        {['software-modernization', 'system-integration', 'microsoft-solutions'].includes(s.slug) ? null : (
+          <BillingBlock
+            tone={s.blocks ? 'base' : 'surface'}
+            className="mt-20 border-t border-line pt-16"
+            note={
+              s.slug === 'web-apps'
+                ? 'A marketing website has no amount per user. It is sold as a one-time project, or as an implementation with a fixed monthly fee for hosting, support and updates.'
+                : undefined
+            }
+          />
+        )}
       </Section>
 
       {s.faqs?.length ? (

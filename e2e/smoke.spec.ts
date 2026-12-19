@@ -331,3 +331,17 @@ test('Teams service pages carry content sections, a table and articles', async (
     await expect(page.getByTestId('team-articles').locator('a').first()).toBeVisible();
   }
 });
+
+test('pricing page shows the two website models', async ({ page }) => {
+  await page.goto('/pricing');
+  await expect(page.getByTestId('website-models').locator('h3')).toHaveCount(2);
+});
+
+test('home and service pages show how a system is billed', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByTestId('billing').locator('h3')).toHaveCount(3);
+  await page.goto('/services/crm');
+  await expect(page.getByTestId('billing').locator('a[href="/pricing"]')).toBeVisible();
+  await page.goto('/services/software-modernization');
+  await expect(page.getByTestId('billing')).toHaveCount(0);
+});

@@ -137,6 +137,21 @@ export const subscriptionPlans: { name: string; summary: string; billing: string
   },
 ];
 
+/**
+ * Marketing websites (owner's decision): sold in two models, with no per-user
+ * amount and no published price.
+ */
+export const websiteModels = [
+  {
+    title: 'One-time project',
+    body: 'The website is scoped, designed, built and launched for a single project fee. After launch you run it.',
+  },
+  {
+    title: 'Implementation and a fixed monthly fee',
+    body: 'An implementation fee, then a fixed monthly fee for hosting, support and updates by Kadmoon. There is no amount per user.',
+  },
+];
+
 /** Shown only on /pricing: the three parts of the price. */
 export const priceParts = [
   {
@@ -304,6 +319,14 @@ export const pricingFaqs = [
   {
     q: 'Who owns the system and the data?',
     a: 'Kadmoon owns the software and licenses it to you for as long as the subscription is active. Your data belongs to you, and we export it whenever you ask, including when the subscription ends.',
+  },
+  {
+    q: 'How is a marketing website priced?',
+    a: 'A website is offered in two models: a one-time project, or an implementation fee followed by a fixed monthly fee for hosting, support and updates. A website has no amount per user. The amounts are set in the proposal.',
+  },
+  {
+    q: 'How are Microsoft 365 solutions priced?',
+    a: 'SharePoint, Power Apps and Power Automate solutions are built in your own Microsoft 365 tenant, so Kadmoon does not host them. There is an implementation fee, and then a monthly subscription that covers support and evolution: fixes, adjustments and new features. Microsoft licensing is separate.',
   },
   {
     q: 'What is priced separately?',
