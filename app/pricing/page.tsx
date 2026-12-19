@@ -139,7 +139,11 @@ export default function PricingPage() {
           </div>
         </div>
         <p className="mt-6 text-[16px] font-light text-muted">
-          Each system can be subscribed to on its own or together with others. Microsoft 365
+          Each system can be subscribed to on its own or together with others in a{' '}
+          <a href="/services/solutions-hub" className="text-white underline decoration-accent underline-offset-4">
+            solutions hub
+          </a>
+          . Microsoft 365
           solutions are built in your own tenant: an implementation fee, then a monthly subscription
           for support and evolution. Modernizing a legacy
           system and integrating systems already in place are scoped and priced separately, after an

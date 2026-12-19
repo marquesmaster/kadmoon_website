@@ -45,6 +45,7 @@ export const serviceArticles: Record<string, string[]> = {
 };
 
 export const relatedServices: Record<string, string[]> = {
+  'solutions-hub': ['crm', 'erp', 'system-integration'],
   'mobile-app-development': ['web-apps', 'field-service-management', 'client-portals'],
   crm: ['estimating-and-quoting', 'client-portals', 'system-integration'],
   erp: ['inventory-management', 'order-management', 'system-integration'],

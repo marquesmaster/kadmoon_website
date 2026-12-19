@@ -165,6 +165,74 @@ export const solutions: Service[] = [
   },
   {
     group: 'solution',
+    slug: 'solutions-hub',
+    name: 'Solutions hub',
+    short: 'Several systems connected under one subscription',
+    headline: 'A solutions hub,',
+    emphasis: 'with the systems your company runs on, connected.',
+    lead: 'CRM, ERP, operations and portals in one place, with one sign-in and one database. You start with the system you need now and add the others later.',
+    problem:
+      'Companies usually buy one tool for sales, another for stock, another for field work and another for finance. Each one has its own login, its own customer list and its own version of the numbers, so people retype data and reports never match. A solutions hub puts the systems on the same base. A customer, an order or an asset is registered once and every system reads the same record. Each system is still sold on its own: you can subscribe to one, and when you add a second it connects to the first without an integration project.',
+    includes: [
+      'The systems you choose, each tailored to your process',
+      'One sign-in, with access profiles across all systems',
+      'One database: customers, products, orders and assets are shared',
+      'Data that moves from one system to the next without re-entry',
+      'Dashboards and reports that read across the systems',
+      'A system added later joins the same hub and the same subscription',
+    ],
+    integrations:
+      'Your accounting and payment tools, email and calendar, Microsoft 365 or Google Workspace, e-commerce platforms, carriers, and single sign-on.',
+    combos: [
+      {
+        name: 'From sale to cash',
+        systems: ['crm', 'estimating-and-quoting', 'order-management', 'finance-software'],
+        body: 'A deal won in the CRM becomes a quote, the approved quote becomes an order, and the order becomes an invoice and a receivable, without anyone retyping it.',
+      },
+      {
+        name: 'Field operations',
+        systems: ['field-service-management', 'work-order-management', 'asset-management', 'inventory-management'],
+        body: 'A work order is dispatched to a technician, the parts used leave stock, and the history stays on the asset record.',
+      },
+      {
+        name: 'Supply and stock',
+        systems: ['procurement-software', 'inventory-management', 'transportation-management', 'finance-software'],
+        body: 'A purchase request is approved, the receipt updates stock, the shipment is tracked, and the vendor invoice reaches accounts payable.',
+      },
+      {
+        name: 'Customers and service',
+        systems: ['client-portals', 'service-desk', 'contract-and-document-management', 'crm'],
+        body: 'Customers open requests and see orders and documents in the portal, and the team answers from the same records the sales side uses.',
+      },
+    ],
+    notes: [
+      'Each system has its own implementation and its own monthly base. The amount per active user applies to the people who use the hub.',
+      'The hub is hosted and operated by Kadmoon. Your data is yours and we export it whenever you ask.',
+    ],
+    faqs: [
+      {
+        q: 'What is a solutions hub?',
+        a: 'A solutions hub is a set of business systems, such as CRM, ERP, operations systems and portals, that run on the same base with one sign-in and one database. Each system does its own job and shares customers, products, orders and other records with the others.',
+      },
+      {
+        q: 'Do we have to buy all the systems at once?',
+        a: 'No. Each system is sold on its own. Most companies start with the one that solves the most pressing problem and add others later. A system added later connects to the ones already running.',
+      },
+      {
+        q: 'How is a solutions hub different from an ERP?',
+        a: 'An ERP is one system that covers finance, inventory, purchasing and invoicing. A solutions hub can include an ERP and also systems outside its scope, such as CRM, field service, a client portal or a service desk, connected to it.',
+      },
+      {
+        q: 'Can the hub connect to systems we already use?',
+        a: 'Yes. The integrations with the tools you keep, such as accounting, payments or e-commerce, are listed in the scope. Integrating systems already in place is scoped after an assessment.',
+      },
+    ],
+    metaTitle: 'Solutions Hub: Connected Business Systems',
+    metaDescription:
+      'A solutions hub connects CRM, ERP, operations systems and portals with one sign-in and one database. Start with one system and add others. Monthly subscription.',
+  },
+  {
+    group: 'solution',
     slug: 'workflow-automation',
     name: 'Workflow automation',
     short: 'Approvals, handoffs and repetitive steps, automated',

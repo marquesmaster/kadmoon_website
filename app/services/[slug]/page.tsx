@@ -111,6 +111,42 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         </div>
       </Section>
 
+      {s.combos ? (
+        <Section tone="surface">
+          <Eyebrow>Common combinations</Eyebrow>
+          <Heading size="lg" emphasis="and how the data moves between them." className="mt-5">
+            Systems that are often subscribed together,
+          </Heading>
+          <div className="mt-14 grid gap-4 sm:grid-cols-2" data-testid="hub-combos">
+            {s.combos.map((c) => (
+              <Card key={c.name} className="bg-base">
+                <h3 className="text-2xl font-normal tracking-tight text-white">{c.name}</h3>
+                <p className="mt-3 text-[17px] font-light leading-relaxed text-muted">{c.body}</p>
+                <ul className="mt-6 flex flex-wrap gap-2.5">
+                  {c.systems.flatMap((slug) => allServices.filter((x) => x.slug === slug)).map((x) => (
+                    <li key={x.slug}>
+                      <Link
+                        href={`/services/${x.slug}`}
+                        className="inline-block rounded-full border border-white/20 px-4 py-2 text-[15px] text-white transition-colors hover:border-accent"
+                      >
+                        {x.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </Card>
+            ))}
+          </div>
+          {s.notes ? (
+            <ul className="mt-10 space-y-3">
+              {s.notes.map((n) => (
+                <Check key={n}>{n}</Check>
+              ))}
+            </ul>
+          ) : null}
+        </Section>
+      ) : null}
+
       {s.blocks ? (
         <Section tone="surface">
           <Eyebrow>The tools</Eyebrow>
@@ -135,7 +171,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         </Section>
       ) : null}
 
-      {!s.blocks && s.notes ? (
+      {!s.blocks && !s.combos && s.notes ? (
         <Section tone="surface">
           <Eyebrow>Good to know</Eyebrow>
           <ul className="mt-8 max-w-4xl space-y-4">
@@ -146,7 +182,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         </Section>
       ) : null}
 
-      <Section tone={s.blocks ? 'base' : 'surface'}>
+      <Section tone={s.blocks || s.combos ? 'base' : 'surface'}>
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div>
             <Eyebrow>How it is delivered</Eyebrow>
@@ -167,7 +203,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
         </div>
         {['software-modernization', 'system-integration', 'microsoft-solutions'].includes(s.slug) ? null : (
           <BillingBlock
-            tone={s.blocks ? 'base' : 'surface'}
+            tone={s.blocks || s.combos ? 'base' : 'surface'}
             className="mt-20 border-t border-line pt-16"
             note={
               s.slug === 'web-apps'
@@ -179,7 +215,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
       </Section>
 
       {s.faqs?.length ? (
-        <Section tone={s.blocks ? 'surface' : 'base'}>
+        <Section tone={s.blocks || s.combos ? 'surface' : 'base'}>
           <Ld
             data={{
               '@context': 'https://schema.org',
@@ -202,7 +238,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
       ) : null}
 
       {articles.length || related.length ? (
-        <Section tone={s.blocks ? 'base' : 'surface'}>
+        <Section tone={s.blocks || s.combos ? 'base' : 'surface'}>
           {articles.length ? (
             <div data-testid="service-articles">
               <Eyebrow>From the blog</Eyebrow>
