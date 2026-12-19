@@ -41,6 +41,9 @@ deployed via Docker on a Hostinger VPS.
   (`lib/content.ts`): CRM, ERP, Solutions hub (several connected systems) and
   SaaS platform (platform fee plus number of users); any other system follows
   the same model. A system can be sold alone or combined with others.
+- **Marketing websites have two models** (owner's decision, `websiteModels`
+  in `lib/content.ts`): a one-time project, or an implementation plus a fixed
+  monthly fee. No per-user amount and no published price.
 - **Kadmoon hosts and licenses** (owner's decision). The system runs on
   infrastructure Kadmoon operates and the source code belongs to Kadmoon. The
   client pays for use, owns its data and can export it. Never write that the

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { alwaysIncluded, cta, implementationScope, notIncluded, priceParts, pricingFaqs, subscriptionPlans, subscriptionScope } from '@/lib/content';
+import { alwaysIncluded, cta, implementationScope, notIncluded, priceParts, pricingFaqs, subscriptionPlans, subscriptionScope, websiteModels } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 import { Button, Card, Check, Eyebrow, Heading, Lead, Section } from '@/components/ui';
 import { CtaBand, Faq, PageHero } from '@/components/sections';
@@ -123,6 +123,20 @@ export default function PricingPage() {
             </p>
           </div>
           <Button href={cta.href}>{cta.label}</Button>
+        </div>
+        <div className="mt-4 rounded-3xl border border-line bg-surface p-7" data-testid="website-models">
+          <h2 className="text-xl font-normal text-white">Website</h2>
+          <p className="mt-2 max-w-2xl text-[16px] font-light leading-snug text-muted">
+            A complete marketing website, in one of two models. Neither has an amount per user.
+          </p>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            {websiteModels.map((m) => (
+              <div key={m.title} className="rounded-2xl border border-line bg-base p-6">
+                <h3 className="text-[18px] font-normal text-white">{m.title}</h3>
+                <p className="mt-2 text-[16px] font-light leading-relaxed text-muted">{m.body}</p>
+              </div>
+            ))}
+          </div>
         </div>
         <p className="mt-6 text-[16px] font-light text-muted">
           Each system can be subscribed to on its own or together with others. Modernizing a legacy

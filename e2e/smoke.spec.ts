@@ -332,6 +332,11 @@ test('Teams service pages carry content sections, a table and articles', async (
   }
 });
 
+test('pricing page shows the two website models', async ({ page }) => {
+  await page.goto('/pricing');
+  await expect(page.getByTestId('website-models').locator('h3')).toHaveCount(2);
+});
+
 test('home and service pages show how a system is billed', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByTestId('billing').locator('h3')).toHaveCount(3);

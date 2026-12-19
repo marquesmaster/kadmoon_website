@@ -80,7 +80,7 @@ export function Clouds({ tone = 'surface' }: { tone?: 'base' | 'surface' }) {
 }
 
 /** How a system is charged: implementation, monthly base and active users. No amounts. */
-export function BillingBlock({ tone = 'base', name, className = '' }: { tone?: 'base' | 'surface'; name?: string; className?: string }) {
+export function BillingBlock({ tone = 'base', name, className = '', note }: { tone?: 'base' | 'surface'; name?: string; className?: string; note?: string }) {
   return (
     <div data-testid="billing" className={className}>
       <Eyebrow>How it is billed</Eyebrow>
@@ -104,6 +104,7 @@ export function BillingBlock({ tone = 'base', name, className = '' }: { tone?: '
           </div>
         ))}
       </div>
+      {note ? <p className="mt-6 max-w-3xl text-[16px] font-light text-muted">{note}</p> : null}
     </div>
   );
 }

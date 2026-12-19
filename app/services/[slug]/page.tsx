@@ -166,7 +166,15 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           <MethodSteps />
         </div>
         {['software-modernization', 'system-integration', 'microsoft-solutions'].includes(s.slug) ? null : (
-          <BillingBlock tone={s.blocks ? 'base' : 'surface'} className="mt-20 border-t border-line pt-16" />
+          <BillingBlock
+            tone={s.blocks ? 'base' : 'surface'}
+            className="mt-20 border-t border-line pt-16"
+            note={
+              s.slug === 'web-apps'
+                ? 'A marketing website has no amount per user. It is sold as a one-time project, or as an implementation with a fixed monthly fee for hosting, support and updates.'
+                : undefined
+            }
+          />
         )}
       </Section>
 
