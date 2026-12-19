@@ -30,7 +30,7 @@ export function JsonLd() {
     ...founding,
     description: siteConfig.description,
     address,
-    areaServed: { '@type': 'Country', name: siteConfig.country },
+    areaServed: siteConfig.areaServed.map((name) => ({ '@type': 'Country', name })),
     knowsAbout: [
       'Custom software development',
       'CRM development',
@@ -54,7 +54,7 @@ export function JsonLd() {
       email: siteConfig.email,
       ...phone,
       contactType: 'sales',
-      areaServed: siteConfig.countryCode,
+      areaServed: ['US', 'CA'],
       availableLanguage: 'English',
     },
     ...(sameAs.length ? { sameAs } : {}),
@@ -84,7 +84,7 @@ export function JsonLd() {
     ...phone,
     ...founding,
     address,
-    areaServed: { '@type': 'Country', name: siteConfig.country },
+    areaServed: siteConfig.areaServed.map((name) => ({ '@type': 'Country', name })),
     knowsLanguage: 'en-US',
     ...(sameAs.length ? { sameAs } : {}),
   };

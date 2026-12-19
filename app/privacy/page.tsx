@@ -181,6 +181,12 @@ export default function PrivacyPage() {
           applicable law.
         </li>
         <li>
+          Canada: if you are in Canada, you may ask to access or correct the personal information
+          we hold about you and withdraw consent to its use, as provided by Canadian federal and
+          provincial privacy laws, by writing to {mail}. Your information is processed in the
+          United States.
+        </li>
+        <li>
           State privacy laws: residents of some US states have additional rights under the laws of
           their state, such as the right to confirm processing, to obtain a copy, to correct, to
           delete, and to opt out of targeted advertising or of sales as those laws define them.

@@ -26,7 +26,7 @@ export default function TeamsPricingPage() {
           '@type': 'Service',
           name: 'Kadmoon Teams',
           provider: { '@id': `${siteConfig.url}/#business` },
-          areaServed: { '@type': 'Country', name: siteConfig.country },
+          areaServed: siteConfig.areaServed.map((name) => ({ '@type': 'Country', name })),
           url: `${siteConfig.url}/teams/pricing`,
           offers: {
             '@type': 'AggregateOffer',

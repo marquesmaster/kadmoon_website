@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   publisher: siteConfig.legalName,
   alternates: {
     canonical: siteConfig.url,
-    languages: { 'en-US': siteConfig.url, 'x-default': siteConfig.url },
+    languages: { 'en-US': siteConfig.url, 'en-CA': siteConfig.url, 'x-default': siteConfig.url },
     types: { 'application/rss+xml': `${siteConfig.url}/blog/feed.xml` },
   },
   openGraph: {

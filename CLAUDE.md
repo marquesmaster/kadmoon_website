@@ -5,8 +5,8 @@ Kadmoon, Inc. is a **US custom-software company: software on demand**. One-liner
 production-grade systems in weeks, not quarters: CRM, ERP, operations and
 internal tools, project platforms, and websites and web apps, each built from a
 proven, reusable base and tailored to how the client actually works. Fixed scope,
-an implementation fee and a monthly subscription per system. The market is the **United States**, in
-English.
+an implementation fee and a monthly subscription per system. The markets are the **United States and Canada** (owner's decision), in
+English. A French version for Quebec is planned.
 
 **Positioning principle (the owner's decision):** the brand is **premium and
 American**. It sells outcome, authority and direction, never price. Quality,
@@ -31,7 +31,7 @@ deployed via Docker on a Hostinger VPS.
   base (roughly half pre-built) and is tailored, which is how a complete system
   ships in weeks.
 - **The buyer** is a founder, owner, COO/operations leader, or CTO at a US
-  company that needs a real system built and does not want a long, uncertain
+  or Canadian company that needs a real system built and does not want a long, uncertain
   project.
 - **The offer (owner's decision, replaces the fixed-price packages):** every
   system is sold as a **one-time implementation fee plus a monthly
@@ -52,6 +52,10 @@ deployed via Docker on a Hostinger VPS.
   client pays for use, owns its data and can export it. Never write that the
   client owns the code, that the system runs in the client's own cloud account
   or environment, "no lock-in" or "no required subscription".
+- **Canada** (owner's decision): Kadmoon stays a US company and serves the
+  United States and Canada. `siteConfig.areaServed` holds both. Published
+  prices (Teams, products) stay in US dollars. Never present Kadmoon as a
+  Canadian company or claim a Canadian office.
 - **No amount is published** (owner's decision): no dollar value for the
   implementation, the monthly base or the per-user amount anywhere on the
   site. Values go in the proposal. The old $15k to $100k packages are gone.

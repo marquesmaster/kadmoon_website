@@ -57,7 +57,7 @@ export default function TeamPage({ params }: { params: { slug: string } }) {
           name: p.metaTitle,
           description: p.metaDescription,
           provider: { '@id': `${siteConfig.url}/#business` },
-          areaServed: { '@type': 'Country', name: siteConfig.country },
+          areaServed: siteConfig.areaServed.map((name) => ({ '@type': 'Country', name })),
           url: `${siteConfig.url}/teams/${p.slug}`,
         }}
       />
