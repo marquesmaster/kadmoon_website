@@ -40,6 +40,8 @@ export function lookup(dict: Record<string, string>, v: string, miss?: (key: str
   if (hit) return hit;
   const price = frPrice(v);
   if (price) return price;
+  const read = /^(\d+) min read$/.exec(v);
+  if (read) return `${read[1]} min de lecture`;
   if (miss && /[A-Za-z]{2}/.test(v)) miss(v);
   return v;
 }

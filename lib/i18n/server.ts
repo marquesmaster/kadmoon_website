@@ -99,9 +99,11 @@ export function alternatesFor(path: string): NonNullable<Metadata['alternates']>
 export function frMetadata(meta: Metadata, path: string): Metadata {
   const tr = (v: unknown) => (typeof v === 'string' ? translate(v, 'fr') : v);
   const url = abs(localizePath(path, 'fr'));
+  const absolute = meta.title && typeof meta.title === 'object' && 'absolute' in meta.title ? meta.title.absolute : null;
+  const title = absolute ? { absolute: translate(absolute, 'fr') } : tr(meta.title);
   const out: Metadata = {
     ...meta,
-    title: tr(meta.title) as Metadata['title'],
+    title: title as Metadata['title'],
     description: tr(meta.description) as string | undefined,
     alternates: { canonical: url, languages: languageLinks(path) },
   };

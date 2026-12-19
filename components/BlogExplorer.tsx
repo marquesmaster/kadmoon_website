@@ -4,9 +4,12 @@ import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import type { PostMeta } from '@/lib/blog-shared';
 
+import { useT } from '@/lib/i18n/client';
 const PAGE_SIZE = 24;
 
 export function PostCard({ post }: { post: PostMeta }) {
+  // Only the reading time is translated: the articles are in English.
+  const t = useT();
   return (
     <Link
       href={`/blog/${post.slug}`}
@@ -17,7 +20,7 @@ export function PostCard({ post }: { post: PostMeta }) {
         <h3 className="mt-4 text-[22px] font-normal leading-snug tracking-tight text-white">{post.title}</h3>
         <p className="mt-3 line-clamp-3 text-[16px] font-light leading-relaxed text-muted">{post.description}</p>
       </div>
-      <p className="mt-6 text-[14px] font-light text-dim">{post.readingTime}</p>
+      <p className="mt-6 text-[14px] font-light text-dim">{t(post.readingTime)}</p>
     </Link>
   );
 }

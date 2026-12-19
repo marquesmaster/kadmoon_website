@@ -405,6 +405,28 @@ test.describe('French version', () => {
     }).toPass({ timeout: 10000 });
   });
 
+  test('article cards on French pages show the reading time in French', async ({ page }) => {
+    await page.goto('/fr/services/crm');
+    await expect(page.locator('main')).toContainText('min de lecture');
+    await expect(page.locator('main')).not.toContainText('min read');
+  });
+
+  test('contact form sends the language of the page', async ({ page }) => {
+    let sent: { lang?: string } = {};
+    await page.route('**/api/contact', async (route) => {
+      sent = route.request().postDataJSON();
+      await route.fulfill({ json: { ok: true } });
+    });
+    await page.goto('/fr/contact');
+    await page.getByLabel('Nom').fill('Jane Doe');
+    await page.getByLabel('Courriel professionnel').fill('jane@example.com');
+    await page.getByLabel('Entreprise', { exact: true }).fill('Acme');
+    await page.getByLabel('Message').fill('Bonjour');
+    await page.getByRole('button', { name: 'Envoyer la description du projet' }).click();
+    await expect(page.getByRole('status')).toContainText('Votre message est en route');
+    expect(sent.lang).toBe('fr');
+  });
+
   test('sitemap lists the French pages', async ({ request }) => {
     const xml = await (await request.get('/sitemap.xml')).text();
     expect(xml).toContain('https://kadmoon.com/fr/services/crm');

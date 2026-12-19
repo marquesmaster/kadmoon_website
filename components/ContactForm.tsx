@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { contactOptions, needBySlug } from '@/lib/content';
 import { siteConfig } from '@/lib/site';
 
-import { useT } from '@/lib/i18n/client';
+import { useLocale, useT } from '@/lib/i18n/client';
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
 const field =
@@ -17,6 +17,7 @@ const GENERIC_ERROR = 'Something went wrong. Email us directly at';
 
 export function ContactForm({ compact = false }: { compact?: boolean }) {
   const t = useT();
+  const locale = useLocale();
   const id = compact ? 'q' : 'f';
   const [status, setStatus] = useState<Status>('idle');
   const [error, setError] = useState('');
@@ -46,7 +47,7 @@ export function ContactForm({ compact = false }: { compact?: boolean }) {
       const res = await fetch(siteConfig.contactApi, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ ...data, startedAt: startedRef.current }),
+        body: JSON.stringify({ ...data, lang: locale, startedAt: startedRef.current }),
       });
       if (res.status === 429) {
         setError('Too many requests. Please wait a moment and try again.');

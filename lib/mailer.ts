@@ -36,6 +36,8 @@ type Lead = {
   size?: string;
   need?: string;
   message: string;
+  /** Language of the page the form was sent from. */
+  lang?: 'en' | 'fr';
 };
 
 function bodyText(lead: Lead): string {
@@ -47,6 +49,7 @@ function bodyText(lead: Lead): string {
     `Company: ${lead.company}`,
     `Size:    ${lead.size || '(not provided)'}`,
     `Need:    ${lead.need || '(not provided)'}`,
+    `Language: ${lead.lang === 'fr' ? 'French (sent from /fr)' : 'English'}`,
     ``,
     `Message:`,
     lead.message,
@@ -131,38 +134,61 @@ export async function sendProspectAutoReply(lead: Lead): Promise<boolean> {
 
   const deckUrl = `${siteConfig.url}/kadmoon-overview.pdf`;
   const bookingUrl = siteConfig.bookingUrl;
-  const first = lead.name.split(' ')[0] || 'there';
-  const subject = 'Your custom software project, Kadmoon';
+  const fr = lead.lang === 'fr';
+  const first = lead.name.split(' ')[0];
+  // The overview PDF exists in English only, so the French reply says so.
+  const copy = fr
+    ? {
+        subject: 'Votre projet de logiciel sur mesure, Kadmoon',
+        hello: first ? `Bonjour ${first},` : 'Bonjour,',
+        intro:
+          'Merci d\'avoir écrit à Kadmoon. Nous sommes une entreprise américaine de logiciels sur mesure qui sert les États-Unis et le Canada. Des spécialistes séniors construisent des systèmes complets (CRM, ERP, opérations et Web) autour du fonctionnement de votre entreprise, en deux mois au plus et selon une portée fixe. Après le lancement, chaque système fonctionne par abonnement mensuel.',
+        book: 'Réserver un appel de 30 minutes',
+        overview: 'Voir la présentation (PDF, en anglais)',
+        ask: `Dites-nous ce que ${lead.company} veut faire construire et comment votre équipe travaille aujourd'hui. Nous vous reviendrons avec une prochaine étape claire et une portée définie.`,
+        bye: 'À bientôt,',
+        team: 'L\'équipe Kadmoon',
+        site: `${siteConfig.url}/fr`,
+      }
+    : {
+        subject: 'Your custom software project, Kadmoon',
+        hello: `Hi ${first || 'there'},`,
+        intro:
+          'Thanks for reaching out to Kadmoon. We are a US custom software company serving the United States and Canada. Senior specialists build complete CRM, ERP, operations and web systems around how your business runs, in up to two months and with a fixed scope. After launch each system runs as a monthly subscription.',
+        book: 'Book a 30-minute call',
+        overview: 'View the overview (PDF)',
+        ask: `Tell us what ${lead.company} needs built and how your team works today, and we will come back with a clear next step and a defined scope.`,
+        bye: 'Talk soon,',
+        team: 'The Kadmoon team',
+        site: siteConfig.url,
+      };
+  const subject = copy.subject;
 
   const text = [
-    `Hi ${first},`,
+    copy.hello,
     ``,
-    `Thanks for reaching out to Kadmoon. We are a US custom software company serving the United States and Canada.`,
-    `Senior specialists build complete CRM, ERP, operations and web systems`,
-    `around how your business runs, in up to two months and with a fixed`,
-    `scope. After launch each system runs as a monthly subscription.`,
+    copy.intro,
     ``,
-    `Overview: ${deckUrl}`,
-    `Book a 30-minute call: ${bookingUrl}`,
+    `${copy.overview}: ${deckUrl}`,
+    `${copy.book}: ${bookingUrl}`,
     ``,
-    `Tell us what ${lead.company} needs built and how your team works today,`,
-    `and we will come back with a clear next step and a defined scope.`,
+    copy.ask,
     ``,
-    `Talk soon,`,
-    `The Kadmoon team`,
-    `${siteConfig.url}`,
+    copy.bye,
+    copy.team,
+    copy.site,
   ].join('\n');
 
   const html = `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#10152A;max-width:560px;line-height:1.55">
-    <p>Hi ${first},</p>
-    <p>Thanks for reaching out to Kadmoon. We are a US custom software company serving the United States and Canada. Senior specialists build complete CRM, ERP, operations and web systems around how your business runs, in up to two months and with a fixed scope. After launch each system runs as a monthly subscription.</p>
+    <p>${copy.hello}</p>
+    <p>${copy.intro}</p>
     <p style="margin:26px 0">
-      <a href="${bookingUrl}" style="background:#E11D48;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;display:inline-block">Book a 30-minute call &rarr;</a>
+      <a href="${bookingUrl}" style="background:#E11D48;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;display:inline-block">${copy.book} &rarr;</a>
       &nbsp;&nbsp;
-      <a href="${deckUrl}" style="color:#10152A;font-weight:600">View the overview (PDF)</a>
+      <a href="${deckUrl}" style="color:#10152A;font-weight:600">${copy.overview}</a>
     </p>
-    <p>Tell us what ${lead.company} needs built and how your team works today, and we will come back with a clear next step and a defined scope.</p>
-    <p style="margin-top:24px">Talk soon,<br/>The Kadmoon team<br/><a href="${siteConfig.url}" style="color:#5B6470">${siteConfig.url.replace('https://', '')}</a></p>
+    <p>${copy.ask}</p>
+    <p style="margin-top:24px">${copy.bye}<br/>${copy.team}<br/><a href="${copy.site}" style="color:#5B6470">${copy.site.replace('https://', '')}</a></p>
   </div>`;
 
   // Resend.
