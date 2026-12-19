@@ -66,7 +66,8 @@ export const siteConfig = {
   // Social profiles. Fill these in as they go live; empty ones are not
   // rendered. Adding them improves entity/SEO signals (sameAs in JSON-LD).
   socials: {
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/company/kadmoon/',
+    instagram: 'https://www.instagram.com/kadmoonusa/',
     x: '',
     github: '',
   } as Record<string, string>,
