@@ -19,6 +19,8 @@ const schema = z.object({
   size: z.string().trim().max(60).optional().default(''),
   need: z.string().trim().max(60).optional().default(''),
   message: z.string().trim().min(1).max(5000),
+  // Language of the page the form was sent from; sets the language of the auto-reply.
+  lang: z.enum(['en', 'fr']).optional().default('en'),
   // Honeypot: accepted by the schema but checked below. If a bot fills it we
   // return a generic success and store nothing, so it learns nothing.
   company_website: z.string().max(200).optional(),
@@ -96,6 +98,7 @@ export async function POST(req: Request) {
     size: data.size,
     need: data.need,
     message: data.message,
+    lang: data.lang,
   };
   const suiteLead = toSuiteLead(data, req.headers.get('referer'));
 

@@ -13,7 +13,7 @@ export const hubKeyword = 'tech staffing agency (1,900 / KD 11)';
 export const hubMeta = {
   title: 'Tech Staffing Agency for Senior Engineers, vCISO and AI | Kadmoon Teams',
   description:
-    'Kadmoon Teams is a tech staffing agency for US companies: senior software and AI engineers, IT staff augmentation, vCISO and SOC 2 work, and managed AI agents.',
+    'Kadmoon Teams is a tech staffing agency for US and Canadian companies: senior software and AI engineers, staff augmentation, vCISO, SOC 2 and managed AI agents.',
 };
 
 /** Disciplines and the roles placed in each. Links go to the matching page. */
