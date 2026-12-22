@@ -347,3 +347,10 @@ PW_CHROME=/opt/pw-browsers/chromium npm run test:e2e   # stable symlink; the ver
   origin/main`) before the next change. Never stack new work on merged history.
 - Repo-settings writes (e.g. changing the default branch) are blocked from this
   environment — the owner does those in GitHub Settings.
+
+## AI search (`llms.txt`)
+
+`/llms.txt` (short map) and `/llms-full.txt` (complete reference) are generated
+by `lib/llms.ts` from the same data the pages render. Do not write claims there
+that the site does not make: the content rules above apply. `app/robots.ts`
+names the AI crawlers explicitly.

@@ -118,7 +118,7 @@ export const solutions: Service[] = [
       },
       {
         q: 'How much does MVP development cost?',
-        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+        a: 'The price has two parts: an implementation fee paid once, and a monthly subscription for the system, made of a base amount plus an amount per active user. The amounts depend on the scope and the number of users, and you receive them in a written proposal before any work starts.',
       },
     ],
     metaTitle: 'SaaS and MVP Software Development',
@@ -414,7 +414,7 @@ export const solutions: Service[] = [
       },
       {
         q: 'How much is inventory software?',
-        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+        a: 'The price has two parts: an implementation fee paid once, and a monthly subscription for the system, made of a base amount plus an amount per active user. The amounts depend on the scope and the number of users, and you receive them in a written proposal before any work starts.',
       },
     ],
     metaTitle: 'Custom Inventory Management Software',
@@ -452,7 +452,7 @@ export const solutions: Service[] = [
       },
       {
         q: 'How much does TMS software cost?',
-        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+        a: 'The price has two parts: an implementation fee paid once, and a monthly subscription for the system, made of a base amount plus an amount per active user. The amounts depend on the scope and the number of users, and you receive them in a written proposal before any work starts.',
       },
     ],
     metaTitle: 'Custom Transportation Management and Dispatch Software',
@@ -490,7 +490,7 @@ export const solutions: Service[] = [
       },
       {
         q: 'How much does an order management system cost?',
-        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+        a: 'The price has two parts: an implementation fee paid once, and a monthly subscription for the system, made of a base amount plus an amount per active user. The amounts depend on the scope and the number of users, and you receive them in a written proposal before any work starts.',
       },
     ],
     metaTitle: 'Custom Order Management System',

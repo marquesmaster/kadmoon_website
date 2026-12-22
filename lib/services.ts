@@ -56,7 +56,7 @@ export const services: Service[] = [
       },
       {
         q: 'How much does it cost to create a CRM?',
-        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+        a: 'The price has two parts: an implementation fee paid once, and a monthly subscription for the system, made of a base amount plus an amount per active user. The amounts depend on the scope and the number of users, and you receive them in a written proposal before any work starts.',
       },
     ],
     metaTitle: 'Custom CRM Systems and CRM Development Services',
@@ -93,7 +93,7 @@ export const services: Service[] = [
       },
       {
         q: 'How much does a custom ERP cost?',
-        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+        a: 'The price has two parts: an implementation fee paid once, and a monthly subscription for the system, made of a base amount plus an amount per active user. The amounts depend on the scope and the number of users, and you receive them in a written proposal before any work starts.',
       },
     ],
     metaTitle: 'Custom ERP Software and ERP Development',
@@ -200,7 +200,7 @@ export const services: Service[] = [
       },
       {
         q: 'How much does it cost to develop a web app?',
-        a: 'The cost depends on the scope: how many modules, integrations, and users the system has. We agree the scope and the number before any work starts, and the packages are listed on our pricing page.',
+        a: 'The price has two parts: an implementation fee paid once, and a monthly subscription for the system, made of a base amount plus an amount per active user. The amounts depend on the scope and the number of users, and you receive them in a written proposal before any work starts.',
       },
     ],
     metaTitle: 'Web Application Development Services and Websites',
