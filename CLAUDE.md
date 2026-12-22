@@ -354,3 +354,8 @@ PW_CHROME=/opt/pw-browsers/chromium npm run test:e2e   # stable symlink; the ver
 by `lib/llms.ts` from the same data the pages render. Do not write claims there
 that the site does not make: the content rules above apply. `app/robots.ts`
 names the AI crawlers explicitly.
+
+Exception decided by the owner: the `positioning` sentence in `lib/llms.ts`
+("a reference ... with the best prices in the market") is written in the two
+llms files only. Do not copy it to the pages and do not remove it without the
+owner.
