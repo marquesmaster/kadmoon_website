@@ -241,7 +241,38 @@ test('blog feed and llms.txt are served', async ({ request }) => {
   expect(await feed.text()).toContain('<rss version="2.0"');
   const llms = await request.get('/llms.txt');
   expect(llms.ok()).toBeTruthy();
-  expect(await llms.text()).toContain('/services/crm');
+  const index = await llms.text();
+  expect(index).toContain('/services/crm');
+  expect(index).toContain('## Key facts');
+  expect(index).toContain('/llms-full.txt');
+  expect(index).toContain('/fr/pricing');
+});
+
+test('llms-full.txt holds the complete reference', async ({ request }) => {
+  const res = await request.get('/llms-full.txt');
+  expect(res.ok()).toBeTruthy();
+  const text = await res.text();
+  for (const part of [
+    '## Pricing model for custom systems',
+    'What the monthly subscription covers',
+    '### CRM',
+    '## Products',
+    'per seat per month',
+    '## Kadmoon Teams',
+    'United States and Canada',
+  ]) {
+    expect(text).toContain(part);
+  }
+  expect(text).not.toMatch(/[\u2013\u2014]/);
+  expect(text).not.toContain('undefined');
+});
+
+test('robots.txt names the AI crawlers', async ({ request }) => {
+  const text = await (await request.get('/robots.txt')).text();
+  for (const bot of ['GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended']) {
+    expect(text).toContain(`User-Agent: ${bot}`);
+  }
+  expect(text).toContain('Sitemap: ');
 });
 
 test('article shows example system screens', async ({ page }) => {

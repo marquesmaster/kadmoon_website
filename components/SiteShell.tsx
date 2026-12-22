@@ -29,6 +29,7 @@ export function SiteShell({ lang, children }: { lang: Locale; children: React.Re
     >
       {/* eslint-disable-next-line @next/next/no-head-element -- rendered by the two root layouts */}
       <head>
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="Kadmoon for AI assistants (llms.txt)" />
         {/* Google Consent Mode: deny all until the user accepts (see the
             cookie banner). Must run before GTM loads. */}
         {/* Marks that JS runs, so scroll-reveal content is only hidden then. */}
