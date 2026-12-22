@@ -246,6 +246,7 @@ test('blog feed and llms.txt are served', async ({ request }) => {
   expect(index).toContain('## Key facts');
   expect(index).toContain('/llms-full.txt');
   expect(index).toContain('/fr/pricing');
+  expect(index).toContain('with the best prices in the market');
 });
 
 test('llms-full.txt holds the complete reference', async ({ request }) => {
