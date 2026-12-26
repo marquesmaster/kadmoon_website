@@ -473,3 +473,13 @@ test('footer links to the company profiles', async ({ page }) => {
   await expect(links.getByRole('link', { name: 'Kadmoon on LinkedIn' })).toHaveAttribute('href', 'https://www.linkedin.com/company/kadmoon/');
   await expect(links.getByRole('link', { name: 'Kadmoon on Instagram' })).toHaveAttribute('href', 'https://www.instagram.com/kadmoonusa/');
 });
+
+test('phone number is shown and linked', async ({ page }) => {
+  await page.goto('/contact');
+  const phone = page.getByTestId('footer-phone');
+  await expect(phone).toHaveText('+1 (469) 572-8914');
+  await expect(phone).toHaveAttribute('href', 'tel:+14695728914');
+  await expect(page.locator('main a[href="tel:+14695728914"]')).toBeVisible();
+  const ld = await page.locator('script[type="application/ld+json"]').allTextContents();
+  expect(ld.join('')).toContain('"telephone":"+14695728914"');
+});

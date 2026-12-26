@@ -70,7 +70,7 @@ function keyFacts(): string[] {
     `- Published prices: the two products (${products.map((p) => p.name).join(' and ')}) and Kadmoon Teams have public price lists, linked below.`,
     `- Track record of the specialists: ${stats.map((s) => `${s.value} ${s.label}`).join(', ')}.`,
     `- Languages: the site is in English and in Canadian French (${u}/fr). The blog is in English.`,
-    `- Contact: ${siteConfig.email}, or the form at ${u}/contact. A 30-minute call can be booked from any page. A scoped plan is sent within one business day of the call.`,
+    `- Contact: ${siteConfig.email}, phone ${siteConfig.phoneDisplay}, or the form at ${u}/contact. A 30-minute call can be booked from any page. A scoped plan is sent within one business day of the call.`,
   ];
 }
 
@@ -312,6 +312,7 @@ export function llmsFull(): string {
     '',
     '## Contact',
     `- Email: ${siteConfig.email}`,
+    `- Phone: ${siteConfig.phoneDisplay}`,
     `- Contact form: ${u}/contact`,
     `- Book a 30-minute call: ${siteConfig.bookingUrl}`,
     ...Object.values(siteConfig.socials).filter(Boolean).map((s) => `- ${s}`),

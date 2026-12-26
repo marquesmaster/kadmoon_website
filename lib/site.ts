@@ -23,7 +23,8 @@ export const siteConfig = {
   // verification; set streetAddress here only if you list a real, staffed
   // location and want it public. Keep these consistent with the Google
   // Business Profile listing (same name, address, and phone everywhere).
-  phone: '', // intentionally omitted site-wide (no phone on the site)
+  phone: '+14695728914', // owner-provided, E.164 (used in tel: links and structured data)
+  phoneDisplay: '+1 (469) 572-8914',
   streetAddress: '',
   postalCode: '',
   latitude: '', // e.g. '30.2672'

@@ -51,6 +51,12 @@ export default function ContactPage() {
               {t(siteConfig.email)}
             </a>
           </p>
+          <p className="mt-3 text-[16px] font-light text-muted">
+            {t('Phone:')}{' '}
+            <a href={`tel:${siteConfig.phone}`} className="text-white underline decoration-accent underline-offset-4">
+              {siteConfig.phoneDisplay}
+            </a>
+          </p>
         </div>
         <div className="rounded-panel border border-line bg-surface p-7 md:p-10">
           <h2 className="text-2xl font-normal tracking-tight text-white">{t('Project brief')}</h2>

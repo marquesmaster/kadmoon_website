@@ -34,6 +34,9 @@ export function Footer() {
             <a href={`mailto:${siteConfig.email}`} className="mt-5 inline-block text-[16px] text-white underline decoration-accent underline-offset-4">
               {t(siteConfig.email)}
             </a>
+            <a href={`tel:${siteConfig.phone}`} data-testid="footer-phone" className="mt-2 block w-fit text-[16px] text-white underline decoration-accent underline-offset-4">
+              {siteConfig.phoneDisplay}
+            </a>
             <ul className="mt-6 flex gap-3" data-testid="social-links">
               {socialLinks.filter((x) => siteConfig.socials[x.key]).map((x) => (
                 <li key={x.key}>
